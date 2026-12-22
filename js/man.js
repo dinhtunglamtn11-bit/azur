@@ -1,0 +1,177 @@
+// Các màn Ôn lại, Xu, Thống kê (dựng nội dung và gắn nút).
+import { XU, NHO } from './cauhinh.js';
+import { rightAnswer } from './cham.js';
+import { esc } from './md.js';
+import { all, replaceAll } from './kho.js';
+import { beep } from './am.js';
+import { get, set, SETTINGS } from './caidat.js';
+import { schedule, resolve } from './onlai.js';
+import { loadSaved, saveButton } from './so.js';
+import { PLAN_KEY } from './sanh.js';
+import { balance, transfer, refund, day } from './xu.js';
+import { stats, backup, readBackup } from './thongke.js';
+
+const head = (title) => `<header class="top"><a class="key" href="#/" aria-label="Quay lại">◀</a><h1>${title}</h1><a class="key" href="#/caidat" aria-label="Cài đặt">⚙</a></header>`;
+const when = (at) => new Date(at).toLocaleString('vi-VN', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+const percent = (t) => (t.n ? Math.round((t.ok / t.n) * 100) : 0);
+const KIND = { mc: 'Trắc nghiệm', tf: 'Đúng/sai', fill: 'Điền, viết', order: 'Sắp xếp', match: 'Nối', nghe: 'Nghe', viet: 'Tập viết chữ' };
+
+// Sổ ghi chú: câu đã lưu, và các câu đang sai chưa thuộc.
+export async function bookScreen(ctx) {
+  const saved = (await loadSaved()).filter((r) => ctx.inLang(r.deck, r.qid));
+  const rows = (await all('luot')).filter((r) => ctx.inLang(r.deck, r.qid));
+  const wrong = schedule(rows).filter((e) => !e.done).sort((a, b) => b.wrong - a.wrong);
+  const describe = async (items) => {
+    const { found, words } = await resolve(items, ctx.load);
+    return {
+      entries: [...new Set(found.map((f) => f.entry))],
+      rows: [
+        ...found.map((f) => {
+          const { q } = f.entry;
+          const left = q.kind === 'match' ? q.left.find((l) => l.id === f.qid) : null;
+          return { ...f, text: left ? left.text : q.listen ? `Nghe: ${q.listen.text}` : q.text, answer: left ? q.right.find((r) => r.key === left.key).text : q.kind === 'mau' ? q.sample : rightAnswer(q) };
+        }),
+        ...words.map((w) => ({ ...w, text: `Viết chữ: ${w.word.meaning}`, answer: `${w.word.word} ${w.word.pinyin}` })),
+      ],
+    };
+  };
+  const mine = await describe(saved);
+  const bad = await describe(wrong.slice(0, 60));
+  const card = (r, note) => `<article class="card q"><p>${esc(r.text)}</p><details><summary>${note}xem đáp án</summary><p class="good">${esc(r.answer)}</p></details>${saveButton(r.deck, r.qid)}</article>`;
+  const html = `${head('Sổ')}
+    ${mine.entries.length ? `<button class="big" data-act="quiz">▶ Luyện ${mine.rows.length} mục đã lưu</button>` : ''}
+    <h2 class="sub center">Đã lưu (${saved.length})</h2>
+    ${mine.rows.map((r) => card(r, '')).join('') || '<p class="card center">Chưa lưu gì.</p>'}
+    <h2 class="sub center">Đang sai (${wrong.length})</h2>
+    ${bad.rows.map((r) => card(r, `Sai ${r.wrong} lần · đúng liền ${r.streak}/${NHO} · `)).join('')}`;
+  return {
+    html,
+    bind(box) {
+      box.querySelector('[data-act="quiz"]')?.addEventListener('click', () => ctx.quiz(mine.entries, '#/so', { full: true }));
+    },
+  };
+}
+
+// Kho từ vựng toàn bộ: tìm theo chữ, pinyin hoặc nghĩa.
+export async function vocabStore(ctx) {
+  await loadSaved();
+  const list = await ctx.allWords();
+  const plain = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  const keys = list.map((w) => plain(`${w.word} ${w.pinyin} ${w.meaning}`));
+  const row = (w) => `<article class="card"><p><b class="word">${esc(w.word)}</b> <span class="sound">${esc(w.pinyin)}</span></p><p>${esc(w.meaning)}</p>${saveButton('kho', `tu-${w.word}`)}</article>`;
+  const show = (q) => {
+    const hits = q ? list.filter((_, i) => keys[i].includes(plain(q))) : list;
+    return `<p class="hint">${hits.length} từ${hits.length > 60 ? ', đang hiện 60 từ đầu' : ''}</p>${hits.slice(0, 60).map(row).join('')}`;
+  };
+  return {
+    html: `${head('Kho từ')}<input class="blank" type="search" placeholder="Tìm chữ, pinyin hoặc nghĩa" aria-label="Tìm từ"><div class="list vocab">${show('')}</div>`,
+    bind(box) {
+      box.querySelector('input').addEventListener('input', (e) => { box.querySelector('.vocab').innerHTML = show(e.target.value.trim()); });
+    },
+  };
+}
+
+export async function coinScreen(ctx) {
+  const ledger = await all('xu');
+  const have = balance(ledger);
+  const today = ledger.filter((r) => r.type === 'thuong' && day(r.at) === day()).reduce((n, r) => n + r.xu, 0);
+  const codes = ledger.filter((r) => r.type === 'chuyen').reverse();
+  const html = `${head('Xu')}
+    <section class="card score"><span class="coin big-coin" aria-hidden="true"></span><b>${have}</b>xu trong ví
+      <p class="hint">Hôm nay +${today}</p></section>
+    <section class="card"><h2>Chuyển xu sang AVION</h2>
+      <input class="blank" type="number" inputmode="numeric" min="1" max="${have}" placeholder="Số xu muốn chuyển" aria-label="Số xu muốn chuyển" ${have ? '' : 'disabled'}>
+      <button class="big" data-act="make" ${have ? '' : 'disabled'}>Tạo mã xu</button>
+      <p class="hint">Tạo mã là trừ xu ngay.</p><p class="need" aria-live="polite"></p></section>
+    ${codes.length ? '<h2 class="sub">Mã đã tạo</h2>' : ''}
+    ${codes.map((r) => `<article class="card"><p class="code-line">${esc(r.code)}</p><p class="hint">${-r.xu} xu · ${when(r.at)}${r.refunded ? ' · đã hoàn lại' : ''}</p>
+      ${r.refunded ? '' : `<div class="chips"><button class="chip" data-copy="${esc(r.code)}">⧉ Sao chép</button><button class="chip" data-refund="${r.id}">↺ Hoàn lại</button></div>`}</article>`).join('')}`;
+  return {
+    html,
+    bind(box) {
+      const input = box.querySelector('input');
+      let busy = false;
+      box.querySelector('[data-act="make"]').addEventListener('click', async () => {
+        if (busy) return;
+        busy = true;
+        const code = await transfer(Number(input.value));
+        busy = false;
+        if (!code) { box.querySelector('.need').textContent = `Nhập số xu từ 1 đến ${have}.`; return; }
+        beep([988, 1319, 1568]);
+        ctx.redraw();
+      });
+      box.querySelectorAll('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
+        try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = '✔ Đã sao chép'; } catch { b.textContent = 'Không sao chép được, hãy chép tay'; }
+      }));
+      box.querySelectorAll('[data-refund]').forEach((b) => b.addEventListener('click', async () => {
+        // hỏi lại: chỉ hoàn khi chắc chắn chưa nhập bên AVION
+        if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = 'Chắc chắn CHƯA nhập vào AVION? Bấm lần nữa'; return; }
+        await refund(Number(b.dataset.refund));
+        ctx.redraw();
+      }));
+    },
+  };
+}
+
+export async function statsScreen(ctx) {
+  const rows = (await all('luot')).filter((r) => ctx.inLang(r.deck, r.qid));
+  const s = stats(rows);
+  const top = Math.max(1, ...s.recent.map((d) => d.n));
+  const table = (title, rows) => (rows.length ? `<section class="card"><h2>${title}</h2>${rows.map(([name, t]) => `<div class="row"><span>${esc(name)}</span><b>${percent(t)}% · ${t.n}</b></div><div class="prog"><b style="width:${percent(t)}%"></b></div>`).join('')}</section>` : '');
+  const byLang = new Map();
+  for (const [id, t] of s.byDeck) {
+    const name = ctx.lang(id) && `Tiếng ${ctx.lang(id)}`;
+    if (!name) continue;
+    const sum = byLang.get(name) || { n: 0, ok: 0 };
+    byLang.set(name, { n: sum.n + t.n, ok: sum.ok + t.ok });
+  }
+  const worst = schedule(rows).sort((a, b) => b.wrong - a.wrong).slice(0, 5);
+  const found = await resolve(worst, ctx.load);
+  const worstRows = [
+    ...found.found.map((f) => [f.wrong, f.entry.q.kind === 'match' ? f.entry.q.left.find((l) => l.id === f.qid)?.text : f.entry.q.listen?.text || f.entry.q.text]),
+    ...found.words.map((w) => [w.wrong, w.word.word]),
+  ].sort((a, b) => b[0] - a[0]);
+  const html = `${head('Thống kê')}
+    <div class="stats"><p class="card"><b>${s.n}</b>lượt trả lời</p><p class="card"><b>${percent(s)}%</b>đúng</p><p class="card"><b>${s.days}</b>ngày đã học</p><p class="card"><b>${s.streak}</b>ngày liên tiếp</p></div>
+    <section class="card"><h2>14 ngày gần đây</h2><div class="bars">${s.recent.map((d) => `<div title="${d.date.slice(6)}/${d.date.slice(4, 6)}: ${d.ok}/${d.n} đúng"><i style="height:${(d.n / top) * 100}%"><u style="height:${percent(d)}%"></u></i><small>${d.date.slice(6)}</small></div>`).join('')}</div><p class="hint">Cột cao: số lượt. Phần đậm: tỉ lệ đúng.</p></section>
+    ${byLang.size > 1 ? table('Theo ngôn ngữ', [...byLang]) : ''}
+    ${table('Theo bộ bài', [...s.byDeck].map(([id, t]) => [ctx.name(id), t]).filter(([n]) => n))}
+    ${table('Theo dạng câu', [...s.byKind].map(([k, t]) => [KIND[k] || k, t]))}
+    ${worstRows.length ? `<section class="card"><h2>Hay sai nhất</h2>${worstRows.map(([n, text]) => `<div class="row"><span class="clamp">${esc(text)}</span><b>${n} lần</b></div>`).join('')}</section>` : ''}
+    ${s.exams.length ? `<section class="card"><h2>Đề thi thử</h2>${s.exams.slice(-8).reverse().map((e) => `<div class="row"><span>${esc(ctx.group(e.deck))} · ${when(e.at)}</span><b class="${e.ok ? 'good' : 'bad'}">${esc(e.given)}</b></div>`).join('')}</section>` : ''}
+    <section class="card"><h2>Sao lưu</h2>
+      <button class="big" data-act="save">⬇ Xuất file sao lưu</button>
+      <label class="big plain filepick">⬆ Nạp file sao lưu<input type="file" accept=".json,application/json" hidden></label>
+      <p class="need" aria-live="polite"></p></section>`;
+  return {
+    html,
+    bind(box) {
+      box.querySelector('[data-act="save"]').addEventListener('click', async () => {
+        const caidat = Object.fromEntries(SETTINGS.map((x) => [x.id, get(x.id)]));
+        const data = backup(await all('luot'), await all('xu'), caidat, Date.now(), await all('so'));
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: 'application/json' }));
+        a.download = `azur-sao-luu-${day()}.json`;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+      });
+      const note = box.querySelector('.need');
+      box.querySelector('input[type="file"]').addEventListener('change', async (e) => {
+        const file = e.target.files[0];
+        e.target.value = '';
+        if (!file) return;
+        const data = readBackup(await file.text());
+        if (!data) { note.textContent = 'File này không phải bản sao lưu của AZUR hoặc bị hỏng. Dữ liệu cũ giữ nguyên.'; return; }
+        note.innerHTML = `File ngày ${when(data.luc)}: ${data.luot.length} lượt trả lời. Nạp sẽ <b>thay toàn bộ</b> dữ liệu đang có. <button class="chip">Đồng ý thay</button>`;
+        note.querySelector('button').addEventListener('click', async () => {
+          try {
+            await replaceAll(data);
+            for (const key of Object.keys(localStorage)) if (key.startsWith(PLAN_KEY)) localStorage.removeItem(key);
+            for (const [id, v] of Object.entries(data.caidat || {})) if (SETTINGS.some((x) => x.id === id)) set(id, v);
+            ctx.redraw();
+          } catch { note.textContent = 'Không nạp được. Dữ liệu cũ giữ nguyên.'; }
+        });
+      });
+    },
+  };
+}

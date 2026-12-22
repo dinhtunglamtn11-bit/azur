@@ -1,0 +1,5 @@
+[
+  { "id": "hsk", "ten": "HSK", "ngonNgu": "Trung" },
+  { "id": "thuongmai", "ten": "BC", "ngonNgu": "Trung" },
+  { "id": "tienganh", "ten": "IELTS", "ngonNgu": "Anh" }
+]

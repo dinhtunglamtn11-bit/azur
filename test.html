@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kiểm tra bộ đọc</title>
+<style>body{font:14px/1.5 monospace;padding:16px}.ok{color:green}.no{color:#c00}</style></head>
+<body>
+<h1>Kiểm tra bộ đọc file</h1>
+<div id="out"></div>
+<script type="module">
+import { parseDeck, fnv1a, readItems } from './js/docfile.js';
+import { buildDecks, titleFromText } from './js/thuvien.js';
+import { classify, grade, norm, questionsOf, toneMarks } from './js/cham.js';
+import { parseVocab, makeDict, lookupAt } from './js/tudien.js';
+import { fromSection, fromVocab, spokenPassage } from './js/nghe.js';
+import { score, targetMask, writable, PASS } from './js/viet.js';
+import { sectionProgress, topicProgress, rootProgress, pickExam } from './js/tiendo.js';
+import { stageName, stageIndex } from './js/cay.js';
+import { buildExam, gradeEntry } from './js/thi.js';
+import { schedule, resolve } from './js/onlai.js';
+import { planDay, studyDays, position, wordsOfDay } from './js/lich.js';
+import { makeCode, readCode, newNonce, rewardFor, balance } from './js/xu.js';
+import { stats, backup, readBackup } from './js/thongke.js';
+import { XU, BAI } from './js/cauhinh.js';
+import { loadStrokes, medians, writer } from './js/netchu.js';
+
+const out = document.getElementById('out');
+let fail = 0, total = 0;
+function check(name, got, want) {
+  total++;
+  const ok = JSON.stringify(got) === JSON.stringify(want);
+  if (!ok) fail++;
+  out.insertAdjacentHTML('beforeend', '<div></div>');
+  out.lastChild.className = ok ? 'ok' : 'no';
+  out.lastChild.textContent = `${ok ? 'ĐẠT' : 'SAI'}  ${name}${ok ? '' : ` → ${JSON.stringify(got)}`}`;
+}
+const run = (de, loi) => parseDeck([{ name: 'x_DeBai.md', text: de }, { name: 'x_LoiGiai.md', text: loi }]);
+const answers = (r) => r.sections[0].items.map((i) => i.answer);
+
+check('FNV-1a chuẩn', fnv1a('a').toString(16), 'e40c292c');
+let r = run('## Bài 1. Chọn đáp án\n\n**Câu 1:** 他___。 [NP 1]\nA. 需要\nB. 敢\n', '## Bài 1. Chọn đáp án\n\n1. **B** (敢)\n');
+check('trắc nghiệm: lựa chọn và đáp án', [r.sections[0].type, r.sections[0].items[0].options.length, answers(r)], ['tracnghiem', 2, ['B (敢)']]);
+r = run('## Bài 2. Viết pinyin\n1. 合同 2. 条款', '## Bài 2\n1. hé tóng 2. tiáo kuǎn');
+check('nhiều câu trên một dòng', answers(r), ['hé tóng', 'tiáo kuǎn']);
+r = run('## Bài 3. Chọn nghĩa\nCâu 1: a?\nA. x\nB. y\nCâu 2: b?\nA. x\nB. y', '## Bài 3\nCâu 1: B · Câu 2: A');
+check('"Câu 1: B · Câu 2: A"', answers(r), ['B', 'A']);
+r = run('## Bài 6. Nối từ\n| 1 | 签订 | a | Ký |\n| 2 | 生效 | b | Lực |', '## Bài 6\n1-b · 2-a');
+check('nối "1-b · 2-a"', answers(r), ['b', 'a']);
+r = run('## Bài 7. Nối từ\n**Nhóm 1**\n| 1. 甲 | A. x |\n**Nhóm 2**\n| 1. 乙 | A. y |', '## Bài 7\n**Nhóm 1:** 1 → A\n\n**Nhóm 2:** 1 → B');
+check('hai nhóm đánh số lại', answers(r), ['A', 'B']);
+r = run('## Bài 20. Đọc hiểu\n1. a\n2. b', '## Bài 20\n**Bài đọc 1** – Đ/S: 1 Đ · 2 S (sai)');
+check('đúng/sai "1 Đ · 2 S"', answers(r), ['Đ', 'S (sai)']);
+r = run('## Bài 1. Điền\n1. a ___\n2. b ___', '## Bài 1\n1. x');
+check('thiếu đáp án thì báo lỗi, không đoán', [answers(r), r.errors.length], [['x', ''], 1]);
+r = run('## Bài 1. Điền\n1. a', '## Bài 9\n1. x');
+check('thiếu lời giải thì báo lỗi', r.errors.length, 1);
+r = parseDeck([{ name: 'GiaiDoan.md', text: '# PHẦN B. ĐỀ BÀI\n## Bài 1. Viết pinyin\n1. 合同\n# PHẦN C. LỜI GIẢI\n## Bài 1\n1. hé tóng' }]);
+check('đề và lời giải cùng một file', answers(r), ['hé tóng']);
+check('tên chủ đề', titleFromText('# GIAI ĐOẠN 1 – CHỦ ĐỀ 1: Chào hỏi (自我介绍)'), 'Chào hỏi');
+check('gom đề, lời giải, từ vựng thành một bộ', buildDecks([
+  { muc: 'hsk', file: 'BaiTap_HSK3_ChuDe1_DeBai.md' }, { muc: 'hsk', file: 'BaiTap_HSK3_ChuDe1_LoiGiai.md' },
+  { muc: 'hsk', file: 'TuVung_NguPhap_HSK3_ChuDe1.md' }]).length, 1);
+
+const q = (item, type, title = '') => classify({ options: [], text: 'x', ...item }, { type, title });
+const opts = [{ key: 'A', text: 'a' }, { key: 'B', text: 'b' }, { key: 'C', text: 'c' }];
+const one = q({ options: opts, answer: 'B (敢)' }, 'tracnghiem');
+check('một đáp án', [one.kind, grade(one, ['B']), grade(one, ['A']), one.explain], ['mc', true, false, '敢']);
+const many = q({ options: opts, answer: 'A, C' }, 'tracnghiem');
+check('nhiều đáp án phải đủ và đúng', [grade(many, ['C', 'A']), grade(many, ['A']), grade(many, ['A', 'B', 'C'])], [true, false, false]);
+const tf = q({ answer: '×（是老师）' }, 'doc');
+check('đúng/sai', [tf.kind, grade(tf, 'S'), grade(tf, 'Đ')], ['tf', true, false]);
+const fill = q({ text: '他 ___', answer: '敢 — 他敢去。' }, 'dien');
+check('điền: bỏ dấu cách, dấu câu', [fill.kind, grade(fill, [' 敢。']), grade(fill, ['改']), grade(fill, [''])], ['fill', true, false, false]);
+const alt = q({ text: '___', answer: '买了 / 买了一本' }, 'dien');
+check('điền: nhiều đáp án chấp nhận', [grade(alt, ['买了一本']), grade(alt, ['买'])], [true, false]);
+const two = q({ text: '___ 和 ___', answer: '一, 二' }, 'dien');
+check('điền nhiều ô', [two.blanks.length, grade(two, ['一', '二']), grade(two, ['二', '一'])], [2, true, false]);
+check('không hoa thường, toàn góc', norm(' Ａbc '), 'abc');
+check('đáp án ngoài lựa chọn thì bỏ, không đoán', q({ options: opts, answer: 'E' }, 'tracnghiem'), null);
+const seq = q({ options: opts, answer: 'B – A – C' }, 'tracnghiem');
+check('xếp thứ tự các câu theo chữ cái', [seq.kind, grade(seq, ['B', 'A', 'C']), grade(seq, ['A', 'B', 'C'])], ['order', true, false]);
+const en = q({ text: '[GR 1.9 · A] / fees / should / go /', answer: 'Đáp án: Fees should go. – bị động' }, 'sapxep');
+check('bỏ nhãn đầu câu khi xếp', [en.kind, grade(en, ['fees', 'should', 'go'])], ['order', true]);
+check('dịch chỉ xem mẫu', q({ answer: '我信任他。' }, 'mau').kind, 'mau');
+check('từ khác loại', q({ text: '甲方 / 乙方 / 法院', answer: '法院 (cơ quan)' }, 'khac', 'Tìm từ khác loại').keys, ['C']);
+r = run('## Bài 1. Điền từ\nTừ cho sẵn: 甲 / 乙\n1. ___', '## Bài 1\n1. 甲');
+check('giữ khung từ', r.sections[0].items[0].bank, ['甲', '乙']);
+r = run('## Bài 2. Đọc bài\n\n我的奶奶。\n\n**I. Đúng sai:**\n\n1. a', '## Bài 2\n1. √');
+check('giữ đoạn văn cho câu hỏi', [r.sections[0].items[0].passage, r.sections[0].items[0].guide], ['我的奶奶。', 'I. Đúng sai:']);
+r = run('## Bài 17. Điền từ vào khung\n( 1 ) 和 ( 2 )', '## Bài 17\n1. 甲 2. 乙');
+check('đoạn điền đánh số thành từng câu', [r.sections[0].items.length, questionsOf(r.sections[0]).length], [2, 2]);
+
+check('bài trộn: điền theo tiêu đề nhỏ', q({ text: '___ 是我姐姐', guide: 'Điền từ thích hợp.', answer: '她' }, 'tracnghiem').kind, 'fill');
+check('bài trộn: sửa lỗi chỉ xem mẫu', q({ text: '我们们是学生', guide: 'Mỗi câu có một lỗi sai.', answer: '我们是学生。' }, 'tracnghiem').kind, 'mau');
+
+r = run('## Bài 24. Điền từ\n**Khung từ:** 却 · 就\n1. 他__。\n2. 她__。', '## Bài 24. Điền từ\n**Khung 1:** 1. 却 · 2. 就');
+check('đáp án dạng "Khung 1: 1. a · 2. b"', answers(r), ['却', '就']);
+
+check('pinyin gõ số thanh', [toneMarks('da3ting4'), toneMarks('ni3 hao3'), toneMarks('gui4'), toneMarks('lv4')], ['dǎtìng', 'nǐ hǎo', 'guì', 'lǜ']);
+const py = q({ text: '打听', answer: '打听 → dǎting' }, 'viet', 'Viết pinyin (có dấu thanh điệu)');
+check('viết pinyin: cần đúng thanh', [grade(py, ['dǎ ting']), grade(py, ['da3ting']), grade(py, ['dating'])], [true, true, false]);
+const hz = q({ text: 'hàixiū', answer: 'hàixiū → 害羞' }, 'viet', 'Viết chữ Hán cho các pinyin sau.');
+check('viết chữ Hán', [hz.kind, grade(hz, ['害羞']), grade(hz, ['害'])], ['fill', true, false]);
+const both = q({ text: 'giá sàn', answer: '底价 dǐ jià' }, 'viet', 'Viết chữ Hán + pinyin từ nghĩa Việt');
+check('viết chữ Hán và pinyin', [grade(both, ['底价', 'dǐjià']), grade(both, ['底价', 'dijia'])], [true, false]);
+check('nghĩa tiếng Việt chỉ xem mẫu', q({ text: '当然', answer: '当然 → đương nhiên' }, 'viet', 'Viết nghĩa tiếng Việt của các từ sau.').kind, 'mau');
+const od = q({ text: '我  /  你  /  要  /  向  /  学习', answer: '我要向你学习。' }, 'sapxep');
+check('sắp xếp câu', [od.kind, grade(od, ['我', '要', '向', '你', '学习']), grade(od, ['你', '要', '向', '我', '学习'])], ['order', true, false]);
+r = run('## Bài 6. Nối từ\n| 1 | 签订 | a | Ký |\n| 2 | 生效 | b | Lực |', '## Bài 6\n1-b · 2-a');
+const board = questionsOf(r.sections[0]);
+check('bài nối gộp thành một bảng', [board.length, board[0].q.kind, board[0].q.left.map((l) => l.key), board[0].q.right.map((x) => x.text)], [1, 'match', ['b', 'a'], ['Ký', 'Lực']]);
+r = run('## Bài 9. Xếp các từ sau vào đúng cột từ loại.\n\nDanh sách từ: 争、父母', '## Bài 9\n**Danh từ:** 父母 (danh từ)\n\n**Động từ:** 争 (động từ)');
+check('phân loại từ', questionsOf(r.sections[0]).map((x) => `${x.item.text}:${x.q.keys[0]}`), ['父母:A', '争:B']);
+
+const para = q({ text: 'Sắp xếp: (A) one. (B) two. (C) three.', answer: 'B – A – C – B nêu chủ đề' }, 'tracnghiem');
+check('xếp đoạn "(A) (B) (C)" kèm giải thích', [para.kind, para.accept, para.explain], ['order', ['BAC'], 'B nêu chủ đề']);
+
+const vocab = parseVocab('| STT | Từ | Pinyin | Từ loại | Nghĩa |\n|---|---|---|---|---|\n| 1 | 爸爸｜爸 | bàba \\| bà | danh từ | bố |\n| 2 | ◆客户 | kè hù | danh từ | khách hàng |\n| 3 | 高兴 | gāo xìng | tính từ | vui |\n| 4 | 高 | gāo | tính từ | cao |');
+check('đọc bảng từ vựng', vocab.map((e) => `${e.word}:${e.pinyin}`), ['爸爸:bàba', '爸:bà', '客户:kè hù', '高兴:gāo xìng', '高:gāo']);
+const dict = makeDict(vocab);
+check('tra từ: ưu tiên từ dài nhất', lookupAt(dict, '我很高兴。', 3).hits.map((e) => e.word), ['高兴']);
+check('tra từ: không có thì không đoán nghĩa', lookupAt(dict, '天气', 0).hits, []);
+check('tra tiếng Anh: cụm từ và số nhiều', lookupAt(makeDict([{ word: 'peer pressure', meaning: 'x' }]), 'Peer pressures grow', 6).hits.length, 1);
+r = run('## Bài 14. Điền từ\n1. 他 ___ 一个人去。\nNghe: 不显示\n2. 我们见过两次 ___ 。', '## Bài 14\n1. 敢 2. 面');
+const heard = fromSection(r.sections[0]);
+check('bài nghe: dùng dòng "Nghe:" nếu có, không thì đọc câu đã điền', heard.map((x) => x.q.listen.text), ['不显示', '我们见过两次 面 。']);
+check('dòng "Nghe:" không lẫn vào câu', r.sections[0].items[0].listen, '不显示');
+check('đoạn đọc to bỏ phần tiếng Việt', spokenPassage('### Bài đọc 1 (về gia đình)\n> 我的奶奶今年八十岁了。\n**Đúng/Sai** (Đ/S)\n我们都很担心她，想让她跟我们一起住。'), '我的奶奶今年八十岁了。 我们都很担心她，想让她跟我们一起住。');
+const hv = fromVocab(vocab);
+check('nghe từ chọn nghĩa', [hv.length, hv[0].q.options.length, hv[0].q.options.find((o) => o.key === hv[0].q.keys[0]).text], [5, 4, 'bố']);
+check('tập viết: đúng chữ đạt, chữ khác không', [score(targetMask('我'), targetMask('我')) >= PASS, score(targetMask('我'), targetMask('人')) >= PASS, writable('A的の')], [true, false, ['的', 'の']]);
+
+const sec = { qs: questionsOf({ type: 'tracnghiem', title: '', items: [1, 2, 3, 4, 5].map((n) => ({ id: `c${n}`, text: 'x', options: [{ key: 'A', text: 'a' }, { key: 'B', text: 'b' }], answer: 'A' })) }) };
+check('bài đạt khi đúng 80% số câu', [sectionProgress(sec, new Set(['c1', 'c2', 'c3'])).passed, sectionProgress(sec, new Set(['c1', 'c2', 'c3', 'c4'])).passed], [false, true]);
+check('tiến độ chủ đề và rễ', [topicProgress({ sections: [sec, sec] }, new Set(['c1', 'c2'])), rootProgress([{ word: '我' }, { word: '你' }], new Set(['viet-我']))], [0.5, 0.5]);
+check('tên giai đoạn cây', [stageName(0), stageName(0.06), stageName(0.3), stageName(1, true)], ['Hạt giống', 'Mầm', 'Cây non', 'Ra hoa']);
+
+const big = (n) => ({ q: { kind: 'match', left: Array(n).fill(0) } });
+check('bài kiểm tra không vượt số lượt', pickExam([big(20), big(20), { q: { kind: 'mc' } }, big(9)], 30).map((e) => e.q.left?.length || 1), [20, 1, 9]);
+
+const strokes = await loadStrokes();
+const big1 = medians(strokes['大']);
+const big2 = medians(strokes['太']);
+const all = (lines) => { const w = writer(lines); const got = lines.map((l) => w.add(l)); return [got.every((x) => x === 'ok'), w.done]; };
+check('viết đúng thứ tự nét thì đạt', all(big1), [true, true]);
+const w2 = writer(big2);
+big1.forEach((l) => w2.add(l));
+check('đại và thái không còn lẫn', [w2.done, w2.next], [false, 3]);
+check('sai thứ tự, ngược chiều', [writer(big1).add(big1[2]), writer(big1).add([...big1[0]].reverse())], [{ sau: 3 }, 'nguoc']);
+check('viết lệch ít vẫn nhận, lệch nhiều thì không', [writer(big1).add(big1[0].map(([x, y]) => [x + 7, y - 6])), writer(big1).add(big1[0].map(([x, y]) => [x + 30, y + 30]))], ['ok', 'sai']);
+
+// ----- thi thử -----
+const mk = (kind, id, extra = {}) => ({ item: { id }, q: { kind, ...extra } });
+const exam = buildExam([mk('mc', 'a'), mk('fill', 'b'), mk('order', 'c')], [mk('mc', 'a'), mk('mc', 'n')], () => 0.5);
+check('đề thi: chia phần, không lặp câu, phần trống thì bỏ', exam.map((p) => [p.id, p.list.map((e) => e.item.id)]), [['chon', ['a']], ['dien', ['b']], ['ghep', ['c']], ['nghe', ['n']]]);
+const noi = { item: { id: 'm' }, q: { kind: 'match', left: [{ id: 'l1', key: 'a' }, { id: 'l2', key: 'b' }], right: [{ key: 'a', text: 'x' }, { key: 'b', text: 'y' }] } };
+check('đề thi: nối chấm từng cặp, bỏ trống là sai', gradeEntry(noi, ['a', '']).map((r) => r.ok), [true, false]);
+check('đề thi: câu bỏ trống là sai', gradeEntry(mk('mc', 'a', { keys: ['A'], options: [{ key: 'A', text: 'x' }] }), [])[0].ok, false);
+// ----- ôn lặp lại -----
+const D = 86400000;
+const row = (ok, at, qid = 'q') => ({ deck: 'd', qid, ok, at, kind: 'mc' });
+const sum = (rows) => schedule(rows).map((e) => [e.wrong, e.streak, e.done]);
+check('sổ sai: sai thì vào sổ, chưa sai thì không', [sum([row(false, 0)]), schedule([row(true, 0)]).length], [[[1, 0, false]], 0]);
+check('sổ sai: đúng nhiều lần trong một ngày chỉ tính một', sum([row(false, 0), row(true, D), row(true, D + 5)]), [[1, 1, false]]);
+check('sổ sai: đúng 3 ngày khác nhau liên tiếp thì thuộc', sum([row(false, 0), row(true, D), row(true, 2 * D), row(true, 3 * D)]), [[1, 3, true]]);
+check('sổ sai: sai giữa chừng thì đếm lại', sum([row(false, 0), row(true, D), row(true, 2 * D), row(false, 3 * D), row(true, 4 * D)]), [[2, 1, false]]);
+const found = await resolve([{ deck: 'd', qid: 'l2' }, { deck: 'd', qid: 'l1' }, { deck: 'd', qid: 'viet-爱' }, { deck: 'd', qid: 'tu-爱' }], async () => ({ data: { sections: [{ qs: [noi] }] }, vocab: [{ word: '爱', pinyin: 'ài', meaning: 'yêu' }, { word: '人', pinyin: 'rén', meaning: 'người' }] }));
+check('tìm lại cặp nối, chữ cần viết và từ đã lưu', [found.found[0].entry.q.left.map((l) => l.id), found.words.map((w) => w.word.word), found.found[2].entry.q.options.length, noi.q.left.length], [['l2', 'l1'], ['爱'], 2, 2]);
+// ----- lịch bài ở sảnh -----
+const at = (i) => new Date(2026, 0, i, 12).getTime();
+const ngay = (i) => `202601${String(i).padStart(2, '0')}`;
+// mỗi ngày i (1..soNgay) trả lời 40 câu, 10 câu đầu sai
+const history = (soNgay) => Array.from({ length: soNgay }, (_, i) => Array.from({ length: 40 }, (_, k) => ({ deck: 'd', qid: `n${i + 1}-${k}`, ok: k >= 10, at: at(i + 1), kind: 'mc' }))).flat();
+const plan = (soNgay, more = {}) => planDay({ rows: history(soNgay), today: ngay(soNgay + 1), ...more });
+check('lịch: ngày đầu không có bài, ngày 2 chỉ có ★', [plan(0).tests.length, plan(1).tests.map((t) => t.id)], [0, ['1']]);
+check('lịch: ngày học tính theo ngày có làm bài', [studyDays(history(3), ngay(20)).length, position(1), position(31), position(32)], [3, 1, 31, 2]);
+check('lịch: mỗi mốc có đúng bài', [plan(3), plan(7), plan(14), plan(21)].map((p) => p.tests.map((t) => t.id).join(' ')), ['1 2', '1 3', '1 3 4', '1 2 3 5']);
+check('lịch: số câu theo bảng', BAI.map((b) => b.cau), [30, 50, 120, 150, 180, 320]);
+const p4 = plan(3);
+const all4 = p4.tests.flatMap((t) => t.items.map((i) => i.qid));
+check('lịch: các bài trong ngày không lặp câu', [all4.length, new Set(all4).size], [80, 80]);
+const de1 = plan(1).tests[0].items;
+check('lịch: khoảng 70% câu sai khi đủ câu', [de1.length, de1.filter((i) => Number(i.qid.split('-')[1]) < 10).length], [30, 10]);
+const p8 = plan(7).tests[0].items.filter((i) => Number(i.qid.split('-')[1]) < 10);
+check('lịch: đủ câu sai thì chiếm 21/30', p8.length, 21);
+const tu = [{ word: 'a' }, { word: 'b' }, { word: 'c' }, { word: 'd' }];
+check('từ của ngày: mỗi ngày 3 từ', [wordsOfDay(tu, 1).length, wordsOfDay(tu, 2).map((w) => w.word), wordsOfDay(tu, 3)], [3, ['d'], []]);
+check('lịch: từ của ngày đã học được đưa vào bài', planDay({ rows: [row(true, at(1))], words: tu, today: ngay(2) }).tests[0].items.filter((i) => i.qid.startsWith('tu-')).length, 3);
+check('lịch: câu đã lưu được đưa vào bài', plan(1, { saved: [{ deck: 'd', qid: 'luu-rieng' }] }).tests[0].items.some((i) => i.qid === 'luu-rieng'), true);
+// ----- xu -----
+// ----- xu -----
+const code = makeCode(25, '20261222', 'ab12cd');
+check('mã xu đúng dạng và đọc lại được', [code.startsWith('CK1.25.20261222.ab12cd.'), code.split('.')[4] === fnv1a('25.20261222.ab12cd.AVION-bridge').toString(36), readCode(code)], [true, true, { xu: 25, date: '20261222', nonce: 'ab12cd' }]);
+check('mã xu bị sửa thì không nhận', [readCode(code.replace('.25.', '.250.')), readCode(code.slice(0, -1)), readCode('CK1.0.20261222.ab12cd.x')], [null, null, null]);
+const nonces = new Set(Array.from({ length: 300 }, () => newNonce()));
+check('nonce 6 ký tự, không lặp', [nonces.size, [...nonces].every((n) => /^[a-z0-9]{6}$/.test(n))], [300, true]);
+check('xu: sai hoặc tự chấm thì không có', [rewardFor({ ok: false, kind: 'mc' }, () => 0), rewardFor({ ok: true, kind: 'viet' }, () => 0), rewardFor({ ok: true, kind: 'fill', self: true }, () => 0)], [0, 0, 0]);
+check('xu: câu khó, đề thi, bài ở sảnh được nhân', [rewardFor({ ok: true, kind: 'mc' }, () => 0), rewardFor({ ok: true, kind: 'fill' }, () => 0), rewardFor({ ok: true, kind: 'mc', exam: true }, () => 0), rewardFor({ ok: true, kind: 'fill', he: 8 }, () => 0), rewardFor({ ok: true, kind: 'mc' }, () => 0.99)], [XU.it, XU.it * XU.heSoKho, XU.it * XU.heSoThi, XU.it * 8, 0]);
+check('số dư cộng cả chuyển và hoàn', balance([{ xu: 10 }, { xu: -4 }, { xu: 4 }]), 10);
+// ----- thống kê, sao lưu -----
+const noon = new Date(2026, 11, 22, 12).getTime();
+const st = stats([row(true, noon - D), row(false, noon - 2 * D), { kind: 'thi', ok: true, at: noon }], noon);
+check('thống kê: tổng, chuỗi ngày, không đếm dòng thi', [st.n, st.ok, st.days, st.streak, st.exams.length, st.recent.length], [2, 1, 2, 2, 1, 14]);
+const file = JSON.stringify(backup([row(true, 1)], [{ id: 1, type: 'thuong', xu: 2, at: 1 }], { theme: 'may' }, 5));
+check('sao lưu đọc lại được, file lạ thì từ chối', [readBackup(file)?.luot.length, readBackup('{"app":"khác"}'), readBackup('hỏng'), readBackup(file.replace('"xu":2', '"xu":"a"'))], [1, null, null, null]);
+check('giai đoạn cây', [stageIndex(0), stageIndex(0.05), stageIndex(0.3), stageIndex(0.95), stageIndex(1, true)], [0, 1, 2, 4, 5]);
+
+// Đọc toàn bộ file thật và liệt kê chỗ không ghép được.
+const list = await (await fetch('noidung/danhsach.json', { cache: 'no-store' })).json();
+const report = [];
+let cau = 0, co = 0;
+const dang = { mc: 0, tf: 0, fill: 0, order: 0, match: 0, mau: 0 };
+const bo = [];
+for (const deck of buildDecks(list)) {
+  const files = [];
+  for (const f of deck.files.filter((f) => !f.laTaiLieu)) files.push({ name: f.name, text: await (await fetch(f.path, { cache: 'no-store' })).text() });
+  const d = parseDeck(files);
+  for (const s of d.sections) { cau += s.items.length; co += s.items.filter((i) => i.answer || s.whole).length; }
+  for (const s of d.sections) {
+    const qs = questionsOf(s);
+    for (const x of qs) dang[x.q.kind] += x.q.kind === 'match' ? x.q.left.length : 1;
+    const lam = new Set(qs.flatMap((x) => (x.q.kind === 'match' ? x.q.left.map((l) => l.id) : [x.item.id])));
+    const miss = s.items.filter((i) => !lam.has(i.id));
+    if (miss.length) bo.push(`${s.file} ${s.kind} ${s.num} [${s.type}] ${miss.length}/${s.items.length} ⇒ ${miss[0].text.slice(0, 30)} ⇒ ${miss[0].answer.slice(0, 40)}`);
+    const xem = qs.filter((x) => x.q.kind === 'mau');
+    if (['noi', 'sapxep'].includes(s.type) && xem.length) bo.push(`XEM ${s.file} ${s.num} [${s.type}] ${xem.length}/${s.items.length} ⇒ ${xem[0].item.text.slice(0, 30)} ⇒ ${xem[0].item.answer.slice(0, 40)}`);
+  }
+  report.push(...d.errors);
+}
+window.ketQua = { total, fail, cau, co, report, dang, bo };
+out.insertAdjacentHTML('afterbegin', `<h2 class="${fail ? 'no' : 'ok'}">${total - fail}/${total} phép thử đạt</h2>`);
+const pre = document.createElement('pre');
+pre.textContent = `File thật: ${co}/${cau} câu ghép được đáp án, ${report.length} chỗ cần xem\n` + report.map((e) => `${e.file}:${e.line}  ${e.text}`).join('\n');
+out.append(pre);
+</script>
+</body>
+</html>
