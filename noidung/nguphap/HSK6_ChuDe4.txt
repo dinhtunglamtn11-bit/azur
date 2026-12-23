@@ -1,0 +1,384 @@
+## 1
+S 事实 并非 你 想的那样。|Sự thật không phải như bạn nghĩ.
+S 成功 并非 偶然，而是 努力的结果。|Thành công không phải ngẫu nhiên mà là kết quả cố gắng.
+S 他 并非 不想来，而是 没有时间。|Anh ấy không phải không muốn đến mà là không có giờ.
+S 贵的东西 并非 都好。|Đồ đắt không phải đều tốt.
+S 这个消息 并非 真的。|Tin này không hề thật.
+S 学习 并非 只在学校。|Học không chỉ ở trường.
+S 她的话 并非 没有道理。|Lời cô ấy không phải không có lý.
+S 幸福 并非 由钱决定。|Hạnh phúc không do tiền quyết định.
+S 我 并非 有意打扰您。|Tôi không cố ý làm phiền ngài.
+S 问题 并非 那么简单。|Vấn đề không đơn giản vậy.
+S 失败 并非 坏事。|Thất bại không phải việc xấu.
+S 天才 并非 天生的。|Thiên tài không phải trời sinh.
+G 他这样做___为了钱，而是为了帮人。|Anh làm vậy không vì tiền mà để giúp người.|并非|非常 除非 莫非
+G 网上的说法并___事实。|Lời trên mạng không phải sự thật.|非|飞 费 肥
+G 并非我不愿意，___是条件不允许。|Không phải tôi không muốn mà là điều kiện không cho.|而|却又 但就 可才
+G ___非所有人都喜欢热闹。|Không phải ai cũng thích náo nhiệt.|并|病 兵 冰
+G 这件事并非你的错，你不必自___。|Chuyện này không phải lỗi bạn, đừng tự trách.|责|则 择 泽
+G 年龄大并非不能学___。|Lớn tuổi không phải là không học được.|习|席 喜 洗
+G 他并非不知道危险，而是没有别的选___。|Anh ấy không phải không biết nguy hiểm mà không còn lựa chọn khác.|择|责 则 泽
+G 沉默___同意。|Im lặng không có nghĩa đồng ý.|并非|是非 无非 南非
+X 他非并不想来。|他并非不想来。|Trật tự đúng là 并非.
+X 这并非真的不。|这并非真的。|Đã có 并非 thì không thêm 不.
+X 成功并非偶然，但是努力。|成功并非偶然，而是努力的结果。|并非A，而是B.
+## 2
+S 他 毫不 犹豫地 答应了。|Anh ấy đồng ý không chút do dự.
+S 我 对此 毫无 兴趣。|Tôi chẳng hứng thú gì với việc này.
+S 她 毫不 客气地 指出了问题。|Cô ấy chỉ ra vấn đề không chút khách sáo.
+S 他们 毫无 准备。|Họ hoàn toàn không chuẩn bị.
+S 这件事 我 毫不 知情。|Chuyện này tôi hoàn toàn không biết.
+S 他的话 毫无 根据。|Lời anh ta không có căn cứ gì.
+S 她 毫不 在乎 别人的看法。|Cô ấy chẳng mảy may để ý người khác nghĩ gì.
+S 我 毫无 办法。|Tôi hết cách.
+S 他 毫不 费力地 赢了。|Anh ấy thắng chẳng tốn chút sức.
+S 这样争论 毫无 意义。|Cãi thế này vô nghĩa.
+S 老人 毫不 保留地 传授技术。|Cụ truyền nghề không giấu gì.
+S 消息来得太突然，我 毫无 心理准备。|Tin đến đột ngột, tôi không kịp chuẩn bị tâm lý.
+G 他___不怕困难。|Anh ấy không hề sợ khó.|毫|号 好 豪
+G 这个计划毫___进展。|Kế hoạch không tiến triển chút nào.|无|不 别 很
+G 她毫___后悔自己的决定。|Cô ấy không hề hối hận.|不|无 非 未曾有
+G 经过调查，他与此事毫无关___。|Điều tra cho thấy anh ấy không liên quan gì.|系|细 戏 洗
+G 面对危险，他___犹豫地跳下水。|Trước nguy hiểm anh ta nhảy xuống không do dự.|毫不|毫米 毫升 丝毫地
+G 他对音乐___所知。|Anh ấy không biết gì về âm nhạc.|毫无|毫不 并非 无非
+G 我___怀疑他的能力。|Tôi không hề nghi ngờ năng lực anh ấy.|毫不|毫无 毫米 丝绸
+G 这场比赛___悬念。|Trận này chẳng có gì hồi hộp.|毫无|毫不 不曾 从未
+X 我对此毫不兴趣。|我对此毫无兴趣。|Trước danh từ dùng 毫无.
+X 他毫不没有犹豫地答应了。|他毫不犹豫地答应了。|毫不 đã là phủ định, không thêm 没有.
+X 她在乎毫不。|她毫不在乎。|毫不 đứng trước động từ.
+## 3
+S 天太晚了，我 不得不 走了。|Muộn quá, tôi đành phải đi.
+S 因为生病，他 不得不 请假。|Vì ốm anh ấy buộc phải xin nghỉ.
+S 考场内 不得 使用手机。|Trong phòng thi không được dùng điện thoại.
+S 没有车了，我们 不得不 走回去。|Hết xe, chúng tôi đành đi bộ về.
+S 未经 允许， 不得 入内。|Chưa được phép không được vào.
+S 房租太贵，她 不得不 搬家。|Tiền nhà đắt quá, cô ấy đành chuyển đi.
+S 本店食品 不得 带出。|Đồ ăn của quán không được mang ra.
+S 我 不得不 承认 你是对的。|Tôi phải thừa nhận bạn đúng.
+S 图书馆内 不得 大声喧哗。|Trong thư viện không được làm ồn.
+S 公司要求，他 不得不 出差。|Công ty yêu cầu nên anh đành đi công tác.
+S 驾驶员 不得 酒后开车。|Tài xế không được lái sau khi uống.
+S 由于下雨，比赛 不得不 推迟。|Do mưa, trận đấu buộc phải hoãn.
+G 钱花完了，他___向朋友借。|Hết tiền, anh ấy đành mượn bạn.|不得不|不得了 了不得 舍不得
+G 工作时间___玩游戏。（规定）|Giờ làm việc không được chơi game. (quy định)|不得|不必 不用不 未必
+G 事情太急，我不___不打扰您。|Việc gấp quá, tôi đành làm phiền ngài.|得|的 地 着
+G 禁区内车辆___停放。|Khu cấm, xe không được đỗ.|不得|不够 不如 不久
+G 为了健康，他不得不___掉抽烟的习惯。|Vì sức khỏe, ông đành bỏ thuốc.|戒|借 界 届
+G 考生迟到三十分钟后___进入考场。|Thí sinh muộn ba mươi phút không được vào phòng thi.|不得|不必 不免 不妨
+G 面对事实，他___低头认错。|Trước sự thật, anh ta đành cúi đầu nhận lỗi.|不得不|不见得 用不着 怪不得
+G 任何人不得破___公共设施。|Không ai được phá hoại công trình công cộng.|坏|怀 淮 槐
+X 图书馆里不得不大声说话。|图书馆里不得大声说话。|Cấm thì dùng 不得; 不得不 là "buộc phải".
+X 天黑了，我不得回家，末班车要走了。|天黑了，我不得不回家，末班车要走了。|Buộc phải làm thì dùng 不得不.
+X 他不不得请假。|他不得不请假。|Trật tự đúng là 不得不.
+## 4
+S 请 将 垃圾 放入垃圾桶。|Xin bỏ rác vào thùng.
+S 他的行为 令 人 感动。|Hành động của anh ấy làm người ta cảm động.
+S 公司 将 在下月 公布结果。|Công ty sẽ công bố kết quả tháng sau.
+S 这个消息 令 全家 高兴。|Tin này làm cả nhà vui.
+S 他 道 出了 大家的心声。|Anh ấy nói lên nỗi lòng mọi người.
+S 一学 便 会。|Học là biết ngay.
+S 知足 即 是 幸福。|Biết đủ là hạnh phúc.
+S 此处 禁止 饮食。|Nơi này cấm ăn uống.
+S 请 将 手机 调成静音。|Xin để điện thoại im lặng.
+S 这样的结果 令 我 意外。|Kết quả này khiến tôi bất ngờ.
+S 他 将 全部收入 捐给了学校。|Ông đem toàn bộ thu nhập tặng trường.
+S 天一亮，他们 便 出发了。|Trời vừa sáng họ đã lên đường.
+G 请___身份证交给工作人员。（书面语，=把）|Xin đưa căn cước cho nhân viên. (văn viết)|将|降 江 奖
+G 他的话___人深思。（书面语，=让）|Lời ông khiến người ta suy ngẫm.|令|另 领 灵
+G 他一回家___睡着了。（书面语，=就）|Anh ấy vừa về đã ngủ.|便|变 遍 辨
+G 时间___金钱。（书面语，=就是）|Thời gian chính là tiền bạc.|即|既 及 级
+G 老人笑着___：“没关系。”（书面语，=说）|Cụ cười nói: "Không sao."|道|到 倒 稻
+G 他废寝忘___地工作。（食=吃饭）|Ông làm việc quên ăn quên ngủ.|食|十 石 实
+G 学校___于九月开学。（书面语，=要）|Trường sẽ khai giảng vào tháng Chín.|将|刚 曾 已经不
+G 孩子的进步___父母欣慰。|Tiến bộ của con làm cha mẹ yên lòng.|令|被 把 将
+X 请把垃圾将放入桶里。|请将垃圾放入桶里。|将 đã bằng 把, không dùng cả hai.
+X 他的行为令让人感动。|他的行为令人感动。|令 đã bằng 让.
+X 天一亮，他们便就出发了。|天一亮，他们便出发了。|便 đã bằng 就.
+## 5
+S 这家公司 成立 于 2010年。|Công ty này thành lập năm 2010.
+S 吸烟 有害 于 健康。|Hút thuốc có hại cho sức khỏe.
+S 今年的产量 高 于 去年。|Sản lượng năm nay cao hơn năm ngoái.
+S 他 出生 于 一个农民家庭。|Ông sinh ra trong gia đình nông dân.
+S 运动 有利 于 身体健康。|Vận động có lợi cho sức khỏe.
+S 他 一直 忙 于 工作。|Anh ấy luôn bận với công việc.
+S 这个故事 发生 于 唐朝。|Chuyện này xảy ra thời Đường.
+S 气温 低 于 零度。|Nhiệt độ dưới không độ.
+S 她 善 于 处理 人际关系。|Cô ấy giỏi xử lý quan hệ.
+S 茶叶 最早 产 于 中国。|Trà sớm nhất sản xuất ở Trung Quốc.
+S 他的成功 来自 于 长期努力。|Thành công của anh đến từ nỗ lực lâu dài.
+S 我 不善 于 表达。|Tôi không giỏi diễn đạt.
+G 他毕业___北京大学。|Anh tốt nghiệp Đại học Bắc Kinh.|于|与 予以 语
+G 多读书有益___提高写作水平。|Đọc nhiều có ích cho việc viết.|于|与 雨 鱼
+G 这次考试的平均分低___上次。|Điểm trung bình lần này thấp hơn lần trước.|于|过地 和 跟
+G 本文发表___去年。|Bài này đăng năm ngoái.|于|向 把 被
+G 他勇___承认错误。|Anh ấy dám nhận lỗi.|于|与 余 娱
+G 父亲忙___生意，很少回家。|Bố bận buôn bán, ít về.|于|到地 过 得
+G 这种植物生长___热带地区。|Cây này sống ở vùng nhiệt đới.|于|向着 由 从
+G 她乐___帮助别人。|Cô ấy vui lòng giúp người.|于|与 语 愚
+X 气温于低零度。|气温低于零度。|于 đứng sau tính từ/động từ.
+X 吸烟有害对于健康的。|吸烟有害于健康。|Văn viết dùng 有害于.
+X 他于一个农民家庭出生于。|他出生于一个农民家庭。|Chỉ dùng một 于.
+## 6
+S 他的行为 为 大家 所 称赞。|Hành động của anh được mọi người khen.
+S 这首歌 为 人们 所 喜爱。|Bài hát này được người ta yêu thích.
+S 她 为 眼前的美景 所 吸引。|Cô ấy bị cảnh đẹp thu hút.
+S 不要 为 金钱 所 迷惑。|Đừng để tiền bạc mê hoặc.
+S 他的观点 不为 多数人 所 接受。|Quan điểm của ông không được đa số chấp nhận.
+S 这位作家 为 读者 所 熟悉。|Nhà văn này quen thuộc với độc giả.
+S 我们 都 为 他的精神 所 感动。|Chúng tôi đều cảm động trước tinh thần của anh.
+S 这种病 尚 不为 人 所 了解。|Bệnh này người ta còn chưa hiểu rõ.
+S 他 为 好奇心 所 驱使。|Anh ấy bị tính tò mò thôi thúc.
+S 这项发明 为 世界 所 公认。|Phát minh này được thế giới công nhận.
+S 她 从不 为 困难 所 吓倒。|Cô ấy chưa từng bị khó khăn dọa gục.
+S 这件事 早已 为 大家 所 知道。|Chuyện này mọi người biết từ lâu.
+G 他为生活___迫，只好打两份工。|Bị cuộc sống ép, anh làm hai việc.|所|锁 索 缩
+G 这个品牌___消费者所信赖。|Nhãn hiệu này được người tiêu dùng tin cậy.|为|把 将 向
+G 不要为表面现象___欺骗。|Đừng bị bề ngoài đánh lừa.|所|所以 地 着
+G 他的演讲为听众所欢___。|Bài diễn thuyết được khán giả hoan nghênh.|迎|赢 营 影
+G 她深___故事所打动。|Cô ấy rất xúc động vì câu chuyện.|为|把 使得 让给
+G 这些知识为许多人所忽___。|Kiến thức này bị nhiều người bỏ qua.|视|市 试 示
+G 科学家的研究为世人所尊___。|Nghiên cứu của các nhà khoa học được người đời kính trọng.|敬|静 镜 净
+G 我们不能为感情所左___。|Ta không thể để tình cảm chi phối.|右|又 友 有
+X 这首歌为人们被喜爱。|这首歌为人们所喜爱。|Cấu trúc 为…所…, không dùng 被 ở giữa.
+X 他所为大家称赞。|他为大家所称赞。|为 + tác nhân + 所 + động từ.
+X 这首歌把人们所喜爱。|这首歌为人们所喜爱。|Bị động văn viết dùng 为, không dùng 把.
+## 7
+S 他 将 学生 视为 自己的孩子。|Thầy coi học sinh như con mình.
+S 我们 将 安全 视为 第一位。|Chúng tôi coi an toàn là số một.
+S 长城 被 视为 中国的象征。|Trường Thành được xem là biểu tượng Trung Quốc.
+S 她 把 工作 视为 一种乐趣。|Cô ấy coi công việc là niềm vui.
+S 在中国，红色 被 视为 吉祥的颜色。|Ở Trung Quốc, đỏ được coi là màu may mắn.
+S 他 将 困难 视为 锻炼的机会。|Anh ấy xem khó khăn là cơ hội rèn luyện.
+S 很多人 将 健康 视为 最大的财富。|Nhiều người coi sức khỏe là của cải lớn nhất.
+S 熊猫 被 视为 国宝。|Gấu trúc được coi là quốc bảo.
+S 他们 将 我 视为 家人。|Họ coi tôi như người nhà.
+S 浪费粮食 被 视为 不道德的行为。|Lãng phí lương thực bị coi là vô đạo đức.
+S 这本书 被 视为 经典。|Sách này được xem là kinh điển.
+S 不要 将 别人的帮助 视为 理所当然。|Đừng coi sự giúp đỡ là đương nhiên.
+G 他___名誉视为生命。|Ông coi danh dự như mạng sống.|将|降 江 姜
+G 她被___为最优秀的员工。|Cô ấy được xem là nhân viên giỏi nhất.|视|市 试 示
+G 我们应该将失败视___经验。|Ta nên coi thất bại là kinh nghiệm.|为|位 未 味
+G 在很多文化中，白色___视为纯洁的象征。|Ở nhiều nền văn hóa, trắng được coi là thanh khiết.|被|把 将 让给
+G 他将金钱视为粪___。|Ông coi tiền như cỏ rác.|土|图 吐 兔
+G 孩子常常___父母视为榜样。|Trẻ thường coi cha mẹ là gương.|将|被 叫做 称呼
+G 春节被视为最重要的传统节___。|Tết được xem là lễ truyền thống quan trọng nhất.|日|目 曰 白
+G 医生将病人的生命视为高于一___。|Bác sĩ coi mạng người bệnh trên hết.|切|且 窃 茄
+X 他将学生视自己的孩子。|他将学生视为自己的孩子。|Phải đủ 视为.
+X 长城将视为象征。|长城被视为象征。|Bị động dùng 被视为.
+X 他视为将工作乐趣。|他将工作视为乐趣。|将 A 视为 B.
+## 8
+S 苏州 被 称为 东方水城。|Tô Châu được gọi là thành phố nước phương Đông.
+S 人们 把 他 称为 英雄。|Người ta gọi anh là anh hùng.
+S 熊猫 被 称为 活化石。|Gấu trúc được gọi là hóa thạch sống.
+S 黄河 被 称为 母亲河。|Hoàng Hà được gọi là sông Mẹ.
+S 老师 被 称作 园丁。|Thầy cô được ví là người làm vườn.
+S 人们 把 这种现象 称为 温室效应。|Người ta gọi hiện tượng này là hiệu ứng nhà kính.
+S 昆明 被 称为 春城。|Côn Minh được gọi là thành phố mùa xuân.
+S 大家 把 她 称作 小天使。|Mọi người gọi bé là thiên thần nhỏ.
+S 这座山 被 称为 天下第一山。|Núi này được gọi là đệ nhất sơn.
+S 网上购物的人 常被 称为 网购族。|Người mua sắm mạng thường gọi là "dân mua online".
+S 李白 被 后人 称为 诗仙。|Lý Bạch được đời sau gọi là thi tiên.
+S 这种天气 当地人 称作 回南天。|Kiểu thời tiết này dân địa phương gọi là "hồi nam thiên".
+G 成都被称___美食之都。|Thành Đô được gọi là kinh đô ẩm thực.|为|位 未 味
+G 人们___医生称作白衣天使。|Người ta gọi bác sĩ là thiên thần áo trắng.|把|被 为了 从
+G 他被大家___为“活字典”。|Anh ấy được gọi là "từ điển sống".|称|秤 乘 撑
+G 这个时代___称为信息时代。|Thời đại này được gọi là thời đại thông tin.|被|把 给以 将要
+G 竹子、梅花和松树被称为“岁寒三___”。|Trúc, mai, tùng gọi là "tuế hàn tam hữu".|友|有 又 右
+G 北京和上海常被称___一线城市。|Bắc Kinh, Thượng Hải thường gọi là thành phố hạng nhất.|作|做梦 坐 座
+G 现在很多人把手机称为“第二生___”。|Nhiều người gọi điện thoại là "sinh mạng thứ hai".|命|名 明 鸣
+G 他发明的方法被称为“王氏方___”。|Phương pháp của ông được gọi là "phương pháp họ Vương".|法|发 罚 乏
+X 苏州被称东方水城为。|苏州被称为东方水城。|称为 đi liền.
+X 人们被他称为英雄。|他被人们称为英雄。|Người được gọi đứng trước 被.
+X 把他称为人们英雄。|人们把他称为英雄。|Chủ ngữ + 把 A 称为 B.
+## 9
+S 据 报道， 今年 旅游人数 增加了。|Theo đưa tin, du khách năm nay tăng.
+S 据说 那家 饭馆 很有名。|Nghe nói quán đó nổi tiếng.
+S 据 统计， 这个城市 有 一千万人。|Theo thống kê, thành phố này có mười triệu người.
+S 据说 他 已经出国了。|Nghe nói anh ta ra nước ngoài rồi.
+S 据 了解， 事故原因 正在 调查。|Được biết, nguyên nhân tai nạn đang điều tra.
+S 据 专家 介绍， 这种病 可以 预防。|Theo chuyên gia, bệnh này phòng được.
+S 据说 这棵树 有 上千年了。|Nghe nói cây này hơn nghìn năm.
+S 据 天气预报， 明天 有 大雨。|Theo dự báo, mai mưa to.
+S 据 调查， 很多人 睡眠 不足。|Theo khảo sát, nhiều người thiếu ngủ.
+S 据 新华社 报道， 会议 今天 开幕。|Theo Tân Hoa Xã, hội nghị khai mạc hôm nay.
+S 据 目击者说， 火是 从二楼 开始的。|Theo nhân chứng, lửa bắt đầu từ tầng hai.
+S 据 有关部门称， 价格 将 保持稳定。|Theo cơ quan liên quan, giá sẽ ổn định.
+G ___说山上有一座古庙。|Nghe nói trên núi có ngôi chùa cổ.|据|句 剧 具
+G 据___，全球气温正在上升。|Theo đưa tin, nhiệt độ toàn cầu đang tăng.|报道|报名 报到 报复
+G 据统___，网民超过十亿。|Theo thống kê, người dùng mạng hơn một tỷ.|计|记 纪 寄
+G 据___他要结婚了。|Nghe nói anh ấy sắp cưới.|说|话 讲 谈
+G ___专家分析，房价不会大涨。|Theo chuyên gia phân tích, giá nhà sẽ không tăng mạnh.|据|被 把 向
+G 据气象部门预___，周末降温。|Theo cơ quan khí tượng, cuối tuần giảm nhiệt.|报|抱 暴 爆
+G 据调查___示，多数人支持这项政策。|Khảo sát cho thấy đa số ủng hộ chính sách.|显|现场 险 鲜
+G 据了___，公司正在招聘。|Được biết, công ty đang tuyển người.|解|界 借 介
+X 根据说那家店很好。|据说那家店很好。|"Nghe nói" là 据说, không thêm 根.
+X 据说报道，明天降温。|据报道，明天降温。|据说 và 据报道 không dùng chồng nhau.
+X 报道据，人数增加了。|据报道，人数增加了。|据 đứng trước nguồn tin.
+## 10
+S 他来不来 还不知道， 至于 原因， 更没人 清楚。|Anh ta đến không chưa rõ, còn lý do càng không ai biết.
+S 地点 定了， 至于 时间， 以后 再说。|Địa điểm định rồi, còn thời gian tính sau.
+S 这是 我的意见， 至于 怎么做， 你决定。|Đây là ý tôi, còn làm sao bạn quyết.
+S 房子 不错， 至于 价格， 有点高。|Nhà được, còn giá thì hơi cao.
+S 我 只负责 收钱， 至于 发货， 归他管。|Tôi chỉ thu tiền, còn gửi hàng anh ấy lo.
+S 比赛 赢了， 至于 过程， 就不说了。|Trận thắng rồi, còn diễn biến thì thôi.
+S 书 已经 买了， 至于 看不看， 是另一回事。|Sách mua rồi, còn đọc không là chuyện khác.
+S 菜的味道 很好， 至于 服务， 一般。|Món ngon, còn phục vụ bình thường.
+S 目标 很清楚， 至于 方法， 可以 商量。|Mục tiêu rõ rồi, còn cách làm có thể bàn.
+S 他 很聪明， 至于 是否努力， 就难说了。|Anh ấy thông minh, còn chăm hay không thì khó nói.
+S 天气好 我们 就去， 至于 坐什么车， 到时候定。|Trời đẹp thì đi, còn đi xe gì tới lúc đó định.
+S 名单 公布了， 至于 奖品， 下周 发。|Danh sách công bố rồi, còn quà tuần sau phát.
+G 我同意参加，___费用，你们定吧。|Tôi đồng ý tham gia, còn phí các bạn định.|至于|由于 属于 在于
+G 工作找到了，至___工资，还可以。|Tìm được việc rồi, còn lương cũng ổn.|于|与 语 予
+G 他说会帮忙，___于能帮多少，不知道。|Anh bảo sẽ giúp, còn giúp được bao nhiêu chưa rõ.|至|之 只 直
+G 衣服很漂亮，至于合不合___，要试试。|Áo đẹp, còn vừa không phải thử.|身|深 申 伸
+G 时间定在周五，___地点，还没决定。|Giờ định thứ Sáu, còn chỗ chưa chốt.|至于|关于是 对于是 等于
+G 我只知道他走了，至于去哪儿了，我___不清楚。|Tôi chỉ biết anh ấy đi, còn đi đâu tôi không rõ.|也|才 就要 却要
+G 方案通过了，至于怎么实___，下次讨论。|Phương án thông qua, còn thực hiện thế nào bàn sau.|行|形 型 刑
+G 这手机功能多，___耐不耐用，还得看。|Máy nhiều chức năng, còn bền không phải chờ xem.|至于|以至 甚至 乃至
+X 房子不错，关于价格，有点高。|房子不错，至于价格，有点高。|Chuyển sang đề tài khác trong câu dùng 至于.
+X 至于我来说，这很难。|对于我来说，这很难。|"Đối với tôi" là 对于…来说.
+X 房子不错，价格至于，有点高。|房子不错，至于价格，有点高。|至于 đứng trước đề tài mới.
+## 11
+S 这次旅行 可谓 一举两得。|Chuyến này có thể nói một công đôi việc.
+S 他的经历 可谓 十分丰富。|Trải nghiệm của ông quả là phong phú.
+S 这里的风景 可谓 人间天堂。|Cảnh ở đây quả là thiên đường.
+S 两人 可谓 天生一对。|Hai người quả là trời sinh một cặp.
+S 他为了这本书 可谓 费尽心血。|Vì cuốn sách, ông có thể nói dốc hết tâm huyết.
+S 这场比赛 可谓 精彩绝伦。|Trận này quả là đặc sắc.
+S 她的进步 可谓 惊人。|Tiến bộ của cô quả đáng kinh ngạc.
+S 这个决定 可谓 明智之举。|Quyết định này có thể nói là sáng suốt.
+S 当时的情况 可谓 千钧一发。|Tình thế lúc đó quả là ngàn cân treo sợi tóc.
+S 他们的友情 可谓 患难与共。|Tình bạn họ quả là đồng cam cộng khổ.
+S 今年的收成 可谓 大丰收。|Vụ này có thể nói là được mùa lớn.
+S 这位老人 可谓 历史的见证人。|Cụ quả là chứng nhân lịch sử.
+G 他对工作___谓尽心尽力。|Anh ấy với công việc quả là tận tâm tận lực.|可|科 课 渴
+G 这本书内容丰富，可___百科全书。|Sách phong phú, có thể gọi là bách khoa.|谓|为难 位 畏
+G 经过努力，公司的发展可谓蒸蒸日___。|Công ty phát triển quả là đi lên từng ngày.|上|下 尚 赏
+G 这次比赛他发挥出色，___一鸣惊人。|Lần này anh tỏa sáng, quả là một tiếng làm người kinh.|可谓|所谓 无所谓 意味
+G 两家店门对门，可谓竞争激___。|Hai tiệm đối diện, quả là cạnh tranh gay gắt.|烈|列 裂 劣
+G 这样的好机会___千载难逢。|Cơ hội thế này quả là ngàn năm có một.|可谓|可怜 可惜 可恶
+G 他学识渊博，可谓才高八___。|Ông học rộng, quả là tài cao bát đẩu.|斗|豆 抖 陡
+G 她一个人照顾三个老人，可___不容易。|Một mình chăm ba người già, quả không dễ.|谓|未 喂 胃
+X 他可所谓天才。|他可谓天才。|可谓 = 可以说是, không chen 所.
+X 这次旅行一举两得可谓。|这次旅行可谓一举两得。|可谓 đứng trước lời đánh giá.
+X 无所谓一举两得，这次旅行。|这次旅行可谓一举两得。|无所谓 là "không sao".
+## 12
+S 这座桥 堪称 建筑史上的奇迹。|Cầu này xứng là kỳ tích kiến trúc.
+S 他的演技 堪称 一流。|Diễn xuất của anh xứng hạng nhất.
+S 这道菜 堪称 经典。|Món này đáng gọi là kinh điển.
+S 她 堪称 我们的榜样。|Cô ấy xứng là tấm gương của chúng tôi.
+S 这部小说 堪称 佳作。|Tiểu thuyết này đáng gọi là tác phẩm hay.
+S 这里的服务 堪称 完美。|Phục vụ ở đây có thể gọi là hoàn hảo.
+S 张老师 堪称 学生的知心朋友。|Thầy Trương xứng là bạn tâm giao của học sinh.
+S 这次合作 堪称 成功的典范。|Lần hợp tác này xứng là mẫu mực.
+S 他的记忆力 堪称 惊人。|Trí nhớ của anh quả đáng kinh ngạc.
+S 黄山的云海 堪称 一绝。|Biển mây Hoàng Sơn xứng là tuyệt cảnh.
+S 这项工程 堪称 世界之最。|Công trình này xứng nhất thế giới.
+S 他们的配合 堪称 天衣无缝。|Phối hợp của họ có thể gọi là không kẽ hở.
+G 这幅画___称艺术珍品。|Tranh này xứng là báu vật nghệ thuật.|堪|看 砍 刊
+G 他的书法堪___全国第一。|Thư pháp ông xứng đứng đầu cả nước.|称|成 城 诚
+G 这位医生医术高明，堪称___医。|Bác sĩ này y thuật cao, xứng là thần y.|神|身 深 申
+G 她一生助人为乐，___道德模范。|Bà cả đời giúp người, xứng là gương đạo đức.|堪称|难堪 不堪 称呼
+G 这场演出堪称视听盛___。|Buổi diễn đáng gọi là bữa tiệc nghe nhìn.|宴|艳 验 厌
+G 长城的雄伟___世界奇观。|Sự hùng vĩ của Trường Thành xứng là kỳ quan.|堪称|号召 名称 对称
+G 他的勇敢行为堪称英___。|Hành động dũng cảm của anh xứng là anh hùng.|雄|熊 胸 兄
+G 这款产品的设计堪称巧___。|Thiết kế sản phẩm này đáng gọi là khéo léo.|妙|秒 庙 描
+X 这座桥称堪奇迹。|这座桥堪称奇迹。|Trật tự đúng là 堪称.
+X 他的演技不堪一流。|他的演技堪称一流。|不堪 là "không chịu nổi".
+X 这道菜堪称是很经典。|这道菜堪称经典。|Sau 堪称 là danh từ hay từ ngữ khen, không thêm 是很.
+## 13
+S 中国历史上 不乏 优秀人才。|Lịch sử Trung Quốc không thiếu người tài.
+S 这样的例子 不乏 其人。|Những ví dụ như vậy không hiếm.
+S 他的作品中 不乏 精品。|Tác phẩm của ông không thiếu tinh phẩm.
+S 报名者中 不乏 高学历人才。|Trong số đăng ký không thiếu người học cao.
+S 生活中 不乏 感人的故事。|Đời sống không thiếu chuyện cảm động.
+S 网上 不乏 虚假信息。|Trên mạng không thiếu tin giả.
+S 身边 不乏 热心人。|Quanh ta có không ít người nhiệt tình.
+S 他的话里 不乏 道理。|Lời ông có không ít điều phải.
+S 观众中 不乏 外国朋友。|Khán giả có không ít bạn nước ngoài.
+S 这个行业 不乏 竞争者。|Ngành này không thiếu đối thủ.
+S 历史上 不乏 以少胜多的战例。|Lịch sử không thiếu trận lấy ít thắng nhiều.
+S 喜欢他的人中 不乏 年轻人。|Người thích ông có không ít bạn trẻ.
+G 成功者中不___没上过大学的人。|Người thành công không thiếu người chưa học đại học.|乏|法 发 罚
+G 这次展览___乏珍贵文物。|Triển lãm không thiếu cổ vật quý.|不|无 非 别
+G 他的批评虽然严厉，但不乏善___。|Lời phê tuy gắt nhưng không thiếu thiện ý.|意|义 易 艺
+G 现实生活中___像他这样的好人。|Đời thực không thiếu người tốt như anh ấy.|不乏|缺乏 贫乏 疲乏
+G 这座城市不乏高楼大___。|Thành phố này không thiếu nhà cao tầng.|厦|下 夏 吓
+G 应聘的人里不乏经验丰___者。|Người ứng tuyển không thiếu người dày kinh nghiệm.|富|付 副 负
+G 他写的文章中不乏新颖的观___。|Bài ông viết có không ít quan điểm mới.|点|典 店 电
+G 追求梦想的道路上___困难。|Đường theo ước mơ không thiếu khó khăn.|不乏|不服 不凡 不法
+X 历史上缺不乏人才。|历史上不乏人才。|不乏 = không thiếu, không thêm 缺.
+X 报名者中不乏没有人才。|报名者中不乏人才。|Đã 不乏 thì không thêm 没有.
+X 人才不乏历史上。|历史上不乏人才。|Phạm vi + 不乏 + đối tượng.
+## 14
+S 观众 无不 为之感动。|Khán giả không ai không cảm động.
+S 在场的人 无不 拍手叫好。|Người có mặt ai cũng vỗ tay khen.
+S 见过她的人 无不 称赞她。|Ai gặp cô ấy cũng khen.
+S 听到这个消息，大家 无不 高兴。|Nghe tin ai cũng vui.
+S 游客 无不 被这里的美景吸引。|Du khách không ai không bị cảnh đẹp thu hút.
+S 全校师生 无不 为他骄傲。|Thầy trò toàn trường ai cũng tự hào về cậu.
+S 他的话 无不 让人信服。|Lời ông không câu nào không thuyết phục.
+S 当地人 无不 知道这个传说。|Người địa phương ai cũng biết truyền thuyết này.
+S 参观者 无不 赞叹。|Người tham quan ai cũng trầm trồ.
+S 村里人 无不 佩服他的勇气。|Cả làng ai cũng phục lòng dũng cảm của anh.
+S 这些产品 无不 经过严格检查。|Sản phẩm này cái nào cũng kiểm tra nghiêm.
+S 读过这本书的人 无不 深受启发。|Ai đọc sách này cũng được gợi mở sâu.
+G 他的遭遇让人___同情。|Cảnh ngộ của anh không ai không thương.|无不|无比 无奈 无法
+G 全国人民无___欢欣鼓舞。|Nhân dân cả nước ai cũng hân hoan.|不|比 别 必
+G 凡是认识他的人，___不夸他善良。|Ai quen anh cũng khen anh hiền.|无|吾 五 午
+G 这场大火，看到的人无不害___。|Trận cháy lớn, ai thấy cũng sợ.|怕|爬 帕 趴
+G 每个细节___体现了设计者的用心。|Chi tiết nào cũng thể hiện tâm ý người thiết kế.|无不|从不 并不 毫不
+G 听了她的歌，无不为之陶___。|Nghe cô hát, ai cũng say đắm.|醉|最 罪 嘴
+G 在座的各位无不感到意___。|Mọi người ngồi đây ai cũng bất ngờ.|外|歪 碗 晚
+G 他的作品无不反___现实生活。|Tác phẩm nào của ông cũng phản ánh đời thực.|映|应 硬 影
+X 大家不无为他高兴。|大家无不为他高兴。|无不 = ai cũng; 不无 là "không phải không".
+X 观众无不没感动。|观众无不感动。|无不 đã là hai lần phủ định, không thêm 没.
+X 无不观众感动。|观众无不感动。|无不 đứng sau chủ ngữ.
+## 15
+S 中国人 以 米饭 为 主食。|Người Trung Quốc lấy cơm làm món chính.
+S 我们 以 他 为 榜样。|Chúng tôi lấy anh ấy làm gương.
+S 公司 以 质量 为 生命。|Công ty coi chất lượng là sinh mệnh.
+S 他 以 帮助别人 为 快乐。|Anh ấy lấy việc giúp người làm vui.
+S 这次活动 以 环保 为 主题。|Hoạt động này lấy môi trường làm chủ đề.
+S 学生 应 以 学习 为 主。|Học sinh nên lấy học làm chính.
+S 我们 都 以 你 为 荣。|Chúng tôi đều tự hào về bạn.
+S 他们 以 打鱼 为 生。|Họ sống bằng nghề đánh cá.
+S 这个城市 以 旅游业 为 中心。|Thành phố này lấy du lịch làm trung tâm.
+S 老师 以 这件事 为 例子。|Thầy lấy chuyện này làm ví dụ.
+S 她 以 此 为 目标 不断努力。|Cô lấy đó làm mục tiêu mà cố gắng.
+S 人 应该 以 诚实 为 本。|Người ta nên lấy trung thực làm gốc.
+G 北方人以面食___主。|Người miền Bắc ăn đồ bột là chính.|为|位 未 味
+G 全家都___他为骄傲。|Cả nhà tự hào về anh.|以|已 依 倚
+G 这部电影以真实故事为背___。|Phim lấy chuyện thật làm bối cảnh.|景|井 静 净
+G 服务行业要以顾客___中心。|Ngành dịch vụ phải lấy khách làm trung tâm.|为|围 维持 唯
+G 我们应___预防为主。|Ta nên lấy phòng ngừa làm chính.|以|把手 被 从
+G 他年轻时以教书为___。|Thời trẻ ông sống bằng dạy học.|生|声 升 胜
+G 不要以貌___人。|Đừng trông mặt bắt hình dong.|取|去 娶 趣
+G 本次比赛以友谊___第一。|Giải này coi hữu nghị là trên hết.|为|是否 有无 非
+X 我们以他榜样为。|我们以他为榜样。|以 A 为 B.
+X 我们为他以榜样。|我们以他为榜样。|以 đứng trước, 为 đứng sau.
+X 把他为榜样。|以他为榜样。|Dùng 以……为……, hoặc 把他当作榜样.
+## 16
+S 一公里 相当于 两里。|Một km bằng hai dặm Trung Quốc.
+S 他一天的工作量 相当于 别人两天。|Việc một ngày của anh bằng người khác hai ngày.
+S 这部手机的价格 相当于 我一个月工资。|Giá máy này bằng một tháng lương tôi.
+S 一个鸡蛋的营养 相当于 一杯牛奶。|Dinh dưỡng một quả trứng ngang một cốc sữa.
+S 这次考试 相当于 一次小高考。|Kỳ thi này như một kỳ thi đại học thu nhỏ.
+S 他的水平 相当于 大学生。|Trình độ cậu ấy ngang sinh viên.
+S 这间房子的面积 相当于 两个教室。|Diện tích nhà này bằng hai phòng học.
+S 这句话 相当于 拒绝。|Câu này coi như từ chối.
+S 一美元 大约 相当于 七元人民币。|Một đô khoảng bằng bảy tệ.
+S 走一小时 相当于 爬二十层楼。|Đi bộ một giờ tương đương leo hai mươi tầng.
+S 秘书 相当于 经理的左右手。|Thư ký như cánh tay phải của giám đốc.
+S 这个国家的人口 只 相当于 一个城市。|Dân số nước này chỉ bằng một thành phố.
+G 这块石头的重量___一辆汽车。|Hòn đá này nặng bằng một chiếc ô tô.|相当于|有利于 适用于 属于
+G 他的收入相当___我的三倍。|Thu nhập của anh bằng ba lần tôi.|于|与 语 雨
+G 睡前玩手机一小时，___当于喝一杯咖啡。|Chơi điện thoại một giờ trước ngủ như uống một cốc cà phê.|相|想 像 向
+G 一斤相当于五百___。|Một cân Trung Quốc bằng năm trăm gam.|克|刻 客 课
+G 这个职位___于副经理。|Chức này tương đương phó giám đốc.|相当|相反 相对 相互
+G 在这里，一句问候___一份温暖。|Ở đây một lời hỏi thăm như một phần ấm áp.|相当于|善于 忙于 敢于
+G 那时的一百元相当于现在的一___元。|Một trăm tệ hồi đó bằng một nghìn tệ bây giờ.|千|钱 前 签
+G 他读三年书相当于别人读五___。|Anh học ba năm bằng người khác năm năm.|年|天 秒 分钟
+X 一公里相当两里于。|一公里相当于两里。|相当于 đi liền.
+X 他的水平相当于很高。|他的水平相当高。|相当于 cần đối tượng so sánh; "khá cao" là 相当高.
+X 一公里对于两里。|一公里相当于两里。|"Tương đương" là 相当于.

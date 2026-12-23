@@ -1,0 +1,384 @@
+## 1
+S 无论如何，我 都 要 完成任务。|Dù thế nào tôi cũng phải hoàn thành nhiệm vụ.
+S 你 无论如何 也 要 来。|Bằng mọi giá bạn cũng phải đến.
+S 无论如何，他 都 不肯 放弃。|Thế nào anh ấy cũng không chịu bỏ.
+S 这次 无论如何 都 要 成功。|Lần này bằng mọi giá phải thành công.
+S 无论如何，身体健康 最 重要。|Dù sao sức khỏe vẫn quan trọng nhất.
+S 我 无论如何 也 想不起来。|Tôi nghĩ mãi cũng không nhớ ra.
+S 无论如何，我们 都 应该 试试。|Dù sao chúng ta cũng nên thử.
+S 她 无论如何 也 睡不着。|Cô ấy thế nào cũng không ngủ được.
+S 无论如何，请 给我 一次机会。|Dù sao xin cho tôi một cơ hội.
+S 无论如何，打人 都是 不对的。|Dù thế nào đánh người cũng sai.
+S 他 无论如何 也 不相信。|Anh ấy nhất quyết không tin.
+S 今天 无论如何 都 得 交作业。|Hôm nay thế nào cũng phải nộp bài.
+G ___如何，我都支持你。|Dù thế nào tôi cũng ủng hộ bạn.|无论|不论是 结论 理论
+G 无论___何，你都不能迟到。|Thế nào bạn cũng không được muộn.|如|入 乳 儒
+G 这个问题无论如何___要解决。|Vấn đề này bằng mọi giá phải giải quyết.|都|才 却 就
+G 我无论如何___忘不了那一天。|Tôi không thể nào quên ngày đó.|也|才 就 再
+G ___论如何，先吃饭吧。|Dù sao cứ ăn cơm đã.|无|不曾 吾 勿
+G 无论如___，我今晚要看完这本书。|Thế nào tối nay cũng đọc xong.|何|和 合 河
+G 父母无论如何都希___孩子幸福。|Dù sao cha mẹ cũng mong con hạnh phúc.|望|忘 往 网
+G 这件礼物太贵重，我___不能收。|Món quà quý quá, thế nào tôi cũng không nhận được.|无论如何|不管怎么 尽管如此 与此同时
+X 无论如何，我才要去。|无论如何，我都要去。|无论如何 đi với 都/也.
+X 如何无论，我都支持你。|无论如何，我都支持你。|Trật tự đúng là 无论如何.
+X 尽管如何，你都要来。|无论如何，你都要来。|尽管 không đi với từ nghi vấn.
+## 2
+S 任凭 风吹雨打，他 都 不动。|Mặc mưa gió, anh ấy vẫn không nhúc nhích.
+S 任凭 我 怎么说，他 都 不听。|Tôi nói thế nào nó cũng không nghe.
+S 不能 任由 孩子 玩手机。|Không thể để mặc con chơi điện thoại.
+S 任凭 别人笑话，她 还是 坚持。|Mặc người ta cười, cô ấy vẫn kiên trì.
+S 价格 任由 市场 决定。|Giá để mặc thị trường quyết định.
+S 任凭 敲门，里面 没人 回答。|Gõ mãi trong nhà cũng không ai đáp.
+S 他 任由 眼泪 流下来。|Anh ấy để mặc nước mắt chảy.
+S 任凭 天气多冷，他 也 去游泳。|Trời lạnh mấy ông cũng đi bơi.
+S 你 可以 任由 想象 发挥。|Bạn cứ để trí tưởng tượng bay bổng.
+S 任凭 大家劝，他 就是 不去。|Mọi người khuyên mấy anh ta cũng không đi.
+S 别 任由 坏习惯 发展下去。|Đừng để thói xấu cứ phát triển.
+S 房子空着，任凭 灰尘 落满。|Nhà bỏ trống, mặc bụi phủ đầy.
+G ___你怎么解释，她都不信。|Bạn giải thích thế nào cô ấy cũng không tin.|任凭|任何 任务 担任
+G 老师不会任___学生抄作业。|Thầy không để mặc học sinh chép bài.|由|油 游 邮
+G ___凭雨多大，比赛照常进行。|Mưa to mấy trận vẫn diễn ra.|任|认 仍 扔
+G 任___谁来求情，他都不答应。|Ai đến xin ông cũng không đồng ý.|凭|平 瓶 评
+G 不能___污染继续下去。|Không thể để ô nhiễm tiếp diễn.|任由|理由 自由 由于
+G 任凭他怎么喊，___没人理他。|Nó gọi thế nào cũng chẳng ai để ý.|都|才 就要 却要
+G 她任由长发在风中飘___。|Cô để tóc dài bay trong gió.|动|懂 洞 冻
+G ___别人怎么评价，我走自己的路。|Mặc người đời đánh giá, tôi đi đường tôi.|任凭|任命 责任 信任
+X 任何我怎么说，他都不听。|任凭我怎么说，他都不听。|任何 là "bất kỳ" trước danh từ.
+X 不能由任孩子玩手机。|不能任由孩子玩手机。|Trật tự đúng là 任由.
+X 任凭我怎么说，他才不听。|任凭我怎么说，他都不听。|Đi với 都/也.
+## 3
+S 天气 不好。 尽管如此， 他们 还是 出发了。|Trời xấu. Dù vậy họ vẫn lên đường.
+S 工作 很累。 尽管如此， 她 很快乐。|Việc mệt. Dù vậy cô ấy vẫn vui.
+S 他 失败了 很多次。 尽管如此， 他 没放弃。|Anh thất bại nhiều lần. Dù vậy không bỏ.
+S 价格 很高。 尽管如此， 买的人 很多。|Giá cao. Dù vậy người mua vẫn đông.
+S 路 很远。 尽管如此， 我 每周 回家。|Đường xa. Dù vậy tuần nào tôi cũng về.
+S 医生 劝过他。 尽管如此， 他 还抽烟。|Bác sĩ khuyên rồi. Dù thế ông vẫn hút.
+S 准备得 很好。 尽管如此， 还是 出了问题。|Chuẩn bị tốt. Dù vậy vẫn trục trặc.
+S 房间 很小。 尽管如此， 很 舒服。|Phòng nhỏ. Dù vậy rất thoải mái.
+S 大家 反对。 尽管如此， 他 坚持 这么做。|Mọi người phản đối. Dù vậy anh vẫn làm.
+S 雨 下得很大。 尽管如此， 比赛 继续。|Mưa to. Dù vậy trận đấu tiếp tục.
+S 他 身体不好。 尽管如此， 每天 工作。|Ông sức yếu. Dù vậy ngày nào cũng làm.
+S 时间 很紧。 尽管如此， 质量 不能 降低。|Thời gian gấp. Dù vậy chất lượng không được giảm.
+G 他很忙。___如此，他还是来了。|Anh ấy bận. Dù vậy vẫn đến.|尽管|不管 只管 保管
+G 药很苦。尽管___此，孩子还是喝了。|Thuốc đắng. Dù vậy bé vẫn uống.|如|入 辱 乳
+G 天已经黑了。尽管如此，工人们还在干___。|Trời tối. Dù vậy công nhân vẫn làm.|活|火 或 货
+G 条件艰苦。___管如此，大家很乐观。|Điều kiện khổ. Dù vậy ai cũng lạc quan.|尽|进 近 仅
+G 他们吵过架。尽管如此，还是好___友。|Họ từng cãi nhau. Dù vậy vẫn là bạn tốt.|朋|棚 碰 捧
+G 票价很贵。尽管如此，座位___是坐满了。|Vé đắt. Dù vậy ghế vẫn kín.|还|孩 海 害
+G 我解释了半天。尽管如___，他仍不明白。|Tôi giải thích mãi. Dù vậy anh vẫn không hiểu.|此|次 词 刺
+G 经济不景气。___，公司仍在招人。|Kinh tế khó khăn. Dù vậy công ty vẫn tuyển.|尽管如此|除此之外 因此之故 与此同时
+X 天气不好。不管如此，他们出发了。|天气不好。尽管如此，他们出发了。|Sự thật đã rõ dùng 尽管如此.
+X 天气不好。尽管如此，所以没出发。|天气不好。尽管如此，他们还是出发了。|尽管如此 dẫn kết quả ngược dự đoán.
+X 尽管此如，他还是来了。|尽管如此，他还是来了。|Trật tự đúng là 如此.
+## 4
+S 周末 要么 看书，要么 运动。|Cuối tuần hoặc đọc sách, hoặc vận động.
+S 要么 你来，要么 我去。|Hoặc bạn đến, hoặc tôi đi.
+S 要么 现在买，要么 别买了。|Hoặc mua ngay, hoặc thôi.
+S 晚饭 要么 吃面，要么 吃饺子。|Tối ăn mì hoặc sủi cảo.
+S 要么 坚持，要么 放弃。|Hoặc kiên trì, hoặc bỏ.
+S 他 要么 不说话，要么 说个没完。|Anh ta hoặc im, hoặc nói không dứt.
+S 假期我们 要么 去北京，要么 去上海。|Kỳ nghỉ hoặc đi Bắc Kinh, hoặc Thượng Hải.
+S 要么 打电话，要么 发邮件。|Hoặc gọi, hoặc gửi mail.
+S 要么 不做，要么 做好。|Hoặc không làm, hoặc làm cho tốt.
+S 这时候他 要么 在图书馆，要么 在宿舍。|Giờ này nó ở thư viện hoặc ký túc.
+S 要么 赢，要么 学到东西。|Hoặc thắng, hoặc học được điều gì.
+S 要么 你道歉，要么 我离开。|Hoặc bạn xin lỗi, hoặc tôi đi.
+G 要么坐地铁，___打车。|Hoặc đi tàu điện, hoặc taxi.|要么|要是 要不然的 要紧
+G ___么早睡，要么早起。|Hoặc ngủ sớm, hoặc dậy sớm.|要|药 咬 邀
+G 要___全部买下，要么一个不要。|Hoặc mua hết, hoặc không lấy cái nào.|么|吗 嘛呢 麻
+G 这事要么他做，要么我做，总得有___做。|Việc này hoặc anh hoặc tôi, phải có người làm.|人|任 仁 认
+G 天热时他要么游泳，___吃冰淇淋。|Trời nóng nó hoặc bơi, hoặc ăn kem.|要么|那么 怎么 这么
+G 要么说实话，要么别开___。|Hoặc nói thật, hoặc đừng mở miệng.|口|扣 寇 叩
+G ___参加考试，要么放弃资格。|Hoặc dự thi, hoặc bỏ tư cách.|要么|要求 重要 需要
+G 房子要么太贵，要么太___，很难选。|Nhà hoặc quá đắt, hoặc quá xa, khó chọn.|远|员 园 院
+X 要么你来，或者我去要么。|要么你来，要么我去。|要么 đi thành cặp.
+X 要么你来，那么我去。|要么你来，要么我去。|Vế sau cũng dùng 要么.
+X 你要么喜欢不喜欢？|你喜欢还是不喜欢？|Câu hỏi lựa chọn dùng 还是.
+## 5
+S 哥哥 很内向， 相比之下， 弟弟 很活泼。|Anh hướng nội, so ra em hoạt bát.
+S 坐飞机 很贵， 相比之下， 火车 便宜。|Máy bay đắt, so ra tàu rẻ.
+S 城里 很吵， 相比之下， 农村 安静。|Thành phố ồn, so ra nông thôn yên.
+S 这件 太大， 相比之下， 那件 合身。|Cái này rộng, so ra cái kia vừa.
+S 去年 很冷， 相比之下， 今年 暖和。|Năm ngoái lạnh, so ra năm nay ấm.
+S 数学 很难， 相比之下， 语文 容易。|Toán khó, so ra văn dễ.
+S 大公司 压力大， 相比之下， 小公司 轻松。|Công ty lớn áp lực, so ra công ty nhỏ nhẹ nhàng.
+S 网购 很方便， 相比之下， 逛街 费时间。|Mua mạng tiện, so ra đi phố tốn giờ.
+S 他 跑得很慢， 相比之下， 她 快多了。|Anh chạy chậm, so ra cô nhanh hơn nhiều.
+S 北方 干燥， 相比之下， 南方 潮湿。|Miền Bắc khô, so ra miền Nam ẩm.
+S 旧手机 很卡， 相比之下， 新的 好用。|Máy cũ đơ, so ra máy mới dễ dùng.
+S 咖啡 很苦， 相比之下， 奶茶 甜。|Cà phê đắng, so ra trà sữa ngọt.
+G 这家店很贵，___，那家便宜多了。|Tiệm này đắt, so ra tiệm kia rẻ hơn nhiều.|相比之下|总而言之 除此之外 与此同时
+G 相比之___，我更喜欢这个方案。|So ra tôi thích phương án này hơn.|下|夏 吓 厦
+G 上次考得不好，相___之下，这次进步大。|Lần trước thi kém, so ra lần này tiến bộ.|比|笔 必 闭
+G ___比之下，走路更健康。|So ra đi bộ lành mạnh hơn.|相|想 像 向
+G 南方冬天暖和，相比之下，北方___冷。|Miền Nam đông ấm, so ra miền Bắc lạnh hơn.|更|很地 太过 最为
+G 他的房间很乱，相比之___，我的干净。|Phòng nó bừa, so ra phòng tôi sạch.|下|上 中 内
+G 坐公交要一小时，相比之下，地铁只要二十___钟。|Xe buýt mất một giờ, so ra tàu điện chỉ hai mươi phút.|分|份 纷 粉
+G 电影版改动很大，___，原著更动人。|Bản phim sửa nhiều, so ra nguyên tác hay hơn.|相比之下|由此可见 换句话说 总的来说
+X 相比下之，弟弟很活泼。|相比之下，弟弟很活泼。|Cụm đúng là 相比之下.
+X 相比之下他，弟弟很活泼。|相比之下，弟弟很活泼。|相比之下 đứng trước đối tượng được so.
+X 哥哥内向。总之相比，弟弟活泼。|哥哥内向。相比之下，弟弟活泼。|"So ra" là 相比之下.
+## 6
+S 女生 占 全班人数 的 一半。|Nữ sinh chiếm nửa sĩ số lớp.
+S 老年人 占 总人口 的 百分之二十。|Người già chiếm hai mươi phần trăm dân số.
+S 房租 占 收入 的 三分之一。|Tiền nhà chiếm một phần ba thu nhập.
+S 农民 占 全国人口 的 很大比例。|Nông dân chiếm tỷ lệ lớn dân số.
+S 水 占 人体重量 的 百分之六十。|Nước chiếm sáu mươi phần trăm trọng lượng cơ thể.
+S 网购 占 消费总额 的 四成。|Mua mạng chiếm bốn phần tổng tiêu dùng.
+S 支持的人 占 总数 的 大多数。|Người ủng hộ chiếm đa số.
+S 海洋 占 地球面积 的 七成。|Đại dương chiếm bảy phần diện tích Trái Đất.
+S 伙食费 占 开支 的 百分之三十。|Tiền ăn chiếm ba mươi phần trăm chi tiêu.
+S 外国学生 占 本校学生 的 十分之一。|Du học sinh chiếm một phần mười.
+S 睡眠 占 人一生 的 三分之一。|Giấc ngủ chiếm một phần ba đời người.
+S 出口 占 经济 的 重要地位。|Xuất khẩu giữ vị trí quan trọng trong kinh tế.
+G 男员工___公司总人数的六成。|Nhân viên nam chiếm sáu phần công ty.|占|站 战 沾
+G 学费占全部支出___百分之四十。|Học phí chiếm bốn mươi phần trăm chi.|的|地 得 着
+G 这种产品占市场份___的一半。|Sản phẩm này chiếm nửa thị phần.|额|恶 饿 鹅
+G 森林占全国面积的五分___一。|Rừng chiếm một phần năm diện tích.|之|只 支 知
+G 年轻人___用户总数的大部分。|Người trẻ chiếm phần lớn người dùng.|占|点 店 典
+G 交通费占工资的百分___十。|Tiền đi lại chiếm mười phần trăm lương.|之|自 字 子
+G 反对票只占投票总数的很小比___。|Phiếu chống chỉ chiếm tỷ lệ nhỏ.|例|利 力 立
+G 手机___了他大部分时间。|Điện thoại chiếm phần lớn thời gian của nó.|占|帐 章 张
+X 女生占一半的全班。|女生占全班的一半。|A 占 B 的 tỷ lệ.
+X 女生站全班的一半。|女生占全班的一半。|Chữ đúng là 占.
+X 房租占收入三分一之。|房租占收入的三分之一。|Phân số: 三分之一.
+## 7
+S 这座山 高达 三千米。|Núi này cao tới ba nghìn mét.
+S 参加者 多达 五千人。|Người tham gia lên tới năm nghìn.
+S 会议 长达 六个小时。|Cuộc họp kéo dài tới sáu tiếng.
+S 气温 高达 四十度。|Nhiệt độ lên tới bốn mươi độ.
+S 受灾人口 多达 十万。|Dân bị thiên tai tới một trăm nghìn.
+S 这座桥 长达 几十公里。|Cầu này dài tới mấy chục km.
+S 损失 高达 一亿元。|Thiệt hại lên tới một trăm triệu tệ.
+S 他收藏的书 多达 两万册。|Sách ông sưu tầm tới hai vạn cuốn.
+S 这场战争 长达 八年。|Cuộc chiến kéo dài tới tám năm.
+S 这里的房价 高达 每平方米十万。|Giá nhà ở đây tới mười vạn một mét vuông.
+S 语言种类 多达 几千种。|Số ngôn ngữ tới mấy nghìn.
+S 两人的合作 长达 二十年。|Hai người hợp tác tới hai mươi năm.
+G 这棵树高___五十米。|Cây này cao tới năm mươi mét.|达|答 打 大
+G 手术进行了___达十个小时。|Ca mổ kéo dài tới mười tiếng.|长|常 场 厂
+G 报名人数___达上万。|Số đăng ký tới hơn vạn.|多|都 夺 朵
+G 今年的利润___达三亿。|Lợi nhuận năm nay tới ba trăm triệu.|高|搞 稿 告
+G 这条河全长___达六千公里。|Sông này dài tới sáu nghìn km.|长|短 深 厚
+G 受害者多___一百人。|Nạn nhân tới hơn trăm người.|达|过去 够 到处
+G 他们的友谊___达半个世纪。|Tình bạn họ kéo dài nửa thế kỷ.|长|高 重 宽
+G 这种药的价格高达几千___。|Thuốc này giá tới mấy nghìn tệ.|元|员 园 圆
+X 会议高达六个小时。|会议长达六个小时。|Thời gian dùng 长达.
+X 参加者长达五千人。|参加者多达五千人。|Số người dùng 多达.
+X 气温多达四十度。|气温高达四十度。|Nhiệt độ dùng 高达.
+## 8
+S 他的汉语水平 不亚于 中国人。|Tiếng Trung của anh ấy không kém người Trung.
+S 她做的菜 不亚于 饭店厨师。|Món cô ấy nấu không thua đầu bếp.
+S 这里的风景 不亚于 桂林。|Cảnh ở đây không kém Quế Lâm.
+S 网络的影响 不亚于 电视。|Ảnh hưởng của mạng không kém tivi.
+S 心理健康的重要性 不亚于 身体健康。|Sức khỏe tinh thần quan trọng không kém thể chất.
+S 这次考试的难度 不亚于 高考。|Kỳ thi này khó không kém thi đại học.
+S 他的力气 不亚于 年轻人。|Sức ông không kém thanh niên.
+S 国产手机的质量 不亚于 进口的。|Điện thoại nội chất lượng không kém hàng nhập.
+S 她的勇气 不亚于 任何人。|Lòng can đảm của cô không kém ai.
+S 带孩子的辛苦 不亚于 上班。|Trông con vất vả chẳng kém đi làm.
+S 这部续集的精彩 不亚于 第一部。|Phần tiếp hay không kém phần đầu.
+S 老人的学习热情 不亚于 学生。|Người già ham học không kém học sinh.
+G 小城市的发展速度___于大城市。|Thành phố nhỏ phát triển không kém thành phố lớn.|不亚|不如果 不免 不堪
+G 他唱歌不___于专业歌手。|Anh hát không thua ca sĩ chuyên nghiệp.|亚|压 鸭 牙
+G 这个村子的热闹程度不亚___城里。|Làng này nhộn nhịp không kém phố.|于|与 雨 语
+G 保护环境的意义不亚于发展经___。|Bảo vệ môi trường ý nghĩa không kém phát triển kinh tế.|济|记 计 技
+G 她对工作的认真___老员工。|Cô nghiêm túc không kém nhân viên cũ.|不亚于|不至于 不由得 不在乎
+G 这把旧琴的声音___亚于新琴。|Đàn cũ tiếng không kém đàn mới.|不|非 别 无
+G 阅读的乐趣不亚于看电___。|Niềm vui đọc sách không kém xem phim.|影|应 硬 映
+G 九月的炎热不亚于七___。|Tháng Chín nóng không kém tháng Bảy.|月|日本 天天 号
+X 他的水平不亚中国人于。|他的水平不亚于中国人。|不亚于 đi liền.
+X 他的水平亚于不中国人。|他的水平不亚于中国人。|Trật tự là 不亚于.
+X 不亚于他的水平中国人。|他的水平不亚于中国人。|A 不亚于 B.
+## 9
+S 我喜欢唱歌、跳舞 以及 画画。|Tôi thích hát, múa và vẽ.
+S 报名需要照片 以及 身份证。|Đăng ký cần ảnh và căn cước.
+S 会议讨论了价格、质量 以及 服务。|Họp bàn giá, chất lượng và dịch vụ.
+S 请写下您的姓名 以及 联系方式。|Xin ghi họ tên và cách liên lạc.
+S 学生、老师 以及 家长都参加了。|Học sinh, thầy cô và phụ huynh đều dự.
+S 他关心天气 以及 路况。|Anh quan tâm thời tiết và tình hình đường.
+S 本店出售图书、文具 以及 礼品。|Tiệm bán sách, văn phòng phẩm và quà.
+S 我们要考虑时间 以及 费用。|Cần tính thời gian và chi phí.
+S 她介绍了公司的历史 以及 现状。|Cô giới thiệu lịch sử và hiện trạng công ty.
+S 医生问了他的年龄 以及 病史。|Bác sĩ hỏi tuổi và tiền sử bệnh.
+S 北京、上海 以及 广州都很热闹。|Bắc Kinh, Thượng Hải và Quảng Châu đều nhộn nhịp.
+S 比赛的时间 以及 地点已经公布。|Giờ và nơi thi đã công bố.
+G 他会说英语、法语___汉语。|Anh biết tiếng Anh, Pháp và Trung.|以及|以便 以免 以致
+G 水果、蔬菜以___肉类都很新鲜。|Rau quả và thịt đều tươi.|及|级 即 极
+G 请带好护照___及机票。|Mang hộ chiếu và vé máy bay.|以|已 依 倚
+G 公园里有老人、孩子___不少游客。|Công viên có người già, trẻ em và không ít du khách.|以及|以为 以来 以往
+G 这次活动的目的以及意___都很明确。|Mục đích và ý nghĩa hoạt động rất rõ.|义|议 艺 易
+G 他负责采购、运输以及销___。|Anh phụ trách mua, vận chuyển và bán.|售|受 瘦 寿
+G 我们欢迎您的意见___建议。|Hoan nghênh ý kiến và đề xuất của bạn.|以及|以至 可以 所以
+G 考试内容包括听力、阅读以及写___。|Nội dung thi gồm nghe, đọc và viết.|作|做 坐 座
+X 我喜欢唱歌以及、跳舞。|我喜欢唱歌以及跳舞。|以及 đứng trước thành phần cuối.
+X 以及我喜欢唱歌，跳舞。|我喜欢唱歌以及跳舞。|以及 nối giữa, không đứng đầu câu.
+X 他很高以及很瘦。|他又高又瘦。|以及 nối danh từ/động từ ngang hàng, không nối hai vị ngữ tính từ kiểu này.
+## 10
+S 我们班 有 三十人， 其中 十人 是女生。|Lớp có ba mươi người, trong đó mười nữ.
+S 他 有很多爱好， 其中 最喜欢的 是游泳。|Anh có nhiều sở thích, trong đó thích nhất là bơi.
+S 公司 招了 五个人， 其中 两个 是研究生。|Công ty tuyển năm người, trong đó hai thạc sĩ.
+S 中国 节日很多， 其中 春节 最重要。|Trung Quốc nhiều lễ, trong đó Tết quan trọng nhất.
+S 她 看了 三本书， 其中 一本 是小说。|Cô đọc ba cuốn, trong đó một tiểu thuyết.
+S 我 去过 很多地方， 其中 云南 最美。|Tôi đi nhiều nơi, trong đó Vân Nam đẹp nhất.
+S 这些问题中， 其中 一个 很难。|Trong các vấn đề này có một cái rất khó.
+S 参赛者 有 一百人， 其中 年龄最小的 十岁。|Trăm người thi, nhỏ nhất mười tuổi.
+S 学做菜 很有意思， 其中的 乐趣 很多。|Học nấu ăn thú vị, trong đó nhiều niềm vui.
+S 事故 造成 五人受伤， 其中 一人 伤势严重。|Tai nạn làm năm người bị thương, một người nặng.
+S 我 买了 几件衣服， 其中 一件 送给妹妹。|Tôi mua mấy cái áo, một cái tặng em.
+S 成功 有 很多原因， 其中 坚持 最关键。|Thành công nhiều nguyên nhân, kiên trì then chốt nhất.
+G 书架上有很多书，___一半是汉语书。|Trên giá nhiều sách, trong đó một nửa tiếng Trung.|其中|其实 其他 其次
+G 他有三个孩子，其___两个在国外。|Ông có ba con, hai ở nước ngoài.|中|终 钟 重
+G 世界名山很多，___中泰山很有名。|Núi nổi tiếng nhiều, trong đó Thái Sơn nổi tiếng.|其|期 奇 棋
+G 他不了解这件事___中的原因。|Anh không hiểu nguyên do bên trong.|其|骑 齐 旗
+G 全班都通过了，其中五人得了满___。|Cả lớp đỗ, trong đó năm người đạt điểm tối đa.|分|份 纷 芬
+G 我们公司有两百人，___大部分是年轻人。|Công ty hai trăm người, phần lớn là người trẻ.|其中|与其 尤其 极其
+G 菜上了八个，其中三个是辣___。|Tám món, trong đó ba món cay.|的|地 得 着
+G 这次旅行很顺利，其中少不了朋友的帮___。|Chuyến đi suôn sẻ, trong đó có công bạn bè.|助|住 注 祝
+X 我们班有三十人，中其十人是女生。|我们班有三十人，其中十人是女生。|Trật tự là 其中.
+X 我们班有三十人，其实十人是女生。|我们班有三十人，其中十人是女生。|其实 là "thực ra".
+X 其中我们班有三十人，十人是女生。|我们班有三十人，其中十人是女生。|其中 đứng sau khi đã nêu tập thể.
+## 11
+S 成功的关键 在于 坚持。|Mấu chốt thành công nằm ở kiên trì.
+S 问题 在于 我们没有钱。|Vấn đề ở chỗ chúng ta không có tiền.
+S 生命的意义 在于 奉献。|Ý nghĩa cuộc đời ở sự cống hiến.
+S 学习的目的 在于 应用。|Mục đích học là để vận dụng.
+S 他失败的原因 在于 太粗心。|Nguyên nhân anh thất bại là quá cẩu thả.
+S 这本书的价值 在于 内容真实。|Giá trị sách nằm ở nội dung chân thực.
+S 两者的区别 在于 价格。|Khác nhau của hai cái ở giá.
+S 幸福不 在于 钱多钱少。|Hạnh phúc không ở tiền nhiều ít.
+S 生命 在于 运动。|Sự sống nằm ở vận động.
+S 决定权 在于 你自己。|Quyền quyết định ở chính bạn.
+S 好朋友的可贵 在于 真诚。|Cái quý của bạn tốt là chân thành.
+S 难点 在于 怎么发音。|Cái khó ở chỗ phát âm thế nào.
+G 解决问题的关键在___沟通。|Mấu chốt giải quyết là giao tiếp.|于|与 语 雨
+G 他的优点___于认真负责。|Ưu điểm của anh ở sự nghiêm túc trách nhiệm.|在|再 载 栽
+G 旅行的乐趣___发现新事物。|Niềm vui du lịch ở việc khám phá cái mới.|在于|属于 对于 关于
+G 教育的目的在于培___人才。|Mục đích giáo dục là đào tạo nhân tài.|养|样 阳 扬
+G 这道菜好吃的秘密___火候。|Bí quyết món này ngon ở lửa.|在于|由于 至于 善于
+G 人的价值不在于外___，而在于内心。|Giá trị con người không ở bề ngoài mà ở bên trong.|表|标 彪 膘
+G 我们迟到的原因在于起得太___。|Chúng tôi muộn vì dậy quá muộn.|晚|碗 完 万
+G 能不能成功，主要在于自己是否努___。|Thành hay không chủ yếu ở mình có cố hay không.|力|利 立 历
+X 成功的关键在坚持于。|成功的关键在于坚持。|在于 đi liền, đứng trước nội dung.
+X 成功的关键由于坚持。|成功的关键在于坚持。|由于 là "do, vì" mở đầu nguyên nhân.
+X 在于坚持成功的关键。|成功的关键在于坚持。|Chủ ngữ đứng trước 在于.
+## 12
+S 价格 取决于 质量。|Giá tùy vào chất lượng.
+S 成绩好坏 取决于 是否努力。|Thành tích tùy vào có cố gắng hay không.
+S 去不去 取决于 天气。|Đi hay không tùy thời tiết.
+S 一个人的态度 取决于 他的经历。|Thái độ một người do trải nghiệm quyết định.
+S 产量的高低 取决于 气候。|Sản lượng cao thấp tùy khí hậu.
+S 能否按时完成 取决于 大家的合作。|Kịp hạn hay không tùy sự hợp tác.
+S 工资多少 取决于 工作能力。|Lương bao nhiêu tùy năng lực.
+S 结果如何 取决于 你的选择。|Kết quả ra sao tùy lựa chọn của bạn.
+S 身体好坏很大程度上 取决于 生活习惯。|Sức khỏe phần lớn do thói quen sống.
+S 幸福 不完全 取决于 金钱。|Hạnh phúc không hoàn toàn do tiền.
+S 比赛胜负 取决于 最后五分钟。|Thắng bại do năm phút cuối.
+S 公司的未来 取决于 人才。|Tương lai công ty tùy nhân tài.
+G 房租高低___于地段。|Tiền nhà cao thấp tùy vị trí.|取决|解决 坚决 否决
+G 能不能录取，取___于考试成绩。|Đỗ hay không tùy điểm thi.|决|绝 觉 掘
+G 我参不参加，取决___时间。|Tôi tham gia hay không tùy thời gian.|于|与 语 予
+G 成败___决于细节。|Thành bại do chi tiết.|取|去 娶 趣
+G 植物长得好不好，___阳光和水。|Cây lớn tốt hay không tùy nắng và nước.|取决于|有利于 相当于 不亚于
+G 这次能否赢，取决于队员的状___。|Thắng được không tùy phong độ cầu thủ.|态|太 抬 台
+G 旅行费用的多少取决于目的___。|Chi phí du lịch tùy điểm đến.|地|的 得 底
+G 一个国家的发展很大程度上___教育。|Sự phát triển của đất nước phần lớn do giáo dục.|取决于|对于 鉴于 至于
+X 价格取决质量于。|价格取决于质量。|取决于 đi liền.
+X 价格决定于取质量。|价格取决于质量。|Cụm đúng là 取决于.
+X 取决于天气我们去不去。|我们去不去取决于天气。|A 取决于 B: A là việc cần quyết.
+## 13
+S 大雨 致使 航班延误。|Mưa lớn khiến chuyến bay trễ.
+S 管理不当 致使 公司倒闭。|Quản lý kém khiến công ty phá sản.
+S 过度开发 致使 环境恶化。|Khai thác quá mức làm môi trường xấu đi.
+S 粗心大意 致使 计算出错。|Cẩu thả khiến tính sai.
+S 长期干旱 致使 粮食减产。|Hạn lâu làm mất mùa.
+S 一场大火 致使 许多人无家可归。|Trận cháy khiến nhiều người mất nhà.
+S 司机疲劳驾驶 致使 事故发生。|Tài xế lái khi mệt gây tai nạn.
+S 信息错误 致使 大家白跑一趟。|Tin sai khiến mọi người đi công cốc.
+S 天气突变 致使 很多人感冒。|Trời đổi đột ngột khiến nhiều người cảm.
+S 他的迟到 致使 会议推迟。|Anh đến muộn khiến họp lùi.
+S 污水排放 致使 河水变黑。|Xả nước thải làm sông đen.
+S 缺少资金 致使 工程停工。|Thiếu vốn khiến công trình ngừng.
+G 暴雪___交通中断。|Bão tuyết khiến giao thông đứt đoạn.|致使|即使 假使 大使
+G 操作失误致___机器损坏。|Thao tác sai làm hỏng máy.|使|始 史 驶
+G 缺乏锻炼___使他体质下降。|Thiếu vận động khiến thể chất anh giảm.|致|至 制 置
+G 道路施工致使车辆无法通___。|Thi công đường khiến xe không qua được.|行|形 型 刑
+G 沙尘天气___能见度很低。|Bão cát làm tầm nhìn thấp.|致使|促进 支持 鼓励
+G 一时的冲动致使他后悔终___。|Một phút bốc đồng khiến anh ân hận cả đời.|身|生日 声 升
+G 病毒传播致使多所学校停___。|Virus lây lan khiến nhiều trường nghỉ.|课|客 刻 克
+G 电线老化___火灾发生。|Dây điện cũ gây cháy.|致使|尽管 即使 哪怕
+X 努力学习致使他考上了大学。|努力学习使他考上了大学。|致使 dùng cho kết quả xấu.
+X 大雨即使航班延误。|大雨致使航班延误。|即使 là "cho dù".
+X 航班延误致使大雨。|大雨致使航班延误。|Nguyên nhân đứng trước 致使.
+## 14
+S 就 价格 而言，这家店最合适。|Xét về giá, tiệm này hợp nhất.
+S 就 能力 而言，他完全可以胜任。|Xét năng lực, anh ấy đảm đương được.
+S 就 目前情况 而言，不能乐观。|Xét tình hình hiện nay, không lạc quan.
+S 就 我个人 而言，我赞成。|Về cá nhân tôi, tôi tán thành.
+S 就 质量 而言，两种差不多。|Xét chất lượng, hai loại ngang nhau.
+S 就 面积 而言，中国很大。|Xét diện tích, Trung Quốc rất rộng.
+S 就 发音 而言，她最好。|Xét phát âm, cô ấy tốt nhất.
+S 就 环境 而言，郊区更好。|Xét môi trường, ngoại ô tốt hơn.
+S 就 速度 而言，飞机最快。|Xét tốc độ, máy bay nhanh nhất.
+S 就 这件事 而言，你没有错。|Riêng việc này, bạn không sai.
+S 就 学习态度 而言，他值得表扬。|Xét thái độ học, cậu đáng khen.
+S 就 经济效益 而言，这个方案很好。|Xét hiệu quả kinh tế, phương án này tốt.
+G ___天气而言，昆明最舒服。|Xét thời tiết, Côn Minh dễ chịu nhất.|就|救 旧 究
+G 就身高而___，他适合打篮球。|Xét chiều cao, cậu hợp bóng rổ.|言|严 盐 研
+G 就工作经验___言，她比较丰富。|Xét kinh nghiệm, cô khá dày.|而|尔 儿 耳
+G 就味道而言，这道菜没得___。|Xét về vị, món này khỏi chê.|说|话 讲 谈
+G ___这次比赛而言，我们发挥得不错。|Riêng trận này, chúng ta chơi khá.|就|把 被 让
+G 就长远利益而言，保护环境很必___。|Xét lợi ích lâu dài, bảo vệ môi trường rất cần.|要|药 邀 腰
+G 就人口而言，这个城市不算___。|Xét dân số, thành phố này không tính là lớn.|大|打 达 答
+G 就难度___，这次考试比上次高。|Xét độ khó, đề này hơn lần trước.|而言|然而 反而 因而
+X 就价格来言，这家店合适。|就价格而言，这家店合适。|Cặp đúng: 就……而言.
+X 价格就而言，这家店合适。|就价格而言，这家店合适。|就 đứng trước phương diện.
+X 就价格而然，这家店合适。|就价格而言，这家店合适。|而言, không phải 而然.
+## 15
+S 有问题可以 随时 问我。|Có gì cứ hỏi tôi bất cứ lúc nào.
+S 欢迎你 随时 来玩。|Mời bạn đến chơi lúc nào cũng được.
+S 医生 随时 观察病人的情况。|Bác sĩ theo dõi bệnh nhân liên tục.
+S 天气 多变， 随时 可能 下雨。|Trời hay đổi, mưa bất cứ lúc nào.
+S 我的手机 随时 开着。|Điện thoại tôi lúc nào cũng mở.
+S 我们要 随时 做好准备。|Phải luôn sẵn sàng.
+S 客服 随时 为您服务。|Chăm sóc khách hàng phục vụ bất cứ lúc nào.
+S 这个会员可以 随时 取消。|Hội viên này hủy lúc nào cũng được.
+S 他 随时 带着笔记本。|Anh luôn mang theo sổ.
+S 计划可以 随时 调整。|Kế hoạch có thể chỉnh bất cứ lúc nào.
+S 危险 随时 可能发生。|Nguy hiểm có thể xảy ra bất cứ lúc nào.
+S 有新消息，请 随时 告诉我。|Có tin mới cứ báo tôi ngay.
+G 需要帮忙就___给我打电话。|Cần giúp cứ gọi tôi bất cứ lúc nào.|随时|暂时 顿时 当时
+G 水库的水位要___时检查。|Mực nước hồ phải kiểm tra thường trực.|随|虽 岁 碎
+G 他病得很重，随___都有危险。|Ông bệnh nặng, lúc nào cũng có thể nguy.|时|实 十 石
+G 本店二十四小时营业，欢迎___光临。|Tiệm mở suốt, mời ghé bất cứ lúc nào.|随时|同时 按时 及时
+G 出门旅行要___时注意安全。|Đi du lịch phải luôn chú ý an toàn.|随|遂 髓 隋
+G 您可以随时查___账户余额。|Bạn có thể tra số dư bất cứ lúc nào.|看|砍 刊 堪
+G 电脑里的文件要随时保___。|Tài liệu trong máy phải lưu thường xuyên.|存|村 寸 从
+G 消防员___准备出发。|Lính cứu hỏa luôn sẵn sàng xuất phát.|随时|那时 有时 临时
+X 有问题可以问我随时。|有问题可以随时问我。|随时 đứng trước động từ.
+X 他昨天随时到了。|他昨天准时到了。|随时 là "bất cứ lúc nào", không chỉ một lần đúng giờ.
+X 有问题可以时随问我。|有问题可以随时问我。|Trật tự là 随时.
+## 16
+S 酒后开车容易 导致 事故。|Uống rượu lái xe dễ gây tai nạn.
+S 长期熬夜会 导致 失眠。|Thức khuya lâu dẫn đến mất ngủ.
+S 气候变暖 导致 海平面上升。|Trái Đất ấm lên làm nước biển dâng.
+S 误会 导致 两人分手。|Hiểu lầm khiến hai người chia tay.
+S 压力过大可能 导致 疾病。|Áp lực quá lớn có thể sinh bệnh.
+S 大雨 导致 多处积水。|Mưa lớn làm nhiều nơi ngập.
+S 经营不善 导致 公司亏损。|Kinh doanh kém khiến công ty lỗ.
+S 缺水 导致 庄稼枯死。|Thiếu nước làm cây trồng chết.
+S 一个小错误 导致 全盘失败。|Một lỗi nhỏ khiến hỏng cả.
+S 乱扔垃圾 导致 河道堵塞。|Vứt rác bừa làm tắc kênh.
+S 营养不良 导致 身体虚弱。|Thiếu dinh dưỡng khiến người yếu.
+S 价格上涨 导致 销量下降。|Giá tăng làm doanh số giảm.
+G 吸烟会___多种疾病。|Hút thuốc gây nhiều bệnh.|导致|指导 引导员 倡导
+G 过度用眼导___视力下降。|Dùng mắt quá mức làm giảm thị lực.|致|至 制 置
+G 天气干燥___致火灾增多。|Trời hanh khiến hỏa hoạn tăng.|导|到 道 倒
+G 森林破坏导致水土流___。|Phá rừng gây xói mòn đất.|失|师 施 湿
+G 停电___生产中断。|Mất điện làm sản xuất gián đoạn.|导致|领导 教导 主导
+G 睡眠不足会导致注意力不集___。|Thiếu ngủ làm mất tập trung.|中|终 钟 种
+G 这次事故是由疏忽___的。|Tai nạn này do sơ suất gây ra.|导致|招待 号召 对待
+G 污染导致很多鱼类死___。|Ô nhiễm làm nhiều cá chết.|亡|忘 王 网
+X 熬夜导到失眠。|熬夜导致失眠。|Chữ đúng là 导致.
+X 失眠导致熬夜太多，所以先有失眠。|熬夜太多导致失眠。|Nguyên nhân + 导致 + kết quả.
+X 大雨指导多处积水。|大雨导致多处积水。|指导 là "chỉ đạo, hướng dẫn".

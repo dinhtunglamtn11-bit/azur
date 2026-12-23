@@ -160,7 +160,9 @@ const SAMPLE = /^(Dịch|Viết lại|Đặt câu|Chuyển|Sửa lỗi|Mỗi câ
 
 export function sectionType(title, items) {
   const t = title.toLowerCase();
+  if (/^bài mẫu:/.test(t)) return 'demo'; // đề viết, nói: chỉ có bài mẫu, không chấm
   if (/nối hai câu|câu thành một câu/.test(t)) return 'mau';
+  if (/^chọn/.test(t) && !t.includes('(a') && items.length && items.every((i) => i.options.length > 1)) return 'tracnghiem';
   if (/nối|ghép|chọn câu trả lời \(a/.test(t)) return 'noi';
   if (/sắp xếp/.test(t)) return 'sapxep';
   if (/đọc hiểu|bài đọc|đọc bài|đọc .*trả lời|đọc .*viết/.test(t)) return 'doc';
@@ -227,7 +229,7 @@ export function parseDeck(files) {
 
     // Bảng phân loại và đọc bảng: lời giải không đánh số từng câu.
     const whole = a && (!found.length || !items.length) ? a.lines.map((l) => l.text).join('\n').trim() : '';
-    if (!items.length && type !== 'phanloai') errors.push({ file: q.file, line: q.line, text: `${q.kind} ${q.num}: chưa tách được câu, xem trong đề` });
+    if (!items.length && type !== 'phanloai' && type !== 'demo') errors.push({ file: q.file, line: q.line, text: `${q.kind} ${q.num}: chưa tách được câu, xem trong đề` });
     if (!a) errors.push({ file: q.file, line: q.line, text: `${q.kind} ${q.num}: không thấy lời giải` });
     else if (!whole && type !== 'phanloai') {
       const missing = items.filter((i) => !i.answer);

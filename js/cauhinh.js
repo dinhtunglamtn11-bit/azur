@@ -33,3 +33,5 @@ export const BAI = [
 export const TYLE_YEU = 0.7; // phần câu sai và câu đã lưu trong mỗi bài
 export const NHO = 3; // đúng liên tiếp mấy ngày khác nhau thì coi là thuộc
 export const TU_MOI_NGAY = 3;
+// ngày học đầu tiên: chuỗi ngày và lịch bài kiểm tra tính từ đây, ngày học trước đó không đếm
+export const NGAY_DAU = '20261224';

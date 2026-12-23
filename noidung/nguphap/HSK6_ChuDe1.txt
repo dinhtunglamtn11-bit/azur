@@ -1,0 +1,384 @@
+## 1
+S 听到 这个 消息，他 别提 多 高兴 了。|Nghe tin này, anh ấy vui không biết bao nhiêu.
+S 孩子 别提 多 喜欢 这个 玩具 了。|Đứa bé thích món đồ chơi này vô cùng.
+S 昨天 的 天气 别提 多 糟糕 了。|Thời tiết hôm qua tệ không chịu được.
+S 妈妈 做 的 菜 别提 多 香 了。|Món mẹ nấu thơm khỏi phải nói.
+S 第一次 上台，我 别提 多 紧张 了。|Lần đầu lên sân khấu, tôi hồi hộp kinh khủng.
+S 考试 没 通过，她 别提 多 难过 了。|Thi trượt, cô ấy buồn không tả nổi.
+S 周末 的 商场 别提 多 热闹 了。|Trung tâm mua sắm cuối tuần đông vui khỏi nói.
+S 新 房子 别提 多 漂亮 了。|Nhà mới đẹp khỏi phải bàn.
+S 爷爷 见到 孙子 别提 多 开心 了。|Ông gặp cháu nội thì vui hết biết.
+S 这 条 路 别提 多 难走 了。|Con đường này khó đi vô cùng.
+S 他 说话 别提 多 幽默 了。|Anh ấy nói chuyện hài hước khỏi nói.
+S 忙 了 一天，我 别提 多 累 了。|Bận cả ngày, tôi mệt không chịu nổi.
+G 他中了奖，别提___高兴了。|Anh ấy trúng thưởng, vui biết bao.|多|很 太 更
+G 这里的风景别___多美了。|Phong cảnh ở đây đẹp khỏi nói.|提|说的 问 讲的
+G 听说要去旅行，孩子别提多兴奋___。|Nghe sắp đi du lịch, đứa bé phấn khích vô cùng.|了|吗 呢 着
+G 你没看见，他当时___提多生气了。|Bạn không thấy đâu, lúc đó anh ấy giận kinh khủng.|别|不 没 无
+G 这次考试别提多___了。|Kỳ thi này khó khỏi nói.|难|困难地 难题 难度
+G 一个人在国外，她别提多___家了。|Một mình ở nước ngoài, cô ấy nhớ nhà vô cùng.|想|响 向 像
+G 那个房间别提多___了。|Căn phòng đó bẩn khỏi nói.|脏|脏东西 一脏 脏着
+G 丢了钱包，我___多着急了。|Mất ví, tôi sốt ruột không tả nổi.|别提|不提 没提 提起
+X 他别提很高兴了。|他别提多高兴了。|别提 đi với 多, không dùng 很.
+X 天气别提多热。|天气别提多热了。|Cuối câu bắt buộc có 了.
+X 我别多提累了。|我别提多累了。|Trật tự cố định là 别提多.
+## 2
+S 我 恨不得 马上 飞回 家 去。|Tôi chỉ muốn bay về nhà ngay.
+S 他 恨不得 把 时间 倒回去。|Anh ấy chỉ ước quay ngược được thời gian.
+S 听到 这话，我 恨不得 找个 地缝 钻进去。|Nghe câu đó, tôi chỉ muốn chui xuống đất.
+S 她 恨不得 一天 有 四十八个 小时。|Cô ấy ước một ngày có bốn mươi tám tiếng.
+S 妈妈 恨不得 替 孩子 生病。|Mẹ chỉ muốn ốm thay cho con.
+S 天 太 热 了，我 恨不得 跳进 河里。|Trời nóng quá, tôi chỉ muốn nhảy xuống sông.
+S 他 恨不得 一下子 学会 汉语。|Anh ấy chỉ muốn học được tiếng Trung ngay một phát.
+S 我 饿得 恨不得 吃下 一头 牛。|Tôi đói đến mức muốn ăn cả con bò.
+S 孩子们 恨不得 明天 就 放假。|Bọn trẻ chỉ mong mai được nghỉ luôn.
+S 见到 偶像，她 恨不得 大声 喊出来。|Gặp thần tượng, cô ấy chỉ muốn hét to lên.
+S 他 气得 恨不得 打 自己 一下。|Anh ấy tức đến mức muốn tự đánh mình.
+S 我 恨不得 把 好消息 告诉 所有人。|Tôi chỉ muốn báo tin vui cho tất cả mọi người.
+G 一下班，他就___马上回家。|Vừa tan làm, anh ấy chỉ muốn về nhà ngay.|恨不得|舍不得 怪不得 顾不得
+G 这蛋糕太香了，我恨不___一口吃完。|Bánh thơm quá, tôi muốn ăn hết một miếng.|得|的 地 着
+G 她___不得插上翅膀飞过去。|Cô ấy ước mọc cánh bay sang đó.|恨|怕 爱 想
+G 他恨不得马上___到女朋友。|Anh ấy chỉ muốn gặp bạn gái ngay.|见|见过的 看见了的 见面
+G 我恨___得把手机扔了。|Tôi chỉ muốn vứt điện thoại đi.|不|没 别 未
+G 丢了那么重要的文件，他___打自己两下。|Mất tài liệu quan trọng, anh ta muốn tự đánh mình.|恨不得|巴不上 用不着 忍不住地
+G 父母恨不得把最好的都___孩子。|Cha mẹ chỉ muốn cho con mọi thứ tốt nhất.|给|被 让 使
+G 放假前，学生们恨不得时间过得___一点儿。|Trước kỳ nghỉ, học sinh chỉ mong thời gian trôi nhanh hơn.|快|慢 长 晚
+X 我恨不得马上飞回家了去。|我恨不得马上飞回家去。|Sau 恨不得 là việc chưa xảy ra, không thêm 了 ở giữa.
+X 他恨得不马上见她。|他恨不得马上见她。|Trật tự cố định là 恨不得.
+X 恨不得我马上回国。|我恨不得马上回国。|Chủ ngữ đứng trước 恨不得.
+## 3
+S 听着 这首 歌，我 不由得 想起了 童年。|Nghe bài này, tôi bất giác nhớ tuổi thơ.
+S 看到 这个 场面，他 不由得 笑了。|Thấy cảnh này, anh ấy không nhịn được cười.
+S 想到 明天 的 考试，她 不由得 紧张起来。|Nghĩ đến bài thi ngày mai, cô ấy bỗng hồi hộp.
+S 他 讲得 那么 真实，不由得 你 不信。|Anh ấy kể thật đến mức bạn không thể không tin.
+S 走进 老房子，我 不由得 放慢了 脚步。|Bước vào nhà cũ, tôi bất giác đi chậm lại.
+S 听到 脚步声，她 不由得 回过头去。|Nghe tiếng chân, cô ấy bất giác quay đầu.
+S 看着 父亲 的 白发，我 不由得 心里 一酸。|Nhìn tóc bạc của cha, lòng tôi chợt se lại.
+S 天气 这么 好，我们 不由得 想 出去 走走。|Trời đẹp thế này, chúng tôi tự dưng muốn ra ngoài.
+S 听了 他的 经历，大家 不由得 感动了。|Nghe chuyện của anh ấy, ai cũng xúc động.
+S 证据 就 在 眼前，不由得 他 不承认。|Chứng cứ rành rành, hắn không thể không nhận.
+S 一阵 冷风 吹来，我 不由得 打了个 哆嗦。|Một cơn gió lạnh thổi tới, tôi bất giác rùng mình.
+S 提起 那件事，他 不由得 叹了口 气。|Nhắc chuyện ấy, anh ấy bất giác thở dài.
+G 看到孩子可爱的样子，我___笑了。|Thấy đứa bé đáng yêu, tôi bất giác cười.|不由得|舍不得 怪不得 用不得
+G 他说得有根有据，不由___你不相信。|Anh ấy nói có lý có cứ, bạn không thể không tin.|得|的 地 着
+G 想起往事，她不___得流下了眼泪。|Nhớ chuyện cũ, cô ấy bất giác rơi lệ.|由|用 禁由 能
+G 听到国歌，大家不由得___了起来。|Nghe quốc ca, mọi người bất giác đứng dậy.|站|占 战 张
+G 事实摆在这里，不由得你___承认。|Sự thật ở đây, không thể không nhận.|不|又 还 很
+G 闻到饭香，我___得咽了咽口水。|Ngửi mùi cơm, tôi bất giác nuốt nước bọt.|不由|由于 由此 自由
+G 看着这张照片，我不由得___起了他。|Nhìn tấm ảnh, tôi bất giác nhớ đến anh ấy.|想|象 响 向
+G 走在悬崖边，他不由得___了起来。|Đi bên vách núi, anh ấy bất giác sợ hãi.|害怕|害羞 可怕地 吓人
+X 听到消息，我由不得哭了。|听到消息，我不由得哭了。|Trật tự đúng là 不由得.
+X 他不由得没笑。|他不由得笑了。|Sau 不由得 thường là phản ứng xảy ra, không phủ định bằng 没.
+X 不由得我想起了家乡地。|我不由得想起了家乡。|不由得 đứng sau chủ ngữ, không thêm 地.
+## 4
+S 听到 好消息，大家 不禁 欢呼起来。|Nghe tin vui, mọi người reo lên.
+S 看着 这张 老照片，我 不禁 笑了。|Nhìn tấm ảnh cũ, tôi bất giác cười.
+S 读完 这封信，她 不禁 流下了 眼泪。|Đọc xong thư, cô ấy không cầm được nước mắt.
+S 面对 美丽 的 景色，游客们 不禁 赞叹起来。|Trước cảnh đẹp, du khách không khỏi trầm trồ.
+S 想起 过去，他 不禁 感叹 时间 过得 快。|Nhớ lại xưa, anh ấy không khỏi than thời gian trôi nhanh.
+S 听了 他的话，我 不禁 怀疑起来。|Nghe anh ta nói, tôi bất giác sinh nghi.
+S 看到 这么 多 垃圾，人们 不禁 皱起了 眉头。|Thấy nhiều rác thế, mọi người không khỏi nhíu mày.
+S 走在 熟悉 的 街上，我 不禁 放慢了 脚步。|Đi trên phố quen, tôi bất giác bước chậm.
+S 孩子 的 回答 让 老师 不禁 笑出声来。|Câu trả lời của đứa bé làm cô giáo bật cười.
+S 听到 敲门声，她 不禁 吓了 一跳。|Nghe tiếng gõ cửa, cô ấy giật thót mình.
+S 看到 母亲 忙碌 的 背影，他 不禁 红了 眼眶。|Thấy bóng mẹ tất bật, mắt anh ấy đỏ hoe.
+S 这个 故事 让 人 不禁 深思。|Câu chuyện khiến người ta không khỏi suy ngẫm.
+G 看完电影，他___哭了。|Xem xong phim, anh ấy không kìm được khóc.|不禁|禁止 不准 不许
+G 听到这个笑话，大家不___大笑起来。|Nghe chuyện cười, ai cũng bật cười.|禁|进 近 尽
+G 想到这里，她___禁叹了口气。|Nghĩ đến đó, cô ấy bất giác thở dài.|不|没 别 无
+G 面对如此壮观的瀑布，我不禁___叹起来。|Trước thác nước hùng vĩ, tôi không khỏi trầm trồ.|赞|暂 咱 攒
+G 看到他狼狈的样子，我不禁___了出来。|Thấy bộ dạng thảm hại của anh ta, tôi bật cười.|笑|校 效 孝
+G 回忆起童年，老人___露出了笑容。|Nhớ tuổi thơ, cụ già bất giác mỉm cười.|不禁|不得 不必 不用
+G 这样的结果让人不禁___问：为什么？|Kết quả như vậy khiến người ta phải hỏi: vì sao?|要|被 把 给
+G 一进门就闻到花香，她不禁___吸了一口气。|Vào cửa ngửi hương hoa, cô ấy bất giác hít sâu.|深|身 申 伸
+X 我不禁没笑。|我不禁笑了。|不禁 không đi với phủ định phía sau.
+X 不禁他哭了起来。|他不禁哭了起来。|不禁 là phó từ, đứng sau chủ ngữ.
+X 看到照片，我禁不笑了。|看到照片，我不禁笑了。|Trật tự đúng là 不禁.
+## 5
+S 请 你 多 体谅 父母 的 难处。|Mong bạn thông cảm cho cái khó của cha mẹ.
+S 我 来晚 了，请 你 原谅。|Tôi đến muộn, mong bạn tha lỗi.
+S 老板 很 体谅 员工 的 辛苦。|Sếp rất thông cảm cho sự vất vả của nhân viên.
+S 她 终于 原谅 了 他的 错误。|Cuối cùng cô ấy đã tha thứ lỗi của anh ta.
+S 大家 应该 互相 体谅。|Mọi người nên thông cảm cho nhau.
+S 这次 我 不能 原谅 你。|Lần này tôi không thể tha thứ cho bạn.
+S 他 从来 不 体谅 别人 的 感受。|Anh ta chẳng bao giờ nghĩ cho cảm xúc người khác.
+S 孩子 犯 错 了，妈妈 很快 就 原谅 了 他。|Con mắc lỗi, mẹ tha thứ ngay.
+S 医生 很 体谅 病人 的 心情。|Bác sĩ rất hiểu tâm trạng bệnh nhân.
+S 如果 说错 了 话，请 多多 原谅。|Nếu lỡ lời, xin lượng thứ.
+S 你 要 体谅 她 第一次 做 这个 工作。|Bạn nên thông cảm vì cô ấy mới làm việc này.
+S 他 向 朋友 道歉，希望 得到 原谅。|Anh ấy xin lỗi bạn, mong được tha thứ.
+G 妈妈工作很忙，你要多___她。|Mẹ bận lắm, con nên thông cảm cho mẹ.|体谅|原谅 打量 质量
+G 对不起，我错了，请你___我吧。|Xin lỗi, tôi sai rồi, tha cho tôi nhé.|原谅|体谅 体贴 体会
+G 他撒了谎，我很难___他。|Anh ta nói dối, tôi khó mà tha thứ.|原谅|体谅 体验 体现
+G 老师很___我们学习压力大。|Thầy rất hiểu chúng tôi áp lực học hành.|体谅|原谅 原因 原来
+G 夫妻之间应该互相理解、互相___。|Vợ chồng nên hiểu và thông cảm cho nhau.|体谅|体积 体育 体重
+G 这个错误太严重了，公司不会___。|Lỗi này quá nặng, công ty sẽ không bỏ qua.|原谅|原料 原始 原则
+G 他能设身处地___别人。|Anh ấy biết đặt mình vào vị trí người khác mà thông cảm.|体谅|原谅 谅解书 抱歉
+G 弄坏了你的书，请___！|Làm hỏng sách của bạn, mong lượng thứ!|原谅|体谅 理由 道歉
+X 我迟到了，请你体谅我的错误。|我迟到了，请你原谅我的错误。|Lỗi lầm thì dùng 原谅.
+X 请原谅父母的辛苦。|请体谅父母的辛苦。|Sự vất vả không phải lỗi, dùng 体谅.
+X 他向我原谅。|他请我原谅。|原谅 là người bị hại tha thứ; người có lỗi 请……原谅.
+## 6
+S 第一次 做，难免 会 出错。|Làm lần đầu khó tránh sai sót.
+S 人 难免 有 缺点。|Con người khó tránh có khuyết điểm.
+S 刚 到 国外，难免 会 想家。|Mới ra nước ngoài khó tránh nhớ nhà.
+S 住在 一起，难免 发生 矛盾。|Sống chung khó tránh mâu thuẫn.
+S 听了 这话，他 心里 不免 有些 失望。|Nghe vậy, lòng anh ấy không khỏi hơi thất vọng.
+S 这么 晚 还 没 回来，父母 不免 担心。|Muộn thế chưa về, cha mẹ không khỏi lo.
+S 工作 太 多，难免 顾不上 家里。|Việc nhiều quá khó tránh lơ là gia đình.
+S 年轻人 做事 难免 有点 着急。|Người trẻ làm việc khó tránh hơi vội.
+S 看到 同学 都 找到 了 工作，她 不免 着急起来。|Thấy bạn bè đều có việc, cô ấy không khỏi sốt ruột.
+S 时间 长 了，记忆 难免 模糊。|Lâu ngày, ký ức khó tránh mờ đi.
+S 这是 难免 的，你 不用 太 自责。|Chuyện này khó tránh, bạn đừng tự trách quá.
+S 一个人 过节，不免 感到 孤单。|Đón lễ một mình, không khỏi thấy cô đơn.
+G 学外语___会遇到困难。|Học ngoại ngữ khó tránh gặp khó khăn.|难免|难道 难得 难受
+G 没有经验，出点问题是难___的。|Chưa có kinh nghiệm, có chút trục trặc là khó tránh.|免|勉 面 眠
+G 听到这个价格，我不___吃了一惊。|Nghe giá này, tôi không khỏi giật mình.|免|必 够 论
+G 人非圣人，___免犯错。|Người đâu phải thánh, khó tránh phạm lỗi.|难|未曾 避 赦
+G 天天吃同样的菜，___会觉得腻。|Ngày nào cũng ăn một món, khó tránh thấy ngán.|难免|以免 避免 免费
+G 他第一次上台，紧张是___的。|Anh ấy lần đầu lên sân khấu, hồi hộp là khó tránh.|难免|不免 难看 难过
+G 想到要分别，大家心里不免有些___过。|Nghĩ đến chia tay, ai cũng hơi buồn.|难|经 通 超
+G 两个人性格不同，___发生争吵。|Hai người khác tính, khó tránh cãi nhau.|难免|免得 难以 难道
+X 刚开始工作，避免会犯错。|刚开始工作，难免会犯错。|避免 là chủ động tránh; khó tránh khỏi là 难免.
+X 这是不免的。|这是难免的。|不免 không làm vị ngữ sau 是…的.
+X 难免我有点紧张地。|我难免有点紧张。|难免 đứng sau chủ ngữ, không cần 地.
+## 7
+S 你 这样 说，未免 太 过分 了。|Bạn nói vậy thì hơi quá đáng.
+S 这件 衣服 的 价格 未免 太 高 了。|Giá cái áo này e là quá cao.
+S 他 未免 太 小看 我们 了。|Anh ta hơi bị coi thường chúng tôi quá.
+S 为 这点 小事 生气，未免 不值得。|Giận vì chuyện cỏn con thì thật không đáng.
+S 现在 就 放弃，未免 早了 点儿。|Bỏ cuộc lúc này thì hơi sớm.
+S 你的 要求 未免 太 严格 了。|Yêu cầu của bạn hơi quá khắt khe.
+S 这个 理由 未免 太 简单 了。|Lý do này có phần quá đơn giản.
+S 让 孩子 学 这么 多，未免 太 累 了。|Bắt con học nhiều thế thì mệt quá.
+S 只 看 外表 就 下 结论，未免 太 草率 了。|Chỉ nhìn bề ngoài đã kết luận thì quá hấp tấp.
+S 一顿饭 花 两千块，未免 太 浪费 了。|Một bữa tốn hai nghìn tệ thì phí quá.
+S 他的 回答 未免 有些 敷衍。|Câu trả lời của anh ta hơi qua loa.
+S 这部 电影 未免 太 长 了。|Phim này dài quá thể.
+G 才学了一天就想考第一，___太着急了吧。|Mới học một ngày đã muốn đứng nhất, vội quá đấy.|未免|未来 未曾 不免费
+G 你这样对他，___免太不公平了。|Bạn đối với anh ấy vậy thì quá bất công.|未|无 不 非
+G 房租涨了一倍，未免太___了。|Tiền nhà tăng gấp đôi thì quá đáng thật.|过分|过去 经过 通过
+G 因为一次失败就放弃，未___可惜了。|Vì một lần thất bại mà bỏ thì tiếc quá.|免|面 勉 眠
+G 这话说得___太绝对了。|Nói vậy thì quá tuyệt đối.|未免|未必 难得 以免
+G 他只来过一次，就说了解这里，未免太___信了。|Mới đến một lần đã bảo hiểu nơi này, tự tin quá.|自|相 迷 通
+G 天气这么冷，你穿得未免太___了。|Trời lạnh thế mà bạn mặc phong phanh quá.|少|小 浅 低
+G 一个小问题解决了三天，效率未免太___了。|Vấn đề nhỏ mà giải quyết ba ngày, hiệu suất thấp quá.|低|高 快 好
+X 你这样做未免很对。|你这样做未免太过分了。|未免 dùng để chê nhẹ, không để khen.
+X 价格未必太贵了吧，我买不起。|价格未免太贵了吧，我买不起。|未必 là "chưa chắc"; chê hơi quá dùng 未免.
+X 太未免浪费了。|未免太浪费了。|未免 đứng trước 太.
+## 8
+S 这点 困难 不至于 让 我 放弃。|Khó chừng này chưa đến mức làm tôi bỏ cuộc.
+S 他 再 忙 也 不至于 不接 电话。|Bận mấy cũng đâu đến mức không nghe máy.
+S 只是 小感冒，不至于 住院。|Cảm nhẹ thôi, chưa đến mức nhập viện.
+S 你 不至于 连 这个 都 不知道 吧。|Bạn đâu đến nỗi cái này cũng không biết chứ.
+S 迟到 一次 不至于 被 开除。|Đi muộn một lần chưa đến mức bị đuổi.
+S 事情 还 不至于 那么 糟糕。|Chuyện chưa đến nỗi tệ vậy.
+S 他 虽然 生气，但 不至于 动手。|Anh ấy tuy giận nhưng chưa đến mức động tay.
+S 价格 再 高 也 不至于 一万块 吧。|Đắt mấy cũng đâu tới mười nghìn tệ chứ.
+S 一次 考试 不至于 决定 你的 一生。|Một kỳ thi chưa đến mức quyết định cả đời bạn.
+S 我们 的 关系 不至于 这么 差。|Quan hệ chúng ta đâu đến mức tệ vậy.
+S 为 这件事 哭，不至于 吧。|Khóc vì chuyện này, đâu đến mức chứ.
+S 路 虽然 远，但 不至于 走 一天。|Đường tuy xa nhưng không tới mức đi cả ngày.
+G 只是擦破了皮，___去医院吧。|Chỉ trầy da, đâu đến mức đi viện.|不至于|不由得 不得已 不见得不
+G 他再生气，也不至___打人。|Giận mấy cũng không đến mức đánh người.|于|与 预 余
+G 你不至于___他的名字都忘了吧？|Bạn đâu đến mức quên cả tên anh ấy chứ?|连|从 向 被
+G 这次失败还___至于让公司倒闭。|Lần thất bại này chưa đến mức làm công ty phá sản.|不|无 别 非
+G 天气不好，但还不至于___法出门。|Trời xấu nhưng chưa đến mức không ra ngoài được.|无|不 非 别
+G 一点儿小事，不至于这么大___气吧。|Chuyện nhỏ, đâu đến mức giận dữ vậy.|火|伙 活 或
+G 他工资虽低，但___养不活自己。|Lương thấp nhưng chưa đến mức không nuôi nổi thân.|不至于|以至于 至少 至今
+G 我忙是忙，还不至于没时间___饭。|Bận thì bận, chưa đến mức không có giờ ăn.|吃|迟 持 尺
+X 他至于不这么笨。|他不至于这么笨。|Trật tự đúng là 不至于.
+X 感冒而已，以至于住院吧。|感冒而已，不至于住院吧。|以至于 là "đến nỗi"; "chưa đến mức" là 不至于.
+X 不至于他忘了我。|他不至于忘了我。|不至于 đứng sau chủ ngữ.
+## 9
+S 我 何尝 不想 回家 呢。|Tôi đâu phải không muốn về nhà.
+S 父母 何尝 不希望 孩子 快乐 呢。|Cha mẹ nào chẳng mong con vui.
+S 他 何尝 没有 努力过。|Anh ấy đâu phải chưa từng cố gắng.
+S 这个道理 我 何尝 不懂。|Lẽ này tôi nào có không hiểu.
+S 她 何尝 不知道 这样 很 危险。|Cô ấy đâu phải không biết thế là nguy hiểm.
+S 我们 何尝 不想 帮助 他。|Chúng tôi đâu phải không muốn giúp anh ấy.
+S 当老师 何尝 是 一件 容易 的事。|Làm thầy đâu có dễ.
+S 失败 何尝 不是 一种 收获。|Thất bại chẳng phải cũng là một thu hoạch sao.
+S 离开 家乡，他 何尝 舍得。|Rời quê, anh ấy nào có đành lòng.
+S 我 何尝 怪过 你。|Tôi nào đã trách bạn bao giờ.
+S 严格 要求 何尝 不是 一种 爱。|Nghiêm khắc chẳng phải cũng là yêu sao.
+S 那段 日子 我 何尝 忘记过。|Quãng ngày ấy tôi nào đã quên.
+G 你以为我不累吗？我___不累呢！|Bạn tưởng tôi không mệt? Tôi đâu phải không mệt!|何尝|何必 何时 如何
+G 我何___不想去，只是没钱。|Tôi đâu phải không muốn đi, chỉ là không có tiền.|尝|常 长 场
+G 孤独___尝不是一种享受。|Cô đơn chẳng phải cũng là một sự hưởng thụ sao.|何|可 和 合
+G 他何尝不想早点结婚___？|Anh ấy đâu phải không muốn cưới sớm?|呢|了 的 着
+G 做父母的，何尝___担心孩子？|Làm cha mẹ, ai chẳng lo cho con?|不|很 也 就
+G 这些苦我何尝没___过？|Khổ này tôi đâu phải chưa nếm.|吃|迟 持 池
+G 当初的决定，我___尝后悔过？|Quyết định khi ấy, tôi nào đã hối hận?|何|无 不 没
+G 能得到大家的支持，何尝不是一种幸___。|Được mọi người ủng hộ chẳng phải là may mắn sao.|运|云 允 晕
+X 我尝何不想去呢。|我何尝不想去呢。|Trật tự đúng là 何尝.
+X 我何必不想去呢，只是太忙。|我何尝不想去呢，只是太忙。|何必 là "cần gì"; "đâu phải không" là 何尝.
+X 何尝我不知道。|我何尝不知道。|何尝 đứng sau chủ ngữ.
+## 10
+S 他 没来，莫非 生病 了？|Anh ấy không đến, chẳng lẽ ốm?
+S 灯 还亮着，莫非 有人 在家？|Đèn còn sáng, chẳng lẽ có người ở nhà?
+S 你 这么 高兴，莫非 中奖 了？|Bạn vui thế, chẳng lẽ trúng thưởng?
+S 电话 打不通，莫非 他 出事 了？|Gọi không được, hay anh ấy gặp chuyện?
+S 莫非 你 早就 知道 了？|Chẳng lẽ bạn biết từ lâu rồi?
+S 她 一直 看 我，莫非 认识 我？|Cô ấy cứ nhìn tôi, hay là quen tôi?
+S 门 开着，莫非 进了 小偷？|Cửa mở, chẳng lẽ có trộm vào?
+S 天 这么 暗，莫非 要 下雨 了？|Trời tối thế, phải chăng sắp mưa?
+S 莫非 我 记错 了 时间？|Phải chăng tôi nhớ nhầm giờ?
+S 他 突然 不说话，莫非 生气 了？|Anh ấy bỗng im, hay là giận?
+S 莫非 你 想 一个人 去？|Chẳng lẽ bạn muốn đi một mình?
+S 手机 不见 了，莫非 忘在 车上？|Mất điện thoại, hay để quên trên xe?
+G 这么晚了他还没回，___路上堵车？|Muộn thế chưa về, chẳng lẽ tắc đường?|莫非|莫名 是非 无非
+G 你眼睛红红的，莫___哭过？|Mắt đỏ hoe, chẳng lẽ vừa khóc?|非|飞 肥 费
+G 他今天这么客气，___非有事求我？|Hôm nay anh ta khách sáo thế, chẳng lẽ có việc nhờ?|莫|无 是 并
+G 她笑得这么开心，莫非有什么好___？|Cô ấy cười tươi thế, hay có chuyện vui?|事|是 市 试
+G 水是热的，莫非刚才有人___过？|Nước còn nóng, chẳng lẽ vừa có người đến?|来|赖 莱 睐
+G 莫非是我听___了？|Phải chăng tôi nghe nhầm?|错|措 挫 搓
+G 大家都看着我，___我脸上有东西？|Ai cũng nhìn tôi, chẳng lẽ mặt tôi dính gì?|莫非|除非 并非 非常
+G 到现在都没消息，莫非计划___消了？|Đến giờ chưa có tin, hay kế hoạch bị hủy?|取|去 娶 趣
+X 他没来，非莫病了？|他没来，莫非病了？|Trật tự đúng là 莫非.
+X 他没来，无非病了？|他没来，莫非病了？|无非 là "chẳng qua"; phỏng đoán dùng 莫非.
+X 天阴了，莫非要下雨了。当然是。|天阴了，莫非要下雨了？|莫非 dùng trong câu hỏi phỏng đoán.
+## 11
+S 一点小事，何必 这么 生气 呢。|Chuyện nhỏ, việc gì phải giận thế.
+S 都是 朋友，何必 这么 客气。|Bạn bè cả, cần gì khách sáo thế.
+S 你 何必 为 他 难过 呢。|Bạn việc gì phải buồn vì anh ta.
+S 路 这么 近，何必 打车。|Đường gần thế, cần gì đi taxi.
+S 事情 已经 过去，何必 再提。|Chuyện qua rồi, nhắc lại làm gì.
+S 明天 还有 时间，何必 着急。|Mai còn thời gian, vội làm gì.
+S 既然 不喜欢，何必 勉强 自己。|Đã không thích, sao phải ép mình.
+S 打个电话 就行，何必 亲自 跑一趟。|Gọi điện là được, cần gì đích thân đi.
+S 早知 今天，何必 当初。|Biết có ngày nay, sao lúc đầu làm vậy.
+S 东西 还能用，何必 买 新的。|Đồ còn dùng được, mua mới làm gì.
+S 他 只是 开玩笑，你 何必 认真。|Anh ấy đùa thôi, bạn cần gì nghiêm túc.
+S 想说 就说，何必 吞吞吐吐。|Muốn nói thì nói, sao phải ấp úng.
+G 家里有饭，___去饭馆呢？|Nhà có cơm, cần gì ra quán?|何必|何时 何处 未必
+G 你何___跟小孩子计较？|Bạn cần gì chấp trẻ con?|必|比 毕 避
+G 不就丢了十块钱吗，___必这么难过。|Mất có mười tệ, việc gì buồn thế.|何|可 不 未
+G 大家都理解你，你何必再___释呢？|Ai cũng hiểu bạn, cần gì giải thích nữa?|解|借 界 届
+G 明知道没结果，___必浪费时间。|Biết rõ không kết quả, phí thời gian làm gì.|何|势 想 务
+G 天气很好，何必___伞呢？|Trời đẹp, mang ô làm gì?|带|戴 代 待
+G 就这点儿路，___开车去？|Có tí đường, cần gì lái xe?|何必|必须 必然 必要
+G 为了面子让自己吃苦，这又___呢？|Vì sĩ diện mà tự làm khổ mình, việc gì chứ?|何必|不必 务必 未必
+X 你必何生气呢。|你何必生气呢。|Trật tự đúng là 何必.
+X 你何必不生气，冷静点。|你何必生气，冷静点。|何必 đã mang nghĩa "không cần", không thêm 不.
+X 你何尝买这么贵的呢？没必要。|你何必买这么贵的呢？没必要。|"Cần gì phải" là 何必.
+## 12
+S 贵的 东西 未必 好。|Đồ đắt chưa chắc tốt.
+S 他 说的 未必 是 真的。|Điều anh ta nói chưa chắc đã thật.
+S 聪明的人 未必 成功。|Người thông minh chưa chắc thành công.
+S 明天 他 未必 有时间。|Mai anh ấy chưa chắc rảnh.
+S 钱多 未必 就 幸福。|Nhiều tiền chưa chắc đã hạnh phúc.
+S 大家 喜欢 的 未必 适合 你。|Cái mọi người thích chưa chắc hợp với bạn.
+S 现在 出发 未必 来得及。|Đi bây giờ chưa chắc kịp.
+S 经验 丰富 的人 也 未必 不犯错。|Người giàu kinh nghiệm cũng chưa chắc không sai.
+S 这个办法 未必 行得通。|Cách này chưa chắc khả thi.
+S 你以为对的，别人 未必 同意。|Điều bạn cho là đúng, người khác chưa chắc đồng ý.
+S 天气预报 说有雨，未必 准。|Dự báo nói có mưa, chưa chắc đúng.
+S 网上的消息 未必 可靠。|Tin trên mạng chưa chắc đáng tin.
+G 表面上高兴的人，心里___快乐。|Người ngoài mặt vui, trong lòng chưa chắc vui.|未必|何必 务必 势必
+G 他虽然答应了，但未___会来。|Anh ấy hứa rồi nhưng chưa chắc đến.|必|比 毕 闭
+G 名牌大学毕业的___必都优秀。|Tốt nghiệp trường danh tiếng chưa chắc đều giỏi.|未|何 不 势
+G 这么难的题，他未必会___。|Đề khó thế, anh ấy chưa chắc biết làm.|做|坐 座 作客
+G 我看这事___那么简单。|Theo tôi chuyện này chưa chắc đơn giản vậy.|未必|未免 未来 未曾
+G 一个人想的未必比大家想的周___。|Một người nghĩ chưa chắc kỹ bằng mọi người.|到|倒 道 稻
+G 药吃得多，病未必好得___。|Uống nhiều thuốc, bệnh chưa chắc khỏi nhanh.|快|块 筷 会
+G 父母的安排___适合孩子。|Sắp xếp của cha mẹ chưa chắc hợp với con.|未必|不必 何必 必须
+X 贵的东西未免好。|贵的东西未必好。|"Chưa chắc" là 未必.
+X 他必未知道。|他未必知道。|Trật tự đúng là 未必.
+X 你去吗？——未必去吧，我决定了。|你去吗？——不去了，我决定了。|未必 không dùng để trả lời dứt khoát.
+## 13
+S 吃什么 我 都 无所谓。|Ăn gì tôi cũng được.
+S 别人 怎么说，他 无所谓。|Người ta nói gì anh ấy cũng mặc.
+S 去 不去，对 我 无所谓。|Đi hay không, với tôi không quan trọng.
+S 他 一副 无所谓 的 样子。|Anh ta ra vẻ bất cần.
+S 输赢 无所谓，开心 就好。|Thắng thua không sao, vui là được.
+S 钱 多少 无所谓，关键 是 喜欢。|Tiền nhiều ít không sao, quan trọng là thích.
+S 你 来不来 我 都 无所谓。|Bạn đến hay không tôi cũng được.
+S 这种事 无所谓 对错。|Chuyện này chẳng có đúng sai.
+S 时间 早晚 无所谓。|Sớm muộn không thành vấn đề.
+S 她 对 工资 高低 无所谓。|Cô ấy không bận tâm lương cao thấp.
+S 颜色 无所谓，质量 好 就行。|Màu gì cũng được, chất lượng tốt là được.
+S 我 无所谓，你 决定 吧。|Tôi sao cũng được, bạn quyết đi.
+G 喝茶还是喝咖啡，我都___。|Trà hay cà phê, tôi đều được.|无所谓|无奈 无数 无聊
+G 别人的看法，他总是无所___。|Ý kiến người khác anh ấy luôn mặc kệ.|谓|为 位 畏
+G 成绩好坏无___谓，健康最重要。|Thành tích không quan trọng, sức khỏe mới quan trọng.|所|什 可 须
+G 他___所谓地笑了笑。|Anh ấy cười vẻ bất cần.|无|不 没 未
+G 住哪儿无所谓，___要安全就行。|Ở đâu cũng được, miễn an toàn.|只|才 就算 虽
+G 你觉得无所谓，可是我很在___。|Bạn thấy không sao, nhưng tôi rất để tâm.|乎|呼 忽 户
+G 这件事对我来说___，你别放在心上。|Chuyện này với tôi không sao, bạn đừng để bụng.|无所谓|了不起 不得了 受不了
+G 早一天晚一天都无所谓，你不用着___。|Sớm muộn một ngày không sao, đừng vội.|急|及 级 极
+X 我无所为，你决定吧。|我无所谓，你决定吧。|Chữ đúng là 谓.
+X 他无谓所别人怎么说。|他无所谓别人怎么说。|Trật tự đúng là 无所谓.
+X 吃什么我都所谓。|吃什么我都无所谓。|Phải có 无.
+## 14
+S 看到这一幕，大家 感动 不已。|Thấy cảnh này, ai cũng cảm động mãi.
+S 他 为 自己的 错误 后悔 不已。|Anh ấy ân hận mãi vì lỗi của mình.
+S 听到 比赛 胜利 的消息，球迷 兴奋 不已。|Nghe tin thắng trận, người hâm mộ phấn khích mãi.
+S 她的 表演 让 观众 赞叹 不已。|Màn diễn của cô ấy khiến khán giả trầm trồ không ngớt.
+S 收到 录取通知书，她 激动 不已。|Nhận giấy báo đỗ, cô ấy xúc động mãi.
+S 丢了 传家宝，爷爷 心痛 不已。|Mất vật gia truyền, ông đau lòng khôn nguôi.
+S 他的 进步 让 老师 惊喜 不已。|Tiến bộ của cậu ấy làm thầy vui mừng khôn xiết.
+S 面对 眼前的 美景，游客 称赞 不已。|Trước cảnh đẹp, du khách khen không ngớt.
+S 想起 那次 事故，他 至今 害怕 不已。|Nhớ tai nạn đó, đến giờ anh ấy vẫn sợ.
+S 这个决定 让 他 懊恼 不已。|Quyết định đó khiến anh ấy tiếc mãi.
+S 故事 的结局 让 读者 感叹 不已。|Kết truyện khiến độc giả cảm thán mãi.
+S 老人 见到 失散多年 的 亲人，欣喜 不已。|Cụ già gặp lại người thân thất lạc, mừng khôn xiết.
+G 听到这个噩耗，她悲痛___。|Nghe tin dữ, cô ấy đau thương khôn nguôi.|不已|而已 不易 以后
+G 大家对他的勇气敬佩不___。|Ai cũng khâm phục mãi lòng dũng cảm của anh ấy.|已|以 己 易
+G 他做错了事，心里自责___已。|Làm sai, anh ấy tự trách mãi.|不|无 没 未
+G 这幅画让参观者赞___不已。|Bức tranh khiến người xem trầm trồ mãi.|叹|谈 探 弹
+G 中了大奖，他高兴___。|Trúng giải lớn, anh ấy vui mãi.|不已|不止 不停地 而已
+G 看到孩子平安回来，母亲感激___。|Thấy con bình an về, người mẹ cảm kích mãi.|不已|已经 早已 而后
+G 错过了机会，他懊___不已。|Lỡ cơ hội, anh ấy tiếc mãi.|悔|会 汇 毁
+G 同学们听了报告，激___不已。|Nghe báo cáo, các bạn xúc động mãi.|动|懂 洞 冻
+X 他感动了不已。|他感动不已。|不已 đi ngay sau tính từ/động từ, không chen 了.
+X 她不已感动。|她感动不已。|不已 đặt sau.
+X 观众赞叹而已。|观众赞叹不已。|而已 là "mà thôi".
+## 15
+S 加班 一个月，他 疲惫 不堪。|Tăng ca một tháng, anh ấy mệt rã rời.
+S 这座 老房子 已经 破旧 不堪。|Ngôi nhà cũ này đã xập xệ lắm.
+S 大雨 让 道路 泥泞 不堪。|Mưa lớn làm đường lầy lội kinh khủng.
+S 他 被 淋得 狼狈 不堪。|Anh ấy bị mưa ướt, trông thảm hại.
+S 屋里 到处 都是 垃圾，脏乱 不堪。|Trong nhà đầy rác, bẩn bừa không chịu được.
+S 长期 失眠 让 她 痛苦 不堪。|Mất ngủ lâu khiến cô ấy khổ sở vô cùng.
+S 早高峰 的地铁 拥挤 不堪。|Tàu điện giờ cao điểm chen chúc khủng khiếp.
+S 过去的事 他 不堪 回首。|Chuyện cũ anh ấy không dám ngoảnh lại.
+S 那些 话 简直 不堪 入耳。|Mấy lời đó thật không lọt tai nổi.
+S 小公司 不堪 重负，最后 关门 了。|Công ty nhỏ không kham nổi gánh nặng, cuối cùng đóng cửa.
+S 这个方法 麻烦 不堪。|Cách này phiền phức hết sức.
+S 他 爬到 山顶 时 已经 累得 不堪。|Lên đến đỉnh núi anh ấy đã mệt lử.
+G 跑完马拉松，他疲惫___。|Chạy xong marathon, anh ấy mệt lử.|不堪|不看 不敢 不管
+G 这辆旧车破烂不___。|Chiếc xe cũ này nát bươm.|堪|看 砍 刊
+G 他家境贫寒，生活艰苦___堪。|Nhà nghèo, sống khổ không chịu nổi.|不|无 难 非
+G 物价太高，很多家庭不堪重___。|Giá quá cao, nhiều gia đình không kham nổi.|负|付 富 复
+G 那段往事让人不堪回___。|Chuyện xưa khiến người ta không dám nhìn lại.|首|手 守 受
+G 停电以后，现场混乱___。|Mất điện, hiện trường hỗn loạn không chịu nổi.|不堪|不惜 不料 不顾
+G 他的脏话不堪入___。|Lời tục của hắn không nghe nổi.|耳|尔 二 饵
+G 被批评后，她委屈得___。|Bị phê bình, cô ấy tủi thân không chịu nổi.|不堪|不然 不妨 不宜
+X 他疲惫不看。|他疲惫不堪。|Chữ đúng là 堪.
+X 房间漂亮不堪。|房间脏乱不堪。|不堪 chỉ đi với từ tiêu cực.
+X 他不堪疲惫了很。|他疲惫不堪。|不堪 đứng sau tính từ, không thêm 很.
+## 16
+S 人家 都 走了，你 还 不走？|Người ta đi hết rồi, bạn còn chưa đi?
+S 不要 随便 拿 别人 的 东西。|Đừng tùy tiện lấy đồ người khác.
+S 你 看 人家 小王，多 认真。|Bạn xem Tiểu Vương người ta, chăm chỉ biết bao.
+S 别人 的意见 只能 参考。|Ý kiến người khác chỉ để tham khảo.
+S 人家 帮了你，你 应该 说 谢谢。|Người ta giúp bạn, bạn nên cảm ơn.
+S 除了 他，别人 都 同意。|Ngoài anh ấy, những người khác đều đồng ý.
+S 讨厌，人家 等了 你 半天 了！|Đáng ghét, người ta đợi nãy giờ rồi!
+S 这件事 我 没 告诉 别人。|Chuyện này tôi chưa nói với ai khác.
+S 人家 能做到，我们 也 能。|Người ta làm được, chúng ta cũng làm được.
+S 不要 总是 依赖 别人。|Đừng lúc nào cũng dựa vào người khác.
+S 借了 人家 的书，要 按时 还。|Mượn sách người ta phải trả đúng hạn.
+S 他 很 在乎 别人 怎么 看 自己。|Anh ấy rất để ý người khác nhìn mình ra sao.
+G 哼，___跟你说话呢，你怎么不理？|Hứ, người ta đang nói với anh mà! (nói về mình, nũng nịu)|人家|别人 人们 旁人
+G 除了我以外，没有___知道。|Ngoài tôi ra không ai khác biết.|别人|人家们 人口 人类
+G 张医生很忙，你别老打扰___。|Bác sĩ Trương bận, đừng làm phiền người ta mãi.|人家|人类 人口 人群
+G 要学会尊重___的选择。|Phải biết tôn trọng lựa chọn của người khác.|别人|别的 别处 别提
+G 我自己能做，不用___帮忙。|Tôi tự làm được, không cần người khác giúp.|别人|别样 人性 人间
+G 你看___小李，每天早起锻炼。|Xem Tiểu Lý người ta kìa, ngày nào cũng dậy sớm tập.|人家|别样 别处 人类
+G 他总是拿自己跟___比。|Anh ấy cứ so mình với người khác.|别人|别的地 别号 人生
+G ___好心提醒你，你还生气。（指自己）|Người ta có lòng nhắc mà bạn còn giận. (chỉ mình)|人家|别人 旁人 他人
+X 别人等了你一个小时嘛！（撒娇，指自己）|人家等了你一个小时嘛！|Chỉ mình kiểu nũng nịu phải dùng 人家.
+X 除了他，人家都没来。|除了他，别人都没来。|"Những người khác" là 别人.
+X 这是别人们的事。|这是别人的事。|别人 không thêm 们.

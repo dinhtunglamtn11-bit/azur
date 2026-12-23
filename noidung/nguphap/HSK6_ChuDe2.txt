@@ -1,0 +1,384 @@
+## 1
+S 他 之所以 成功，是因为 一直 很 努力。|Sở dĩ anh ấy thành công là vì luôn cố gắng.
+S 我 之所以 迟到，是因为 堵车。|Sở dĩ tôi đến muộn là vì tắc đường.
+S 这本书 之所以 受欢迎，在于 内容 真实。|Sách này được yêu thích là nhờ nội dung chân thực.
+S 她 之所以 生气，是因为 你 没说 实话。|Cô ấy giận là vì bạn không nói thật.
+S 公司 之所以 发展得快，在于 重视 人才。|Công ty phát triển nhanh là do coi trọng nhân tài.
+S 他 之所以 辞职，是因为 压力 太大。|Anh ấy nghỉ việc là vì áp lực quá lớn.
+S 我们 之所以 选择 这里，是因为 交通 方便。|Chúng tôi chọn nơi này vì giao thông tiện.
+S 问题 之所以 复杂，在于 涉及的人 太多。|Vấn đề phức tạp là vì liên quan quá nhiều người.
+S 孩子 之所以 胆小，是因为 缺少 鼓励。|Đứa bé nhát là vì thiếu động viên.
+S 这种手机 之所以 便宜，是因为 功能 简单。|Loại máy này rẻ là vì chức năng đơn giản.
+S 他 之所以 受尊敬，在于 为人 正直。|Ông ấy được kính trọng là do con người chính trực.
+S 我 之所以 学汉语，是因为 喜欢 中国文化。|Tôi học tiếng Trung là vì thích văn hóa Trung Quốc.
+G 他___累，是因为昨晚没睡。|Sở dĩ anh ấy mệt là vì tối qua không ngủ.|之所以|因此 于是 从而
+G 这家店之所以生意好，___因为味道好。|Quán đông là vì ngon.|是|就 才能 为了是
+G 成功的秘诀___于坚持。|Bí quyết thành công nằm ở kiên trì.|在|对 关 由
+G 之___以没通知你，是怕你担心。|Sở dĩ không báo bạn là sợ bạn lo.|所|何 就 因
+G 我之所以帮他，是___他帮过我。|Tôi giúp anh ấy là vì anh ấy từng giúp tôi.|因为|所以 虽然 即使
+G 他之所以这么说，___为了安慰你。|Anh ấy nói vậy là để an ủi bạn.|是|把 被 使
+G 中国菜之所以有名，在___种类多、味道好。|Món Trung nổi tiếng là nhờ đa dạng, ngon.|于|与 余 予
+G 问题之所___难解决，是因为缺钱。|Vấn đề khó giải quyết là vì thiếu tiền.|以|已 依 倚
+X 他之所以成功，所以很努力。|他之所以成功，是因为很努力。|Vế sau dùng 是因为.
+X 因为他之所以迟到是堵车。|他之所以迟到，是因为堵车。|之所以 đứng sau chủ ngữ, không thêm 因为 ở đầu.
+X 之所他以生气，是因为你。|他之所以生气，是因为你。|之所以 không tách rời.
+## 2
+S 一旦 决定 了，就 不要 后悔。|Một khi đã quyết thì đừng hối hận.
+S 一旦 养成 坏习惯，就 很难 改。|Một khi thành thói xấu thì khó sửa.
+S 一旦 下雨，比赛 就 取消。|Hễ mưa là hủy trận.
+S 一旦 有 消息，我 就 通知 你。|Có tin là tôi báo bạn.
+S 信任 一旦 失去，就 很难 恢复。|Niềm tin một khi mất thì khó lấy lại.
+S 一旦 发现 问题，就要 马上 处理。|Phát hiện vấn đề là phải xử lý ngay.
+S 一旦 习惯 了，就 不觉得 难 了。|Quen rồi thì không thấy khó nữa.
+S 机会 一旦 错过，就 不会 再来。|Cơ hội đã lỡ thì không quay lại.
+S 一旦 停电，电梯 就 不能 用。|Mất điện thì không dùng được thang máy.
+S 一旦 开始，就 应该 坚持下去。|Đã bắt đầu thì nên kiên trì.
+S 秘密 一旦 说出去，就 收不回来。|Bí mật đã nói ra thì không thu lại được.
+S 一旦 生病，什么 都 做不了。|Một khi ốm thì chẳng làm được gì.
+G ___离开这里，就很难再回来。|Một khi rời đây thì khó quay lại.|一旦|一向 一再 一度
+G 一___发生火灾，应该马上打119。|Một khi có cháy phải gọi 119 ngay.|旦|但 担 淡
+G 一旦失去健康，___什么都没有了。|Mất sức khỏe thì mất hết.|就|才 却 又要
+G 合同一旦签___，就必须遵守。|Hợp đồng đã ký thì phải tuân thủ.|字|子 自 资
+G ___旦有了孩子，生活就完全变了。|Có con rồi là đời sống đổi hẳn.|一|每 某 这
+G 感情一旦破裂，就很难修___。|Tình cảm đã rạn thì khó hàn gắn.|复|付 副 富
+G 一旦成功，他___能出名。|Một khi thành công anh ấy sẽ nổi tiếng.|就|才不 却 倒
+G 网上的照片___发出去，就删不干净了。|Ảnh đã đăng lên mạng thì xóa không sạch.|一旦|即使 尽管 哪怕
+X 一旦下雨，才比赛取消。|一旦下雨，比赛就取消。|Đi với 就, đặt sau chủ ngữ.
+X 一直发现问题，就要处理。|一旦发现问题，就要处理。|"Một khi" là 一旦.
+X 一旦养成坏习惯，才很难改。|一旦养成坏习惯，就很难改。|一旦 đi với 就.
+## 3
+S 与其 在家 看电视，不如 出去 运动。|Thà ra ngoài vận động còn hơn ở nhà xem tivi.
+S 与其 抱怨，不如 行动。|Than vãn chi bằng hành động.
+S 与其 坐车，不如 走路 去。|Đi xe không bằng đi bộ.
+S 与其 担心，不如 早点 准备。|Lo lắng chi bằng chuẩn bị sớm.
+S 与其 等 别人，不如 靠 自己。|Đợi người khác chi bằng dựa vào mình.
+S 与其 买 便宜货，不如 买 质量好 的。|Mua đồ rẻ chẳng thà mua đồ tốt.
+S 与其 在这儿 猜，不如 直接 问 他。|Đoán mò chi bằng hỏi thẳng anh ấy.
+S 与其 后悔 过去，不如 珍惜 现在。|Hối tiếc quá khứ chi bằng trân trọng hiện tại.
+S 与其 加班到半夜，不如 明天 早点来。|Làm đến nửa đêm chẳng thà mai đến sớm.
+S 与其 给 孩子 钱，不如 教 他 本领。|Cho con tiền chi bằng dạy con bản lĩnh.
+S 与其 羡慕 别人，不如 提高 自己。|Ghen tị chi bằng nâng cao bản thân.
+S 与其 在网上 聊天，不如 见面 谈。|Chat mạng chẳng bằng gặp mặt nói chuyện.
+G ___生气，不如想办法解决。|Tức giận chi bằng tìm cách giải quyết.|与其|尤其 极其 其实
+G 与其看书，___看电影。|Đọc sách chẳng bằng xem phim.|不如|不然 不管 不过
+G 与___一个人发愁，不如大家一起商量。|Lo một mình chi bằng cùng bàn.|其|期 奇 骑
+G 与其浪费时间，不___早点休息。|Phí thời gian chi bằng nghỉ sớm.|如|必 但 过
+G ___其求人，不如求己。|Cầu người không bằng cầu mình.|与|于 予 语
+G 与其道歉一百次，不如改一___。|Xin lỗi trăm lần không bằng sửa một lần.|次|此 词 刺
+G 与其让他猜，___告诉他真相。|Để anh ấy đoán chi bằng nói thật.|不如|即使 虽然 因为
+G 与其说他笨，不如说他太___。|Nói anh ta ngốc chẳng bằng nói anh ta quá lười.|懒|拦 栏 蓝
+X 尤其抱怨，不如行动。|与其抱怨，不如行动。|尤其 là "nhất là"; dùng 与其.
+X 与其坐车，不比走路。|与其坐车，不如走路。|Vế sau dùng 不如.
+X 不如坐车，与其走路。|与其坐车，不如走路。|与其 đứng ở vế đầu, nêu cái bị bỏ.
+## 4
+S 请 留下 电话，以便 联系 您。|Xin để lại số để tiện liên lạc.
+S 出门 带把伞，以免 淋雨。|Ra ngoài mang ô kẻo ướt mưa.
+S 他 早点出发，以免 迟到。|Anh ấy đi sớm kẻo muộn.
+S 请 写清楚 地址，以便 我们 寄书。|Ghi rõ địa chỉ để chúng tôi gửi sách.
+S 提前 订票，以免 买不到。|Đặt vé trước kẻo không mua được.
+S 我们 做好 记录，以便 以后 查看。|Chúng tôi ghi chép để sau này tra lại.
+S 说话 小声 点儿，以免 吵醒 孩子。|Nói nhỏ thôi kẻo đánh thức em bé.
+S 老师 放慢 速度，以便 学生 听懂。|Thầy nói chậm để học sinh hiểu.
+S 文件 要 保存好，以免 丢失。|Tài liệu phải lưu kỹ kẻo mất.
+S 请 提前 告诉我，以便 安排 时间。|Báo trước để tôi sắp xếp giờ.
+S 开车 不要 打电话，以免 发生 事故。|Lái xe đừng gọi điện kẻo tai nạn.
+S 他 学习 外语，以便 出国 工作。|Anh ấy học ngoại ngữ để ra nước ngoài làm việc.
+G 多穿点衣服，___感冒。|Mặc thêm kẻo cảm.|以免|以便 以及 以来
+G 请带上身份证，___办手续。|Mang căn cước để tiện làm thủ tục.|以便|以免 以致 以往
+G 他把闹钟调早了，以___迟到。|Anh ấy chỉnh chuông sớm kẻo muộn.|免|面 勉 眠
+G 书放在桌上，以___随时看。|Để sách trên bàn cho tiện xem.|便|变 遍 编
+G 重要的话要记下来，___忘记。|Lời quan trọng nên ghi lại kẻo quên.|以免|以便 以至 从而
+G 公司增加车辆，___员工上下班。|Công ty thêm xe để nhân viên tiện đi làm.|以便|以免 以致 以后
+G 考试前要检查文具，___临时着急。|Trước thi kiểm tra bút thước kẻo cuống.|以免|以便 为了 而且
+G 请大家排好队，___尽快上车。|Xếp hàng để lên xe nhanh.|以便|以免 以致 否则
+X 多喝水，以便生病。|多喝水，以免生病。|Điều muốn tránh dùng 以免.
+X 请留电话，以免联系您。|请留电话，以便联系您。|Điều muốn đạt dùng 以便.
+X 以免迟到，他早点出发。|他早点出发，以免迟到。|以便/以免 đứng ở vế sau.
+## 5
+S 倘若 明天 下雨，我们 就 改天 去。|Nếu mai mưa thì ta đổi ngày.
+S 倘若 没有你，我 就 不会 成功。|Nếu không có bạn, tôi đã chẳng thành công.
+S 倘若 有机会，我 想 去 看看。|Nếu có cơ hội tôi muốn đi xem.
+S 倘若 他 知道，一定 会 生气。|Nếu anh ấy biết chắc sẽ giận.
+S 倘若 人人 节约，就 能 省下 很多水。|Nếu ai cũng tiết kiệm sẽ đỡ được nhiều nước.
+S 倘若 不能 来，请 提前 告诉我。|Nếu không đến được xin báo trước.
+S 倘若 早点 发现，就 好了。|Giá mà phát hiện sớm thì tốt.
+S 倘若 遇到 困难，可以 找 我。|Nếu gặp khó có thể tìm tôi.
+S 倘若 你 不信，就 亲自 去 问。|Nếu bạn không tin thì tự đi hỏi.
+S 倘若 时间 允许，我们 再 多住 几天。|Nếu thời gian cho phép ta ở thêm vài ngày.
+S 倘若 失败 了，就 重新 开始。|Nếu thất bại thì làm lại.
+S 倘若 没有 阳光，植物 就 无法 生长。|Nếu không có nắng, cây không lớn được.
+G ___有一天我们分别了，请别忘记我。|Nếu một ngày ta chia xa, xin đừng quên tôi.|倘若|虽然 尽管 因为
+G 倘___不抓紧，就赶不上了。|Nếu không nhanh sẽ không kịp.|若|弱 落 诺
+G 倘若价格合适，我___买下来。|Nếu giá hợp tôi sẽ mua.|就|却 倒 反而
+G ___若你有空，欢迎来玩。|Nếu rảnh mời đến chơi.|倘|躺 淌 趟
+G 倘若___有水，人类就无法生存。|Nếu không có nước, loài người không sống nổi.|没|不 别 未能
+G 倘若他肯帮忙，事情___好办了。|Nếu anh ấy chịu giúp thì dễ rồi.|就|却 倒是不 反
+G 你___若改变主意，随时找我。|Nếu bạn đổi ý, tìm tôi bất cứ lúc nào.|倘|常 当然 尝
+G 倘若当时听了你的话，___不会这样了。|Giá lúc đó nghe bạn thì đã không thế.|就|又 还是 再
+X 尽管明天下雨，我们就不去。|倘若明天下雨，我们就不去。|尽管 là "mặc dù", nêu sự thật; giả thiết dùng 倘若.
+X 倘若他来，但是我们走。|倘若他来，我们就走。|Vế sau dùng 就/那么, không dùng 但是.
+X 倘若没有你，才我不会成功。|倘若没有你，我就不会成功。|就 đứng sau chủ ngữ.
+## 6
+S 除非 下大雨，否则 比赛 照常 进行。|Trừ phi mưa to, trận vẫn diễn ra.
+S 除非 你 去，我 才 去。|Trừ phi bạn đi tôi mới đi.
+S 除非 有急事，否则 不要 打扰 他。|Không có việc gấp thì đừng làm phiền ông ấy.
+S 除非 多练习，否则 学不好。|Không luyện nhiều thì học không tốt.
+S 除非 他 道歉，我 才 原谅 他。|Trừ phi anh ta xin lỗi tôi mới tha.
+S 除非 天气 不好，否则 他 每天 跑步。|Trừ khi trời xấu, ngày nào anh ấy cũng chạy.
+S 除非 亲眼看见，否则 我 不相信。|Không tận mắt thấy thì tôi không tin.
+S 除非 打折，我 才 会 买。|Trừ khi giảm giá tôi mới mua.
+S 除非 得到 同意，否则 不能 进去。|Chưa được đồng ý thì không được vào.
+S 除非 你 告诉 我 原因，否则 我 不走。|Bạn không nói lý do thì tôi không đi.
+S 除非 现在 出发，否则 来不及 了。|Không đi ngay thì không kịp.
+S 除非 生病，他 从不 请假。|Trừ khi ốm, anh ấy chưa bao giờ xin nghỉ.
+G ___你请客，否则我不去。|Trừ phi bạn đãi, không thì tôi không đi.|除非|除了 是非 无非
+G 除非努力学习，___考不上大学。|Không chăm học thì không đỗ đại học.|否则|反正 因此 所以
+G 除非他亲自来请，我___参加。|Trừ phi ông ấy đích thân mời tôi mới dự.|才|就不 却不 倒
+G 除___有奇迹，否则很难赢。|Trừ khi có phép màu, khó mà thắng.|非|飞 费 肥
+G 除非你答应保密，否___我不说。|Bạn không hứa giữ bí mật thì tôi không nói.|则|者 责 泽
+G 这病除非做手术，否则治不___。|Bệnh này không mổ thì không khỏi.|好|号 毫 豪
+G ___非价格降低，否则没人买。|Không hạ giá thì chẳng ai mua.|除|并 无 莫
+G 除非老师同意，你___能换班。|Trừ phi thầy đồng ý bạn mới đổi lớp được.|才|却 又 再也
+X 除了下雨，否则我们去。|除非下雨，否则我们去。|Điều kiện loại trừ đi với 否则 là 除非.
+X 除非你去，否则我才去。|除非你去，我才去。|Dùng 才 hoặc 否则+不, không chồng cả hai.
+X 除非多练习，所以学不好。|除非多练习，否则学不好。|Vế sau dùng 否则.
+## 7
+S 凡是 认识他 的人，都 喜欢 他。|Hễ ai quen anh ấy đều mến.
+S 凡是 学过 的内容，都 要 复习。|Phàm nội dung đã học đều phải ôn.
+S 凡是 他 说的话，我 都 记下来。|Hễ anh ấy nói gì tôi đều ghi.
+S 凡是 重要 的文件，都 要 保存。|Tài liệu quan trọng đều phải lưu.
+S 凡是 去过 那里 的人，都 说 很美。|Ai đến đó rồi đều bảo đẹp.
+S 凡是 成年人，都 应该 遵守 法律。|Phàm người lớn đều phải tuân pháp luật.
+S 凡是 对身体有害 的东西，都 不要 吃。|Thứ gì hại sức khỏe đều đừng ăn.
+S 凡是 报名 的同学，都 可以 参加。|Bạn nào đăng ký đều được dự.
+S 凡是 有困难 的家庭，都 能 得到 帮助。|Gia đình khó khăn đều được giúp.
+S 凡是 她 做的事，都 很 认真。|Việc gì cô ấy làm đều nghiêm túc.
+S 凡是 进入 工地 的人，都 必须 戴帽子。|Ai vào công trường đều phải đội mũ.
+S 凡事 只要 肯努力，都 有希望。|Việc gì chịu cố gắng đều có hy vọng.
+G ___是本店会员，都打八折。|Hễ là hội viên đều giảm hai mươi phần trăm.|凡|烦 翻 反
+G 凡是他喜欢的，我___支持。|Gì anh ấy thích tôi đều ủng hộ.|都|却 倒 才
+G ___参加比赛的人都有奖品。|Hễ ai dự thi đều có quà.|凡是|要是 可是 于是
+G 凡___迟到的，都要说明原因。|Ai đến muộn đều phải giải trình.|是|事 市 试
+G 凡是新产品，___要经过检查。|Sản phẩm mới đều phải kiểm tra.|都|又 再 还
+G 凡是老师布置的作业，他___按时完成。|Bài thầy giao cậu ấy đều nộp đúng hạn.|都|再 倒 却
+G ___是和环保有关的活动，他都参加。|Hoạt động môi trường nào ông ấy cũng dự.|凡|繁 范 犯
+G 凡是见过她的人，都忘不___她。|Ai gặp cô ấy đều không quên được.|了|着 过 的
+X 凡是学生，也可以半价。|凡是学生，都可以半价。|凡是 đi với 都.
+X 都是会员，凡打八折。|凡是会员，都打八折。|凡是 đặt đầu câu, 都 trước vị ngữ.
+X 凡是他一个人都喜欢。|凡是认识他的人都喜欢他。|凡是 dùng cho cả một loại, không cho một cá thể.
+## 8
+S 就算 下雨，我 也 要 去。|Dù mưa tôi cũng đi.
+S 即便 失败，也 不后悔。|Dù thất bại cũng không hối hận.
+S 就算 你 不说，我 也 知道。|Dù bạn không nói tôi cũng biết.
+S 即便 工作 再忙，他 也 回家 吃饭。|Bận mấy anh ấy cũng về ăn cơm.
+S 就算 给我 钱，我 也 不干。|Cho tiền tôi cũng không làm.
+S 即便 是 专家，也 会 犯错。|Dù là chuyên gia cũng có lúc sai.
+S 就算 很难，也 要 试一试。|Dù khó cũng phải thử.
+S 即便 他 道歉，我 也 不想 见他。|Dù anh ta xin lỗi tôi cũng không muốn gặp.
+S 就算 迟到，也 要 注意 安全。|Dù muộn cũng phải giữ an toàn.
+S 即便 没人 支持，她 也 会 坚持。|Dù không ai ủng hộ cô ấy vẫn kiên trì.
+S 就算 考第一，也 不能 骄傲。|Dù đứng nhất cũng không được kiêu.
+S 即便 只有 一点 希望，也 不放弃。|Dù chỉ còn chút hy vọng cũng không bỏ.
+G ___天塌下来，我也不怕。|Trời sập tôi cũng không sợ.|就算|既然 由于 因为
+G 即便你反对，我___要这么做。|Dù bạn phản đối tôi cũng làm.|也|才 就不 却不
+G 即___是小事，也要认真。|Dù là việc nhỏ cũng phải nghiêm túc.|便|变 遍 辨
+G 就___工资低一点，我也愿意。|Dù lương thấp chút tôi cũng chịu.|算|蒜 酸 速
+G 就算全世界都不信你，我___信你。|Dù cả thế giới không tin bạn, tôi vẫn tin.|也|才 则 便不
+G ___便再累，他也坚持看书。|Mệt mấy anh ấy cũng đọc sách.|即|既 及 极
+G 就算现在赶去，___来不及了。|Giờ có chạy tới cũng không kịp.|也|才 就要 却
+G ___他是我朋友，做错了也要批评。|Dù là bạn tôi, sai vẫn phải phê bình.|即便|既然 因为 所以
+X 既然下雨，我也要去。|就算下雨，我也要去。|既然 là "đã…thì"; nhượng bộ giả thiết dùng 就算.
+X 就算很难，但要试。|就算很难，也要试。|Vế sau dùng 也.
+X 即便他来，才我不见。|即便他来，我也不见。|Dùng 也, đặt sau chủ ngữ.
+## 9
+S 这件事 影响了 全市 乃至 全国。|Việc này ảnh hưởng cả thành phố, thậm chí cả nước.
+S 他 花了 几年 乃至 一生 研究 这个。|Ông bỏ vài năm, thậm chí cả đời nghiên cứu việc này.
+S 网络 改变了 生活 乃至 思维方式。|Mạng thay đổi đời sống, thậm chí cả cách nghĩ.
+S 污染 危害 健康 乃至 生命。|Ô nhiễm hại sức khỏe, thậm chí tính mạng.
+S 他 在 国内 乃至 世界上 都很 有名。|Ông nổi tiếng trong nước, thậm chí trên thế giới.
+S 老人 乃至 小孩子 都 会用 手机。|Người già, thậm chí trẻ con đều biết dùng điện thoại.
+S 这项技术 将影响 几代人 乃至 更久。|Công nghệ này ảnh hưởng vài thế hệ, thậm chí lâu hơn.
+S 一句话 可能 改变 一天 乃至 一辈子。|Một lời nói có thể đổi cả ngày, thậm chí cả đời.
+S 问题 涉及 个人、家庭 乃至 整个社会。|Vấn đề liên quan cá nhân, gia đình, thậm chí toàn xã hội.
+S 他 忙得 忘了 吃饭 乃至 睡觉。|Anh ấy bận đến quên ăn, thậm chí quên ngủ.
+S 错误的决定 会造成 金钱 乃至 时间 的浪费。|Quyết định sai gây phí tiền, thậm chí phí thời gian.
+S 这种习惯 在 亚洲 乃至 欧洲 都很 普遍。|Thói quen này phổ biến ở châu Á, thậm chí châu Âu.
+G 他的歌在中国___全世界都很流行。|Bài hát của anh phổ biến ở Trung Quốc, thậm chí toàn cầu.|乃至|以免 否则 从而
+G 这次改革关系到现在乃___将来。|Cải cách này liên quan hiện tại và cả tương lai.|至|到达 置 治
+G 气候变化影响农业___至人类生存。|Biến đổi khí hậu ảnh hưởng nông nghiệp, thậm chí sự sống con người.|乃|奶 耐 难
+G 全班同学___全校师生都为他高兴。|Cả lớp, thậm chí cả trường đều mừng cho cậu ấy.|乃至|或者说 然而 而是
+G 病情严重，需要几个月乃至几___才能恢复。|Bệnh nặng, cần vài tháng thậm chí vài năm mới hồi phục.|年|天 分 秒
+G 他对家乡乃至整个国___都有贡献。|Ông có đóng góp cho quê hương, thậm chí cả nước.|家|加 价 架
+G 这个发现在科学界乃至整个社___引起了关注。|Phát hiện gây chú ý trong giới khoa học, thậm chí toàn xã hội.|会|回 汇 惠
+G 孩子的行为会影响同学___整个班级。|Hành vi của trẻ ảnh hưởng bạn bè, thậm chí cả lớp.|乃至|以便 于是 因而
+X 这影响了全国乃至全市。|这影响了全市乃至全国。|乃至 đi từ phạm vi nhỏ tới lớn.
+X 他研究了乃至几年一生。|他研究了几年乃至一生。|乃至 đặt giữa hai thành phần.
+X 他很累，乃至他睡着了。|他很累，以至于睡着了。|Kết quả thì dùng 以至于, không dùng 乃至.
+## 10
+S 他 先 学好 汉语，进而 研究 中国历史。|Anh ấy học giỏi tiếng Trung, rồi tiến tới nghiên cứu sử Trung Quốc.
+S 公司 先 占领 国内市场，进而 走向 世界。|Công ty chiếm thị trường nội địa, rồi vươn ra thế giới.
+S 我们 要 了解 问题，进而 解决 问题。|Ta phải hiểu vấn đề, rồi giải quyết nó.
+S 她 喜欢上 画画，进而 成了 画家。|Cô ấy mê vẽ, rồi trở thành họa sĩ.
+S 科技发展 提高了效率，进而 改善了 生活。|Công nghệ nâng hiệu suất, từ đó cải thiện đời sống.
+S 他 赢得了 信任，进而 当上了 经理。|Anh ấy được tin cậy, rồi lên làm giám đốc.
+S 先 打好 基础，进而 提高 水平。|Trước xây nền, sau nâng trình độ.
+S 阅读 能 增长知识，进而 改变 命运。|Đọc sách tăng hiểu biết, từ đó đổi vận mệnh.
+S 他们 先是 合作，进而 成了 好朋友。|Ban đầu họ hợp tác, rồi thành bạn thân.
+S 污染 破坏环境，进而 威胁 健康。|Ô nhiễm phá môi trường, từ đó đe dọa sức khỏe.
+S 通过 调查 找出 原因，进而 提出 办法。|Điều tra tìm nguyên nhân, rồi đề xuất cách làm.
+S 运动 可以 放松心情，进而 提高 工作效率。|Vận động giúp thư giãn, từ đó tăng hiệu quả làm việc.
+G 他先当了演员，___又当上了导演。|Anh ấy làm diễn viên, rồi tiến lên làm đạo diễn.|进而|反而 然而 从前
+G 我们要认识自然，进___保护自然。|Phải hiểu thiên nhiên, rồi bảo vệ nó.|而|尔 儿 耳
+G 产品质量提高了，___而扩大了销路。|Chất lượng tăng, từ đó mở rộng đầu ra.|进|近 尽 禁
+G 学会拼音，进而___汉字。|Học phiên âm, rồi tiến tới học chữ Hán.|学习|学期 学历 学术
+G 长期熬夜会降低免疫力，___引发疾病。|Thức khuya lâu làm giảm miễn dịch, từ đó sinh bệnh.|进而|以免 除非 即便
+G 他掌握了技术，进而开了自己的公___。|Anh nắm kỹ thuật, rồi mở công ty riêng.|司|思 私 丝
+G 先熟悉环境，进而融___集体。|Trước làm quen môi trường, rồi hòa nhập tập thể.|入|如 乳 辱
+G 信息发达让人们眼界开阔，___改变了观念。|Thông tin phát triển mở mang tầm mắt, từ đó đổi quan niệm.|进而|反之 否则 不然
+X 进而他学汉语，先研究历史。|他先学汉语，进而研究历史。|进而 đứng ở bước sau.
+X 他先学汉语，反而研究历史。|他先学汉语，进而研究历史。|反而 là "trái lại".
+X 公司占领市场，进走向世界。|公司占领市场，进而走向世界。|Phải dùng đủ 进而.
+## 11
+S 他 太 粗心，以致 出了 大错。|Anh ấy quá cẩu thả đến mức gây lỗi lớn.
+S 雨 下得 很大，以至于 路上 全是水。|Mưa to đến mức đường ngập nước.
+S 她 看书 太 入迷，以至于 忘了 吃饭。|Cô ấy mê đọc đến quên ăn.
+S 司机 喝了酒，以致 发生 事故。|Tài xế uống rượu nên gây tai nạn.
+S 他 长期 熬夜，以致 身体 垮了。|Anh ấy thức khuya lâu đến mức suy sụp.
+S 声音 太小，以至于 后面的人 听不见。|Tiếng quá nhỏ đến mức người sau không nghe được.
+S 由于 准备不足，以致 比赛 失败。|Do chuẩn bị thiếu nên thua trận.
+S 变化 太快，以至于 我 认不出来。|Thay đổi nhanh đến mức tôi không nhận ra.
+S 他 忙得 很，以至于 没时间 休息。|Anh ấy bận đến mức không có giờ nghỉ.
+S 信息 传错了，以致 大家 白跑一趟。|Truyền tin sai khiến mọi người đi công cốc.
+S 她 太 激动，以至于 说不出话。|Cô ấy xúc động đến không nói nên lời.
+S 工人 违反规定，以致 机器 损坏。|Công nhân làm trái quy định khiến máy hỏng.
+G 他开车时看手机，___撞了树。|Anh ấy xem điện thoại khi lái nên đâm vào cây.|以致|以便 以免 以及
+G 天气太热，以至___很多人中暑了。|Trời nóng đến mức nhiều người say nắng.|于|与 予 余
+G 他讲得太快，以___于没人听懂。|Anh ấy nói nhanh đến mức không ai hiểu.|至|致谢 制 置
+G 管理不当，___造成严重损失。|Quản lý kém nên gây tổn thất nặng.|以致|以免 为了 以便
+G 她太紧张，以至于把名字都___了。|Cô ấy căng thẳng đến quên cả tên.|忘|望 旺 往
+G 污染严重，___这条河里没有鱼了。|Ô nhiễm nặng đến mức sông hết cá.|以致|以往 以后 以外
+G 他最近瘦了很多，以至于我差点认不___来。|Anh ấy gầy đến mức tôi suýt không nhận ra.|出|初 处 除
+G 电话一直占线，以___耽误了事情。|Máy bận mãi nên lỡ việc.|致|至 制 质
+X 他很努力，以致考上了大学。|他很努力，所以考上了大学。|以致 dẫn kết quả xấu.
+X 他忘了关火，以便饭糊了。|他忘了关火，以致饭糊了。|以便 là "để tiện".
+X 以至于他迟到，路上堵车。|路上堵车，以至于他迟到了。|以至于 đứng ở vế kết quả.
+## 12
+S 鉴于 天气 不好，活动 取消。|Xét thời tiết xấu, hoạt động bị hủy.
+S 鉴于 他的 表现，公司 决定 表扬 他。|Xét biểu hiện của anh, công ty quyết định khen.
+S 鉴于 人数太多，我们 换了 大房间。|Xét đông người, chúng tôi đổi phòng lớn.
+S 鉴于 目前 情况，计划 需要 调整。|Xét tình hình hiện tại, kế hoạch cần chỉnh.
+S 鉴于 你 是 初次，这次 不罚款。|Xét bạn lần đầu, lần này không phạt.
+S 鉴于 安全问题，这条路 暂时 关闭。|Vì vấn đề an toàn, đường tạm đóng.
+S 鉴于 大家的 意见，时间 改到 周五。|Theo ý mọi người, giờ đổi sang thứ Sáu.
+S 鉴于 经费有限，项目 只能 缩小。|Do kinh phí hạn chế, dự án phải thu nhỏ.
+S 鉴于 他身体不好，领导 让 他 休息。|Xét anh sức yếu, sếp cho nghỉ.
+S 鉴于 以上原因，我 不能 接受。|Vì những lý do trên, tôi không thể nhận.
+S 鉴于 疫情，会议 改为 网上 举行。|Do dịch bệnh, họp chuyển sang trực tuyến.
+S 鉴于 质量问题，商店 收回了 这批货。|Do lỗi chất lượng, cửa hàng thu hồi lô hàng.
+G ___票已经卖完，我们只好改天看。|Xét vé đã hết, đành xem hôm khác.|鉴于|关于 至于 对于
+G 鉴___他认错态度好，不再追究。|Xét anh nhận lỗi thành khẩn, không truy cứu.|于|与 语 雨
+G ___于目前的经济情况，公司决定不招人。|Xét kinh tế hiện nay, công ty không tuyển.|鉴|建 见 件
+G 鉴于雨季到来，学校___强了安全检查。|Mùa mưa tới, trường tăng kiểm tra an toàn.|加|家 佳 假
+G ___报名人数不足，这个班取消了。|Do không đủ người đăng ký, lớp bị hủy.|鉴于|由此 从而 以便
+G 鉴于上次的教___，这次我们提前准备。|Rút bài học lần trước, lần này chuẩn bị sớm.|训|讯 迅 寻
+G 鉴于他经验丰富，决定由他负___。|Xét anh giàu kinh nghiệm, giao anh phụ trách.|责|则 择 泽
+G ___上述情况，我方提出以下建议。|Căn cứ tình hình trên, bên tôi đề xuất như sau.|鉴于|属于 在于 至于
+X 天气不好鉴于，活动取消。|鉴于天气不好，活动取消。|鉴于 đứng trước tình hình nêu ra.
+X 至于天气不好，活动取消。|鉴于天气不好，活动取消。|至于 là "còn về".
+X 鉴于于目前情况，计划要改。|鉴于目前情况，计划要改。|Không lặp 于.
+## 13
+S 借助 电脑，工作 快多了。|Nhờ máy tính, công việc nhanh hơn nhiều.
+S 借助 地图，我们 找到了 那家店。|Nhờ bản đồ, chúng tôi tìm được quán đó.
+S 科学家 借助 卫星 观察 天气。|Nhà khoa học dùng vệ tinh quan sát thời tiết.
+S 他 借助 词典 看完了 这本书。|Anh ấy nhờ từ điển mà đọc xong sách.
+S 借助 网络，人们 可以 在家 学习。|Nhờ mạng, người ta có thể học tại nhà.
+S 老师 借助 图片 解释 词语。|Cô dùng tranh để giải thích từ.
+S 医生 借助 仪器 检查 身体。|Bác sĩ dùng máy móc khám người.
+S 借助 这次机会，我 认识了 很多人。|Nhờ dịp này tôi quen nhiều người.
+S 公司 借助 广告 扩大 影响。|Công ty nhờ quảng cáo mở rộng ảnh hưởng.
+S 借助 朋友的 帮助，他 渡过了 难关。|Nhờ bạn giúp, anh vượt qua khó khăn.
+S 老人 借助 拐杖 走路。|Cụ già đi nhờ gậy.
+S 我们 可以 借助 别人的经验。|Ta có thể mượn kinh nghiệm người khác.
+G ___望远镜，可以看到很远的星星。|Nhờ kính thiên văn thấy được sao xa.|借助|借口 借书 协会
+G 他借___翻译软件跟外国人聊天。|Anh dùng phần mềm dịch trò chuyện với người nước ngoài.|助|住 注 祝
+G ___助现代技术，古画被修复了。|Nhờ công nghệ, tranh cổ được phục chế.|借|接 解 节
+G 学生借助字___查生字。|Học sinh tra chữ mới bằng từ điển.|典|点 电 店
+G ___风力，帆船走得很快。|Nhờ sức gió, thuyền buồm đi nhanh.|借助|帮忙 援救 扶养
+G 老师借助动画___释复杂的原理。|Thầy dùng hoạt hình giải thích nguyên lý phức tạp.|解|介 界 届
+G 这家店借___节日搞活动。|Cửa hàng nhân ngày lễ tổ chức sự kiện.|助|主 柱 著
+G ___显微镜，我们能看到细菌。|Nhờ kính hiển vi thấy được vi khuẩn.|借助|帮忙 救助 互相
+X 我帮助电脑完成工作。|我借助电脑完成工作。|Dựa vào công cụ thì dùng 借助.
+X 借助了很多，他朋友。|他借助朋友的帮助渡过难关。|借助 + phương tiện, rồi tới hành động.
+X 他查生字借助词典。|他借助词典查生字。|借助…đứng trước động từ chính.
+## 14
+S 针对 这个问题，我们 开了 会。|Về vấn đề này chúng tôi đã họp.
+S 针对 学生的特点，老师 改变了 方法。|Nhắm vào đặc điểm học sinh, thầy đổi phương pháp.
+S 政府 针对 污染 采取了 措施。|Chính phủ đưa biện pháp đối phó ô nhiễm.
+S 这是 针对 老年人 设计的 手机。|Đây là điện thoại thiết kế cho người già.
+S 他的批评 不是 针对 你 的。|Lời phê của anh ấy không nhắm vào bạn.
+S 针对 顾客的意见，商店 做了 改进。|Theo góp ý khách, cửa hàng đã cải tiến.
+S 医生 针对 病情 制定了 方案。|Bác sĩ lập phương án theo bệnh tình.
+S 公司 针对 市场需要 开发 新产品。|Công ty phát triển sản phẩm theo nhu cầu thị trường.
+S 针对 交通拥挤，专家 提出了 建议。|Về tắc đường, chuyên gia đã đề xuất.
+S 我们 应该 针对 弱点 进行 练习。|Nên luyện đúng vào điểm yếu.
+S 这项规定 主要 针对 新员工。|Quy định này chủ yếu cho nhân viên mới.
+S 警察 针对 诈骗 发出了 提醒。|Cảnh sát cảnh báo về lừa đảo.
+G ___孩子挑食的毛病，妈妈想了很多办法。|Trước tật kén ăn của con, mẹ nghĩ nhiều cách.|针对|相对 反对 面积
+G 这次培训是针___新员工的。|Đợt tập huấn dành cho nhân viên mới.|对|队 兑 堆
+G 他说的话好像是___对我。|Lời anh ta hình như nhắm vào tôi.|针|真 珍 侦
+G ___大家提出的问题，经理一一做了回答。|Với các câu hỏi, giám đốc trả lời từng câu.|针对|经过 通过 根据地
+G 这本书针对初学___编写。|Sách biên soạn cho người mới học.|者|这 着 遮
+G 针对噪音问题，小区制___了新规定。|Về tiếng ồn, khu dân cư đặt quy định mới.|定|订购 顶 丁
+G 老师针对我的发___进行指导。|Thầy hướng dẫn riêng phần phát âm của tôi.|音|因 阴 银
+G ___不同年龄的人，应该有不同的运动方式。|Với từng lứa tuổi nên có cách vận động khác.|针对|相反 对比于 针灸
+X 反对这个问题，我们开会。|针对这个问题，我们开会。|反对 là "phản đối".
+X 我们开会针对这个问题了。|我们针对这个问题开了会。|针对… đứng trước động từ chính.
+X 他的话不是针你对。|他的话不是针对你。|针对 không tách rời.
+## 15
+S 对 我 来说，家人 最重要。|Với tôi, gia đình quan trọng nhất.
+S 对 学生 来说，时间 很 宝贵。|Với học sinh, thời gian rất quý.
+S 对 他 而言，这 不算 什么。|Với anh ấy, chuyện này chẳng là gì.
+S 对 老年人 来说，手机 有点 复杂。|Với người già, điện thoại hơi phức tạp.
+S 对 公司 而言，信用 就是 生命。|Với công ty, chữ tín là sinh mệnh.
+S 对 初学者 来说，声调 比较 难。|Với người mới, thanh điệu khá khó.
+S 对 她 而言，工作 是 一种 快乐。|Với cô ấy, công việc là niềm vui.
+S 对 大多数人 来说，健康 第一。|Với đa số, sức khỏe là số một.
+S 对 父母 来说，孩子 平安 就好。|Với cha mẹ, con bình an là được.
+S 对 现代人 而言，网络 离不开。|Với người hiện đại, không rời được mạng.
+S 对 我们 来说，这是 一个 好机会。|Với chúng tôi, đây là cơ hội tốt.
+S 对 北方人 来说，冬天 并不 可怕。|Với người miền Bắc, mùa đông không đáng sợ.
+G ___我来说，学汉语很有意思。|Với tôi, học tiếng Trung rất thú vị.|对|从 向 把
+G 对他而___，钱不是问题。|Với anh ấy, tiền không thành vấn đề.|言|严 盐 研
+G 对孩子来___，游戏也是学习。|Với trẻ con, chơi cũng là học.|说|话 讲述 谈
+G 对农民___言，天气非常重要。|Với nông dân, thời tiết rất quan trọng.|而|尔 儿 二
+G 对我来说，这___是小事。|Với tôi, đây không phải chuyện nhỏ.|不|没 别 未
+G 对病人来说，心情比药___重要。|Với người bệnh, tâm trạng còn quan trọng hơn thuốc.|更|很 太 最
+G ___于一个演员而言，观众的认可最重要。|Với diễn viên, khán giả công nhận là quan trọng nhất.|对|在 由 从
+G 对她来说，一个人生活并不___单。|Với cô ấy, sống một mình không hề cô đơn.|孤|故 姑 估
+X 从我来说，家人最重要。|对我来说，家人最重要。|Cấu trúc là 对…来说.
+X 对他而说，这不算什么。|对他而言，这不算什么。|Cặp đúng: 而言 / 来说.
+X 我对来说，这很难。|对我来说，这很难。|Người đứng sau 对.
+## 16
+S 这个问题 要 加以 重视。|Vấn đề này cần được coi trọng.
+S 对 错误 应该 及时 加以 改正。|Lỗi sai nên sửa kịp thời.
+S 这些 资料 需要 加以 整理。|Tài liệu này cần sắp xếp lại.
+S 他的意见 值得 加以 考虑。|Ý kiến anh ấy đáng được cân nhắc.
+S 对 传统文化 要 加以 保护。|Phải bảo vệ văn hóa truyền thống.
+S 这种现象 必须 加以 控制。|Hiện tượng này phải được kiểm soát.
+S 情况 不同，要 加以 区别。|Tình huống khác nhau cần phân biệt.
+S 这个办法 还 需要 加以 改进。|Cách này còn cần cải tiến.
+S 对 这些数据 我们 加以 分析。|Chúng tôi phân tích số liệu này.
+S 浪费行为 应当 加以 制止。|Hành vi lãng phí phải ngăn chặn.
+S 有些 细节 要 加以 说明。|Vài chi tiết cần giải thích.
+S 对 有困难的学生 要 加以 帮助。|Cần giúp học sinh khó khăn.
+G 这个计划还要加___修改。|Kế hoạch này còn phải sửa.|以|已 依 倚
+G 对安全问题应该___以注意。|Vấn đề an toàn phải chú ý.|加|家 佳 夹
+G 这些经验值得加以总___。|Kinh nghiệm này đáng tổng kết.|结|节 接 街
+G 发现缺点就要___改正。|Thấy khuyết điểm phải sửa.|加以|增加 参加 加油
+G 对这种行为必须加以批___。|Hành vi này phải phê bình.|评|平 瓶 苹
+G 稀有动物应当___保护。|Động vật quý hiếm phải được bảo vệ.|加以|更加 加班 加工
+G 这个词意思复杂，需要加以解___。|Từ này nghĩa phức tạp, cần giải thích.|释|是 式 事
+G 对员工的建议，公司会认真加以研___。|Công ty sẽ nghiêm túc nghiên cứu đề xuất.|究|就 九 酒
+X 这个问题要加以看。|这个问题要加以研究。|Sau 加以 là động từ hai âm tiết.
+X 资料需要整理加以。|资料需要加以整理。|加以 đứng trước động từ.
+X 对错误要加以了改正。|对错误要加以改正。|Không thêm 了 sau 加以.

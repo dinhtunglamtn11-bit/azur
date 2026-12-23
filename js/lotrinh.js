@@ -65,7 +65,7 @@ export function buildPath({ deck, data, vocab, docs, ok, seen, topicOpen }) {
   for (const s of data.sections) {
     const p = sectionProgress(s, ok);
     // bài tự luyện không chấm được: là ô phụ, không chặn đường
-    const optional = !p.total && s.qs.length > 0;
+    const optional = !p.total && (s.qs.length > 0 || s.type === 'demo');
     nodes.push({ key: s.key, type: s.type, section: s, optional, done: p.total ? p.passed : seen.has(`${deck}|${s.key}`), started: p.done > 0, right: p.done, total: p.total });
   }
   const passed = ok.has(`kt:${deck}`);

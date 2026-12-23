@@ -1,5 +1,5 @@
 // Sảnh chờ: màn đầu tiên. Bảng giờ bay là các bài kiểm tra hôm nay.
-import { BAI, APP_NAME, TU_MOI_NGAY } from './cauhinh.js';
+import { BAI, APP_NAME, TU_MOI_NGAY, NGAY_DAU } from './cauhinh.js';
 import { esc } from './md.js';
 import { all, put } from './kho.js';
 import { speak, chiChu } from './doc.js';
@@ -22,7 +22,7 @@ export function todayPlan(rows, saved, words, wordDays) {
     const old = JSON.parse(localStorage.getItem(key));
     if (old?.day === today) return old;
   } catch { /* lập lại */ }
-  const plan = { day: today, made: Date.now(), ...planDay({ rows, saved, words, wordDays, today }) };
+  const plan = { day: today, made: Date.now(), ...planDay({ rows, saved, words, wordDays, today, tu: NGAY_DAU }) };
   if (plan.tests.length) { try { localStorage.setItem(key, JSON.stringify(plan)); } catch { /* dùng tạm */ } }
   return plan;
 }
@@ -30,7 +30,7 @@ export function todayPlan(rows, saved, words, wordDays) {
 // Danh sách ngày đã phát từ. Ngày nào chỉ mở app mà không làm câu nào thì hôm sau phát lại từ đó.
 async function wordDays(rows, words) {
   const today = day();
-  const studied = new Set(studyDays(rows, today));
+  const studied = new Set(studyDays(rows, today, NGAY_DAU));
   const key = get('tieng') === 'Trung' ? '_tu' : `_tu:${get('tieng')}`;
   const old = (await all('so')).find((r) => r.key === key)?.days || [];
   const days = old.filter((d) => d === today || studied.has(d));
@@ -45,9 +45,11 @@ export async function loungeScreen(ctx) {
   const rows = (await all('luot')).filter((r) => ctx.inLang(r.deck, r.qid));
   const saved = (await loadSaved()).filter((r) => ctx.inLang(r.deck, r.qid));
   const words = await ctx.dailyWords();
-  const n = studyDays(rows, day()).length + 1;
+  const n = studyDays(rows, day(), NGAY_DAU).length + 1;
   const given = await wordDays(rows, words);
-  const plan = todayPlan(rows, saved, words, given);
+  // trước và đúng ngày đầu thì chưa có bài kiểm tra, kể cả đề đã lập từ trước
+  const chuaToi = day() <= NGAY_DAU;
+  const plan = chuaToi ? { tests: [], made: 0 } : todayPlan(rows, saved, words, given);
   const answered = new Set(rows.filter((r) => r.he && r.at >= plan.made).map((r) => keyOf(r.deck, r.qid)));
   const tests = plan.tests.map((t) => {
     const level = BAI.find((b) => b.id === t.id);
@@ -69,7 +71,7 @@ export async function loungeScreen(ctx) {
   <section class="card board-fly">${tests.some((t) => t.left.length) ? '<i class="ring" aria-hidden="true"></i>' : ''}<h2>Hôm nay</h2><p class="hint">${weekday}, ${now}/${m}</p>
     ${tests.length ? tests.map((t, i) => `<div class="flight">${stars(t.level)}<span class="name"><b>${t.level.ten}</b><small>${t.done}/${t.total} câu · xu ×${t.level.xu}</small></span>
       ${t.left.length ? `<button class="chip" data-fly="${i}">${t.done ? 'Tiếp' : 'Bay'} ▶</button>` : '<span class="landed">✔ Xong</span>'}</div>`).join('')
-    : `<p>${n < 2 ? 'Bài kiểm tra bắt đầu từ ngày mai.' : 'Chưa có câu nào để ra bài.'}</p>`}
+    : `<p>${chuaToi ? `Chuỗi ngày học tính từ ${+NGAY_DAU.slice(6)}/${+NGAY_DAU.slice(4, 6)}. Bài kiểm tra có từ hôm sau.` : n < 2 ? 'Bài kiểm tra bắt đầu từ ngày mai.' : 'Chưa có câu nào để ra bài.'}</p>`}
     <p class="need" aria-live="polite"></p></section>
   <a class="big bay" href="#/hoc" aria-label="Vào học" title="Vào học"><i class="ring" aria-hidden="true"></i><i class="quet" aria-hidden="true"></i>${plane()}<b class="chu">Vào học</b></a>
   <section class="card"><h2>Từ mới</h2>
@@ -78,7 +80,8 @@ export async function loungeScreen(ctx) {
     : `<p class="hint">${words.length ? 'Đã hết từ.' : 'Chưa có từ.'}</p>`}</section>
   ${writes.length ? `<button class="big plain" data-write>✍ Ôn viết ${writes.length} chữ</button>` : ''}
   <section class="card"><h2>Tháng ${m}/${y}</h2><ol class="route">${['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'].map((w) => `<li class="thu" aria-hidden="true">${w}</li>`).join('')}${'<li class="trong" aria-hidden="true"></li>'.repeat(blanks)}${Array.from({ length: last }, (_, i) => i + 1).map((d) => {
-    const mark = milestone(d);
+    // ngày trước mốc không đánh dấu sao vì không có bài
+    const mark = `${day().slice(0, 6)}${String(d).padStart(2, '0')}` > NGAY_DAU ? milestone(d) : null;
     const p = dayPower(byDay.get(`${day().slice(0, 6)}${String(d).padStart(2, '0')}`) || []);
     // giao diện hoàng hôn luôn hiện số ngày; phong cách cũ giữ dấu ✔ và máy bay
     const cu = d === now ? plane() : p.n ? '<b>✔</b>' : '';

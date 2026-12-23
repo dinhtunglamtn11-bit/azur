@@ -1,0 +1,384 @@
+## 1
+S 他 把 我 批评了 一番。|Anh ta phê bình tôi một trận.
+S 经过 一番 努力，她 终于 成功了。|Sau một phen cố gắng, cuối cùng cô ấy thành công.
+S 妈妈 把 房间 打扫了 一番。|Mẹ dọn dẹp phòng một lượt.
+S 这 番 话 让 我 很 感动。|Những lời này làm tôi rất cảm động.
+S 我们 好好 讨论了 一番。|Chúng tôi bàn bạc kỹ một phen.
+S 他 打扮了 一番 才 出门。|Anh ấy chải chuốt một hồi mới ra ngoài.
+S 城市 几年 就 变了 一番 样子。|Vài năm thành phố đổi hẳn một bộ mặt.
+S 老师 的 一番 话 使 我 明白了。|Một phen lời của thầy khiến tôi hiểu ra.
+S 他 费了 一番 心思 准备 礼物。|Anh ấy dụng tâm chuẩn bị quà.
+S 大家 热闹了 一番 才 回家。|Mọi người vui vẻ một chập mới về.
+S 我 仔细 考虑了 一番。|Tôi cân nhắc kỹ một hồi.
+S 秋天的 公园 别有 一番 风味。|Công viên mùa thu có một phong vị riêng.
+G 经过一___调查，真相清楚了。|Qua một phen điều tra, sự thật đã rõ.|番|翻 饭 反
+G 他把我夸奖了一___。|Anh ấy khen tôi một hồi.|番|张 件 本
+G 爸爸的一番___让我想了很久。|Lời của bố làm tôi nghĩ mãi.|话|画 化 花
+G 她精心准___了一番。|Cô ấy chuẩn bị kỹ một phen.|备|被 倍 背
+G 下雨后的山村另有一___景象。|Làng núi sau mưa có một cảnh khác.|番|个儿 只 条
+G 他下了一番苦___才学会。|Anh ấy bỏ công khổ luyện mới học được.|功|工夫地 公 攻
+G 我们见面后聊了___番。|Gặp nhau chúng tôi trò chuyện một hồi.|一|两三本 几张 半个
+G 这事费了我一番周___。|Việc này làm tôi tốn một phen trắc trở.|折|者 这 哲
+X 他批评了我一翻。|他批评了我一番。|Lượng từ là 番, không phải 翻.
+X 一番他考虑了。|他考虑了一番。|一番 đứng sau động từ.
+X 经过番一努力，她成功了。|经过一番努力，她成功了。|Số từ đứng trước 番.
+## 2
+S 你 不要 过于 担心。|Bạn đừng lo quá.
+S 他 做事 过于 小心。|Anh ấy làm việc quá thận trọng.
+S 父母 过于 保护 孩子 不好。|Cha mẹ bảo bọc con quá không tốt.
+S 这个 问题 过于 复杂。|Vấn đề này quá phức tạp.
+S 过于 依赖 手机 会 影响 生活。|Quá phụ thuộc điện thoại sẽ ảnh hưởng đời sống.
+S 他 过于 自信，结果 失败了。|Anh ấy quá tự tin nên thất bại.
+S 房间 的 颜色 过于 鲜艳。|Màu phòng quá sặc sỡ.
+S 考试前 不要 过于 紧张。|Trước thi đừng quá căng thẳng.
+S 价格 过于 低，质量 就 让人 怀疑。|Giá thấp quá thì chất lượng đáng ngờ.
+S 他 过于 追求 完美。|Anh ấy quá cầu toàn.
+S 过于 疲劳 容易 生病。|Mệt quá dễ sinh bệnh.
+S 你的 说法 过于 绝对。|Cách nói của bạn quá tuyệt đối.
+G 这样做___于冒险了。|Làm thế quá mạo hiểm.|过|果 国 裹
+G 他过___内向，不爱说话。|Anh ấy quá hướng nội, ít nói.|于|与 雨 语
+G 不要___于看重结果。|Đừng quá coi trọng kết quả.|过|太地 很 更
+G 这篇文章过于长，需要___短。|Bài quá dài, cần rút ngắn.|缩|锁 所 索
+G 过于严___的要求会让孩子害怕。|Yêu cầu quá nghiêm làm trẻ sợ.|格|各 隔 革
+G 老人不宜___激动。|Người già không nên quá xúc động.|过于|过去 经过 难过
+G 由于过于匆忙，他忘了带钥___。|Vội quá nên quên chìa khóa.|匙|时 使 史
+G 他的性格过于___弱。|Tính anh ấy quá yếu đuối.|软|阮 卵 暖
+X 这个问题过于很复杂。|这个问题过于复杂。|过于 không đi cùng 很.
+X 他过于小心了极。|他过于小心。|Không thêm bổ ngữ mức độ sau 过于.
+X 这个问题复杂过于。|这个问题过于复杂。|过于 đứng trước tính từ.
+## 3
+S 这里的风景 美 着呢。|Cảnh ở đây đẹp lắm đấy.
+S 他 忙 着呢，没空 理你。|Anh ấy bận lắm, không rảnh tiếp bạn.
+S 外面 冷 着呢，多穿 点儿。|Ngoài trời lạnh lắm, mặc thêm vào.
+S 这道菜 辣 着呢。|Món này cay lắm đấy.
+S 路 还 远 着呢。|Đường còn xa lắm.
+S 我 好 着呢，别担心。|Tôi khỏe lắm, đừng lo.
+S 时间 还 早 着呢。|Còn sớm chán.
+S 这个小孩 聪明 着呢。|Đứa bé này thông minh lắm đấy.
+S 他的 汉语 流利 着呢。|Tiếng Trung của anh ấy lưu loát lắm.
+S 那家店 贵 着呢。|Tiệm đó đắt lắm.
+S 这本书 有意思 着呢。|Cuốn này hay lắm đấy.
+S 爷爷 身体 硬朗 着呢。|Ông còn khỏe mạnh lắm.
+G 别小看他，他厉害着___。|Đừng coi thường, anh ta giỏi lắm đấy.|呢|吗 吧 啊呀
+G 今天热___呢。|Hôm nay nóng lắm.|着|了 过 得
+G 离放假还早着呢，你急什___！|Còn lâu mới nghỉ, vội gì!|么|吗 嘛呀 麻
+G 这个行李重着呢，我来___忙吧。|Hành lý nặng lắm, để tôi giúp.|帮|绑 棒 傍
+G 她唱歌好听___呢。|Cô ấy hát hay lắm.|着|地 的 之
+G 这水深着呢，千万别下去游___。|Nước sâu lắm, đừng xuống bơi.|泳|永 用 勇
+G 他家的狗凶着呢，小___点儿。|Chó nhà đó dữ lắm, cẩn thận.|心|新 辛 欣
+G 不用替我担心，我精神好着___。|Đừng lo, tôi tỉnh táo lắm.|呢|么 吗 哪
+X 外面很冷着呢。|外面冷着呢。|……着呢 không dùng cùng 很.
+X 他忙呢着。|他忙着呢。|Trật tự là 着呢.
+X 这菜辣着呢极了。|这菜辣着呢。|Không chồng thêm 极了.
+## 4
+S 修好 电脑 起码 要 两天。|Sửa máy tính ít nhất phải hai ngày.
+S 这件衣服 至少 要 五百块。|Áo này ít nhất năm trăm tệ.
+S 每天 至少 喝 八杯 水。|Mỗi ngày ít nhất uống tám cốc nước.
+S 尊重 别人 是 起码的 礼貌。|Tôn trọng người khác là phép lịch sự tối thiểu.
+S 你 起码 应该 打个 电话。|Bạn ít ra cũng nên gọi điện.
+S 他 至少 有 三年 经验。|Anh ấy có ít nhất ba năm kinh nghiệm.
+S 学好 汉语 起码 需要 一年。|Học giỏi tiếng Trung tối thiểu cần một năm.
+S 成人 至少 要 睡 七个小时。|Người lớn ít nhất nên ngủ bảy tiếng.
+S 做人 要有 起码的 诚信。|Làm người phải có chữ tín tối thiểu.
+S 会议室 起码 能坐 一百人。|Phòng họp ngồi được ít nhất trăm người.
+S 就算 不帮忙，至少 别 添乱。|Không giúp thì ít ra đừng gây rối.
+S 从这儿走过去 至少 半个小时。|Đi bộ từ đây mất ít nhất nửa tiếng.
+G 这是最___码的常识。|Đây là thường thức tối thiểu nhất.|起|气 齐 期
+G 报名者至___要十八岁。|Người đăng ký ít nhất mười tám tuổi.|少|小 大 晚
+G ___少还需要三个人帮忙。|Ít nhất còn cần ba người giúp.|至|直 只 志
+G 每个公民都应有起___的法律知识。|Công dân nào cũng nên có hiểu biết pháp luật tối thiểu.|码|马 吗 妈
+G 虽然没得奖，___我尽力了。|Tuy không được giải, ít ra tôi đã cố.|起码|起来 一起 起点地
+G 这种车___要二十万。|Loại xe này ít nhất hai trăm nghìn.|至少|至今 至于 不至
+G 见面打招呼是___的礼貌。|Gặp nhau chào hỏi là phép tối thiểu.|起码|起早 起身 起因
+G 他一天至少工作十个___时。|Anh ấy làm ít nhất mười tiếng một ngày.|小|少 晓 效
+X 这是至少的礼貌。|这是起码的礼貌。|Trước 的+danh từ dùng 起码, không dùng 至少.
+X 两天起码要。|起码要两天。|起码 đứng trước số lượng.
+X 他有三年至少经验。|他至少有三年经验。|至少 đứng trước động từ.
+## 5
+S 他 动不动就 发脾气。|Anh ấy hở tí là nổi nóng.
+S 她 动不动就 哭。|Cô ấy động tí là khóc.
+S 这孩子 动不动就 生病。|Đứa bé này hở tí là ốm.
+S 你 别 动不动就 说 放弃。|Bạn đừng hở chút là đòi bỏ.
+S 现在的电脑 动不动就 死机。|Máy tính này động tí là đơ.
+S 他 动不动就 请假。|Anh ta hở tí là xin nghỉ.
+S 年轻人 动不动就 换 工作。|Người trẻ động chút là đổi việc.
+S 老板 动不动就 让我们 加班。|Sếp hở tí là bắt tăng ca.
+S 他们 动不动就 吵架。|Họ động tí là cãi nhau.
+S 妈妈 动不动就 拿我 和别人比。|Mẹ hở tí là so tôi với người khác.
+S 这条路 一下雨 动不动就 堵车。|Đường này mưa xuống là hay tắc.
+S 他 动不动就 花 很多钱。|Anh ta hở chút là tiêu nhiều tiền.
+G 他脾气不好，___就骂人。|Tính xấu, hở tí là chửi.|动不动|来不及 对不起 差不多
+G 别动不动___哭。|Đừng động tí là khóc.|就|才 却 再
+G 天气一变，他___不动就感冒。|Trời đổi là anh ấy dễ cảm.|动|懂 冻 洞
+G 她身体弱，动不动就发___。|Người yếu, hở tí là sốt.|烧|少 绍 勺
+G 这软件动不___就出错。|Phần mềm này động tí là lỗi.|动|都 东 栋
+G 他动不动就迟___。|Anh ta hở tí là đi muộn.|到|道 倒 稻
+G 遇到一点困难，不能动不动就打退堂___。|Gặp chút khó đừng hở tí là thoái lui.|鼓|古 股 谷
+G 弟弟___就向爸爸告状。|Em trai hở tí là mách bố.|动不动|不得不 用不着 了不起
+X 他动不动才生气。|他动不动就生气。|Đi với 就.
+X 他动就不动生气。|他动不动就生气。|动不动 không tách.
+X 动不动他就太阳从东边升起。|太阳每天从东边升起。|动不动 dùng cho việc hay xảy ra ngoài ý muốn, không dùng cho quy luật.
+## 6
+S 吃了药，病 反而 更 重了。|Uống thuốc bệnh lại nặng hơn.
+S 他 不但 没生气，反而 笑了。|Anh ấy chẳng những không giận mà còn cười.
+S 雨 不但 没停，反而 更 大了。|Mưa không tạnh lại còn to hơn.
+S 我 帮了他，他 反而 怪我。|Tôi giúp mà anh ta lại trách tôi.
+S 休息以后，我 反而 更 累了。|Nghỉ xong tôi lại càng mệt.
+S 价格 涨了，买的人 反而 多了。|Giá tăng mà người mua lại nhiều hơn.
+S 越着急，反而 越 做不好。|Càng vội lại càng làm không tốt.
+S 有钱以后，他 反而 不快乐了。|Có tiền rồi anh ấy lại không vui.
+S 一个人生活，她 反而 觉得 自由。|Sống một mình cô ấy lại thấy tự do.
+S 他 是新手，反而 做得 最好。|Anh ấy người mới mà lại làm tốt nhất.
+S 解释半天，他 反而 更 糊涂了。|Giải thích mãi anh ta lại càng rối.
+S 天气 热了，她 反而 穿得 多了。|Trời nóng lên cô ấy lại mặc nhiều hơn.
+G 批评他，他___更不听话了。|Phê bình thì nó lại càng không nghe.|反而|反正 反对 反应
+G 药没少吃，病反___重了。|Thuốc uống nhiều mà bệnh lại nặng.|而|尔 儿 耳
+G 他不但不帮忙，___而添乱。|Không giúp lại còn gây rối.|反|返 犯 饭
+G 快考试了，他反而不紧___了。|Sắp thi mà anh ấy lại hết căng thẳng.|张|章 长 涨
+G 睡得太多，反而没精___。|Ngủ nhiều quá lại mệt mỏi.|神|身 深 申
+G 我让他小声点，他___喊得更大声。|Bảo nói nhỏ, nó lại hét to hơn.|反而|反复 反映 相反地说
+G 路近的那条车多，反而走得___。|Đường gần nhiều xe nên lại đi chậm.|慢|快 早 近
+G 他输了比赛，___而轻松了。|Thua trận anh ấy lại nhẹ nhõm.|反|烦 翻 凡
+X 吃了药，反正病更重了。|吃了药，病反而更重了。|反正 là "dù sao"; trái mong đợi dùng 反而.
+X 反而他没生气，笑了。|他没生气，反而笑了。|反而 đứng sau chủ ngữ ở vế sau.
+X 雨不但没停，而反更大了。|雨不但没停，反而更大了。|Trật tự đúng là 反而.
+## 7
+S 我 想休息，他 偏偏 来找我。|Tôi muốn nghỉ thì anh ta lại cứ đến.
+S 今天 有急事，偏偏 堵车。|Hôm nay có việc gấp lại đúng lúc tắc đường.
+S 医生不让他喝酒，他 偏偏 要喝。|Bác sĩ cấm uống, ông ấy cứ uống.
+S 出门 没带伞， 偏偏 下雨了。|Không mang ô thì trời lại mưa.
+S 大家都同意，偏偏 他 反对。|Ai cũng đồng ý, riêng anh ta phản đối.
+S 越不让说，她 偏偏 要说。|Càng cấm nói cô ấy càng cứ nói.
+S 考试那天，他 偏偏 生病了。|Đúng ngày thi anh ấy lại ốm.
+S 为什么 偏偏 是我？|Sao lại cứ là tôi?
+S 正要 出门， 偏偏 电话 响了。|Đang định đi thì điện thoại lại reo.
+S 这么多人，他 偏偏 选了我。|Bao người, anh ấy lại chọn đúng tôi.
+S 我 喜欢的那件 偏偏 卖完了。|Đúng cái tôi thích thì lại hết.
+S 明明知道不对，他 偏偏 这样做。|Biết rõ là sai mà anh ta cứ làm.
+G 我有事找他，他___不在。|Tôi có việc thì anh ấy lại đi vắng.|偏偏|偏见 普遍 片面
+G 妈妈叫他别去，他___要去。|Mẹ bảo đừng đi, nó cứ đi.|偏|篇 骗 翩
+G 要拍照了，手机偏___没电了。|Sắp chụp thì điện thoại lại hết pin.|偏|便 遍 编
+G 好容易放假，___偏赶上下雨。|Mãi mới được nghỉ lại đúng lúc mưa.|偏|片 漂 票
+G 老师刚走，学生们___偏吵起来。|Thầy vừa đi học sinh lại ồn lên.|偏|平 凭 评
+G 你越催，他___偏越慢。|Bạn càng giục nó càng chậm.|偏|并 更加地 仍
+G 最需要钱的时候，___丢了工作。|Đúng lúc cần tiền nhất lại mất việc.|偏偏|渐渐 刚刚好 常常地
+G 这么简单的题，他偏偏做___了。|Câu dễ vậy mà lại làm sai.|错|措 挫 搓
+X 我正要睡觉，偏偏电话就没响。|我正要睡觉，电话偏偏响了。|偏偏 nêu việc xảy ra trái ý muốn.
+X 我想睡觉，他偏偏地来了。|我想睡觉，他偏偏来了。|偏偏 không thêm 地.
+X 偏偏今天下雨为什么？|为什么偏偏今天下雨？|偏偏 đứng sau từ để hỏi 为什么, trước phần được nhấn.
+## 8
+S 你 万万 不能 告诉 他。|Bạn tuyệt đối không được nói cho anh ta.
+S 这种事 万万 做不得。|Chuyện này tuyệt đối không làm được.
+S 我 万万 没想到 会是他。|Tôi hoàn toàn không ngờ lại là anh ta.
+S 开车 万万 不可 喝酒。|Lái xe tuyệt đối không uống rượu.
+S 考试时 万万 不能 粗心。|Khi thi tuyệt đối không được cẩu thả.
+S 健康 万万 不可 忽视。|Sức khỏe tuyệt đối không được xem nhẹ.
+S 这个秘密 万万 不能 说出去。|Bí mật này tuyệt đối không được nói ra.
+S 他 万万 没料到 结果 是这样。|Anh ấy không hề ngờ kết quả thế này.
+S 陌生人的话 万万 不可 全信。|Lời người lạ tuyệt đối không tin hết.
+S 天这么冷，万万 别 下水。|Trời lạnh thế, tuyệt đối đừng xuống nước.
+S 这药 万万 不能 多吃。|Thuốc này tuyệt đối không uống nhiều.
+S 机会难得，万万 不要 错过。|Cơ hội hiếm, nhất quyết đừng bỏ lỡ.
+G 过马路时___不可看手机。|Qua đường tuyệt đối không xem điện thoại.|万万|往往 常常 渐渐
+G 我万万___想到他会辞职。|Tôi không hề ngờ anh ấy nghỉ việc.|没|很 更 就
+G 这里是加油站，万万不能抽___。|Đây là cây xăng, tuyệt đối không hút thuốc.|烟|盐 严 沿
+G 这件事关系重大，___不可大意。|Việc hệ trọng, tuyệt đối không sơ ý.|万万|刚刚 仅仅 稍稍
+G 违法的事万万做不___。|Việc phạm pháp tuyệt đối không làm.|得|的 地 着
+G 父母的养育之恩万万不能___记。|Ơn cha mẹ tuyệt đối không được quên.|忘|望 网 往
+G 他万万没___到自己能得第一。|Anh ấy không hề ngờ được giải nhất.|想|响 向 像
+G 电线坏了，万万___用手碰。|Dây điện hỏng, tuyệt đối đừng chạm tay.|别|很 就 才
+X 你万万要告诉他。|你一定要告诉他。|万万 chỉ dùng với phủ định.
+X 万万我没想到。|我万万没想到。|万万 đứng sau chủ ngữ.
+X 这种事万万很做不得。|这种事万万做不得。|Không thêm 很.
+## 9
+S 大不了 明天 再做。|Cùng lắm mai làm tiếp.
+S 失败了 大不了 重新开始。|Thất bại thì cùng lắm làm lại.
+S 大不了 我 走路回去。|Cùng lắm tôi đi bộ về.
+S 东西丢了，大不了 再买 一个。|Mất đồ thì cùng lắm mua cái khác.
+S 他不来，大不了 我们 自己做。|Anh ta không đến thì chúng ta tự làm.
+S 考不上 大不了 明年 再考。|Trượt thì cùng lắm năm sau thi lại.
+S 大不了 被老师 批评一顿。|Cùng lắm bị thầy mắng một trận.
+S 大不了 换个 工作。|Cùng lắm đổi việc.
+S 下雨了 大不了 在家 看书。|Mưa thì cùng lắm ở nhà đọc sách.
+S 输了也 没什么 大不了的。|Thua cũng chẳng có gì ghê gớm.
+S 钱不够，大不了 少买 几件。|Thiếu tiền thì cùng lắm mua ít đi.
+S 迟到了 大不了 道个歉。|Muộn thì cùng lắm xin lỗi.
+G 没车也没事，___我们走着去。|Không có xe cũng được, cùng lắm đi bộ.|大不了|了不起 不得了 受不了
+G 别怕，大不___重来一次。|Đừng sợ, cùng lắm làm lại.|了|过 着 得
+G 这没什么大不了___。|Chuyện này chẳng có gì to tát.|的|地 得 着
+G 菜不够，大不了再点两___。|Món không đủ thì gọi thêm hai đĩa.|个菜|本书 张纸 条路
+G 错过这班车，___不了等下一班。|Lỡ chuyến này thì đợi chuyến sau.|大|太 打 答
+G 大不了___不当这个经理。|Cùng lắm tôi không làm giám đốc nữa.|我|被 把 让
+G 试一试吧，大不了就是失___。|Thử đi, cùng lắm là thất bại.|败|拜 白 摆
+G 他要是生气，___我向他道歉。|Nếu anh ta giận thì cùng lắm tôi xin lỗi.|大不了|少不了地 免不得 用不上
+X 大不起明天再做。|大不了明天再做。|Cụm đúng là 大不了.
+X 失败了，大不了才重新开始。|失败了，大不了重新开始。|Sau 大不了 không thêm 才.
+X 这没什么大不了了的。|这没什么大不了的。|Cụm cố định là 没什么大不了的.
+## 10
+S 幸亏 你 提醒我，不然 就忘了。|May mà bạn nhắc, không thì quên rồi.
+S 多亏 你的帮助，我 才 完成了。|Nhờ bạn giúp tôi mới làm xong.
+S 幸亏 带了伞，才没 淋湿。|May mang ô mới không ướt.
+S 多亏 医生，他的病 好了。|Nhờ bác sĩ, bệnh anh ấy khỏi.
+S 幸亏 发现得早，否则 很危险。|May phát hiện sớm, không thì nguy.
+S 多亏 邻居 帮忙 照顾 孩子。|May có hàng xóm trông con giúp.
+S 幸亏 司机 反应快，没出事。|May tài xế phản ứng nhanh, không sao.
+S 多亏 老师 指导，我 进步 很大。|Nhờ thầy hướng dẫn tôi tiến bộ nhiều.
+S 幸亏 我们 出发得早。|May mà chúng ta đi sớm.
+S 这次 多亏了 你。|Lần này nhờ có bạn.
+S 幸亏 没 相信 他的话。|May mà không tin lời anh ta.
+S 多亏 有地图，我们 没迷路。|Nhờ có bản đồ chúng tôi không lạc.
+G ___你叫醒我，不然就迟到了。|May bạn gọi tôi dậy, không thì muộn.|幸亏|幸福 吃亏 幸运儿
+G 多___大家支持，活动才成功。|Nhờ mọi người ủng hộ sự kiện mới thành công.|亏|愧 奎 窥
+G 幸___备用钥匙还在。|May chìa dự phòng còn.|亏|好像 运气地 福
+G 幸亏火灭得快，___后果很严重。|May dập lửa nhanh, không thì hậu quả nặng.|不然|虽然 当然 仍然
+G ___了他借钱给我，我才交上学费。|Nhờ anh ấy cho mượn tiền tôi mới đóng được học phí.|多亏|吃亏 理亏 亏本
+G 幸亏有你在，我___不知道怎么办。|May có bạn, không thì tôi chẳng biết làm sao.|真|很地 太过 更
+G 多亏妈妈提醒，我___没忘带护照。|Nhờ mẹ nhắc tôi mới không quên hộ chiếu.|才|就要 却 又
+G 幸亏当时拍了照___，现在有证据。|May lúc đó chụp ảnh, giờ có chứng cứ.|片|骗 偏 篇
+X 幸亏我忘了带伞，淋湿了。|可惜我忘了带伞，淋湿了。|幸亏 dẫn điều may mắn.
+X 多亏下雨，我们的比赛取消了，真可惜。|由于下雨，我们的比赛取消了，真可惜。|多亏 nói nhờ điều tốt, không dùng cho điều tiếc.
+X 你幸亏提醒我，不然就忘了我。|幸亏你提醒我，不然我就忘了。|幸亏 đứng đầu vế nêu điều may.
+## 11
+S 路上 堵车， 好在 出发 得早。|Đường tắc, may là đi sớm.
+S 天下雨了，好在 我 带了伞。|Trời mưa, may tôi có ô.
+S 工作 很难， 好在 有 同事 帮忙。|Việc khó, may có đồng nghiệp giúp.
+S 他 摔倒了， 好在 没 受伤。|Anh ấy ngã, may không bị thương.
+S 钱包 丢了， 好在 里面 钱 不多。|Mất ví, may trong đó ít tiền.
+S 手机 坏了， 好在 照片 还在。|Điện thoại hỏng, may ảnh còn.
+S 考试 很难， 好在 我 复习了。|Đề khó, may tôi đã ôn.
+S 房间 很小， 好在 交通 方便。|Phòng nhỏ, được cái đi lại tiện.
+S 虽然 迟到了， 好在 会议 还没 开始。|Tuy muộn, may họp chưa bắt đầu.
+S 火 很大， 好在 没有人 受伤。|Lửa lớn, may không ai bị thương.
+S 这病 来得 突然， 好在 发现 及时。|Bệnh đến bất ngờ, may phát hiện kịp.
+S 东西 很重， 好在 有 电梯。|Đồ nặng, may có thang máy.
+G 忘了带钱，___可以用手机付款。|Quên mang tiền, may trả bằng điện thoại được.|好在|现在 好像 实在
+G 车坏了，好___离家不远。|Xe hỏng, may gần nhà.|在|再 载 栽
+G 天很黑，___在路上有灯。|Trời tối, may đường có đèn.|好|号 浩 耗
+G 虽然没买到票，好在可以看直___。|Không mua được vé, may xem trực tiếp được.|播|波 拨 剥
+G 他不会做饭，___食堂很便宜。|Anh ấy không biết nấu, may căng tin rẻ.|好在|好久 好处地 正在
+G 今天很忙，好在明天是周___。|Hôm nay bận, may mai cuối tuần.|末|木 目 墓
+G 杯子掉了，好在没___。|Cốc rơi, may không vỡ.|碎|岁 随 虽
+G 问题不少，___大家很团结。|Vấn đề nhiều, may mọi người đoàn kết.|好在|现在 所在地 内在
+X 路上堵车，好像出发得早。|路上堵车，好在出发得早。|好像 là "hình như".
+X 好在他摔倒了，没受伤。|他摔倒了，好在没受伤。|好在 đứng trước điều may mắn.
+X 手机坏了，好在照片也没了。|手机坏了，好在照片还在。|Sau 好在 phải là điều thuận lợi.
+## 12
+S 他 险些 摔倒。|Anh ấy suýt ngã.
+S 我 险些 忘了 这件事。|Tôi suýt quên chuyện này.
+S 汽车 险些 撞到 行人。|Xe suýt đâm người đi bộ.
+S 她 险些 错过 火车。|Cô ấy suýt lỡ tàu.
+S 我们 险些 迷了路。|Chúng tôi suýt lạc đường.
+S 孩子 险些 掉进 河里。|Đứa bé suýt rơi xuống sông.
+S 因为粗心，他 险些 出 大错。|Vì cẩu thả anh ấy suýt mắc lỗi lớn.
+S 听到这话，我 险些 笑出声。|Nghe vậy tôi suýt bật cười.
+S 那场病 险些 要了 他的命。|Trận bệnh đó suýt lấy mạng ông ấy.
+S 他 险些 丢了 工作。|Anh ấy suýt mất việc.
+S 杯子 险些 被 碰掉。|Cốc suýt bị va rơi.
+S 由于路滑，车子 险些 翻了。|Đường trơn, xe suýt lật.
+G 天太黑，我___踩到蛇。|Tối quá tôi suýt giẫm phải rắn.|险些|有些 这些 好些
+G 他走神了，险___坐过站。|Anh ấy lơ đãng suýt đi quá trạm.|些|写 鞋 协
+G 大风___些把树吹倒。|Gió to suýt quật đổ cây.|险|先 显 现
+G 她一紧张，险些把台___忘了。|Căng thẳng suýt quên lời thoại.|词|次 此 辞去
+G 由于抢救及时，他才保住了命，当时___死去。|Cấp cứu kịp mới giữ được mạng, lúc đó suýt chết.|险些|些许 一些 某些
+G 手机险些掉___水里。|Điện thoại suýt rơi xuống nước.|进|近 尽 仅
+G 我___些没认出你来。|Tôi suýt không nhận ra bạn.|险|鲜 限 县
+G 两辆车险些___上。|Hai xe suýt đâm nhau.|撞|装 状 壮
+X 他摔倒险些了。|他险些摔倒。|险些 đứng trước động từ.
+X 我险些没忘带钥匙，幸好想起来了。|我险些忘带钥匙，幸好想起来了。|险些 nói việc suýt xảy ra, câu này không thêm 没.
+X 车子很险些翻了。|车子险些翻了。|Không thêm 很 trước 险些.
+## 13
+S 生活水平 日益 提高。|Mức sống ngày càng nâng cao.
+S 环境污染 日益 严重。|Ô nhiễm ngày càng nghiêm trọng.
+S 两国关系 日益 密切。|Quan hệ hai nước ngày càng mật thiết.
+S 老年人口 日益 增多。|Người già ngày càng tăng.
+S 网络购物 日益 普遍。|Mua sắm mạng ngày càng phổ biến.
+S 市场竞争 日益 激烈。|Cạnh tranh thị trường ngày càng khốc liệt.
+S 他的影响 日益 扩大。|Ảnh hưởng của ông ngày càng mở rộng.
+S 人们的健康意识 日益 增强。|Ý thức sức khỏe ngày càng tăng.
+S 城市交通 日益 发达。|Giao thông đô thị ngày càng phát triển.
+S 水资源 日益 缺乏。|Nước ngày càng thiếu.
+S 科技的作用 日益 重要。|Vai trò công nghệ ngày càng quan trọng.
+S 他的汉语水平 日益 进步。|Tiếng Trung của anh ấy ngày một tiến bộ.
+G 现代社会压力___增大。|Xã hội hiện đại áp lực ngày một lớn.|日益|日记 日期 利益
+G 日___丰富的生活让人满意。|Đời sống ngày càng phong phú làm người ta hài lòng.|益|易 意 义
+G 农村面貌___益改善。|Bộ mặt nông thôn ngày càng cải thiện.|日|月月 天天地 时
+G 电动车日益受到欢___。|Xe điện ngày càng được ưa chuộng.|迎|赢 营 影
+G 人口老龄化问题___突出。|Vấn đề già hóa ngày càng nổi cộm.|日益|一日 节日 往日
+G 保护环境的呼声日益高___。|Tiếng kêu gọi bảo vệ môi trường ngày càng cao.|涨|章 张 掌
+G 他们的友谊日益深___。|Tình bạn của họ ngày càng sâu đậm.|厚|后 候 吼
+G 随着年龄增长，他日益成___。|Cùng tuổi tác anh ấy ngày càng chín chắn.|熟|属 数 树
+X 环境污染日益很严重。|环境污染日益严重。|日益 không đi cùng 很.
+X 生活水平提高日益。|生活水平日益提高。|日益 đứng trước động từ.
+X 他的病昨天日益好了一点。|他的病昨天好了一点。|日益 nói quá trình dài, không đi với một ngày cụ thể.
+## 14
+S 天气 渐渐 暖和了。|Trời dần ấm lên.
+S 雨 渐渐 停了。|Mưa dần tạnh.
+S 他 逐渐 习惯了 这里的生活。|Anh ấy dần quen cuộc sống ở đây.
+S 孩子 渐渐 长大了。|Con dần khôn lớn.
+S 我 逐渐 明白了 他的意思。|Tôi dần hiểu ý anh ấy.
+S 天色 渐渐 暗了下来。|Trời dần tối.
+S 公司规模 逐渐 扩大。|Quy mô công ty dần mở rộng.
+S 她的脸 渐渐 红了。|Mặt cô ấy dần đỏ lên.
+S 人们的观念 逐渐 改变了。|Quan niệm của người ta dần thay đổi.
+S 声音 渐渐 远了。|Âm thanh xa dần.
+S 他的身体 逐渐 恢复了 健康。|Sức khỏe anh ấy dần hồi phục.
+S 秋天到了，树叶 渐渐 黄了。|Thu về, lá dần vàng.
+G 过了几个月，她___忘记了那件事。|Vài tháng sau cô ấy dần quên chuyện đó.|渐渐|常常 偏偏 万万
+G 气温在逐___下降。|Nhiệt độ đang giảm dần.|渐|见 建 剑
+G ___渐地，我爱上了这座城市。|Dần dần tôi yêu thành phố này.|渐|贱 健 件
+G 经过治疗，病情___渐好转。|Qua điều trị, bệnh dần chuyển tốt.|逐|主 竹 煮
+G 火车___慢了下来。|Tàu chậm dần lại.|渐渐|往往 仅仅 刚刚好
+G 我们对他的了解逐渐加___。|Chúng tôi ngày một hiểu anh ấy sâu hơn.|深|身 伸 申
+G 太阳渐渐升起___。|Mặt trời dần mọc lên.|来|赖 莱 睐
+G 收入逐渐增___了。|Thu nhập tăng dần.|加|家 佳 夹
+X 天气渐渐暖和过。|天气渐渐暖和了。|Biến đổi dần đi với 了, không dùng 过.
+X 他突然渐渐站起来，只用了一秒。|他突然站起来，只用了一秒。|渐渐 chỉ quá trình từ từ.
+X 雨停了渐渐。|雨渐渐停了。|渐渐 đứng trước động từ.
+## 15
+S 一天时间 白白 浪费了。|Cả ngày bị phí hoài.
+S 我 白白 等了 两个小时。|Tôi đợi uổng hai tiếng.
+S 别让机会 白白 溜走。|Đừng để cơ hội trôi mất uổng.
+S 这些钱 不能 白白 花掉。|Tiền này không thể tiêu phí.
+S 他的努力 没有 白白 付出。|Công sức của anh ấy không uổng.
+S 雨水 白白 流走了。|Nước mưa chảy đi phí.
+S 我们 白白 跑了 一趟。|Chúng tôi đi công cốc một chuyến.
+S 不要 让 青春 白白 过去。|Đừng để tuổi trẻ trôi uổng.
+S 饭菜 剩下 很多， 白白 倒掉了。|Thừa nhiều đồ ăn, đổ phí cả.
+S 灯 一直 开着， 白白 用电。|Đèn bật mãi, phí điện.
+S 那么好的房子 白白 空着。|Nhà tốt vậy mà bỏ trống uổng.
+S 他 白白 受了 一场冤枉。|Anh ấy chịu oan uổng một phen.
+G 店关门了，我___走了半天。|Tiệm đóng cửa, tôi đi uổng cả buổi.|白白|明明 刚刚 偏偏地说
+G 这么好的天气别___白浪费。|Trời đẹp thế đừng phí.|白|百 摆 败
+G 电影取消了，票钱白___花了。|Phim bị hủy, tiền vé phí mất.|白|拜 柏 伯
+G 只要学到东西，时间就没有白___。|Học được gì đó thì thời gian không phí.|费|飞 非 肥
+G 材料放坏了，白白扔___。|Nguyên liệu hỏng, vứt phí.|了|着 过 的
+G 他这几年的苦没有白___。|Mấy năm khổ của anh không uổng.|吃|迟 持 池
+G 资源不能让它___浪费。|Không thể để tài nguyên phí hoài.|白白|常常 往往 渐渐
+G 我不想白白错___这个机会。|Tôi không muốn để lỡ cơ hội.|过|果 国 锅
+X 时间浪费白白了。|时间白白浪费了。|白白 đứng trước động từ.
+X 我白白成功了，很高兴。|我终于成功了，很高兴。|白白 chỉ việc uổng công.
+X 别很白白花钱。|别白白花钱。|Không thêm 很.
+## 16
+S 这件事 极其 重要。|Việc này cực kỳ quan trọng.
+S 他的态度 极为 认真。|Thái độ anh ấy vô cùng nghiêm túc.
+S 当时的情况 极其 危险。|Tình hình lúc đó cực kỳ nguy hiểm.
+S 这种动物 极为 少见。|Loài này hết sức hiếm.
+S 老师 对我们 极其 关心。|Thầy hết mực quan tâm chúng tôi.
+S 房间里 极其 安静。|Trong phòng cực kỳ yên tĩnh.
+S 两个人的观点 极为 相似。|Quan điểm hai người giống nhau vô cùng.
+S 他 对工作 极其 负责。|Anh ấy cực kỳ có trách nhiệm.
+S 这本书的影响 极为 深远。|Ảnh hưởng cuốn sách vô cùng sâu xa.
+S 水是 极其 宝贵的资源。|Nước là tài nguyên cực kỳ quý.
+S 天气 极为 寒冷。|Thời tiết vô cùng giá lạnh.
+S 这个问题 极其 复杂。|Vấn đề này cực kỳ phức tạp.
+G 这项技术___其先进。|Công nghệ này cực kỳ tiên tiến.|极|急 级 及
+G 他受到了极___热烈的欢迎。|Ông được đón tiếp vô cùng nồng nhiệt.|为|位 未 味
+G 考试结果让他___其失望。|Kết quả khiến anh ấy hết sức thất vọng.|极|集 即 疾
+G 这里的交通极其不___便。|Giao thông ở đây cực kỳ bất tiện.|方|房 防 放
+G 她是一个极为善___的人。|Cô ấy là người vô cùng lương thiện.|良|量 粮 凉
+G 安全问题___重要。|An toàn cực kỳ quan trọng.|极其|尤其 其中 与其
+G 这次会议意义极为重___。|Hội nghị này ý nghĩa vô cùng trọng đại.|大|打 达 答
+G 他生活___为简朴。|Ông sống hết sức giản dị.|极|既 季 寄
+X 这件事极其很重要。|这件事极其重要。|极其 không đi cùng 很.
+X 这件事重要极其。|这件事极其重要。|极其 đứng trước tính từ.
+X 这是极其重要极了的事。|这是极其重要的事。|Đã có 极其 thì không thêm 极了.

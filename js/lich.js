@@ -25,8 +25,8 @@ export function mastery(rows) {
   return [...map.values()];
 }
 
-// Các ngày có học trước hôm nay, cũ trước.
-export const studyDays = (rows, today) => [...new Set(rows.filter(study).map((r) => day(r.at)))].filter((d) => d < today).sort();
+// Các ngày có học trước hôm nay, cũ trước; ngày trước mốc `tu` không đếm.
+export const studyDays = (rows, today, tu = '') => [...new Set(rows.filter(study).map((r) => day(r.at)))].filter((d) => d >= tu && d < today).sort();
 
 // 'YYYYMMDD' → số năm, tháng, ngày và ngày cuối của tháng đó.
 export function monthOf(today) {
@@ -44,10 +44,10 @@ const shuffle = (a, rand) => a.map((x) => [rand(), x]).sort((p, q) => p[0] - q[0
 
 // Bài nào ra hôm nay là theo ngày trên lịch. saved: câu đã lưu; words: toàn bộ từ của ngày theo thứ tự. Trả { n, tests }.
 // n là số ngày đã học tính cả hôm nay: chưa học ngày nào thì chưa có bài.
-export function planDay({ rows, saved = [], words = [], wordDays, today = day(), rand = Math.random }) {
-  const days = studyDays(rows, today);
+export function planDay({ rows, saved = [], words = [], wordDays, today = day(), rand = Math.random, tu = '' }) {
+  const days = studyDays(rows, today, tu);
   // ngày nào đã phát 3 từ nào
-  const given = (wordDays || days).filter((d) => d < today);
+  const given = (wordDays || days).filter((d) => d >= tu && d < today);
   const n = days.length + 1;
   const { y, m, d, last } = monthOf(today);
   const past = rows.filter((r) => study(r) && day(r.at) < today && !r.qid.startsWith('viet-'));

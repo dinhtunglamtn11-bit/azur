@@ -1,6 +1,6 @@
 # Từ vựng và ngữ pháp · Chủ đề 1 · HSK 4
 
-**Chủ đề 1:** Con người – Tình cảm – Tính cách – Gia đình – Quan hệ
+**Chủ đề 1:** Con người – Tình cảm
 
 **Nguồn:** *Bài tập HSK 4 theo chủ đề* – gồm toàn bộ từ vựng và ngữ pháp có trong Phần A (từ vựng), Phần B (ngữ pháp), các bài tập, bài đọc, hội thoại và đề kiểm tra của chủ đề này.
 

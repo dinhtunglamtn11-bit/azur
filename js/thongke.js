@@ -14,17 +14,18 @@ const tally = (rows, key) => {
   return map;
 };
 
-export function stats(all, now = Date.now()) {
+export function stats(all, now = Date.now(), tu = '') {
   const rows = all.filter((r) => r.kind !== 'kiemtra' && r.kind !== 'thi');
   const byDay = tally(rows, (r) => day(r.at));
   const back = (i) => { const d = new Date(now); d.setDate(d.getDate() - i); return day(d.getTime()); };
   let streak = 0;
+  const co = (d) => d >= tu && byDay.has(d);
   // hôm nay chưa học thì chuỗi tính tới hôm qua
-  for (let i = byDay.has(back(0)) ? 0 : 1; byDay.has(back(i)); i++) streak += 1;
+  for (let i = co(back(0)) ? 0 : 1; co(back(i)); i++) streak += 1;
   return {
     n: rows.length,
     ok: rows.filter((r) => r.ok).length,
-    days: byDay.size,
+    days: [...byDay.keys()].filter((d) => d >= tu).length,
     streak,
     recent: Array.from({ length: 14 }, (_, i) => ({ date: back(13 - i), ...(byDay.get(back(13 - i)) || { n: 0, ok: 0 }) })),
     byKind: tally(rows, (r) => r.kind),

@@ -1,5 +1,6 @@
 import { APP_NAME } from './cauhinh.js';
 import { SETTINGS, get, set, apply, dangToi, langMenu } from './caidat.js';
+import * as nhac from './nhac.js';
 import { parseDeck } from './docfile.js';
 import { buildDecks } from './thuvien.js';
 import { markdown, esc } from './md.js';
@@ -13,6 +14,9 @@ import { speak, voiceFor, noVoice, chiChu } from './doc.js';
 import { all as dbAll } from './kho.js';
 import { startWriting, writable } from './viet.js';
 import { initLookup, setLookupVisible } from './tra.js';
+import * as tr from './truyen.js';
+import * as ck from './cuoikhoa.js';
+import * as lr from './lr.js';
 import { treeScene } from './cay.js';
 import { harborScene, lightScene } from './ben.js';
 import { live } from './canh.js';
@@ -29,11 +33,12 @@ import { NEED, topicProgress, rootProgress, pickExam } from './tiendo.js';
 import { answeredRight, onRecord } from './kho.js';
 import { startSync } from './dongbo.js';
 import { icon, plane, glyph } from './icons.js';
+import { road } from './duong.js';
 
 const main = document.getElementById('man');
 const TYPES = {
   tracnghiem: ['ABC', 'Trắc nghiệm'], dien: ['_ _', 'Điền từ'], noi: ['o-o', 'Nối'], sapxep: ['123', 'Sắp xếp'],
-  viet: ['ABc', 'Viết'], doc: ['≡', 'Đọc hiểu'], nghe: ['♪', 'Nghe'], mau: ['★', 'Tự luyện'], phanloai: ['▦', 'Phân loại'], khac: ['?', 'Tổng hợp'],
+  demo: ['✍', 'Đề mở'], viet: ['ABc', 'Viết'], doc: ['≡', 'Đọc hiểu'], nghe: ['♪', 'Nghe'], mau: ['★', 'Tự luyện'], phanloai: ['▦', 'Phân loại'], khac: ['?', 'Tổng hợp'],
 };
 
 const cache = new Map();
@@ -66,6 +71,12 @@ async function deckData(deck) {
   return parsed.get(deck.id);
 }
 
+const storyCache = new Map();
+function stories(cap) {
+  if (!storyCache.has(cap)) storyCache.set(cap, text(tr.storyFile(cap)).then(tr.parseStories));
+  return storyCache.get(cap);
+}
+
 const words = new Map();
 async function deckVocab(deck) {
   if (!words.has(deck.id)) {
@@ -94,7 +105,8 @@ function cardsOf(ng) {
 let store;
 const allWords = () => (store ||= (async () => {
   const lists = await Promise.all(decks.map((d) => deckVocab(d).then((l) => l.map((e) => ({ ...e, ng: langOfMuc(d.muc) }))).catch(() => [])));
-  return note([...new Map([...lists.flat(), ...(await dailyWords())].map((e) => [`${e.ng}|${e.word}`, e])).values()]);
+  const fromStories = (await Promise.all(tr.CAP.map((c) => stories(c).catch(() => [])))).flat().flatMap((s) => s.words.map((w) => ({ ...w, ng: 'Trung' })));
+  return note([...new Map([...fromStories, ...lists.flat(), ...(await dailyWords())].map((e) => [`${e.ng}|${e.word}`, e])).values()]);
 })());
 
 // Từ điển chung: gom bảng từ vựng của mọi bộ, tách chữ Hán/Nhật và tiếng Anh.
@@ -118,13 +130,17 @@ const deckName = (d) => (!d.so ? d.ten : d.nhom === 'Chủ đề' ? `Chủ đề
 // nhóm chỉ toàn tài liệu (không có chủ đề) thì không tính là một cấp, tài liệu nằm cuối danh sách bài
 const groupsOf = (muc) => [...new Set(decks.filter((d) => d.muc === muc && d.so).map((d) => d.nhom))];
 const groupUrl = (muc, nhom) => `#/hoc/${muc}/${encodeURIComponent(nhom)}`;
-const groupName = (muc, nhom) => (muc.id === 'hsk' ? nhom : groupsOf(muc.id).length > 1 ? `${muc.ten} · ${nhom}` : muc.ten);
+// IELTS chia như một bài thi; chủ đề từ vựng cũ nằm ở mục riêng
+const KY_NANG = [['Listening', 'Listening'], ['Reading', 'Reading'], ['Writing', 'Writing'], ['Speaking', 'Speaking'], ['Chủ đề', 'Từ vựng và ngữ pháp'], ['', 'Kiểm tra']];
+const laKyNang = (deck) => deck.muc === 'tienganh' && deck.nhom !== 'Chủ đề';
+const groupName = (muc, nhom) => (muc.id === 'tienganh' ? KY_NANG.find(([g]) => g === nhom)?.[1] || muc.ten : muc.id === 'hsk' ? nhom :
+ groupsOf(muc.id).length > 1 ? `${muc.ten} · ${nhom}` : muc.ten);
 
 // ô chọn mục, cấp: ở giao diện Hoàng hôn là "cổng" ra máy bay, mỗi mục một màu
 // lit: thẻ quan trọng có viền sáng chạy quanh và họa tiết ở góc
 const pick = (muc, href, i, name, pct = '', lit = false) => `<a class="card deck gate" data-gate="${muc}" style="--i:${i}" href="${href}">${lit ? '<i class="ring" aria-hidden="true"></i><i class="goc a" aria-hidden="true"></i><i class="goc b" aria-hidden="true"></i>' : ''}<span class="name"><small class="gate-no">Cổng 0${i + 1}</small><b>${esc(name)}</b>${pct}</span><span class="go">▶</span></a>`;
 
-function library(mucId, nhomRaw) {
+async function library(mucId, nhomRaw) {
   const mine = mucs.filter((m) => m.ngonNgu === get('tieng'));
   const muc = mine.find((m) => m.id === mucId);
   if (!muc) {
@@ -136,20 +152,63 @@ function library(mucId, nhomRaw) {
   const wanted = decodeURIComponent(nhomRaw || '');
   // mục chỉ có một nhóm thì vào thẳng danh sách bài
   const nhom = groups.includes(wanted) ? wanted : groups.length === 1 ? groups[0] : '';
-  if (!nhom) {
+  if (!nhom && muc.id === 'tienganh') {
     return `${head(muc.ten, '#/hoc')}
-    <div class="list decks">${groups.map((g, i) => pick(muc.id, groupUrl(muc.id, g), i, g, `<small class="pct" data-group="${muc.id}/${esc(g)}"></small>`)).join('') || '<p class="card">Mục này chưa có bài.</p>'}</div>`;
+    <div class="list decks">${KY_NANG.map(([g, ten], i) => (lr.KY[g] ? pick(muc.id, `#/lr/${g}`, i, ten) : groups.includes(g) ? pick(muc.id, groupUrl(muc.id, g), i, ten, `<small class="pct" data-group="${muc.id}/${esc(g)}"></small>`)
+      : `<div class="card deck gate locked" data-gate="${muc.id}" style="--i:${i}" aria-disabled="true"><span class="name"><b>${esc(ten)}</b><small>Sắp có</small></span></div>`)).join('')}</div>`;
   }
-  const list = decks.filter((d) => d.muc === muc.id && (d.nhom === nhom || !d.so));
-  const topics = list.some((d) => d.so);
-  return `${head(groupName(muc, nhom), groups.length > 1 ? `#/hoc/${muc.id}` : '#/hoc')}
-  ${topics ? `<section class="card tree" data-muc="${muc.id}" data-nhom="${esc(nhom)}"><canvas width="220" height="220" role="img" aria-label="Hình tiến độ"></canvas>
-    <div class="tree-info"><p class="stage">…</p></div></section>` : ''}
-  <div class="list decks">${list.map((d, i) => `<a class="card deck" style="--i:${i}" href="#/bo/${encodeURIComponent(d.id)}">
-      <span class="code">${String(d.so || i + 1).padStart(2, '0')}</span>
-      <span class="name"><b>${d.so ? `Chủ đề ${d.so}` : esc(d.ten || d.nhom)}</b><small>${d.so ? esc(d.ten || '') : ''}</small><small class="pct" data-deck="${esc(d.id)}"></small></span>
-      <span class="go">▶</span></a>`).join('')}</div>
-  ${topics ? `<a class="big plain" href="#/thi/${muc.id}/${encodeURIComponent(nhom)}">⏱ Thi thử</a>` : ''}`;
+  return roadScreen(muc, groups, nhom);
+}
+
+// Một mục là một con đường dài: mỗi cấp một chặng, mỗi chủ đề một nút. nhom: cấp cần cuộn tới.
+async function roadScreen(muc, groups, nhom) {
+  const ielts = muc.id === 'tienganh';
+  // IELTS đã chia theo kỹ năng nên mỗi đường chỉ có một nhóm
+  const show = ielts || !groups.length ? [nhom] : groups;
+  const extra = decks.filter((d) => d.muc === muc.id && !d.so && (!ielts || nhom === 'Chủ đề'));
+  const ok = await answeredRight();
+  const seen = seenSet();
+  let current = false;
+  let here = ''; // cấp đang học: nơi đặt hình tiến độ
+  const parts = [];
+  for (const g of show) {
+    const list = decks.filter((d) => d.muc === muc.id && d.nhom === g && d.so);
+    const level = muc.id === 'hsk' ? await levelState(g) : null;
+    const locked = Boolean(level && !level.open);
+    const datas = await Promise.all(list.map((d) => deckData(d)));
+    let sum = 0;
+    const stops = list.map((d, i) => {
+      const ratio = topicProgress(datas[i], ok);
+      sum += ratio;
+      const done = ok.has(`kt:${d.id}`);
+      const open = !locked && isTopicOpen({ deck: d.id, prev: list[i - 1]?.id, data: datas[i], ok, seen });
+      const now = open && !done && !current;
+      if (now) current = true;
+      return {
+        href: open ? `#/bo/${encodeURIComponent(d.id)}` : '', glyph: done ? '✔' : d.so, name: d.ten || `Chủ đề ${d.so}`,
+        note: open ? `Chủ đề ${d.so} · ${Math.round(ratio * 100)}%` : 'còn khóa', cls: [done ? 'done' : '', now ? 'current' : ''].join(' '),
+      };
+    });
+    // ưu tiên cấp được chọn, sau đó tới cấp có ô đang học
+    if (!locked && list.length && (g === nhom || (!here && stops.some((s) => s.cls.includes('current'))))) here = g;
+    if (muc.id === 'hsk') {
+      const cap = levelOf(g);
+      // truyện đọc là trạm ghé bên cạnh đường, không chặn chủ đề nào
+      stops.splice(Math.min(2, stops.length), 0, { href: locked ? '' : `#/truyen/${cap}`, glyph: '📖', name: 'Truyện đọc', note: locked ? 'còn khóa' : `truyện HSK ${cap}`, cls: 'story', x: 74 });
+      if (ck.SO_DE[cap]) stops.push({ href: '', glyph: '★', name: 'Kết thúc khóa', note: '…', cls: 'goal', x: 28, attrs: ` data-cuoi="${cap}"` });
+    }
+    const pct = list.length ? Math.round((sum / list.length) * 100) : 0;
+    parts.push({ g, list, stops, locked, note: locked ? lockNote(level) : `Tiến độ ${pct}%` });
+  }
+  if (extra.length) parts.push({ g: '', list: [], stops: extra.map((d) => ({ href: `#/bo/${encodeURIComponent(d.id)}`, glyph: '📜', name: d.ten || d.nhom, note: 'tài liệu' })), note: '' });
+  const topics = parts.some((p) => p.list.length);
+  here ||= parts.find((p) => p.list.length && !p.locked)?.g || '';
+  const tree = (g) => `<section class="card tree" data-muc="${muc.id}" data-nhom="${esc(g)}"><canvas width="220" height="220" role="img" aria-label="Hình tiến độ"></canvas>
+    <div class="tree-info"><p class="stage">…</p></div></section>`;
+  const banner = (p) => (show.length > 1 && p.g ? `<section class="card chang${p.locked ? ' locked' : ''}" data-chang="${esc(p.g)}"${p.g === nhom ? ' data-den' : ''}><b>${esc(p.g)}</b><small>${esc(p.note)}</small>${muc.id === 'hsk' ? `<small class="good" data-final="${levelOf(p.g)}"></small>` : ''}</section>` : '');
+  return `${head(muc.id === 'hsk' || show.length > 1 ? muc.ten : groupName(muc, nhom), ielts && groups.length > 1 ? '#/hoc/tienganh' : '#/hoc')}
+  ${parts.map((p) => `${banner(p)}${topics && p.g === here ? tree(p.g) : ''}${road(p.stops)}
+  ${!p.locked && p.list.length && (!ielts || nhom === 'Chủ đề') ? `<a class="big plain" href="#/thi/${muc.id}/${encodeURIComponent(p.g)}">⏱ Thi thử${show.length > 1 ? ` ${esc(p.g)}` : ''}</a>` : ''}`).join('') || '<p class="card">Mục này chưa có bài.</p>'}`;
 }
 
 const action = (href, icon, name, note) => `<a class="card action" href="${href}"><span class="ico">${icon}</span><b>${name}</b><small>${note}</small></a>`;
@@ -160,7 +219,7 @@ const levelOf = (nhom) => Number(nhom.match(/\d+/)?.[0]) || 1;
 async function paintScene(card, ok, mine) {
   const muc = card.dataset.muc;
   // cây tính theo cấp đang chọn; cảng và hải đăng tính cả mục
-  const list = decks.filter((d) => d.muc === muc && d.so && (['thuongmai', 'tienganh'].includes(muc) || d.nhom === card.dataset.nhom));
+  const list = decks.filter((d) => d.muc === muc && d.so && (muc === 'thuongmai' || d.nhom === card.dataset.nhom));
   const topics = [];
   const vocab = new Map();
   for (const deck of list) {
@@ -188,33 +247,105 @@ async function paintScene(card, ok, mine) {
 // Vẽ cây và phần trăm sau khi màn đã hiện, để mở màn không bị chờ.
 async function paintProgress(mine) {
   const slots = [...main.querySelectorAll('.pct')];
-  if (!slots.length) return;
+  const card = main.querySelector('.tree');
+  if (!slots.length && !card) return;
   const ok = await answeredRight();
-  // tải trước mọi bài cần tính, song song
-  const wanted = new Set(slots.map((el) => el.dataset.deck || el.dataset.group));
-  await Promise.all(decks.filter((d) => wanted.has(d.id) || wanted.has(`${d.muc}/${d.nhom}`)).map((d) => deckData(d)));
-  if (mine !== turn) return;
   for (const slot of slots) {
-    const { deck: id, group } = slot.dataset;
-    // ô của một chủ đề, hoặc trung bình cả cấp
-    const list = decks.filter((d) => (id ? d.id === id : `${d.muc}/${d.nhom}` === group));
+    const list = decks.filter((d) => `${d.muc}/${d.nhom}` === slot.dataset.group);
     let sum = 0;
     for (const deck of list) {
       sum += topicProgress(await deckData(deck), ok);
       if (mine !== turn) return;
     }
-    const percent = `${Math.round((sum / list.length) * 100)}%`;
-    const open = !id || !list[0].so || isTopicOpen({ deck: id, prev: prevTopic(list[0])?.id, data: await deckData(list[0]), ok, seen: seenSet() });
-    if (mine !== turn) return;
-    slot.closest('.deck')?.classList.toggle('locked', !open);
-    slot.textContent = !open ? 'Còn khóa' : id && ok.has(`kt:${id}`) ? `✔ Đã qua kiểm tra · ${percent}` : `Tiến độ ${percent}`;
+    slot.textContent = `Tiến độ ${Math.round((sum / list.length) * 100)}%`;
   }
-  const card = main.querySelector('.tree');
   if (card) await paintScene(card, ok, mine);
 }
 
 const topicsOf = (deck) => decks.filter((d) => d.muc === deck.muc && d.nhom === deck.nhom && d.so);
 const prevTopic = (deck) => { const list = topicsOf(deck); return list[list.indexOf(deck) - 1]; };
+
+// Cấp HSK sau mở khi tiến độ cả cấp trước đạt NEED; cấp đã học dở thì vẫn mở.
+async function levelState(nhom) {
+  const n = levelOf(nhom);
+  if (n <= 1) return { open: true, pct: 100, prev: '' };
+  const of = (level) => decks.filter((d) => d.muc === 'hsk' && d.so && levelOf(d.nhom) === level);
+  const ok = await answeredRight();
+  const seen = seenSet();
+  let started = false;
+  for (const d of of(n)) {
+    if ([...seen].some((id) => id.startsWith(`${d.id}|`)) || (await deckData(d)).sections.some((s) => s.qs.some((x) => ok.has(x.item.id)))) { started = true; break; }
+  }
+  const before = of(n - 1);
+  let sum = 0;
+  for (const d of before) sum += topicProgress(await deckData(d), ok);
+  const ratio = before.length ? sum / before.length : 1;
+  return { open: started || ratio >= NEED, pct: Math.floor(ratio * 100), prev: `HSK ${n - 1}` };
+}
+// Tiến độ trung bình các chủ đề của một cấp HSK (0..1).
+async function levelRatio(n) {
+  const list = decks.filter((d) => d.muc === 'hsk' && d.so && levelOf(d.nhom) === n);
+  const ok = await answeredRight();
+  let sum = 0;
+  for (const d of list) sum += topicProgress(await deckData(d), ok);
+  return list.length ? sum / list.length : 0;
+}
+
+// đề kết thúc khóa: đọc một lần rồi giữ lại
+const finals = new Map();
+async function finalSectionOf(cap, de) {
+  const id = `${cap}-${de}`;
+  if (!finals.has(id)) finals.set(id, ck.finalSection(cap, de, ck.parseFinal(await text(ck.examFile(cap, de)))));
+  return finals.get(id);
+}
+
+// Ô "Bài kết thúc khóa" mở khi cả cấp đạt NEED; đã từng thi thì vẫn mở.
+async function finalGate(cap) {
+  const state = await ck.finalState(cap);
+  const ratio = await levelRatio(cap);
+  return { state, pct: Math.floor(ratio * 100), open: ratio >= NEED || state.list.some((x) => x.tried) || Boolean(ck.pending(cap)) };
+}
+
+async function paintFinal(mine) {
+  for (const slot of main.querySelectorAll('[data-final]')) {
+    const state = await ck.finalState(+slot.dataset.final);
+    if (mine !== turn) return;
+    slot.textContent = state.done ? '✔ Hoàn thành' : '';
+  }
+  for (const card of main.querySelectorAll('[data-cuoi]')) {
+    const cap = +card.dataset.cuoi;
+    const gate = await finalGate(cap);
+    if (mine !== turn) return;
+    card.querySelector('small').textContent = gate.state.done ? '✔ Đã hoàn thành khóa' : gate.open ? `Đã đỗ ${gate.state.passed}/${gate.state.total} đề` : `Còn khóa · ${gate.pct}/${NEED * 100}%`;
+    if (!gate.open) continue;
+    const li = card.closest('li');
+    li.classList.remove('locked');
+    li.classList.toggle('done', gate.state.done);
+    // nút khóa là span, mở rồi thì đổi thành đường dẫn
+    const a = document.createElement('a');
+    a.className = 'node';
+    a.href = `#/cuoi/${cap}`;
+    a.append(...card.childNodes);
+    card.replaceWith(a);
+  }
+}
+
+const lockNote = (st) => `Còn khóa · ${st.prev}: ${st.pct}/${NEED * 100}%`;
+const lockedCard = (st, back, title) => `${head(title, back)}<p class="card">Cấp này còn khóa. Học ${st.prev} đạt ${NEED * 100}% để mở (đang ${st.pct}%).</p><a class="big" href="#/hoc/hsk/${encodeURIComponent(st.prev)}">Tới ${st.prev}</a>`;
+
+// Truyện đọc: chọn cấp → chọn truyện → đọc → làm câu hỏi.
+async function storyScreen(capRaw, numRaw) {
+  const cap = tr.CAP.includes(+capRaw) ? +capRaw : 0;
+  if (!cap) return library('hsk');
+  const st = await levelState(`HSK ${cap}`);
+  if (!st.open) return lockedCard(st, '#/hoc/hsk', `Truyện HSK ${cap}`);
+  const list = await stories(cap);
+  const sections = tr.storySections(cap, list);
+  const ok = await answeredRight();
+  const at = list.findIndex((s) => s.num === +numRaw);
+  if (at >= 0) return `${head(list[at].zh, `#/truyen/${cap}`)}<p class="sub center">${esc(list[at].viet)}</p>${tr.readerHtml(cap, list[at], sections[at], ok)}`;
+  return `${head(`Truyện HSK ${cap}`, `#/hoc/hsk/HSK%20${cap}`)}<div class="list decks">${list.map((s, i) => `<a class="card deck" style="--i:${Math.min(i, 8)}" href="#/truyen/${cap}/${s.num}"><span class="code">${String(s.num).padStart(2, '0')}</span><span class="name"><b lang="zh">${esc(s.zh)}</b><small>${esc(s.viet)}</small><small>${tr.storyRead(sections[i], ok) ? '✔ Đã đọc' : esc(s.topic)}</small></span><span class="go">▶</span></a>`).join('')}</div>`;
+}
 
 // Lộ trình của một chủ đề theo những gì đã học.
 async function pathOf(deck) {
@@ -223,11 +354,12 @@ async function pathOf(deck) {
   const ok = await answeredRight();
   const seen = seenSet();
   const docs = deck.files.map((f, i) => ({ ...f, i })).filter((f) => f.laTaiLieu && !f.name.startsWith('TheTu_'));
-  const topicOpen = !deck.so || isTopicOpen({ deck: deck.id, prev: prevTopic(deck)?.id, data, ok, seen });
+  const level = deck.muc === 'hsk' && deck.so ? await levelState(deck.nhom) : null;
+  const topicOpen = level && !level.open ? false : !deck.so || isTopicOpen({ deck: deck.id, prev: prevTopic(deck)?.id, data, ok, seen });
   const nodes = buildPath({ deck: deck.id, data, vocab: vocab.length, docs, ok, seen, topicOpen });
   // các bài đang mở: ôn tổng hợp và luyện nghe chỉ lấy trong số này
   const sections = deck.so ? nodes.filter((n) => n.section && n.open).map((n) => n.section) : data.sections;
-  return { data, vocab, ok, topicOpen, nodes, sections };
+  return { data, vocab, ok, level, topicOpen, nodes, sections };
 }
 
 const NODE = { nguphap: ['✎', 'Ngữ pháp'], tu: ['▤', 'Từ vựng'], lythuyet: ['📜', 'Lý thuyết'], kiemtra: ['★', 'Kiểm tra chủ đề'] };
@@ -265,9 +397,10 @@ function pathHtml(nodes, url, vocabCount) {
 }
 
 async function deckScreen(deck) {
-  const { data, vocab, ok, topicOpen, nodes, sections } = await pathOf(deck);
+  const { data, vocab, ok, level, topicOpen, nodes, sections } = await pathOf(deck);
   const url = `#/bo/${encodeURIComponent(deck.id)}`;
   const back = groupUrl(deck.muc, deck.nhom);
+  if (level && !level.open) return lockedCard(level, back, deckName(deck));
   if (!topicOpen) return `${head(deckName(deck), back)}<p class="card">Chủ đề này còn khóa. Qua bài kiểm tra ${esc(deckName(prevTopic(deck)))} để mở.</p><a class="big" href="#/bo/${encodeURIComponent(prevTopic(deck).id)}">Tới ${esc(deckName(prevTopic(deck)))}</a>`;
   const total = data.sections.reduce((n, s) => n + s.items.length, 0);
   const { points } = await nguPhap(deck);
@@ -289,7 +422,7 @@ async function deckScreen(deck) {
   <div class="prog topic" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percent}"><b style="width:${percent}%"></b><span>${percent}%</span></div>
   <div class="actions">
     ${doable ? action(`${url}/all/lam`, icon('lam'), 'Ôn tổng hợp', 'ô đã mở') : ''}
-    ${action(`${url}/nghe`, icon('nghe'), 'Luyện nghe', '3 kiểu')}
+    ${laKyNang(deck) ? '' : action(`${url}/nghe`, icon('nghe'), 'Luyện nghe', '3 kiểu')}
     ${vocab.some((e) => writable(e.word).length) ? action(`${url}/viet`, icon('viet'), 'Tập viết', 'chữ Hán') : ''}
   </div>
   ${pathHtml(nodes, url, vocab.length)}
@@ -344,6 +477,7 @@ async function sectionScreen(deck, key) {
   const s = (await deckData(deck)).sections.find((x) => x.key === key);
   const back = `#/bo/${encodeURIComponent(deck.id)}`;
   if (!s) return `${head('Không thấy bài', back)}`;
+  if (s.type === 'demo') return openTask(deck, s, back);
   const asText = !s.items.length || (s.raw && (['doc', 'phanloai', 'noi'].includes(s.type) || /^\|/m.test(s.raw)));
   const answer = (a) => `<details><summary>Xem đáp án</summary><div class="ans">${markdown(a)}</div></details>`;
   const items = asText
@@ -354,6 +488,59 @@ async function sectionScreen(deck, key) {
   return `${head(`${s.kind} ${s.num}${s.parts ? ` · ${s.part}/${s.parts}` : ''}`, back)}<p class="sub">${esc(s.title)}</p>
   ${quiz.length ? `<a class="big" href="${back}/${s.key}/lam">▶ Làm bài (${quiz.length} câu)</a>` : ''}
   <p class="hint">${quiz.length ? 'Xem trước đề' : 'Bài này chưa làm được, chỉ xem đề.'}</p><div class="list">${items}</div>`;
+}
+
+// Đề viết, nói: tự làm rồi mới xem bài mẫu. Không chấm điểm.
+function openTask(deck, s, back) {
+  const noi = deck.nhom === 'Speaking';
+  return `${head(`Bài ${s.num}`, back)}<article class="card md">${markdown(s.raw)}</article>
+  ${noi ? `<section class="card center"><p class="timer" data-clock aria-live="off">1:00</p><button class="big" data-timer>⏱ Chuẩn bị 1 phút</button></section>`
+    : `<section class="card"><textarea data-draft="azur.bai.${esc(deck.id)}.${esc(s.key)}" rows="12" spellcheck="false" aria-label="Bài viết của bạn" placeholder="Viết bài ở đây"></textarea><p class="hint"><span data-count>0</span> từ</p></section>`}
+  <button class="big plain" data-sample="${esc(deck.id)}|${esc(s.key)}">Xem bài mẫu</button>
+  <article class="card md" data-answer hidden>${markdown(s.whole)}</article>`;
+}
+
+function bindOpenTask() {
+  const reveal = main.querySelector('[data-sample]');
+  if (!reveal) return;
+  reveal.addEventListener('click', () => {
+    main.querySelector('[data-answer]').hidden = false;
+    reveal.hidden = true;
+    markSeen(reveal.dataset.sample);
+  });
+  const box = main.querySelector('[data-draft]');
+  if (box) {
+    const count = () => { main.querySelector('[data-count]').textContent = box.value.split(/\s+/).filter(Boolean).length; };
+    try { box.value = localStorage.getItem(box.dataset.draft) || ''; } catch { /* máy không cho lưu */ }
+    count();
+    box.addEventListener('input', () => {
+      count();
+      try { localStorage.setItem(box.dataset.draft, box.value); } catch { /* máy không cho lưu */ }
+    });
+  }
+  const start = main.querySelector('[data-timer]');
+  if (!start) return;
+  const clock = main.querySelector('[data-clock]');
+  const show = (n) => { clock.textContent = `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`; };
+  let id = 0;
+  let phase = 0; // 0 chờ, 1 chuẩn bị, 2 nói
+  const run = (seconds, done) => {
+    const end = Date.now() + seconds * 1000;
+    clearInterval(id);
+    show(seconds);
+    id = setInterval(() => {
+      if (!clock.isConnected) { clearInterval(id); return; }
+      const left = Math.max(0, Math.ceil((end - Date.now()) / 1000));
+      show(left);
+      if (!left) { clearInterval(id); beep([784, 988]); done(); }
+    }, 250);
+  };
+  const speakNow = () => { phase = 2; start.textContent = '■ Dừng'; run(120, () => { phase = 0; start.textContent = '↻ Làm lại'; }); };
+  start.addEventListener('click', () => {
+    if (phase === 1) speakNow();
+    else if (phase === 2) { clearInterval(id); phase = 0; start.textContent = '↻ Làm lại'; }
+    else { phase = 1; start.textContent = '▶ Nói luôn'; run(60, speakNow); }
+  });
 }
 
 async function docScreen(deck, i) {
@@ -368,10 +555,11 @@ async function docScreen(deck, i) {
 const NHOM_CD = [
   ['Học', ['tieng', 'socau', 'cham', 'dongho', 'tron']],
   ['Giao diện', ['phongcach', 'sang', 'size', 'font']],
+  ['Nhạc nền', ['nhac', 'nhacbai', 'nhacam']],
   ['Âm thanh và chữ viết', ['tocdo', 'sound', 'motion', 'netmo', 'sonet']],
 ];
 const NHAN_GON = { cham: { ngay: 'Từng câu', nop: 'Cuối bài' }, dongho: { 5: '5′', 10: '10′', 20: '20′' }, sang: { sang: glyph('sang'), toi: glyph('toi'), may: 'Tự' }, size: { nho: 'A', vua: 'A', lon: 'A' }, font: { auto: 'Tự động' } };
-const XO = ['tieng', 'dongho', 'font'];
+const XO = ['tieng', 'dongho', 'font', 'nhacbai'];
 const MAU_TONG = { e1: '#f6c39a', e2: '#a483a8', e3: '#f2cf86', e4: '#76a6a4', e5: '#d08aa6', e6: '#4a74b0' };
 
 const dong = (ten, control) => `<div class="cd-dong"><span>${ten}</span>${control}</div>`;
@@ -448,6 +636,13 @@ const context = {
     // 'kho': từ vựng chung, không thuộc bộ nào
     // trùng chữ giữa hai tiếng thì lấy nghĩa của tiếng đang học trước
     if (id === 'kho') return { data: { sections: [] }, vocab: [...await allWords()].sort((a, b) => (b.ng === get('tieng')) - (a.ng === get('tieng'))) };
+    const cap = tr.storyCap(id);
+    if (cap) return { data: { sections: tr.storySections(cap, await stories(cap)) }, vocab: [] };
+    const bai = lr.lrOf(id);
+    // câu gắn nhãn sơ đồ không đem ôn lại vì màn ôn không có sơ đồ
+    if (bai) return { data: { sections: (await lrTexts(bai.ky, bai.dot)).map((t) => ({ ...t.section, qs: t.section.qs.filter(lr.reviewable) })) }, vocab: [] };
+    const last = ck.finalCap(id);
+    if (last) return { data: { sections: await Promise.all(Array.from({ length: ck.SO_DE[last] }, (_, i) => finalSectionOf(last, i + 1))) }, vocab: [] };
     const deck = decks.find((d) => d.id === id);
     if (!deck) return deck;
     const np_ = async () => {
@@ -473,8 +668,8 @@ const context = {
   },
   dailyWords: async () => (CO_THE.includes(get('tieng')) ? cardsOf(get('tieng')) : (await dailyWords()).filter((w) => w.ng === get('tieng'))),
   allWords: async () => (await allWords()).filter((w) => w.ng === get('tieng')),
-  name: (id) => { if (id === 'kho') return 'Kho từ vựng'; const d = decks.find((x) => x.id === id); return d && `${d.muc === 'hsk' ? '' : `${mucs.find((m) => m.id === d.muc)?.ten} · `}${deckName(d)}`; },
-  lang: (id) => mucs.find((m) => m.id === decks.find((d) => d.id === id)?.muc)?.ngonNgu,
+  name: (id) => { if (id === 'kho') return 'Kho từ vựng'; if (tr.storyCap(id)) return `Truyện HSK ${tr.storyCap(id)}`; if (ck.finalCap(id)) return `Kết thúc HSK ${ck.finalCap(id)}`; const bai = lr.lrOf(id); if (bai) return `IELTS ${bai.ky} đợt ${bai.dot}`; const d = decks.find((x) => x.id === id); return d && `${d.muc === 'hsk' ? '' : `${mucs.find((m) => m.id === d.muc)?.ten} · `}${deckName(d)}`; },
+  lang: (id) => mucs.find((m) => m.id === (lr.lrOf(id) ? 'tienganh' : decks.find((d) => d.id === id)?.muc))?.ngonNgu,
   group: (key) => key.split('/')[1] || key,
   redraw: () => render(true),
   quiz(list, back, more) { sky(false); stopQuiz(); main.className = 'enter'; setLookupVisible(true); startQuiz(main, { deck: list[0].deck, list, back, mix: true, ...more }); },
@@ -500,8 +695,21 @@ const TABS = [
   ['#/caidat', 'Cài đặt', 'M4 7h10M18 7h2M4 17h2M10 17h10M16 5v4M8 15v4'],
 ];
 function tabBar(page) {
-  const at = { hoc: 1, bo: 1, thi: 1, thongke: 2, caidat: 3 }[page] || 0;
+  const at = { hoc: 1, bo: 1, truyen: 1, thi: 1, cuoi: 1, lr: 1, thongke: 2, caidat: 3 }[page] || 0;
   document.getElementById('duoi').innerHTML = TABS.map(([href, name, d], i) => `<a href="${href}" aria-label="${name}" title="${name}"${i === at ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg></a>`).join('');
+}
+
+// một đợt Listening hoặc Reading, đọc xong thì giữ lại
+const lrDone = new Map();
+async function lrTexts(ky, dot) {
+  const key = `${ky}${dot}`;
+  if (!lrDone.has(key)) {
+    const [texts, questions, gaps, plans] = await Promise.all([
+      text(lr.fileOf(ky, dot, lr.KY[ky].nguon)), text(lr.fileOf(ky, dot, 'Questions')), text(lr.fileOf(ky, dot, 'Completion')),
+      ky === 'Listening' && lr.CO_SO_DO.includes(dot) ? text(lr.planFile(dot)) : '']);
+    lrDone.set(key, lr.build(ky, dot, { texts, questions, gaps, plans: lr.parsePlans(plans) }));
+  }
+  return lrDone.get(key);
 }
 
 let turn = 0;
@@ -510,10 +718,13 @@ async function render(keepScroll) {
   const mine = ++turn;
   stopQuiz();
   stopExam();
+  ck.stopFinal();
+  lr.stopLR();
+  nhac.sync();
   const [, page, id, sub, extra] = location.hash.split('/');
   let bind = null;
   const deck = page === 'bo' && decks.find((d) => d.id === decodeURIComponent(id));
-  setLookupVisible(Boolean(deck));
+  setLookupVisible(Boolean(deck) || page === 'truyen');
   tabBar(page);
   await loadSaved();
   if (mine !== turn) return;
@@ -525,13 +736,65 @@ async function render(keepScroll) {
       const screen = await ({ so: bookScreen, kho: vocabStore, xu: coinScreen, thongke: statsScreen }[page] || loungeScreen)(context);
       ({ html, bind } = screen);
     }
+    else if (page === 'truyen') {
+      const list = sub && extra === 'lam' && (await levelState(`HSK ${id}`)).open ? tr.storySections(+id, await stories(+id)).find((s) => s.key === `t${sub}`)?.qs : null;
+      if (mine !== turn) return;
+      if (list) {
+        main.className = 'enter';
+        startQuiz(main, { deck: tr.storyDeck(+id), list, back: `#/truyen/${id}/${sub}`, full: true });
+        return;
+      }
+      html = await storyScreen(id, sub);
+      if (sub) bind = tr.bindReader;
+    }
+    else if (page === 'lr' && lr.KY[id]) {
+      const dot = +sub >= 1 && +sub <= lr.DOT ? +sub : 0;
+      const texts = dot ? await lrTexts(id, dot) : null;
+      const best = await lr.scores();
+      const notes = dot ? '' : await text(lr.GHI_CHU);
+      if (mine !== turn) return;
+      const bai = texts?.find((t) => t.id === extra);
+      if (bai) {
+        main.className = '';
+        lr.runText(main, { ky: id, dot, text: bai });
+        return;
+      }
+      html = dot ? lr.listHtml(id, dot, texts, best) : lr.dotHtml(id, best, notes);
+    }
+    else if (page === 'cuoi') {
+      const cap = ck.SO_DE[id] ? +id : 0;
+      const gate = cap ? await finalGate(cap) : null;
+      if (mine !== turn) return;
+      const home = `#/cuoi/${cap}`;
+      const draft = gate?.open && ck.pending(cap);
+      if (!gate?.open) html = `${head('Còn khóa', '#/hoc/hsk')}<p class="card">Học cả cấp đạt ${NEED * 100}% thì mở bài kết thúc khóa${gate ? ` (đang ${gate.pct}%)` : ''}.</p>`;
+      else if (sub === 'lam' && draft) {
+        const section = await finalSectionOf(cap, draft.de);
+        if (mine !== turn) return;
+        main.className = '';
+        ck.runFinal(main, { cap, section, draft, back: home });
+        return;
+      }
+      else {
+        html = ck.introHtml(cap, gate.state, draft);
+        bind = (box) => box.querySelector('[data-act="cuoi"]').addEventListener('click', () => {
+          if (!ck.pending(cap)) ck.begin(cap, ck.pickFinal(gate.state.list));
+          location.hash = `${home}/lam`;
+        });
+      }
+    }
     else if (page === 'thi') {
       const nhom = decodeURIComponent(sub || '');
+      const level = id === 'hsk' ? await levelState(nhom) : null;
       const group = decks.filter((d) => d.muc === id && d.nhom === nhom && d.so);
       const title = `Thi thử ${id === 'hsk' ? nhom : id === 'tienganh' ? 'IELTS' : `${mucs.find((m) => m.id === id)?.ten}, ${nhom}`}`;
-      ({ html, bind } = examIntro(group, `${id}/${nhom}`, title));
+      if (level && !level.open) html = lockedCard(level, '#/hoc/hsk', title);
+      else ({ html, bind } = examIntro(group, `${id}/${nhom}`, title));
     }
-    else if (!deck) html = library(id, sub);
+    else if (!deck) {
+      const level = page === 'hoc' && id === 'hsk' && sub ? await levelState(decodeURIComponent(sub)) : null;
+      html = level && !level.open ? lockedCard(level, '#/hoc/hsk', decodeURIComponent(sub)) : await library(id, sub);
+    }
     else if (sub && await locked(deck, sub, extra)) html = `${head('Còn khóa', `#/bo/${encodeURIComponent(deck.id)}`)}<p class="card">Ô này còn khóa. Học xong các ô phía trước đã nhé.</p>`;
     else if (sub === 'tl') html = await docScreen(deck, extra);
     else if (sub === 'kiemtra') {
@@ -631,12 +894,19 @@ async function render(keepScroll) {
   main.className = keepScroll ? 'still' : 'enter';
   scrollTo(0, keepScroll ? y : 0);
   bind?.(main);
+  bindOpenTask();
   // lộ trình dài: cuộn tới ô đang học
-  const now = !keepScroll && main.querySelector('.path li.current');
-  if (now && now.previousElementSibling?.previousElementSibling?.previousElementSibling) now.scrollIntoView({ block: 'center' });
+  if (!keepScroll) {
+    const now = main.querySelector('.path li.current');
+    const den = main.querySelector('.chang[data-den]');
+    // vào từ một cấp cụ thể: tới ô đang học nếu nó thuộc cấp đó, không thì tới đầu cấp
+    if (den && !(now && den.compareDocumentPosition(now) & Node.DOCUMENT_POSITION_FOLLOWING && now.closest('ol') === [...main.querySelectorAll('ol')].find((o) => den.compareDocumentPosition(o) & Node.DOCUMENT_POSITION_FOLLOWING))) den.scrollIntoView({ block: 'start' });
+    else if (now && now.getBoundingClientRect().top > innerHeight * 0.6) now.scrollIntoView({ block: 'center' });
+  }
   // cảnh nền chỉ có ở sảnh và hai bước chọn mục
   sky(!page || page === 'on' || (page === 'hoc' && !main.querySelector('.tree')));
   paintProgress(mine).catch((e) => console.warn(e));
+  paintFinal(mine).catch((e) => console.warn(e));
 }
 
 document.addEventListener('click', (e) => {
@@ -668,17 +938,23 @@ async function start() {
     window.daTai?.();
     return;
   }
-  // được xu thì hiện đồng xu bay lên
+  // được xu thì hiện đồng xu bay lên; nộp đề dài ghi hàng trăm câu liền nên cộng dồn vào một đồng, kêu một tiếng
+  let gain = null; let sum = 0; let hide = 0;
   onRecord(async (row) => {
     const got = await reward(row).catch(() => 0);
     if (!got) return;
-    const el = document.createElement('div');
-    el.className = 'gain';
-    el.setAttribute('role', 'status');
-    el.innerHTML = `<span class="coin"></span> +${got} xu`;
-    document.body.append(el);
-    beep([988, 1319, 1568]);
-    setTimeout(() => el.remove(), 1500);
+    if (!gain?.isConnected) {
+      sum = 0;
+      gain = document.createElement('div');
+      gain.className = 'gain';
+      gain.setAttribute('role', 'status');
+      document.body.append(gain);
+      beep([988, 1319, 1568]);
+    }
+    sum += got;
+    gain.innerHTML = `<span class="coin"></span> +${sum} xu`;
+    clearTimeout(hide);
+    hide = setTimeout(() => gain.remove(), 1500);
   });
   initLookup(getDict);
   addEventListener('hashchange', (e) => {

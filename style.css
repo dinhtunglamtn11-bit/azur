@@ -820,3 +820,29 @@ html .top:not(.lounge) h1.dai{height:auto;white-space:normal;font-size:1.05rem;l
 html[data-theme] body #tra{width:40px;height:40px;min-width:40px;min-height:40px;padding:0;right:8px}
 html[data-theme] body #tra .px{width:22px;height:22px}
 html[data-theme] body #tra:not([aria-pressed="true"]){opacity:.85}
+/* de viet, de noi */
+[data-draft]{width:100%;box-sizing:border-box;min-height:12em;resize:vertical;font:inherit;line-height:1.6;padding:10px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.timer{font-size:2.6rem;font-variant-numeric:tabular-nums;margin:0 0 10px}
+html[data-theme] .decks div.deck.locked{opacity:.55;cursor:default}
+/* truyen doc */
+.truyen .doan{margin:0 0 16px}
+.truyen .doan p{margin:0 0 6px}
+.truyen .han{font-size:1.2em;line-height:1.9}
+.truyen [hidden]{display:none}
+.chips:has([data-show]){justify-content:center;margin-bottom:10px}
+
+/* bài kết thúc khóa: đề dài, chỉ vẽ câu đang ở gần màn hình */
+.final .exq{content-visibility:auto;contain-intrinsic-size:auto 340px}
+.plan pre{margin:0;overflow-x:auto;font-size:.8rem;line-height:1.3}
+.lr .stem{white-space:pre-line}
+
+/* lộ trình cả mục */
+.road{margin-top:14px}
+.path.road .label small{display:none}
+.path.road .label b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:.92rem;line-height:1.25;flex:none}
+[data-theme] .path .story .dot{border-radius:16px!important;border-style:dashed;border-color:#ffb53a}
+.chang{display:flex;flex-direction:column;gap:2px;max-width:520px;width:100%;margin:18px auto 0;border-left:8px solid var(--gate,#ffb53a);scroll-margin-top:84px}
+.chang b{font-size:1.25rem}
+.chang small{color:var(--mute)}
+.chang small:empty{display:none}
+.chang.locked{opacity:.6}

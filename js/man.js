@@ -1,6 +1,6 @@
 // Các màn Ôn lại, Xu, Thống kê (dựng nội dung và gắn nút).
 import { glyph } from './icons.js';
-import { XU, NHO } from './cauhinh.js';
+import { XU, NHO, NGAY_DAU } from './cauhinh.js';
 import { rightAnswer } from './cham.js';
 import { esc } from './md.js';
 import { all, replaceAll } from './kho.js';
@@ -117,7 +117,7 @@ export async function coinScreen(ctx) {
 
 export async function statsScreen(ctx) {
   const rows = (await all('luot')).filter((r) => ctx.inLang(r.deck, r.qid));
-  const s = stats(rows);
+  const s = stats(rows, Date.now(), NGAY_DAU);
   const top = Math.max(1, ...s.recent.map((d) => d.n));
   const table = (title, rows) => (rows.length ? `<section class="card"><h2>${title}</h2>${rows.map(([name, t]) => `<div class="row"><span>${esc(name)}</span><b>${percent(t)}% · ${t.n}</b></div><div class="prog"><b style="width:${percent(t)}%"></b></div>`).join('')}</section>` : '');
   const byLang = new Map();

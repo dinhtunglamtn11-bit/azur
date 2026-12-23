@@ -2,6 +2,9 @@
 
 export function describeFile({ muc, file }) {
   const base = file.replace(/\.(md|json)$/i, '');
+  // IELTS chia theo kỹ năng
+  const k = base.match(/^IELTS_ChuDe(\d+)_(Listening|Reading|Writing|Speaking)_/);
+  if (k) return { muc, nhom: k[2], so: +k[1], laTaiLieu: false };
   // Hàn, Nhật, Pháp: S = giai đoạn, L = bài
   const s = base.match(/^(BaiTap|LyThuyet|TheTu)_S(\d+)_L(\d+)/);
   if (s) return { muc, nhom: `Giai đoạn ${s[2]}`, so: +s[3], laTaiLieu: s[1] !== 'BaiTap' };

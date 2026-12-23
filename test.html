@@ -178,6 +178,47 @@ check('bảng: \\| nằm trong ô, không tách cột', [markdown('| A | B | C |
 check('gạch đầu dòng thành danh sách, không lộ dấu -', markdown('- một\n- **hai**\nba'), '<ul><li>một</li><li><b>hai</b></li></ul><p>ba</p>');
 check('<br> trong ô thành xuống dòng, thẻ khác vẫn bị thoát', markdown('a<br>b <img>'), '<p>a<br>b &#60;img&#62;</p>');
 check('bảng nằm trong khối ``` vẫn thành bảng', /<table>/.test(markdown('```\n| a | b |\n```')), true);
+const tr = await import('./js/truyen.js');
+const truyen = await Promise.all(tr.CAP.map(async (c) => tr.parseStories(await (await fetch(tr.storyFile(c), { cache: 'no-store' })).text())));
+check('truyện: số truyện mỗi cấp', truyen.map((l) => l.length), [10, 10, 15, 20, 25, 26]);
+check('truyện: tổng số câu hỏi', truyen.flat().reduce((n, s) => n + s.questions.length, 0), 547);
+check('truyện: câu nào cũng đủ 4 lựa chọn và đáp án đúng nằm trong đó', truyen.flat().flatMap((s) => s.questions).filter((q) => q.options.length !== 4 || !q.options.some((o) => o.key === q.key)).length, 0);
+check('truyện: số đoạn chữ, pinyin, dịch khớp nhau', truyen.flat().filter((s) => !s.text.length || s.text.length !== s.pinyin.length || s.text.length !== s.dich.length).map((s) => s.zh), []);
+check('truyện: mã câu không trùng', new Set(truyen.flatMap((l, i) => tr.storySections(i + 1, l)).flatMap((s) => s.qs.map((x) => x.item.id))).size, 547);
+const ck = await import('./js/cuoikhoa.js');
+const cuoi = [];
+for (const [cap, n] of Object.entries(ck.SO_DE)) for (let de = 1; de <= n; de++) cuoi.push(ck.finalSection(+cap, de, ck.parseFinal(await (await fetch(ck.examFile(+cap, de), { cache: 'no-store' })).text())));
+const cuoiQs = cuoi.flatMap((s) => s.qs);
+check('cuối khóa: đủ 45 đề, 6221 câu', [cuoi.length, cuoiQs.length], [45, 6221]);
+check('cuối khóa: đáp án nằm trong lựa chọn, không lựa chọn nào trùng', cuoiQs.filter((x) => !x.q.options.some((o) => o.key === x.q.keys[0]) || new Set(x.q.options.map((o) => o.text)).size !== x.q.options.length).length, 0);
+check('cuối khóa: câu đọc hiểu nào cũng có bài đọc', cuoi.filter((s) => s.qs.filter((x) => x.item.passage).length < 4).length, 0);
+check('cuối khóa: mã câu không trùng', new Set(cuoiQs.map((x) => x.item.id)).size, 6221);
+const ketQuaDe = [{ kind: 'thi', deck: 'hsk/HSK 1 · đề 1', given: '150/170', ok: true }, { kind: 'thi', deck: 'hsk/HSK 1 · đề 2', given: '100/170', ok: false }];
+const dung = ck.standing(ketQuaDe, 1);
+check('cuối khóa: đỗ, trượt, chưa làm', dung.map((x) => [x.tried, x.passed]), [[true, true], [true, false], [false, false], [false, false], [false, false]]);
+check('cuối khóa: ưu tiên đề chưa làm rồi tới đề trượt', [ck.pickFinal(dung, () => 0), ck.pickFinal(dung.map((x) => ({ ...x, tried: true, passed: x.de !== 2 })), () => 0)], [3, 2]);
+const lrm = await import('./js/lr.js');
+const lay = async (p) => (await fetch(p, { cache: 'reload' })).text();
+const lrDem = { bai: 0, cau: 0, loi: [] };
+for (const ky of ['Listening', 'Reading']) for (let dot = 1; dot <= lrm.DOT; dot++) {
+  const [texts, questions, gaps, plans] = await Promise.all([lay(lrm.fileOf(ky, dot, lrm.KY[ky].nguon)), lay(lrm.fileOf(ky, dot, 'Questions')), lay(lrm.fileOf(ky, dot, 'Completion')), ky === 'Listening' && lrm.CO_SO_DO.includes(dot) ? lay(lrm.planFile(dot)) : '']);
+  const list = lrm.build(ky, dot, { texts, questions, gaps, plans: lrm.parsePlans(plans) });
+  lrDem.bai += list.length;
+  const qs = list.flatMap((x) => x.section.qs);
+  lrDem.cau += qs.length;
+  if (new Set(qs.map((e) => e.item.id)).size !== qs.length) lrDem.loi.push(`${ky} ${dot}: trùng mã`);
+  for (const e of qs) {
+    if (e.q.kind === 'mc' && !(e.q.keys.every((k) => e.q.options.some((o) => o.key === k)))) lrDem.loi.push(`${e.item.id}: đáp án lạ`);
+    if (/label/i.test(e.raw.dang || e.raw.limit) && !e.hinh) lrDem.loi.push(`${e.item.id}: thiếu sơ đồ`);
+  }
+}
+check('IELTS nghe đọc: 200 bài, 1254 câu, đủ đáp án và sơ đồ', [lrDem.bai, lrDem.cau, lrDem.loi.slice(0, 5)], [200, 1254, []]);
+check('IELTS điền từ: số viết chữ nhận cả chữ số', [lrm.asNumber('thirty-eight'), lrm.asNumber('two'), lrm.asNumber('glass')], ['38', '2', '']);
+check('IELTS đọc lời thoại: tách người nói và từng câu', lrm.lines('MARA: Fine. Osaka?\nThat is all.').map((x) => `${x.who}|${x.say}`), ['MARA|Fine.', 'MARA|Osaka?', '|That is all.']);
+const trua = new Date(2026, 11, 23, 12).getTime();
+const nop = [{ kind: 'thi', deck: 'hsk/HSK 1 · đề 1', given: '1/170', ok: false, at: trua }];
+check('cuối khóa: đề nộp hôm nay bị khóa, sang ngày mở lại', [ck.standing(nop, 1, trua + 3600000)[0].today, ck.standing(nop, 1, trua + 12 * 3600000)[0].today], [true, false]);
+check('cuối khóa: không bốc đề đã nộp hôm nay, hết đề thì 0', [ck.pickFinal(dung.map((x) => ({ ...x, today: x.de === 3 })), () => 0), ck.pickFinal(dung.map((x) => ({ ...x, today: true })), () => 0)], [4, 0]);
 check('bảng bài nối không thành từ vựng',parseVocab('| Từ | Nghĩa |\n|---|---|\n| 1. 友好 | A. chân chính |\n| 朋友 | bạn |').map((e) => e.word), ['朋友']);
 check('bảng nối có cột a b c cũng không thành từ vựng', parseVocab('| STT | Từ | | Nghĩa |\n|---|---|---|---|\n| 1 | 邮箱 | a | Đi công tác |').length, 0);
 const am = [{ word: '他', pinyin: 'tā', meaning: 'anh ấy' }, { word: '她', pinyin: 'tā', meaning: 'cô ấy' }, ...[1, 2, 3, 4].map((i) => ({ word: `v${i}`, pinyin: `p${i}`, meaning: `n${i}` }))];
@@ -298,7 +339,7 @@ for (const deck of buildDecks(list)) {
   const doc = async (p) => (await fetch(p, { cache: 'no-store' })).text();
   const loi = [];
   let diem = 0;
-  for (const h of [1, 2, 3, 4, 5]) for (const c of [1, 2, 3, 4, 5]) {
+  for (const h of [1, 2, 3, 4, 5, 6]) for (const c of [1, 2, 3, 4, 5]) {
     const points = np.parseLyThuyet(await doc(`noidung/hsk/TuVung_NguPhap_HSK${h}_ChuDe${c}.md`));
     const bai = np.parseBai(await doc(`noidung/nguphap/HSK${h}_ChuDe${c}.txt`));
     for (const p of points) {
@@ -314,9 +355,18 @@ for (const deck of buildDecks(list)) {
       }
     }
   }
-  check('ngữ pháp HSK: đủ 306 điểm, mỗi điểm 30 câu hợp lệ', [diem, loi.slice(0, 20)], [306, []]);
+  check('ngữ pháp HSK: đủ 386 điểm, mỗi điểm 30 câu hợp lệ', [diem, loi.slice(0, 20)], [386, []]);
   const ba = np.tienDo([{ so: '1' }, { so: '2' }, { so: '3' }], 'd', new Set(['d|np-1-1', 'd|np-1-2', 'd|np-1-3']));
   check('ngữ pháp: xong điểm trước mới mở điểm sau', ba.map((p) => [p.mo, p.xong]), [[true, true], [true, false], [false, false]]);
+}
+{
+  const nh = await import('./js/nhac.js');
+  const sai = nh.BAI.flatMap((b) => b.doan.flatMap((d, i) => [
+    ...(d.o.length === d.hopAm.length ? [] : [`${b.id} đoạn ${i + 1}: số hợp âm`]),
+    ...d.o.filter((o) => nh.phach(o).reduce((s, p) => s + p.dai, 0) !== 4 || nh.phach(o).some((p) => Number.isNaN(p.not))).map((o) => `${b.id} đoạn ${i + 1}: ${o}`),
+  ]));
+  check('nhạc nền: mỗi ô nhịp đủ 4 phách', sai, []);
+  check('nhạc nền: mỗi bài dài 3-4 phút', nh.BAI.map((b) => { const d = nh.soan(b).dai; return d >= 180 && d <= 240; }), nh.BAI.map(() => true));
 }
 window.ketQua = { total, fail, cau, co, report, dang, bo };
 out.insertAdjacentHTML('afterbegin', `<h2 class="${fail ? 'no' : 'ok'}">${total - fail}/${total} phép thử đạt</h2>`);

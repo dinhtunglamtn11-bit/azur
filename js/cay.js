@@ -258,7 +258,7 @@ function seedOnly(s, roots) {
   if (roots > 0.1) rootSystem(s, roots * 0.3, 3, 0);
 }
 
-// ---------- năm loài, năm khung cảnh ----------
+// ---------- sáu loài, sáu khung cảnh ----------
 const DARK_BARK = ['#2a1a14', '#3a261c', '#4e3426', '#684732', '#82603f'];
 const WARM_BARK = ['#4a2a17', '#5f371d', '#7a4a27', '#976034', '#b47c45'];
 export const SPECIES = [
@@ -272,8 +272,10 @@ export const SPECIES = [
     soil: ['#6d5a52', '#5b4a44', '#493b37'], grass: ['#ffffff', '#e6eff8', '#c5d6e8'], leaf: ['#0f2f2c', '#17433a', '#215a46', '#2f7354', '#458c62', '#6aa877'], bark: DARK_BARK, bloom: ['#ff8a7a', '#e8433a', '#a8221f'], fall: ['#ffffff', '#e6eff8', '#d0dfee'] },
   { id: 'da', ten: 'Đa cổ thụ', canh: 'Đêm trăng', night: true, sky: ['#0d1236', '#161d4a', '#222c62', '#34407a', '#4d5890'], far: ['#3a4478', '#2f3866', '#272f58'], mid: ['#263e5c', '#1f334d', '#1a2b42'], near: ['#23483f', '#1d3b35', '#18312d'],
     soil: ['#4a3430', '#3d2b29', '#312221'], grass: ['#4f8a55', '#386842', '#264a32'], leaf: ['#0c2a22', '#143c2c', '#1e5236', '#2c6a40', '#40844a', '#62a258'], bark: ['#33231f', '#48322a', '#614536', '#7c5b45', '#997558'], bloom: ['#ffe9a0', '#ffc24a', '#e07a24'], fall: ['#fff3a0', '#d8ff8a', '#ffe066'] },
+  { id: 'hanh', ten: 'Ngân hạnh', canh: 'Hoàng hôn', sky: ['#4b4a8a', '#8a679c', '#d57f8c', '#f4a873', '#ffd99a'], far: ['#a87f9e', '#946d90', '#825d82'], mid: ['#8f6a72', '#7d5a63', '#6d4d57'], near: ['#a98a3c', '#937530', '#7f6327'],
+    soil: ['#73482e', '#623b25', '#502f1d'], grass: ['#f2cd4a', '#cfa52e', '#a27f22'], leaf: ['#7a5a0c', '#a47d10', '#cfa214', '#ecc31f', '#ffdc3d', '#fff08a'], bark: DARK_BARK, bloom: ['#ffffff', '#ffe9f0', '#f3b9cc'], fall: ['#ffdc3d', '#ecc31f', '#fff08a'] },
 ];
-export const speciesOf = (level) => SPECIES[Math.max(0, Math.min(4, level - 1))];
+export const speciesOf = (level) => SPECIES[Math.max(0, Math.min(5, level - 1))];
 
 function backdrop(sp) {
   const s = surface();
@@ -401,7 +403,7 @@ export const stageIndex = (t, full) => (full ? 5 : t < 0.015 ? 0 : t < 0.12 ? 1 
 const SQUIRREL = [['......oo.', '.....oooo', '.oo..oo..', 'okoo.oo..', 'oooooo...', '.ooooo...', '..o..o...'], ['......oo.', '.....oooo', '.oo..oo..', 'okoo.oo..', 'oooooo...', '.ooooo...', '.o....o..']];
 const CRANE = [['....w.......', '...ww.......', 'r.wwwww.....', '.wwwwwwwwkk.', '....www.....', '............'], ['............', '............', 'r.wwwww.....', '.wwwwwwwwkk.', '...wwww.....', '....ww......']];
 const HINT = ['Chạm cho hạt nảy lên', 'Chạm để tưới nước', 'Chạm để rung cây', 'Chạm cành để xem chủ đề, chạm cỏ để gọi chim'];
-const SPECIAL = { dao: 'Chạm trời để tung hoa đào', lieu: 'Chạm mặt hồ để cho cá ăn', phong: 'Chạm cỏ để gọi sóc', tung: 'Chạm trời để gọi hạc', da: 'Chạm thân cây để thắp, tắt đèn' };
+const SPECIAL = { dao: 'Chạm trời để tung hoa đào', lieu: 'Chạm mặt hồ để cho cá ăn', phong: 'Chạm cỏ để gọi sóc', tung: 'Chạm trời để gọi hạc', da: 'Chạm thân cây để thắp, tắt đèn', hanh: 'Chạm trời để trút lá vàng' };
 
 export const hintFor = (level, stage) => (stage >= 4 ? `${SPECIAL[speciesOf(level).id]} · chạm cành để xem chủ đề` : HINT[stage]);
 
@@ -482,6 +484,7 @@ export function treeScene(level, topics, roots, bloom = [], names = []) {
       if (stage >= 4 && sp.id === 'phong' && y > 130) { squirrel = -10; return 'Sóc chạy đi nhặt hạt.'; }
       if (stage >= 4 && sp.id === 'tung' && y < 90) { crane = -12; return 'Hạc bay qua đỉnh núi.'; }
       if (stage >= 4 && sp.id === 'dao' && y < 90) { fx.emit(50, () => fall(Math.random() * W, Math.random() * 50)); return 'Mưa hoa đào.'; }
+      if (stage >= 4 && sp.id === 'hanh' && y < 90) { fx.emit(60, () => fall(Math.random() * W, Math.random() * 50)); return 'Mưa lá vàng.'; }
       fx.shake();
       if (!sp.night && sp.id !== 'tung') fx.emit(6 + stage * 3, () => { const c = crown(); return fall(c.x + (Math.random() - 0.5) * c.r * 2, c.y); });
       return `${sp.ten} rung rinh.`;
