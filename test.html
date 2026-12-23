@@ -7,10 +7,12 @@
 <div id="out"></div>
 <script type="module">
 import { theme, SETTINGS } from './js/caidat.js';
+import { buildRound, wordStates, statusOf, pickWords } from './js/tuvung.js';
 import { parseDeck, fnv1a, readItems } from './js/docfile.js';
 import { buildDecks, titleFromText } from './js/thuvien.js';
 import { classify, grade, norm, questionsOf, toneMarks } from './js/cham.js';
 import { parseVocab, makeDict, lookupAt } from './js/tudien.js';
+import { markdown, cells } from './js/md.js';
 import { fromSection, fromVocab, spokenPassage } from './js/nghe.js';
 import { score, targetMask, writable, PASS } from './js/viet.js';
 import { sectionProgress, topicProgress, rootProgress, pickExam } from './js/tiendo.js';
@@ -22,7 +24,7 @@ import { planDay, studyDays, levelsOn, wordsOfDay, dayPower } from './js/lich.js
 import { makeCode, readCode, newNonce, rewardFor, balance } from './js/xu.js';
 import { stats, backup, readBackup } from './js/thongke.js';
 import { XU, BAI } from './js/cauhinh.js';
-import { loadStrokes, medians, writer } from './js/netchu.js';
+import { loadStrokes, medians, gradeStrokes } from './js/netchu.js';
 
 const out = document.getElementById('out');
 let fail = 0, total = 0;
@@ -164,6 +166,35 @@ if (luu === null) localStorage.removeItem('azur.caidat'); else localStorage.setI
 
 const hocNgay = (n, dung) => dayPower(Array.from({ length: n }, (_, i) => ({ ok: i < dung })));
 check('lịch: mức nước theo số câu, chấm vàng khi đúng từ 90%', [hocNgay(0, 0).muc, hocNgay(19, 19).muc, hocNgay(20, 0).muc, hocNgay(50, 45).muc, hocNgay(100, 89).muc, hocNgay(50, 45).vang, hocNgay(100, 89).vang, hocNgay(5, 5).vang], [0, 1, 2, 3, 4, true, false, false]);
+const tuMau = Array.from({ length: 40 }, (_, i) => ({ word: `w${i}`, pinyin: `p${i}`, meaning: `m${i}` }));
+const lanDung = (word, n) => Array.from({ length: n }, (_, i) => ({ qid: `tu-${word}`, ok: true, kind: 'mc', at: new Date(2026, 0, i + 1).getTime() }));
+const rowsTu = [...lanDung('w0', 1), ...lanDung('w1', 3), ...lanDung('w2', 4), { qid: 'tu-w5', ok: false, kind: 'mc', at: 9 }];
+const luot = buildRound({ vocab: tuMau, rows: rowsTu, size: 30, ng: 'Trung', lang: 'zh', hear: true });
+check('luyện từ: đủ số từ, từ sai được chọn trước, từ đã thuộc để sau', [luot.length, pickWords(tuMau, wordStates(rowsTu), 20)[0].word, pickWords(tuMau, wordStates(rowsTu), 20).some((w) => w.word === 'w1'), statusOf(wordStates(rowsTu).get('w1'))], [30, 'w5', false, 'thuoc']);
+const can = buildRound({ vocab: tuMau.slice(0, 4), rows: [...lanDung('w1', 2), ...lanDung('w2', 4)], size: 20, ng: 'Trung', lang: 'zh', hear: true });
+const loai = Object.fromEntries(can.map((e) => [e.item.id, e.section.title]));
+check('luyện từ: độ khó theo số lần đúng, đáp án chấm đúng', [loai['tu-w0'], loai['tu-w1'], loai['tu-w2'], can.filter((e) => e.q.kind === 'mc').every((e) => e.q.keys.length === 1), grade(can.find((e) => e.item.id === 'tu-w2').q, ['p2'])], ['Chọn nghĩa', 'Nghe, chọn từ', 'Gõ pinyin', true, true]);
+check('bảng: \\| nằm trong ô, không tách cột', [markdown('| A | B | C |\n|---|---|---|\n| 爸爸｜爸 | bàba \\| bà | bố |').match(/<td>.*?<\/td>/g)], [['<td>爸爸｜爸</td>', '<td>bàba | bà</td>', '<td>bố</td>']]);
+check('gạch đầu dòng thành danh sách, không lộ dấu -', markdown('- một\n- **hai**\nba'), '<ul><li>một</li><li><b>hai</b></li></ul><p>ba</p>');
+check('<br> trong ô thành xuống dòng, thẻ khác vẫn bị thoát', markdown('a<br>b <img>'), '<p>a<br>b &#60;img&#62;</p>');
+check('bảng nằm trong khối ``` vẫn thành bảng', /<table>/.test(markdown('```\n| a | b |\n```')), true);
+check('bảng bài nối không thành từ vựng',parseVocab('| Từ | Nghĩa |\n|---|---|\n| 1. 友好 | A. chân chính |\n| 朋友 | bạn |').map((e) => e.word), ['朋友']);
+check('bảng nối có cột a b c cũng không thành từ vựng', parseVocab('| STT | Từ | | Nghĩa |\n|---|---|---|---|\n| 1 | 邮箱 | a | Đi công tác |').length, 0);
+const am = [{ word: '他', pinyin: 'tā', meaning: 'anh ấy' }, { word: '她', pinyin: 'tā', meaning: 'cô ấy' }, ...[1, 2, 3, 4].map((i) => ({ word: `v${i}`, pinyin: `p${i}`, meaning: `n${i}` }))];
+check('nghe: từ đọc giống nhau không cùng nằm trong lựa chọn', [fromVocab(am).find((x) => x.item.id === 'nghe-他').q.options.some((o) => o.text === 'cô ấy'), buildRound({ vocab: am, rows: lanDung('他', 2), size: 6, ng: 'Trung', lang: 'zh', hear: true }).find((e) => e.item.id === 'tu-他').q.options.some((o) => o.text === '她')], [false, false]);
+const dong = [{ word: 'auto', pinyin: '', meaning: 'xe' }, { word: 'voiture', pinyin: '', meaning: 'xe' }];
+check('gõ từ: nhận cả từ cùng nghĩa', grade(buildRound({ vocab: dong, rows: lanDung('auto', 4).map((r) => ({ ...r, at: 1 })), size: 1, ng: 'Pháp', lang: 'fr', hear: false })[0].q, ['voiture']), true);
+check('loa: chỉ đọc chữ, bỏ dấu', ['爸爸 / 爸', 'không, chẳng.', 'ami(e) - n.', "l'eau", 'grand-père…', '～です'].map((await import('./js/doc.js')).chiChu), ['爸爸 爸', 'không chẳng', 'ami n', "l'eau", 'grand-père', 'です']);
+const { facts, plan: gop, packets } = await import('./js/gop.js');
+const may = (o) => ({ luot: [], xu: [], so: [], xoa: {}, xem: [], ...o });
+const L1 = { qid: 'a', kind: 'mc', ok: true, at: 1000 };
+const C1 = { type: 'thuong', xu: 2, qid: 'a', at: 1000 };
+const gopA = gop(may({ luot: [L1], xu: [{ ...C1, id: 1 }] }), [...facts(may({ luot: [L1, { ...L1, at: 2000 }], xu: [{ ...C1, at: 5000, xu: 3 }], xem: ['d|tu'] })).values()]);
+check('đồng bộ: gộp không nhân đôi', [gopA.luot.length, gopA.xuThem.length, gopA.xuSua.map((r) => [r.id, r.xu]), gopA.xem], [1, 0, [[1, 3]], ['d|tu']]);
+const S1 = { key: 'kho|tu-a', deck: 'kho', qid: 'tu-a', at: 100 };
+check('đồng bộ: bỏ lưu ở máy kia thì bỏ theo', [...gop(may({ so: [S1] }), [['xoa', { key: S1.key, at: 200 }]]).soBo], [S1.key]);
+check('đồng bộ: mục đã bỏ không sống lại, lưu lại sau thì có', [gop(may({ xoa: { [S1.key]: 200 } }), [['so', S1]]).so.size, gop(may({ xoa: { [S1.key]: 200 } }), [['so', { ...S1, at: 300 }]]).so.size], [0, 1]);
+check('đồng bộ: nhiều dòng thì chia gói', packets(Array.from({ length: 5 }, (_, i) => ['luot', { at: i }]), 20).length > 1, true);
 const sec = { qs: questionsOf({ type: 'tracnghiem', title: '', items: [1, 2, 3, 4, 5].map((n) => ({ id: `c${n}`, text: 'x', options: [{ key: 'A', text: 'a' }, { key: 'B', text: 'b' }], answer: 'A' })) }) };
 check('bài đạt khi đúng 80% số câu', [sectionProgress(sec, new Set(['c1', 'c2', 'c3'])).passed, sectionProgress(sec, new Set(['c1', 'c2', 'c3', 'c4'])).passed], [false, true]);
 check('tiến độ chủ đề và rễ', [topicProgress({ sections: [sec, sec] }, new Set(['c1', 'c2'])), rootProgress([{ word: '我' }, { word: '你' }], new Set(['viet-我']))], [0.5, 0.5]);
@@ -175,13 +206,11 @@ check('bài kiểm tra không vượt số lượt', pickExam([big(20), big(20),
 const strokes = await loadStrokes();
 const big1 = medians(strokes['大']);
 const big2 = medians(strokes['太']);
-const all = (lines) => { const w = writer(lines); const got = lines.map((l) => w.add(l)); return [got.every((x) => x === 'ok'), w.done]; };
-check('viết đúng thứ tự nét thì đạt', all(big1), [true, true]);
-const w2 = writer(big2);
-big1.forEach((l) => w2.add(l));
-check('đại và thái không còn lẫn', [w2.done, w2.next], [false, 3]);
-check('sai thứ tự, ngược chiều', [writer(big1).add(big1[2]), writer(big1).add([...big1[0]].reverse())], [{ sau: 3 }, 'nguoc']);
-check('viết lệch ít vẫn nhận, lệch nhiều thì không', [writer(big1).add(big1[0].map(([x, y]) => [x + 7, y - 6])), writer(big1).add(big1[0].map(([x, y]) => [x + 30, y + 30]))], ['ok', 'sai']);
+const cham = (nets, mau) => { const r = gradeStrokes(nets, mau); return [r.pct, r.marks]; };
+check('viết đúng thứ tự nét thì đạt 100%', cham(big1, big1), [100, ['ok', 'ok', 'ok']]);
+check('đại và thái không còn lẫn: thiếu một nét thì không đủ 100%', [gradeStrokes(big1, big2).pct, gradeStrokes(big2, big1).pct], [75, 75]);
+check('sai thứ tự, ngược chiều bị trừ phần trăm', [cham([big1[2], big1[0], big1[1]], big1), cham([[...big1[0]].reverse(), big1[1], big1[2]], big1)], [[67, ['thutu', 'ok', 'ok']], [67, ['nguoc', 'ok', 'ok']]]);
+check('viết lệch ít vẫn nhận, lệch nhiều thì không', [gradeStrokes(big1.map((l) => l.map(([x, y]) => [x + 7, y - 6])), big1).pct, gradeStrokes(big1.map((l) => l.map(([x, y]) => [x + 30, y + 30])), big1).pct, gradeStrokes([], big1).pct], [100, 0, 0]);
 
 // ----- thi thử -----
 const mk = (kind, id, extra = {}) => ({ item: { id }, q: { kind, ...extra } });
@@ -263,6 +292,31 @@ for (const deck of buildDecks(list)) {
     if (['noi', 'sapxep'].includes(s.type) && xem.length) bo.push(`XEM ${s.file} ${s.num} [${s.type}] ${xem.length}/${s.items.length} ⇒ ${xem[0].item.text.slice(0, 30)} ⇒ ${xem[0].item.answer.slice(0, 40)}`);
   }
   report.push(...d.errors);
+}
+{
+  const np = await import('./js/nguphap.js');
+  const doc = async (p) => (await fetch(p, { cache: 'no-store' })).text();
+  const loi = [];
+  let diem = 0;
+  for (const h of [1, 2, 3, 4, 5]) for (const c of [1, 2, 3, 4, 5]) {
+    const points = np.parseLyThuyet(await doc(`noidung/hsk/TuVung_NguPhap_HSK${h}_ChuDe${c}.md`));
+    const bai = np.parseBai(await doc(`noidung/nguphap/HSK${h}_ChuDe${c}.txt`));
+    for (const p of points) {
+      diem += 1;
+      const ten = `HSK${h} CĐ${c} điểm ${p.so}`;
+      if (!bai.has(p.so)) { loi.push(`${ten}: thiếu bài`); continue; }
+      const quiz = np.makeQuiz(p, bai.get(p.so));
+      if (quiz.length !== 30 || new Set(quiz.map((x) => x.item.id)).size !== 30) loi.push(`${ten}: ${quiz.length} câu`);
+      for (const { q, item } of quiz) {
+        if (q.kind === 'mc' && (q.options.length !== 4 || new Set(q.options.map((o) => o.text)).size !== 4 || !q.keys[0])) loi.push(`${ten} ${item.id}: lựa chọn`);
+        if (q.kind === 'order' && [...q.tokens.join('')].sort().join('') !== [...q.accept[0]].sort().join('')) loi.push(`${ten} ${item.id}: xếp câu`);
+        if (q.kind === 'order' && q.accept.some((a) => [...a].sort().join('') !== [...q.accept[0]].sort().join(''))) loi.push(`${ten} ${item.id}: cách xếp khác sai chữ`);
+      }
+    }
+  }
+  check('ngữ pháp HSK: đủ 306 điểm, mỗi điểm 30 câu hợp lệ', [diem, loi.slice(0, 20)], [306, []]);
+  const ba = np.tienDo([{ so: '1' }, { so: '2' }, { so: '3' }], 'd', new Set(['d|np-1-1', 'd|np-1-2', 'd|np-1-3']));
+  check('ngữ pháp: xong điểm trước mới mở điểm sau', ba.map((p) => [p.mo, p.xong]), [[true, true], [true, false], [false, false]]);
 }
 window.ketQua = { total, fail, cau, co, report, dang, bo };
 out.insertAdjacentHTML('afterbegin', `<h2 class="${fail ? 'no' : 'ok'}">${total - fail}/${total} phép thử đạt</h2>`);

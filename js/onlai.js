@@ -41,7 +41,7 @@ export async function resolve(items, load) {
         if (entry.q.kind === 'match') for (const l of entry.q.left) ids.set(l.id, { entry, left: l });
         else ids.set(entry.item.id, { entry });
       }
-      cache.set(item.deck, (c = { ids, vocab: got.vocab, byWord: new Map(got.vocab.map((w) => [w.word, w])), meanings: new Map(), boards: new Map(), heard: false }));
+      cache.set(item.deck, (c = { ids, grammar: got.np, vocab: got.vocab, byWord: new Map(got.vocab.map((w) => [w.word, w])), meanings: new Map(), boards: new Map(), heard: false }));
     }
     if (item.qid.startsWith('viet-')) {
       const word = c.byWord.get(item.qid.slice(5));
@@ -67,6 +67,10 @@ export async function resolve(items, load) {
     if (item.qid.startsWith('nghe-') && !c.heard) {
       for (const entry of fromVocab(c.vocab)) c.ids.set(entry.item.id, { entry });
       c.heard = true;
+    }
+    if (item.qid.startsWith('np-') && !c.np) {
+      c.np = true;
+      for (const entry of (await c.grammar?.()) || []) c.ids.set(entry.item.id, { entry });
     }
     const hit = c.ids.get(item.qid);
     if (!hit) continue;

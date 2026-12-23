@@ -1,0 +1,264 @@
+## 1
+S 我 学 了 三 年 汉语。|Tôi học tiếng Hán ba năm.
+S 他 睡 了 八 个 小时。|Anh ấy ngủ tám tiếng.
+S 请 等 五 分钟。|Xin đợi năm phút.
+S 我们 休息 一 天。|Chúng tôi nghỉ một ngày.
+S 她 在 北京 住 了 两 个 月。|Cô ấy ở Bắc Kinh hai tháng.
+S 我 每天 运动 半 个 小时。|Mỗi ngày tôi tập nửa tiếng.
+S 会议 开 了 两 个 小时。|Họp hai tiếng.
+S 他 病 了 一 个 星期。|Anh ấy ốm một tuần.
+S 我 等 了 你 很 长 时间。|Tôi đợi bạn lâu lắm.
+S 这 本 书 我 看 了 三 天。|Sách này tôi đọc ba ngày.
+S 爸爸 工作 了 二十 年。|Bố làm việc 20 năm.
+S 你 走 了 多长 时间？|Bạn đi mất bao lâu?
+G 我学汉语学了两___。（năm）|Học hai năm.|年|个 号 点
+G 请等我十分___。|Đợi tôi 10 phút.|钟|点 时 间
+G 他睡了九个小___。|Ngủ 9 tiếng.|时|钟 间 刻
+G 我们放假放了一个星___。|Nghỉ một tuần.|期|天 月 年
+G 她看书看___两个小时。|Đọc hai tiếng.|了|吗 呢 的话
+G 我在这儿住了三___月。|Ở đây 3 tháng.|个|号 天 次
+G 这个电影两个___时。|Phim dài 2 tiếng.|小|点 大 半
+G 他每天走路走半___小时。|Mỗi ngày đi bộ nửa tiếng.|个|本 次 天
+X 我两个小时睡了。|我睡了两个小时。|Thời lượng đứng sau động từ.
+X 请等分钟五。|请等五分钟。|Số đứng trước đơn vị.
+X 我学了汉语三个年。|我学了三年汉语。|年 không dùng lượng từ 个.
+## 2
+S 他 五 点 就 起床 了。|Mới 5 giờ anh ấy đã dậy.
+S 他 十 点 才 起床。|Mãi 10 giờ anh ấy mới dậy.
+S 我们 都 喜欢 他。|Chúng tôi đều thích anh ấy.
+S 你 来 得 正好。|Bạn đến đúng lúc.
+S 电影 七 点 才 开始。|7 giờ phim mới chiếu.
+S 她 很 早 就 走 了。|Cô ấy đi từ sớm.
+S 我 下 了 课 就 回家。|Tan học tôi về ngay.
+S 三天 才 做完。|Ba ngày mới làm xong.
+S 这 件 衣服 大小 正好。|Áo này vừa khít.
+S 一个小时 就 到 了。|Chỉ một tiếng đã đến.
+S 你 怎么 现在 才 来？|Sao giờ mới đến?
+S 他 昨天 就 知道 了。|Hôm qua anh ấy đã biết.|昨天 他 就 知道 了。
+G 才七点，他___来了。（sớm）|Mới 7 giờ đã đến.|就|才 却又 都才
+G 八点上课，他九点___来。（muộn）|9 giờ mới đến.|才|就 都 已经就
+G 很简单，我一看___懂了。|Xem cái là hiểu.|就|才 都要 再
+G 钱___好，不多也不少。|Tiền vừa đủ.|正|就很 才是 都很
+G 我们班同学___是越南人。|Cả lớp đều người Việt.|都|才 就很 正
+G 怎么今天___告诉我？（muộn）|Sao hôm nay mới nói?|才|就 都 正
+G 别急，吃了饭___走。|Ăn xong hãy đi.|再|才就 又 都
+G 十八岁她___工作了。（sớm）|18 tuổi đã đi làm.|就|才 都要 正
+X 他十点才起床了。|他十点才起床。|Câu với 才 thường không dùng 了.
+X 就他五点起床了。|他五点就起床了。|就 đứng trước động từ.
+X 我们喜欢都他。|我们都喜欢他。|都 đứng trước động từ.
+## 3
+S 我 一 到 家 就 睡觉。|Tôi vừa về nhà là ngủ.
+S 他 一 看 书 就 头疼。|Cứ đọc sách là anh ấy đau đầu.
+S 天 一 亮 我 就 起床。|Trời vừa sáng tôi dậy.
+S 她 一 回来 就 做饭。|Cô ấy vừa về là nấu cơm.
+S 我 一 喝 咖啡 就 睡不着。|Hễ uống cà phê là tôi mất ngủ.
+S 老师 一 说，我 就 懂 了。|Thầy vừa nói là tôi hiểu.
+S 一 下课，他 就 跑 了。|Vừa tan học là nó chạy.
+S 爸爸 一 下班 就 回家。|Tan làm là bố về.
+S 春天 一 来，花 就 开 了。|Xuân đến là hoa nở.
+S 他 一 听 就 笑 了。|Anh ấy nghe cái là cười.
+S 我 一 累 就 想 睡。|Tôi hễ mệt là buồn ngủ.
+S 一 出门 就 下雨 了。|Vừa ra khỏi cửa là mưa.
+G 我___看见他就高兴。|Cứ thấy anh ấy là tôi vui.|一|才 又 都
+G 他一起床___喝水。|Vừa dậy là uống nước.|就|才 但 却
+G 孩子一看见妈妈___哭了。|Thấy mẹ là khóc.|就|才 却是 但
+G 我___喝酒就脸红。|Uống rượu là đỏ mặt.|一|都 又 才
+G 一放假，我___回老家。|Nghỉ là tôi về quê.|就|才 但 却
+G 天气___冷，他就感冒。|Trời lạnh là anh ấy cảm.|一|就 才 都是
+G 她一回家就开___电视。|Về là mở tivi.|开|着过 得 地
+G 他一学___会。|Học cái là biết.|就|但 却 才不
+X 我就一到家睡觉。|我一到家就睡觉。|Mẫu: 一 + V1 + 就 + V2.
+X 他一看书才头疼。|他一看书就头疼。|一 đi với 就.
+X 天亮一我就起床。|天一亮我就起床。|一 đứng trước động từ.
+## 4
+S 不一会儿，他 就 回来 了。|Chẳng mấy chốc anh ấy về.
+S 雨 不一会儿 就 停 了。|Mưa một lúc là tạnh.
+S 他 不一会儿 就 睡着 了。|Một lát anh ấy đã ngủ.
+S 不一会儿，菜 就 做好 了。|Chốc lát món đã xong.
+S 孩子 不一会儿 又 哭 了。|Một lát đứa bé lại khóc.
+S 我们 不一会儿 就 到 了。|Chúng tôi một lát là đến.
+S 不一会儿，天 黑 了。|Một lát trời tối.
+S 她 不一会儿 就 把 作业 写完 了。|Một lát cô ấy đã làm xong bài.
+S 不一会儿，客人 都 走 了。|Một lát khách về hết.
+S 水 不一会儿 就 开 了。|Nước một lát là sôi.
+S 他 出去 了 不一会儿。|Anh ấy ra ngoài chưa lâu.
+S 不一会儿，老师 进来 了。|Một lát sau thầy vào.
+G 别走，他不一___儿就来。|Đừng đi, lát nữa anh ấy đến.|会|样 点 共
+G ___一会儿，汽车就来了。|Chẳng bao lâu xe đến.|不|没 别 很
+G 饭不一会儿___做好了。|Một lát cơm xong.|就|才 但 却
+G 他太累了，不一会儿就睡___了。|Một lát ngủ mất.|着|过 得 地
+G 不___会儿，太阳就出来了。|Lát sau nắng lên.|一|两个 几个 半个
+G 雪下得很大，不一会儿地上___白了。|Một lát đất trắng xoá.|就|才 但 却
+G 不一会___，她笑了。|Một lát cô ấy cười.|儿|个 子 的
+G 他跑得快，不一会儿就看___见了。|Một lát không thấy nữa.|不|没 别 很
+X 他一不会儿就回来了。|他不一会儿就回来了。|Cụm cố định là 不一会儿.
+X 不一会儿才他就到了。|不一会儿他就到了。|不一会儿 đi với 就.
+X 他就回来不一会儿了的。|他不一会儿就回来了。|不一会儿 đứng trước 就.
+## 5
+S 天气 越来越 冷。|Trời càng ngày càng lạnh.
+S 她 越来越 漂亮 了。|Cô ấy ngày càng xinh.
+S 雨 越 下 越 大。|Mưa càng lúc càng to.
+S 我 越来越 喜欢 汉语。|Tôi ngày càng thích tiếng Hán.
+S 他 越 说 越 快。|Anh ấy càng nói càng nhanh.
+S 东西 越来越 贵。|Đồ ngày càng đắt.
+S 越 多 越 好。|Càng nhiều càng tốt.
+S 孩子 越来越 高 了。|Đứa bé ngày càng cao.
+S 这个 故事 越 听 越 有意思。|Chuyện càng nghe càng hay.
+S 越 忙 越 要 休息。|Càng bận càng phải nghỉ.
+S 天 越来越 长 了。|Ngày càng dài.
+S 他 越 走 越 远。|Anh ấy càng đi càng xa.
+G 生活越来___好。|Cuộc sống ngày càng tốt.|越|去 更 再
+G 汉语___学越有意思。|Tiếng Hán càng học càng thú vị.|越|更 再 又
+G 风越刮越___。|Gió càng lúc càng mạnh.|大|吹 走 是
+G 他的汉语越___越好。|Càng nói càng tốt.|说|很 是 了
+G 价钱越便宜越___。|Giá càng rẻ càng tốt.|好|看 是 买吗
+G 天气越来越___了。|Trời ngày càng nóng.|热|很热 太热 非常热
+G 越吃越想___。|Càng ăn càng muốn ăn.|吃|看 写 睡
+G 她越___越高兴。|Càng nghĩ càng vui.|想|很 是 的
+X 天气越来越很冷。|天气越来越冷。|Sau 越来越 không dùng 很.
+X 雨越大下越。|雨越下越大。|Mẫu: 越 + V + 越 + tính từ.
+X 越来越她漂亮了。|她越来越漂亮了。|Chủ ngữ đứng trước 越来越.
+## 6
+S 吃饭 以前 要 洗手。|Trước khi ăn phải rửa tay.
+S 下课 以后 我 去 找 你。|Sau giờ học tôi đến tìm bạn.
+S 睡觉 前 别 喝 咖啡。|Trước khi ngủ đừng uống cà phê.
+S 三 年 以前，我 在 北京。|Ba năm trước tôi ở Bắc Kinh.
+S 在 他 来 以前，我们 别 走。|Trước khi anh ấy đến đừng đi.
+S 毕业 以后，她 想 当 老师。|Tốt nghiệp xong cô ấy muốn làm giáo viên.
+S 回家 后 给 我 打 电话。|Về nhà rồi gọi tôi.
+S 很 久 以前，这里 没有 人。|Lâu lắm trước đây không có người ở.
+S 运动 以后 要 喝 水。|Tập xong nên uống nước.
+S 以前 他 不 喜欢 喝 茶。|Trước đây anh ấy không thích trà.
+S 从 现在 以后，我 不 抽烟 了。|Từ nay tôi không hút thuốc.
+S 一 个 星期 后 见。|Một tuần nữa gặp.
+G 上课以___，请关手机。|Trước giờ học tắt điện thoại.|前|后来 上 下
+G 下班以___，我们去喝茶。|Tan làm xong đi uống trà.|后|前个 上 下个
+G 两天___，他回来了。（về sau）|Hai ngày sau anh ấy về.|以后|以前 当时 之间
+G 来中国以___，我不会说汉语。|Trước khi đến Trung Quốc tôi không biết nói.|前|后 上 下
+G 考试___后，我们去旅游。|Thi xong đi du lịch.|以|所 可 难
+G 睡觉___洗澡。（trước）|Tắm trước khi ngủ.|前|后来 上去 下去
+G ___前我很胖，现在瘦了。|Trước đây tôi béo.|以|所 可 难
+G 他走了以___，我很想他。|Anh ấy đi rồi tôi nhớ lắm.|后|前个 上 为
+X 吃饭要洗手以前。|吃饭以前要洗手。|以前 đứng ngay sau mốc thời gian.
+X 下以后课我去找你。|下课以后我去找你。|以后 đứng sau cả cụm 下课.
+X 三年前以我在北京。|三年以前我在北京。|Từ đúng là 以前.
+## 7
+S 他 有 爸爸 那么 高。|Anh ấy cao bằng bố.
+S 这 条 鱼 有 一 米 长。|Con cá này dài đến 1 mét.
+S 妹妹 有 我 这么 高 了。|Em đã cao bằng tôi.
+S 那个 西瓜 有 十 斤 重。|Quả dưa kia nặng đến 10 cân.
+S 这里 有 北京 那么 热 吗？|Đây có nóng như Bắc Kinh không?
+S 他 没有 你 那么 忙。|Anh ấy không bận bằng bạn.
+S 房子 有 一百 平方米 大。|Nhà rộng đến 100 m².
+S 你 有 他 跑 得 快 吗？|Bạn chạy nhanh bằng anh ấy không?
+S 这 座 楼 有 五十 米 高。|Toà nhà cao đến 50 mét.
+S 弟弟 快 有 爸爸 高 了。|Em trai sắp cao bằng bố.
+S 今天 有 昨天 那么 冷 吗？|Hôm nay lạnh như hôm qua không?
+S 这个 包 有 那个 好看 吗？|Cái túi này đẹp bằng cái kia không?
+G 他___我这么高。|Anh ấy cao bằng tôi.|有|是 比 在
+G 这条河有一百米___。（rộng）|Sông rộng đến 100 m.|宽|重 贵 快
+G 他没___你那么高。|Không cao bằng bạn.|有|是 在 比
+G 那个箱子有二十公斤___。|Vali nặng đến 20 kg.|重|高 快 远
+G 你有他那___忙吗？|Bạn bận như anh ấy không?|么|样的个 个 些个
+G 这棵树有三层楼___高。|Cây cao bằng ba tầng lầu.|那么|什么 怎么 多么样
+G 妹妹有姐姐这么___亮。|Em xinh như chị.|漂|明 月 发
+G 从这儿到车站有五公里___。|Đến bến xe xa đến 5 km.|远|高 重 贵
+X 他是爸爸那么高。|他有爸爸那么高。|Đạt đến mức dùng 有.
+X 他不有你那么忙。|他没有你那么忙。|Phủ định của 有 là 没有.
+X 这条鱼有长一米。|这条鱼有一米长。|Số đo đứng trước tính từ.
+## 8
+S 你 是 喝 茶，还是 喝 水？|Bạn uống trà hay nước?
+S 我们 是 今天 去，还是 明天 去？|Đi hôm nay hay mai?
+S 他 是 老师，还是 学生？|Anh ấy là thầy hay trò?
+S 你 是 坐 车 来，还是 走路 来？|Bạn đến bằng xe hay đi bộ?
+S 你 是 喜欢 猫，还是 喜欢 狗？|Bạn thích mèo hay chó?
+S 是 你 去，还是 我 去？|Bạn đi hay tôi đi?
+S 这 是 茶，还是 咖啡？|Đây là trà hay cà phê?
+S 你 是 现在 吃，还是 等 一会儿 吃？|Ăn bây giờ hay lát nữa?
+S 她 是 姐姐，还是 妹妹？|Cô ấy là chị hay em?
+S 我们 是 在 家 吃，还是 去 外面 吃？|Ăn ở nhà hay ra ngoài?
+S 你 是 学 汉语，还是 学 英语？|Học tiếng Hán hay Anh?
+S 你 是 累 了，还是 病 了？|Bạn mệt hay ốm?
+G 你___要米饭，还是要面条？|Bạn lấy cơm hay mì?|是|有 在 把
+G 我们是看电影，___是逛街？|Xem phim hay dạo phố?|还|或 就 再
+G 你是一个人来，还是跟朋友___？|Đến một mình hay với bạn?|来|吗 的话 呢吗
+G 是他错了，___是你错了？|Anh ấy sai hay bạn sai?|还|或 就 再
+G 你是想休息，还是想继___工作？|Muốn nghỉ hay làm tiếp?|续|连 接 后
+G 你是上午有课，还是下___有课？|Sáng hay chiều có giờ?|午|课 天 班
+G 这件是新的，还是旧___？|Cái này mới hay cũ?|的|了 吗 呢吗
+G 他是今天走，___明天走？|Đi hôm nay hay mai?|还是|或者 和 跟
+X 你是喝茶或者喝水？|你是喝茶还是喝水？|Câu hỏi lựa chọn dùng 还是.
+X 你是喝茶还是喝水吗？|你是喝茶还是喝水？|Không thêm 吗.
+X 你还是喝茶是喝水？|你是喝茶还是喝水？|Mẫu: 是…还是….
+## 9
+S 我 很 好，你 呢？|Tôi khoẻ, còn bạn?
+S 我 的 书 呢？|Sách tôi đâu?
+S 妈妈 呢？她 去 哪儿 了？|Mẹ đâu? Đi đâu rồi?
+S 我 喜欢 茶，你 呢？|Tôi thích trà, còn bạn?
+S 今天 我 有 课，明天 呢？|Nay tôi có giờ, mai thì sao?|我 今天 有 课，明天 呢？
+S 如果 下雨 呢？|Nhỡ mưa thì sao?
+S 我 是 学生，他 呢？|Tôi là học sinh, còn anh ấy?
+S 你们 都 去，我 呢？|Các bạn đi cả, còn tôi?
+S 我 想 喝 水，弟弟 呢？|Tôi muốn uống nước, em thì sao?
+S 北京 很 冷，上海 呢？|Bắc Kinh lạnh, Thượng Hải thì sao?
+S 咦，我 的 手机 呢？|Ơ, điện thoại tôi đâu?
+S 他 不 来 呢？|Nhỡ anh ấy không đến thì sao?
+G 我叫王明，你___？|Tôi tên Vương Minh, còn bạn?|呢|吗 吧 了
+G 我的钥匙___？刚才还在这儿。|Chìa khoá đâu?|呢|吗 吧 了
+G 我很忙，你___？|Còn bạn?|呢|吗 吧 的话吗
+G 要是他不同意___？|Nhỡ anh ấy không đồng ý thì sao?|呢|吗 吧 了过
+G 爸爸在家，妈妈___？|Mẹ thì sao?|呢|吗 吧 的
+G 这个两块，那个___？|Cái kia thì sao?|呢|吗 吧 过
+G 我们坐车去，他们___？|Họ thì sao?|呢|吗 吧 了
+G 你们班三十人，你们班的老师___？|Còn thầy lớp bạn?|呢|吗 吧 过
+X 我很好，你吗？|我很好，你呢？|Câu hỏi tỉnh lược dùng 呢.
+X 我的书吗呢？|我的书呢？|Chỉ dùng 呢.
+X 呢你的手机？|你的手机呢？|呢 đứng cuối câu.
+## 10
+S 他 很 忙，不过 很 快乐。|Anh ấy bận nhưng vui.
+S 我 想 去，但是 下雨 了。|Tôi muốn đi nhưng mưa rồi.
+S 她 会 唱歌，而且 唱 得 很 好。|Cô ấy biết hát, mà còn hát hay.
+S 你 不 去？那 我 也 不 去。|Bạn không đi? Thế tôi cũng không.
+S 如果 累 了，就 休息。|Nếu mệt thì nghỉ.
+S 虽然 很 难，但 很 有用。|Tuy khó nhưng có ích.
+S 只要 天气 好，我们 就 去。|Chỉ cần trời đẹp là đi.
+S 这 件 很 好看，而且 很 便宜。|Cái này đẹp mà còn rẻ.
+S 明天 放假，那 我们 去 爬山 吧。|Mai nghỉ, vậy đi leo núi.
+S 房间 很 小，但是 很 舒服。|Phòng nhỏ nhưng dễ chịu.
+S 他 很 高，不过 不 胖。|Anh ấy cao nhưng không béo.
+S 只要 你 喜欢，就 拿 走 吧。|Chỉ cần thích thì cầm đi.
+G 东西很好，___是太贵了。|Đồ tốt nhưng đắt quá.|但|而 那 如
+G 这里很安静，___且很干净。|Yên tĩnh mà còn sạch.|而|但 不 那
+G 你饿了？___我们去吃饭吧。|Đói à? Vậy đi ăn.|那|但 而且 虽然
+G ___果有时间，我就去看你。|Nếu rảnh sẽ thăm bạn.|如|虽 因 只
+G ___然他不高，但是打球很好。|Tuy không cao nhưng chơi hay.|虽|如 因 只
+G 只___认真听，就能听懂。|Chỉ cần chú ý nghe là hiểu.|要|有 是 能
+G 价钱不贵，不___质量一般。|Không đắt, nhưng chất lượng thường.|过|但 而 是
+G 他会开车，___且开得很好。|Biết lái mà còn giỏi.|而|但 所 就
+X 虽然很难，所以很有用。|虽然很难，但是很有用。|虽然 đi với 但是.
+X 如果累了，但是就休息。|如果累了，就休息。|如果 đi với 就.
+X 这件很好看，但是很便宜而。|这件很好看，而且很便宜。|Thêm ý cùng chiều dùng 而且.
+## 11
+S 我 现在 会 开车 了。|Giờ tôi biết lái xe rồi.|现在 我 会 开车 了。
+S 下雨 了，带 伞 吧。|Mưa rồi, mang ô đi.
+S 他 比 去年 高 多 了。|Cậu ấy cao hơn năm ngoái nhiều.
+S 天 黑 了，该 回家 了。|Trời tối rồi, nên về thôi.
+S 她 不 喜欢 喝 咖啡 了。|Cô ấy hết thích cà phê.
+S 刮风 了，关 窗户 吧。|Nổi gió rồi, đóng cửa sổ đi.
+S 我 比 以前 忙 了。|Tôi bận hơn trước.
+S 爸爸 不 抽烟 了。|Bố không hút thuốc nữa.
+S 上课 了！|Vào học rồi!
+S 这里 比 那里 安静 多 了。|Ở đây yên hơn ở kia nhiều.
+S 东西 比 以前 贵 了。|Đồ đắt hơn trước.
+S 出 太阳 了。|Nắng lên rồi.
+G 下雪___，真好看！|Tuyết rơi rồi!|了|过 的 着
+G 以前我不会游泳，现在会___。|Giờ biết bơi rồi.|了|过 的 着
+G 他今年比我高___。|Năm nay cao hơn tôi rồi.|了|过 的 着
+G 我不想吃___。|Tôi không muốn ăn nữa.|了|过 的 着
+G 今天___昨天暖和多了。|Hôm nay ấm hơn nhiều.|比|跟 从 在
+G ___风了，快进来！|Nổi gió rồi!|刮|下 上 出
+G 出___了，出去走走吧。|Nắng rồi.|太阳|下雨 刮风 下雪
+G 现在的生活比以前好多___。|Tốt hơn trước nhiều.|了|过 的 着
+X 了下雨，带伞吧。|下雨了，带伞吧。|了 đứng sau động từ/cuối câu.
+X 他比去年很高了。|他比去年高了。|Câu 比 không dùng 很.
+X 爸爸没抽烟了现在不。|爸爸不抽烟了。|"Không … nữa" dùng 不…了.

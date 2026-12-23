@@ -33,14 +33,14 @@ export function stats(all, now = Date.now()) {
   };
 }
 
-export const backup = (luot, xu, caidat, now = Date.now(), so = []) => ({ app: 'AZUR', ban: 1, luc: now, luot, xu, caidat, so });
+export const backup = (luot, xu, caidat, now = Date.now(), so = []) => ({ app: 'OCASO', ban: 1, luc: now, luot, xu, caidat, so });
 
 // Đọc file sao lưu; sai dạng thì trả null, không nạp nửa vời.
 export function readBackup(text) {
   try {
     const d = JSON.parse(text);
     const rows = (list, check) => Array.isArray(list) && list.every((r) => r && typeof r === 'object' && check(r));
-    if (d.app !== 'AZUR' || d.ban !== 1) return null;
+    if (!['OCASO', 'AZUR'].includes(d.app) || d.ban !== 1) return null;
     if (!rows(d.luot, (r) => typeof r.qid === 'string' && Number.isFinite(r.at))) return null;
     if (!rows(d.xu, (r) => Number.isInteger(r.xu) && ['thuong', 'chuyen', 'hoan'].includes(r.type))) return null;
     if (d.so && !rows(d.so, (r) => typeof r.key === 'string')) return null;

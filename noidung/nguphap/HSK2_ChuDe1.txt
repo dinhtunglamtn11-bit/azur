@@ -1,0 +1,360 @@
+## 1
+S 别人 都 走 了。|Người khác đều đi cả rồi.
+S 大家 好！|Chào mọi người!
+S 这 是 我 自己 做 的。|Cái này là tôi tự làm.
+S 咱们 一起 去 吧。|Chúng ta cùng đi nhé.
+S 它 很 可爱。|Nó rất đáng yêu.
+S 它们 都 是 我 的 猫。|Chúng đều là mèo của tôi.
+S 大家 都 喜欢 他。|Mọi người đều thích anh ấy.
+S 你 自己 去 吧。|Bạn tự đi đi.
+S 这 是 别人 的 书。|Đây là sách của người khác.
+S 咱 回家 吧。|Mình về nhà thôi.
+S 她 喜欢 自己 做 饭。|Cô ấy thích tự nấu cơm.
+S 大家 都 来 了 吗？|Mọi người đến cả chưa?
+G 这是我的狗，___很听话。|Đây là chó của tôi, nó rất ngoan.|它|他 她 别人
+G ___好！我是新来的同学。|Chào mọi người!|大家|别人 自己 它
+G 你的事你___做。|Việc của bạn thì bạn tự làm.|自己|别人 大家 它
+G 这不是我的书，是___的。|Đây không phải sách tôi, là của người khác.|别人|大家们 自己们 它
+G ___们是好朋友，别客气。|Chúng ta là bạn thân, đừng khách sáo.|咱|别 它自 大
+G 那些小鸟，___每天早上唱歌。|Những chú chim kia, chúng sáng nào cũng hót.|它们|他 它 别人
+G 不要只想自己，也要想想___。|Đừng chỉ nghĩ cho mình, cũng nghĩ cho người khác.|别人|它 咱 大
+G 她一个人住，都是___做饭。|Cô ấy ở một mình, toàn tự nấu.|自己|别人 大家 它们
+X 大家们好！|大家好！|大家 đã chỉ số nhiều, không thêm 们.
+X 这是自己我做的。|这是我自己做的。|自己 đứng sau đại từ: 我自己.
+X 它们是很可爱。|它们很可爱。|Trước tính từ không dùng 是.
+## 2
+S 她 的 眼睛 大大 的。|Mắt cô ấy to tròn.
+S 他 高高兴兴 地 回家 了。|Anh ấy vui vẻ về nhà.
+S 这个 房间 干干净净 的。|Căn phòng này sạch bong.
+S 天气 暖暖 的。|Thời tiết ấm áp.
+S 请 你 慢慢 吃。|Mời bạn cứ ăn từ từ.
+S 她 漂漂亮亮 地 来 了。|Cô ấy đến trong bộ dạng xinh đẹp.
+S 孩子 的 脸 红红 的。|Mặt đứa bé đỏ hây hây.
+S 我们 快快乐乐 地 生活。|Chúng tôi sống vui vẻ.
+S 他 的 个子 高高 的。|Dáng anh ấy cao cao.
+S 教室 里 安安静静 的。|Trong lớp yên ắng.
+S 头发 长长 的。|Tóc dài thượt.
+S 大家 认认真真 地 听。|Mọi người chăm chú lắng nghe.
+G 她的眼睛大大___。|Mắt cô ấy to tròn.|的|了 吗 过
+G 他高高兴兴___去上学。|Cậu ấy vui vẻ đi học.|地|吗 了 过
+G 房间打扫得干干___净的。|Phòng dọn sạch bong.|净|干 的 地
+G 他们快快乐___地生活。|Họ sống vui vẻ.|乐|快 的 了
+G 天气暖___的。|Trời ấm áp.|暖|很 太 个
+G 她的脸红___的。|Mặt cô ấy đỏ hây hây.|红|很 了 过
+G 你___慢说，别着急。|Bạn nói từ từ, đừng vội.|慢|很 不 太
+G 大家认认___真地写。|Mọi người chăm chú viết.|真|认 很 的
+X 她的眼睛很大大的。|她的眼睛大大的。|Tính từ đã lặp thì không thêm 很.
+X 他高兴高兴地回家了。|他高高兴兴地回家了。|Tính từ hai âm tiết lặp theo AABB.
+X 房间非常干干净净。|房间干干净净的。|Tính từ lặp không đi với 非常.
+## 3
+S 今天 天气 十分 好。|Hôm nay thời tiết cực kỳ đẹp.
+S 这个 电影 挺 好看 的。|Bộ phim này khá hay.
+S 我 有点儿 累。|Tôi hơi mệt.
+S 她 多 漂亮 啊！|Cô ấy xinh biết bao!
+S 他 特别 喜欢 运动。|Anh ấy đặc biệt thích thể thao.
+S 这样 更 好。|Thế này càng tốt.
+S 你 来 得 好 早！|Bạn đến sớm thật đấy!
+S 这 件 衣服 有点儿 贵。|Cái áo này hơi đắt.
+S 那 是 多么 大 的 城市 啊！|Đó là thành phố lớn biết bao!
+S 哥哥 比 我 更 高。|Anh trai còn cao hơn tôi.
+S 这个 菜 挺 辣 的。|Món này khá cay.
+S 我 十分 感谢 你。|Tôi vô cùng cảm ơn bạn.
+G 天气太冷了，我___不舒服。|Trời lạnh quá, tôi hơi khó chịu.|有点儿|一点儿 多么 更的
+G 便宜___吧！|Rẻ hơn chút đi!|一点儿|有点儿 十分 特别
+G 这本书挺好看___。|Quyển này khá hay.|的|了过 地 得
+G 他___高啊！|Anh ấy cao biết bao!|多么|有点儿 一点儿 更的
+G 我很喜欢茶，___喜欢绿茶。|Tôi thích trà, đặc biệt là trà xanh.|特别|有点儿 一点儿 多么
+G 今天比昨天___冷。|Hôm nay còn lạnh hơn hôm qua.|更|很 太 挺
+G 你的汉语___好！|Tiếng Hán của bạn tốt ghê!|好|更比 一点儿 有点儿
+G 这个问题___难，我不会。|Câu này hơi khó, tôi không biết.|有点儿|一点儿 多么 更比
+X 这件衣服一点儿贵。|这件衣服有点儿贵。|Trước tính từ dùng 有点儿; 一点儿 đứng sau.
+X 她很十分漂亮。|她十分漂亮。|Không dùng hai phó từ mức độ liền nhau.
+X 这个菜挺很好吃。|这个菜挺好吃的。|挺 và 很 không đi cùng nhau; dùng 挺…的.
+## 4
+S 他 说 得 很 快。|Anh ấy nói rất nhanh.
+S 她 唱 得 很 好。|Cô ấy hát rất hay.
+S 我 昨天 睡 得 很 晚。|Hôm qua tôi ngủ rất muộn.|昨天 我 睡 得 很 晚。
+S 他 汉字 写 得 很 漂亮。|Anh ấy viết chữ Hán rất đẹp.
+S 你 跑 得 不 快。|Bạn chạy không nhanh.
+S 妈妈 做 饭 做 得 很 好吃。|Mẹ nấu ăn rất ngon.
+S 你 昨天 睡 得 怎么样？|Hôm qua bạn ngủ thế nào?|昨天 你 睡 得 怎么样？
+S 他 说 汉语 说 得 很 流利。|Anh ấy nói tiếng Hán rất lưu loát.
+S 她 起 得 很 早。|Cô ấy dậy rất sớm.
+S 孩子们 玩儿 得 很 高兴。|Bọn trẻ chơi rất vui.
+S 他 开车 开 得 不 好。|Anh ấy lái xe không giỏi.
+S 你 写 得 对 不 对？|Bạn viết đúng không?
+G 他跑___很快。|Anh ấy chạy rất nhanh.|得|的 地 了
+G 她唱歌___得很好。|Cô ấy hát rất hay.|唱|歌 说 看
+G 我睡得___晚。|Tôi ngủ rất muộn.|很|是 了 的
+G 他说汉语说得___流利。|Anh ấy nói không lưu loát.|不|没 别 是
+G 你考得怎么___？|Bạn thi thế nào?|样|的 了 个
+G 妈妈做菜___得很好吃。|Mẹ nấu món ăn rất ngon.|做|菜 吃 看
+G 昨天我起___很早。|Hôm qua tôi dậy rất sớm.|得|地 的 吗
+G 他打篮球打得___好。|Anh ấy chơi bóng rổ rất giỏi.|很|是 地 的
+X 他说汉语得很流利。|他说汉语说得很流利。|Có tân ngữ thì phải lặp động từ trước 得.
+X 她唱得不很好吗很。|她唱得不太好。|Phủ định: V + 得 + 不 + tính từ.
+X 他不跑得快了的。|他跑得不快。|不 đứng sau 得, không đứng trước động từ.
+## 5
+S 我 去 过 中国。|Tôi từng đến Trung Quốc.
+S 我 没 吃 过 北京 烤鸭。|Tôi chưa từng ăn vịt quay Bắc Kinh.
+S 你 看 过 这个 电影 吗？|Bạn từng xem phim này chưa?
+S 他 学 过 汉语。|Anh ấy từng học tiếng Hán.
+S 她 来 过 我 家 两 次。|Cô ấy từng đến nhà tôi hai lần.
+S 我 从来 没 喝 过 酒。|Tôi chưa bao giờ uống rượu.
+S 你 听 过 这 首 歌 没有？|Bạn nghe bài này bao giờ chưa?
+S 我们 见 过 面。|Chúng tôi từng gặp mặt.
+S 爸爸 坐 过 飞机。|Bố từng đi máy bay.
+S 我 还 没 去 过 上海。|Tôi vẫn chưa đến Thượng Hải bao giờ.
+S 他 当 过 老师。|Anh ấy từng làm giáo viên.
+S 这 本 书 我 看 过。|Quyển sách này tôi xem rồi.|我看过这本书
+G 我去___北京。|Tôi từng đến Bắc Kinh.|过|吗 呢 得
+G 我___吃过这个菜。|Tôi chưa từng ăn món này.|没|不 别 很
+G 你学过汉语___？|Bạn từng học tiếng Hán chưa?|吗|呢 的 得
+G 他来过三___。|Anh ấy từng đến ba lần.|次|个 本 页
+G 我从来___喝过咖啡。|Tôi chưa bao giờ uống cà phê.|没|不 别 很
+G 你看过这本书没___？|Bạn đọc quyển này chưa?|有|是 要 会
+G 我还没见___他。|Tôi chưa từng gặp anh ấy.|过|得 地 呢
+G ___前我学过一点儿汉语。|Trước đây tôi từng học chút tiếng Hán.|以|很 可 是
+X 我不去过北京。|我没去过北京。|Phủ định của 过 dùng 没.
+X 我没吃过了这个菜。|我没吃过这个菜。|Đã có 没 thì không thêm 了.
+X 我过去中国。|我去过中国。|过 đứng ngay sau động từ.
+## 6
+S 哥哥 比 我 高。|Anh trai cao hơn tôi.
+S 今天 比 昨天 还 热。|Hôm nay còn nóng hơn hôm qua.
+S 我 不如 他。|Tôi không bằng anh ấy.
+S 我 没有 你 那么 忙。|Tôi không bận bằng bạn.
+S 这里 有 北京 那么 冷 吗？|Ở đây có lạnh như Bắc Kinh không?
+S 坐 车 不如 走路 快。|Đi xe không nhanh bằng đi bộ.
+S 她 比 姐姐 更 漂亮。|Cô ấy còn xinh hơn chị.
+S 弟弟 有 爸爸 那么 高 了。|Em trai đã cao bằng bố rồi.
+S 这个 房间 没有 那个 大。|Phòng này không to bằng phòng kia.
+S 我 的 汉语 不如 她 好。|Tiếng Hán của tôi không giỏi bằng cô ấy.
+S 这 本 书 比 那 本 有意思。|Quyển này thú vị hơn quyển kia.
+S 苹果 没有 西瓜 那么 大。|Táo không to bằng dưa hấu.
+G 他___我高。|Anh ấy cao hơn tôi.|比|跟 没 很
+G 我___有他高。|Tôi không cao bằng anh ấy.|没|比 别 很
+G 我的手机___如你的好。|Điện thoại tôi không tốt bằng của bạn.|不|没 别 很
+G 这里没有河内___么热。|Ở đây không nóng bằng Hà Nội.|那|很 多 太
+G 今天比昨天___冷。|Hôm nay còn lạnh hơn hôm qua.|更|很 太 非常
+G 这个比那个___贵。|Cái này còn đắt hơn cái kia.|还|很 太 十分
+G 弟弟___我那么高了。|Em đã cao bằng tôi rồi.|有|比 很 是
+G 走路___如坐车快。|Đi bộ không nhanh bằng đi xe.|不|没 别 很
+X 他比我很高。|他比我高。|Câu 比 không dùng 很.
+X 我不比有他高。|我没有他高。|"Không bằng" dùng 没有 + B + tính từ.
+X 我不如不他。|我不如他。|不如 đã mang nghĩa phủ định.
+## 7
+S 他 比 我 大 两 岁。|Anh ấy hơn tôi hai tuổi.
+S 今天 凉快 一点儿 了。|Hôm nay mát hơn chút rồi.
+S 这 件 比 那 件 贵 十 块。|Cái này đắt hơn cái kia 10 tệ.
+S 我 比 他 高 三 厘米。|Tôi cao hơn anh ấy 3 cm.
+S 你 快 一点儿！|Bạn nhanh lên chút!
+S 这个 房间 比 那个 大 得 多。|Phòng này to hơn phòng kia nhiều.
+S 妹妹 比 我 小 五 岁。|Em gái kém tôi năm tuổi.
+S 他 的 病 好 一些 了。|Bệnh anh ấy đỡ hơn chút rồi.
+S 我 来 早 了 十 分钟。|Tôi đến sớm 10 phút.
+S 今天 比 昨天 热 多 了。|Hôm nay nóng hơn hôm qua nhiều.
+S 请 说 慢 一点儿。|Xin nói chậm một chút.
+S 这 条 裤子 长 了 一点儿。|Cái quần này hơi dài một chút.
+G 哥哥比我大三___。|Anh hơn tôi ba tuổi.|岁|年级的 个 本
+G 天气暖和___了。|Trời ấm lên chút rồi.|一点儿|有点儿 很 太
+G 这个比那个贵两___钱。|Cái này đắt hơn hai tệ.|块|个 岁 本
+G 北京比这儿冷___多。|Bắc Kinh lạnh hơn ở đây nhiều.|得|地 的 过
+G 请快___！|Xin nhanh lên!|一点儿|有点儿 很 太
+G 我比他矮五___。|Tôi thấp hơn anh ấy 5 cm.|厘米|岁 块 次
+G 他来晚了半___小时。|Anh ấy đến muộn nửa tiếng.|个|本 次 页
+G 今天比昨天好___了。|Hôm nay đỡ hơn hôm qua nhiều.|多|很 太 更
+X 他比我两岁大。|他比我大两岁。|Số lượng đứng sau tính từ.
+X 请说一点儿慢。|请说慢一点儿。|一点儿 đứng sau tính từ.
+X 今天比昨天很热多了。|今天比昨天热多了。|Câu 比 không dùng 很.
+## 8
+S 我 的 书包 跟 你 的 一样。|Cặp của tôi giống của bạn.
+S 她 和 妈妈 一样 高。|Cô ấy cao bằng mẹ.
+S 这 两 个 词 的 意思 相同。|Nghĩa của hai từ này giống nhau.
+S 我 跟 他 一样 大。|Tôi bằng tuổi anh ấy.
+S 今天 的 天气 和 昨天 不 一样。|Thời tiết hôm nay khác hôm qua.
+S 哥哥 跟 爸爸 一样 喜欢 运动。|Anh trai thích thể thao giống bố.
+S 这 两 本 书 一样 贵。|Hai quyển sách này đắt như nhau.
+S 我们 的 想法 相同。|Suy nghĩ của chúng tôi giống nhau.
+S 你 的 手机 和 我 的 一样 吗？|Điện thoại bạn có giống của tôi không?
+S 弟弟 跟 我 一样 高 了。|Em trai cao bằng tôi rồi.
+S 她们 俩 穿 的 衣服 一样。|Quần áo hai cô ấy mặc giống nhau.
+S 北京 跟 这里 一样 热。|Bắc Kinh nóng như ở đây.
+G 我___他一样高。|Tôi cao bằng anh ấy.|跟|比 从 把
+G 她和姐姐___漂亮。|Cô ấy xinh như chị.|一样|一起 一下 一点
+G 这两个字的读音相___。|Cách đọc hai chữ này giống nhau.|同|跟 和 比
+G 我的想法跟你___一样。|Suy nghĩ của tôi khác bạn.|不|没 别 很
+G 哥哥跟我一样___看书。|Anh thích đọc sách giống tôi.|喜欢|是 很 了
+G 这个___那个一样大。|Cái này to bằng cái kia.|和|比 从 没
+G 两件衣服一___贵。|Hai cái áo đắt như nhau.|样|起 下 共
+G 今天和昨天一样___。|Hôm nay lạnh như hôm qua.|冷|喝 去 是
+X 我跟他高一样。|我跟他一样高。|一样 đứng trước tính từ.
+X 我比他一样高。|我跟他一样高。|So sánh bằng dùng 跟/和, không dùng 比.
+X 我跟他很一样高。|我跟他一样高。|Không thêm 很 trước 一样 + tính từ.
+## 9
+S 他 不但 会 说 汉语，而且 会 写 汉字。|Anh ấy không những biết nói tiếng Hán mà còn biết viết chữ Hán.
+S 她 不但 漂亮，而且 很 聪明。|Cô ấy không những xinh mà còn thông minh.
+S 这里 不但 冷，而且 常常 下雪。|Ở đây không những lạnh mà còn hay có tuyết.
+S 他 不但 喜欢 唱歌，还 喜欢 跳舞。|Anh ấy không chỉ thích hát mà còn thích nhảy.|他不但喜欢跳舞还喜欢唱歌
+S 这个 菜 不但 好吃，而且 很 便宜。|Món này không những ngon mà còn rẻ.
+S 我 不但 认识 他，还 认识 他 哥哥。|Tôi không những quen anh ấy mà còn quen anh trai anh ấy.
+S 妈妈 不但 工作 忙，而且 要 做 饭。|Mẹ không những bận việc mà còn phải nấu cơm.
+S 坐 地铁 不但 快，而且 方便。|Đi tàu điện không những nhanh mà còn tiện.
+S 他 不但 来 了，还 带 了 礼物。|Anh ấy không những đến mà còn mang quà.
+S 今天 不但 下雨，而且 很 冷。|Hôm nay không những mưa mà còn lạnh.
+S 学 汉语 不但 有用，而且 有意思。|Học tiếng Hán không những có ích mà còn thú vị.
+S 这 家 店 不但 近，东西 也 好。|Tiệm này không những gần mà đồ cũng tốt.
+G 他___会唱歌，而且唱得很好。|Anh ấy không những biết hát mà còn hát hay.|不但|虽然 因为 如果
+G 她不但聪明，___很努力。|Cô ấy không những thông minh mà còn chăm.|而且|但是 所以 就
+G 我不但去过北京，___去过上海。|Tôi không chỉ đến Bắc Kinh mà còn đến Thượng Hải.|还|就 才 但
+G 这个房间不但大，而且___干净。|Phòng này không những to mà còn sạch.|很|是 个 了
+G 不但我喜欢，我爸爸___喜欢。|Không chỉ tôi thích, bố tôi cũng thích.|也|被 把 太
+G 这件衣服不但好看，___且不贵。|Áo này không những đẹp mà còn không đắt.|而|但 所 就
+G 他不___会说，还会写。|Anh ấy không chỉ biết nói mà còn biết viết.|但|过 是 了
+G 今天不但热，而___没有风。|Hôm nay không những nóng mà còn không có gió.|且|是 就 但
+X 他虽然会唱歌，而且会跳舞。|他不但会唱歌，而且会跳舞。|Tăng tiến dùng 不但…而且….
+X 她不但漂亮，但是聪明。|她不但漂亮，而且聪明。|不但 đi với 而且, không đi với 但是.
+X 他不但会说汉语，所以会写汉字。|他不但会说汉语，而且会写汉字。|不但 không đi với 所以.
+## 10
+S 虽然 很 累，但是 我 很 高兴。|Tuy mệt nhưng tôi rất vui.
+S 虽然 下雨 了，可是 他 还是 来 了。|Tuy mưa nhưng anh ấy vẫn đến.
+S 这个 很 好看，不过 有点儿 贵。|Cái này đẹp, nhưng hơi đắt.
+S 他 虽然 小，但是 很 懂事。|Cậu ấy tuy nhỏ nhưng rất hiểu chuyện.
+S 汉语 虽然 难，可是 很 有意思。|Tiếng Hán tuy khó nhưng rất thú vị.
+S 我 想 去，但是 没有 时间。|Tôi muốn đi nhưng không có thời gian.
+S 虽然 天气 不 好，我们 还是 去 了。|Dù thời tiết xấu, chúng tôi vẫn đi.
+S 房子 不 大，不过 很 干净。|Nhà không to, nhưng rất sạch.
+S 虽然 他 很 忙，但是 常常 运动。|Tuy bận nhưng anh ấy hay tập thể dục.
+S 菜 很 好吃，可是 太 辣 了。|Món rất ngon nhưng cay quá.
+S 虽然 不 认识，但是 他 帮 了 我。|Tuy không quen nhưng anh ấy đã giúp tôi.
+S 我 喜欢 狗，可是 妈妈 不 喜欢。|Tôi thích chó, nhưng mẹ không thích.
+G ___很冷，但是他穿得很少。|Tuy lạnh nhưng anh ấy mặc ít.|虽然|因为 如果 不但
+G 虽然很贵，___我还是买了。|Tuy đắt nhưng tôi vẫn mua.|但是|所以 而且 就
+G 这个办法很好，___太慢了。|Cách này hay, nhưng chậm quá.|不过|所以 而且 因为
+G 他想去，可___没有钱。|Anh ấy muốn đi nhưng không có tiền.|是|过 的 了
+G 虽然下雨，我们___是出去了。|Tuy mưa chúng tôi vẫn ra ngoài.|还|太 很 最
+G 虽然他是中国人，___不会做中国菜。|Tuy là người Trung Quốc nhưng không biết nấu món Trung.|但是|所以 因为 如果
+G 房间很小，不___很舒服。|Phòng nhỏ, nhưng thoải mái.|过|但 是 了
+G ___然我很困，可是还要工作。|Tuy buồn ngủ nhưng vẫn phải làm.|虽|果 自 当
+X 虽然很累，所以我很高兴。|虽然很累，但是我很高兴。|虽然 đi với 但是/可是.
+X 因为下雨了，可是他还是来了。|虽然下雨了，可是他还是来了。|Ý chuyển ngược dùng 虽然…可是.
+X 他虽然小，所以很懂事。|他虽然小，但是很懂事。|虽然 đi với 但是.
+## 11
+S 今天 星期天。|Hôm nay Chủ nhật.
+S 现在 八 点。|Bây giờ 8 giờ.
+S 他 北京 人。|Anh ấy người Bắc Kinh.
+S 我 今年 二十 岁。|Năm nay tôi 20 tuổi.
+S 一 斤 苹果 五 块 钱。|Một cân táo 5 tệ.
+S 明天 中秋节。|Ngày mai Tết Trung thu.
+S 这个 孩子 大 眼睛。|Đứa bé này mắt to.
+S 今天 不 是 星期六。|Hôm nay không phải thứ Bảy.
+S 她 高 个子。|Cô ấy dáng cao.
+S 昨天 晴天。|Hôm qua trời nắng.
+S 爸爸 四十 岁 了。|Bố 40 tuổi rồi.
+S 现在 差 一 刻 九 点。|Bây giờ 9 giờ kém 15.
+G 今天___月三号。|Hôm nay ngày 3 tháng 5.|五|很 是 个
+G 他今年十八___。|Năm nay anh ấy 18 tuổi.|岁|年级的 个 本
+G 这本书二十___钱。|Quyển sách này 20 tệ.|块|本 页 个
+G 现在两___半。|Bây giờ 2 giờ rưỡi.|点|号 岁 块
+G 明天___是星期一，是星期二。|Ngày mai không phải thứ Hai, là thứ Ba.|不|没 别 很
+G 她大眼睛，___头发。|Cô ấy mắt to, tóc dài.|长|很是 是 的个
+G 我们老师南方___。|Thầy chúng tôi người miền Nam.|人|个 的们 位
+G 现在几___了？|Bây giờ mấy giờ rồi?|点|号 岁 天
+X 今天没星期天。|今天不是星期天。|Phủ định câu vị ngữ danh từ dùng 不是.
+X 他今年岁二十。|他今年二十岁。|Số đứng trước 岁.
+X 我很二十岁。|我二十岁。|Không dùng 很 trước số tuổi.
+## 12
+S 喂，你 是 王明 吗？|A lô, bạn là Vương Minh à?
+S 这 菜 真 好吃 啊！|Món này ngon thật đấy!
+S 快 走 啊！|Đi nhanh nào!
+S 我 是 昨天 来 的。|Tôi đến hôm qua mà.
+S 我们 走 吧。|Chúng ta đi thôi.
+S 你 还 没 睡 啊？|Bạn chưa ngủ à?
+S 他 会 来 的。|Anh ấy sẽ đến mà.
+S 好 吧，听 你 的。|Được, nghe bạn vậy.
+S 今天 天气 多 好 啊！|Hôm nay trời đẹp biết bao!
+S 喂，请问 找 哪位？|A lô, xin hỏi tìm ai ạ?
+S 你 放心，我 知道 的。|Bạn yên tâm, tôi biết mà.
+S 别 着急 啊。|Đừng sốt ruột nhé.
+G ___，你好！请问是李老师吗？|A lô, chào thầy! (gọi điện)|喂|啊 吧 的
+G 天气真好___！|Trời đẹp quá!|啊|吗 呢 喂
+G 你放心，他一定会来___。|Yên tâm, anh ấy nhất định sẽ đến.|的|吗 呢 过
+G 太晚了，睡觉___。|Muộn rồi, ngủ thôi.|吧|吗 呢 过
+G 你也在这儿___！（ngạc nhiên）|Bạn cũng ở đây à!|啊|的 过 呢
+G 好___，我同意。|Thôi được, tôi đồng ý.|吧|吗 呢 过
+G 我是坐飞机来___。|Tôi đến bằng máy bay.|的|吗 呢 过
+G ___！你在听吗？|A lô! Bạn còn nghe không?|喂|吧 啊吗 的
+X 啊天气好！|天气好啊！|Trợ từ 啊 đứng cuối câu.
+X 吧我们走。|我们走吧。|吧 đứng cuối câu.
+X 他会来吗的。|他会来的。|Chỉ dùng một trợ từ cuối câu.
+## 13
+S 你 是不是 学生？|Bạn có phải học sinh không?
+S 你 是不是 很 累？|Bạn mệt lắm phải không?
+S 你 是 王 老师 吧？|Thầy là thầy Vương phải không ạ?
+S 他 是不是 回家 了？|Có phải anh ấy về nhà rồi không?
+S 你 喜欢 喝 茶 吧？|Bạn thích uống trà nhỉ?
+S 今天 很 冷 吧？|Hôm nay lạnh nhỉ?
+S 你们 是不是 认识？|Các bạn quen nhau phải không?
+S 这 是 你 的 书 吧？|Đây là sách của bạn chứ?
+S 是不是 要 下雨 了？|Có phải sắp mưa không?
+S 你 明天 来 吧？|Mai bạn đến chứ?|明天 你 来 吧？
+S 她 是不是 不 高兴？|Cô ấy không vui phải không?
+S 你 吃 过 饭 了 吧？|Bạn ăn cơm rồi chứ?
+G 你___不是病了？|Bạn ốm phải không?|是|有 没 会
+G 您是张医生___？|Ông là bác sĩ Trương phải không?|吧|呢 的 了过
+G 你是___是不舒服？|Bạn khó chịu phải không?|不|没 很 也
+G 他是不是已经走___？|Có phải anh ấy đi rồi không?|了|吗 呢 的
+G 天气这么好，心情很好___？|Trời đẹp thế, chắc tâm trạng tốt nhỉ?|吧|过 的 地
+G 你___不是忘了带钱？|Bạn quên mang tiền phải không?|是|有 没 会
+G 这个很贵___？|Cái này đắt lắm nhỉ?|吧|的 过 地
+G 是不是他也___去？|Có phải anh ấy cũng đi không?|要|很 是 了
+X 你是不是学生吗？|你是不是学生？|Đã có 是不是 thì không thêm 吗.
+X 你是王老师吗吧？|你是王老师吧？|Không dùng 吗 và 吧 cùng lúc.
+X 你不是是学生？|你是不是学生？|Thứ tự là 是不是.
+## 14
+S 他 是 故意 的。|Anh ấy cố ý đấy.
+S 我 不 是 故意 的。|Tôi không cố ý.
+S 他 故意 不 理 我。|Anh ấy cố tình lờ tôi.
+S 她 故意 说 得 很 慢。|Cô ấy cố ý nói rất chậm.
+S 弟弟 故意 把书 藏 起来 了。|Em trai cố tình giấu sách đi.
+S 你 是不是 故意 的？|Bạn cố ý phải không?
+S 对不起，我 不 是 故意 迟到 的。|Xin lỗi, tôi không cố ý đến muộn.
+S 他 故意 穿 得 很 少。|Anh ấy cố ý mặc ít.
+S 我 故意 没 告诉 他。|Tôi cố tình không nói cho anh ấy.
+S 她 故意 大声 说话。|Cô ấy cố ý nói to.
+S 他们 故意 走 得 很 快。|Họ cố ý đi rất nhanh.
+S 孩子 故意 哭 了。|Đứa bé cố tình khóc.
+G 对不起，我不是___的。|Xin lỗi, tôi không cố ý.|故意|一定 可能 已经
+G 他___不接我的电话。|Anh ấy cố tình không nghe máy của tôi.|故意|忽然 刚刚 差不多
+G 她是故意___。|Cô ấy cố ý đấy.|的|了过 地 得
+G 我不是___意这样做的。|Tôi không cố ý làm thế.|故|特 同 注
+G 你为什么___意不告诉我？|Sao bạn cố tình không nói với tôi?|故|特 同 满
+G 他故意___得很慢，想等我。|Anh ấy cố ý đi chậm để đợi tôi.|走|是 很 了
+G 我___是故意打你的。|Tôi không cố ý đánh bạn.|不|没 别 很
+G 她故意把门关___了。|Cô ấy cố tình đóng cửa lại.|上|过来 得 地
+X 他不理我故意。|他故意不理我。|故意 đứng trước động từ.
+X 我故意不是的。|我不是故意的。|Thứ tự: 不是故意的.
+X 他很故意迟到。|他故意迟到。|故意 không đi với 很.
+## 15
+S 我 是 越南人，她 是 中国人。|Tôi là người Việt, cô ấy là người Trung.|她是中国人我是越南人
+S 我 家 有 一 只 大 黑 狗。|Nhà tôi có một con chó đen to.
+S 他 没有 我 高。|Anh ấy không cao bằng tôi.
+S 天气 冷 了。|Trời lạnh rồi.
+S 这 是 我 妈妈 的 包。|Đây là túi của mẹ tôi.
+S 我 比 他 忙。|Tôi bận hơn anh ấy.
+S 我 没有 很 多 钱。|Tôi không có nhiều tiền.
+S 他 吃 了 两 碗 饭。|Anh ấy ăn hai bát cơm.
+S 那 不 是 我们 的 老师。|Đó không phải thầy của chúng tôi.
+S 桌子 上 有 很 多 书。|Trên bàn có rất nhiều sách.
+S 我 不 想 吃 了。|Tôi không muốn ăn nữa.
+S 你 的 房间 比 我 的 干净。|Phòng bạn sạch hơn phòng tôi.
+G 我___是老师，我是学生。|Tôi không phải giáo viên, tôi là học sinh.|不|没 别 很
+G 教室里___二十个学生。|Trong lớp có 20 học sinh.|有|在 叫 很
+G 这是老师___书。|Đây là sách của thầy.|的|了过 地 得
+G 他比我大两___。|Anh ấy hơn tôi hai tuổi.|岁|个 本 年级的
+G 我现在不饿___。|Giờ tôi hết đói rồi.|了|的 过 得
+G 哥哥没___爸爸高。|Anh không cao bằng bố.|有|是 在 过
+G 我买___一件衣服。|Tôi đã mua một cái áo.|了|得 地 呢
+G 他___我们的朋友。|Anh ấy là bạn của chúng tôi.|是|很 在 把
+X 我没是学生。|我不是学生。|Phủ định của 是 là 不是.
+X 我不有钱。|我没有钱。|Phủ định của 有 là 没有.
+X 他比我很忙。|他比我忙。|Câu 比 không dùng 很.

@@ -1,0 +1,216 @@
+## 44
+S 今年 是 二零二六年。|Năm nay là năm 2026.
+S 现在 三 点 十 分。|Bây giờ là 3 giờ 10 phút.
+S 今天 几 月 几 号？|Hôm nay ngày mấy tháng mấy?
+S 明天 星期六。|Ngày mai là thứ Bảy.
+S 现在 两 点 半。|Bây giờ là 2 giờ rưỡi.
+S 我 的 生日 是 五 月 八 号。|Sinh nhật tôi là ngày 8 tháng 5.
+S 现在 差 五 分 八 点。|Bây giờ là 8 giờ kém 5.
+S 今天 星期 几？|Hôm nay thứ mấy?
+S 现在 几 点？|Bây giờ mấy giờ?
+S 昨天 是 六 月 一 号。|Hôm qua là ngày 1 tháng 6.
+S 现在 四 点 一 刻。|Bây giờ là 4 giờ 15.
+S 星期天 我 不 工作。|Chủ nhật tôi không làm việc.|我星期天不工作
+G 现在三___半。|Bây giờ là 3 giờ rưỡi.|点|号 月 年
+G 今天是五月三___。|Hôm nay là ngày 3 tháng 5.|号|点 分 年
+G 现在___点？|Bây giờ mấy giờ?|几|吗 很 的
+G 明天是星期___。|Ngày mai là Chủ nhật.|天|月 号 年
+G 现在八点五___。|Bây giờ là 8 giờ 5 phút.|分|号 月 天
+G 今年是二零二六___。|Năm nay là 2026.|年|点 分 刻
+G 现在___一刻三点。|Bây giờ là 3 giờ kém 15.|差|半 过 很
+G 我___生日是七月一号。|Sinh nhật của tôi là 1 tháng 7.|的|很 吗 了
+X 今天是三号五月。|今天是五月三号。|Tháng đứng trước ngày.
+X 现在二点。|现在两点。|Nói giờ dùng 两点.
+X 今天星期吗？|今天星期几？|Hỏi thứ dùng 几.
+## 11
+S 我 马上 来。|Tôi đến ngay.
+S 我 先 走 了。|Tôi đi trước đây.
+S 我 有时 看 电视。|Tôi thỉnh thoảng xem tivi.|有时我看电视
+S 我 在 看 电视。|Tôi đang xem tivi.
+S 她 正在 做 饭。|Cô ấy đang nấu cơm.
+S 他 正 睡觉 呢。|Anh ấy đang ngủ.
+S 你 先 吃 吧。|Bạn ăn trước đi.
+S 爸爸 马上 回家。|Bố về nhà ngay.
+S 他们 正在 上课。|Họ đang lên lớp.
+S 妈妈 在 打 电话。|Mẹ đang gọi điện thoại.
+S 我 有时 喝 咖啡。|Tôi thỉnh thoảng uống cà phê.
+S 请 你 先 说。|Mời bạn nói trước.
+G 等一下，我___来。|Đợi chút, tôi đến ngay.|马上|有时 很 吗
+G 别打电话，她___睡觉呢。|Đừng gọi, cô ấy đang ngủ.|正在|马上 有时 先
+G 你___走，我等一下走。|Bạn đi trước, lát nữa tôi đi.|先|正在 很 是
+G 我___看书，有时看电视。|Tôi khi thì đọc sách, khi thì xem tivi.|有时|马上 正在 先
+G 他___吃饭呢。|Anh ấy đang ăn cơm.|在|是 很 的
+G 她正在做饭___。|Cô ấy đang nấu cơm.|呢|吗 的 个
+G 我们___要上课了。|Chúng ta sắp vào học ngay rồi.|马上|有时 正在 一起
+G 现在他们___开会。|Bây giờ họ đang họp.|正在|有时 先后 很
+X 我来马上。|我马上来。|马上 đứng trước động từ.
+X 我看在电视。|我在看电视。|在 đứng trước động từ.
+X 他昨天正在睡觉了马上。|他昨天马上睡觉了。|马上 đứng trước động từ, không dùng cùng 正在.
+## 12
+S 我 常常 去 图书馆。|Tôi thường đến thư viện.
+S 我 不常 看 电视。|Tôi không hay xem tivi.
+S 请 你 再 说 一 次。|Mời bạn nói lại một lần.
+S 他 常 喝 咖啡。|Anh ấy thường uống cà phê.
+S 请 再 来 一 杯。|Cho thêm một cốc nữa.
+S 我们 不 常常 见面。|Chúng tôi không thường gặp nhau.
+S 她 常常 给 妈妈 打 电话。|Cô ấy thường gọi điện cho mẹ.
+S 你 再 看 一 看。|Bạn xem lại đi.
+S 爸爸 常常 很 晚 回家。|Bố thường về nhà rất muộn.
+S 我 明天 再 来。|Ngày mai tôi lại đến.|明天 我 再 来。
+S 弟弟 不常 吃 水果。|Em trai không hay ăn hoa quả.
+S 老师 常常 问 我们。|Thầy giáo thường hỏi chúng tôi.
+G 我___去图书馆看书。|Tôi thường đến thư viện đọc sách.|常常|很 的 吗
+G 请你___说一次。|Mời bạn nói lại.|再|很 的 是
+G 他___常吃肉。|Anh ấy không hay ăn thịt.|不|很 是 的
+G 明天你___来吧。|Ngày mai bạn lại đến nhé.|再|常 了 吗
+G 爸爸___喝茶。|Bố thường uống trà.|常|是 吗 个
+G 请再___一杯水。|Cho thêm một cốc nước.|来|很 常 不
+G 我们不___见面。|Chúng tôi không thường gặp.|常|再 很不 是
+G 对不起，请___说一遍。|Xin lỗi, xin nói lại lần nữa.|再|常常 不常 很
+X 我去常常图书馆。|我常常去图书馆。|常常 đứng trước động từ.
+X 我常不看电视。|我不常看电视。|Phủ định là 不常.
+X 请你说再一次。|请你再说一次。|再 đứng trước động từ.
+## 21
+S 我 买 了 一 本 书。|Tôi đã mua một quyển sách.
+S 下 了 课，我们 就 回家。|Tan học là chúng tôi về nhà ngay.
+S 我 没 买 书。|Tôi không mua sách.
+S 他 喝 了 两 杯 茶。|Anh ấy đã uống hai cốc trà.
+S 你 买 书 了 吗？|Bạn mua sách chưa?
+S 我 看 了 三 个 电影。|Tôi đã xem ba bộ phim.
+S 吃 了 饭，我 再 去。|Ăn cơm xong rồi tôi mới đi.
+S 她 写 了 一 个 汉字。|Cô ấy đã viết một chữ Hán.
+S 我 没有 看 电视。|Tôi không xem tivi.
+S 妈妈 做 了 很 多 菜。|Mẹ đã làm rất nhiều món.
+S 你 吃 药 了 没有？|Bạn uống thuốc chưa?
+S 我们 学 了 十 个 生词。|Chúng tôi đã học mười từ mới.
+G 我买___两本书。|Tôi đã mua hai quyển sách.|了|吗 呢 的
+G 我___买书。|Tôi đã không mua sách.|没|不了 别 很
+G 下了课，我___回家。|Tan học là tôi về nhà ngay.|就|很 是 的
+G 你吃饭了___？|Bạn ăn cơm chưa?|吗|呢 的 个
+G 吃了饭，我们___去。|Ăn xong chúng ta mới đi.|再|是 很 的
+G 他喝___一杯水。|Anh ấy đã uống một cốc nước.|了|吗 很 在
+G 你看那个电影了没___？|Bạn xem phim đó chưa?|有|是 要 会
+G 她做了很___菜。|Cô ấy làm rất nhiều món.|多|大 好 高
+X 我没买了书。|我没买书。|Đã dùng 没 thì bỏ 了.
+X 我不买了一本书昨天。|我昨天没买书。|Phủ định việc đã qua dùng 没.
+X 我买一本书了的吗？|我买了一本书吗？|Không thêm 的 giữa 了 và 吗.
+## 28
+S 我 很 忙。|Tôi rất bận.
+S 我 明天 去 商店。|Ngày mai tôi đi cửa hàng.|明天 我 去 商店。
+S 他 在 学校 学习 汉语。|Anh ấy học tiếng Hán ở trường.
+S 我们 马上 走。|Chúng tôi đi ngay.
+S 她 高兴 地 笑 了。|Cô ấy vui vẻ cười.
+S 爸爸 在 医院 工作。|Bố làm việc ở bệnh viện.
+S 我 常常 在 家 吃饭。|Tôi thường ăn cơm ở nhà.
+S 妈妈 也 喜欢 喝 茶。|Mẹ cũng thích uống trà.
+S 他们 都 很 好。|Họ đều khỏe.
+S 现在 我 很 累。|Bây giờ tôi rất mệt.|我现在很累
+S 弟弟 在 房间 里 看 书。|Em trai đọc sách trong phòng.
+S 请 你 慢慢 地 说。|Xin bạn nói chậm thôi.
+G 我___学校学习。|Tôi học ở trường.|在|是 很 的
+G 我明天___商店。|Ngày mai tôi đi cửa hàng.|去|很 了 吗
+G 她高兴___说：“好！”|Cô ấy vui vẻ nói: "Được!"|地|得很 吗 了
+G 爸爸在医院___。|Bố làm việc ở bệnh viện.|工作|很 高兴 漂亮
+G 他们___很忙。|Họ đều rất bận.|都|吗 个 的
+G 我___马上来。|Tôi cũng đến ngay.|也|是 很的 吗
+G ___我很忙。|Hôm nay tôi rất bận.|今天|很 吗 的
+G 请慢慢___吃。|Xin ăn từ từ.|地|了 吗 个
+X 他学习汉语在学校。|他在学校学习汉语。|在 + nơi chốn đứng trước động từ.
+X 我去商店明天。|我明天去商店。|Từ chỉ thời gian đứng trước động từ.
+X 我忙很。|我很忙。|Phó từ đứng trước tính từ.
+## 39
+S 他 一边 吃饭，一边 看 电视。|Anh ấy vừa ăn cơm vừa xem tivi.
+S 我 是 学生，他 也 是 学生。|Tôi là học sinh, anh ấy cũng là học sinh.|他是学生我也是学生
+S 我 不 去，他 也 不 去。|Tôi không đi, anh ấy cũng không đi.|他不去我也不去
+S 她 一边 唱歌，一边 做 饭。|Cô ấy vừa hát vừa nấu cơm.
+S 爸爸 喝 茶，也 喝 咖啡。|Bố uống trà, cũng uống cà phê.|爸爸喝咖啡也喝茶
+S 我们 一边 走，一边 说话。|Chúng tôi vừa đi vừa nói chuyện.
+S 你 喜欢 狗，我 也 喜欢 狗。|Bạn thích chó, tôi cũng thích chó.
+S 我 没 去 北京，也 没 去 上海。|Tôi chưa đến Bắc Kinh, cũng chưa đến Thượng Hải.
+S 弟弟 一边 听 音乐，一边 写 汉字。|Em trai vừa nghe nhạc vừa viết chữ Hán.
+S 他 会 唱歌，也 会 跳舞。|Anh ấy biết hát, cũng biết nhảy.
+S 妈妈 很 忙，爸爸 也 很 忙。|Mẹ rất bận, bố cũng rất bận.|爸爸很忙妈妈也很忙
+S 他们 一边 喝 茶，一边 看 书。|Họ vừa uống trà vừa đọc sách.
+G 我一边吃饭，___看电视。|Tôi vừa ăn vừa xem tivi.|一边|一起 一下 一点
+G 他是老师，我___是老师。|Anh ấy là giáo viên, tôi cũng là giáo viên.|也|很 的 吗
+G 我不喝茶，她___不喝茶。|Tôi không uống trà, cô ấy cũng không.|也|很 的 再
+G ___走一边说。|Vừa đi vừa nói.|一边|一起 一下 有时
+G 我没看书，___没看电视。|Tôi không đọc sách, cũng không xem tivi.|也|很 太 的
+G 她会说汉语，也___写汉字。|Cô ấy biết nói tiếng Hán, cũng biết viết chữ Hán.|会|是 很 个
+G 你很高，你哥哥___很高。|Bạn rất cao, anh trai bạn cũng rất cao.|也|一边 是 的
+G 他一边听音乐，一边___车。|Anh ấy vừa nghe nhạc vừa lái xe.|开|很 喝 是
+X 他吃饭一边，看电视一边。|他一边吃饭，一边看电视。|一边 đứng trước động từ.
+X 我是学生，也他是学生。|我是学生，他也是学生。|也 đứng sau chủ ngữ.
+X 我不去，他不也去。|我不去，他也不去。|也 đứng trước 不.
+## 40
+S 天 冷 了。|Trời trở lạnh rồi.
+S 我 不 去 了。|Tôi không đi nữa.
+S 要 下雨 了。|Sắp mưa rồi.
+S 他 高 了。|Cậu ấy cao lên rồi.
+S 我 二十 岁 了。|Tôi 20 tuổi rồi.
+S 我 不 想 吃 了。|Tôi không muốn ăn nữa.
+S 快 上课 了。|Sắp vào học rồi.
+S 现在 八 点 了。|Bây giờ 8 giờ rồi.
+S 她 是 大学生 了。|Cô ấy là sinh viên đại học rồi.
+S 天气 热 了。|Thời tiết nóng lên rồi.
+S 火车 就要 开 了。|Tàu sắp chạy rồi.
+S 他 不 喝 酒 了。|Anh ấy không uống rượu nữa.
+G 天气热___。|Trời nóng lên rồi.|了|的 吗 个
+G 我现在不忙___。|Bây giờ tôi hết bận rồi.|了|的 个 很
+G ___下雨了。|Sắp mưa rồi.|要|很 吗 的
+G 我不___去了。|Tôi không muốn đi nữa.|想|很 是 了想
+G ___上课了，快走！|Sắp vào học rồi, đi nhanh!|快|很 太 不
+G 他十八岁___。|Cậu ấy 18 tuổi rồi.|了|的 吗过 个
+G 我___喝咖啡了。|Tôi không uống cà phê nữa.|不|没有是 很 太
+G 电影___要开始了。|Phim sắp bắt đầu rồi.|就|很 太 的
+X 要了下雨，我们走吧。|要下雨了，我们走吧。|了 đứng cuối: 要 + động từ + 了.
+X 我没去了，我很忙，现在不想去。|我不去了，我很忙，现在不想去。|"Không … nữa" dùng 不 + V + 了.
+X 天了冷。|天冷了。|了 đứng sau tính từ.
+## 41
+S 我 吃饭 了。|Tôi ăn cơm rồi.
+S 我 没 吃 早饭。|Tôi chưa ăn sáng.
+S 你 吃饭 了 吗？|Bạn ăn cơm chưa?
+S 他 回家 了。|Anh ấy về nhà rồi.
+S 妈妈 睡觉 了。|Mẹ ngủ rồi.
+S 你 买 什么 了？|Bạn đã mua gì?
+S 爸爸 没有 上班。|Bố không đi làm.
+S 她 去 哪里 了？|Cô ấy đi đâu rồi?
+S 老师 来 了。|Thầy giáo đến rồi.
+S 我 喝 药 了。|Tôi uống thuốc rồi.
+S 他们 走 了 没有？|Họ đi chưa?
+S 昨天 我 看 书 了。|Hôm qua tôi đã đọc sách.|我昨天看书了
+G 他回家___。|Anh ấy về nhà rồi.|了|吗过 的 个
+G 我___吃早饭。|Tôi chưa ăn sáng.|没|不了 别 很
+G 你吃饭___吗？|Bạn ăn cơm chưa?|了|的 个 呢
+G 你买___了？|Bạn đã mua gì?|什么|吗 很 的
+G 老师来了没___？|Thầy đến chưa?|有|是 要 会
+G 昨天我___有上课。|Hôm qua tôi không lên lớp.|没|不 别 很
+G 她去___了？|Cô ấy đi đâu rồi?|哪里|吗 很 谁
+G 妈妈睡觉___。|Mẹ ngủ rồi.|了|吗过 的 个
+X 昨天我没吃早饭了。|昨天我没吃早饭。|Phủ định bằng 没 thì bỏ 了.
+X 你吃饭吗了？|你吃饭了吗？|了 đứng trước 吗.
+X 你买了什么吗？|你买什么了？|Đã có 什么 thì không thêm 吗.
+## 42
+S 我 在 看 书。|Tôi đang đọc sách.
+S 我 正在 吃饭 呢。|Tôi đang ăn cơm đây.
+S 你 在 做 什么 呢？|Bạn đang làm gì đấy?
+S 他 在 打 电话。|Anh ấy đang gọi điện.
+S 她 没在 睡觉。|Cô ấy không phải đang ngủ.
+S 妈妈 正在 洗 衣服。|Mẹ đang giặt quần áo.
+S 学生们 在 上课 呢。|Các học sinh đang học.
+S 爸爸 在 开 车。|Bố đang lái xe.
+S 你 在 看 电视 吗？|Bạn đang xem tivi à?
+S 外面 正在 下雨。|Ngoài trời đang mưa.
+S 弟弟 正 玩儿 游戏 呢。|Em trai đang chơi game.
+S 他们 在 喝 茶。|Họ đang uống trà.
+G 我___看书呢。|Tôi đang đọc sách.|正在|马上要 常常的 是
+G 你在做___呢？|Bạn đang làm gì?|什么|吗 很 的
+G 他正在打电话___。|Anh ấy đang gọi điện.|呢|吗的 了过 个
+G 妈妈___做饭。|Mẹ đang nấu cơm.|在|是 很 的
+G 她___在睡觉，她在看书。|Cô ấy không phải đang ngủ, cô ấy đang đọc sách.|没|别 很 太
+G 你在看书___？——对。|Bạn đang đọc sách à? — Đúng.|吗|的 个 地
+G 外面正在___雨。|Ngoài trời đang mưa.|下|上 来 有
+G 他在___车。|Anh ấy đang lái xe.|开|看 写 喝
+X 我看书在呢。|我在看书呢。|在 đứng trước động từ.
+X 你在做呢什么？|你在做什么呢？|呢 đứng cuối câu.
+X 他正在吃了饭呢。|他正在吃饭呢。|Đang tiến hành không dùng 了.

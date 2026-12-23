@@ -1,0 +1,312 @@
+## 1
+S 我们 班 共 有 三十个 人。|Lớp chúng tôi tổng cộng 30 người.
+S 这 两本 书 共 五十块。|Hai quyển này tổng 50 tệ.
+S 今年 共 招收 一百名 学生。|Năm nay tuyển tổng cộng 100 học sinh.
+S 全家 共 有 五口 人。|Cả nhà tổng cộng năm người.
+S 我们 共 花了 三百元。|Chúng tôi tiêu tổng cộng 300 tệ.
+S 这套 书 共 六本。|Bộ sách này gồm sáu quyển.
+S 会议 共 开了 三天。|Hội nghị họp tổng cộng ba ngày.
+S 参观 的 人 共 两千。|Khách tham quan tổng cộng hai nghìn.
+S 这次 共 有 八个 问题。|Lần này có tổng cộng tám câu.
+S 他 共 去过 五个 国家。|Anh ấy đã đến tổng cộng năm nước.
+S 两个 人 共 用 一台 电脑。|Hai người dùng chung một máy tính.
+S 比赛 共 分 三场。|Cuộc thi chia tổng cộng ba trận.
+G 这次考试___有五十道题。|Bài thi tổng cộng 50 câu.|共|只能 仅仅的 稍
+G 我们一___买了四张票。|Chúng tôi mua tổng cộng bốn vé.|共|起 样 直
+G 三个月共挣了两___块。|Ba tháng kiếm tổng 20 nghìn tệ.|万|本 页 条
+G 全书共三百___。|Sách tổng cộng 300 trang.|页|叶 夜 业
+G 共有十二___同学参加。|Tổng cộng 12 bạn tham gia.|位|本 条 张
+G 这家公司共有员___二百人。|Công ty có 200 nhân viên.|工|公 功 攻
+G 我们两个人___用一间房。|Hai chúng tôi ở chung một phòng.|共|只共 仅仅 稍微
+G 加起来，共___一百元。|Cộng lại tổng 100 tệ.|是|在 很 会
+X 我们班有三十个人共。|我们班共有三十个人。|共 đứng trước động từ/số lượng.
+X 共我们花了三百元。|我们共花了三百元。|共 đứng sau chủ ngữ.
+X 他一个人共很高。|他一个人很高。|共 chỉ dùng cho tổng số.
+## 2
+S 人 全 到 了。|Người đến đủ cả.
+S 作业 我 全 做完 了。|Bài tập tôi làm xong hết.
+S 这些 书 我 全 看过。|Những sách này tôi đọc hết.
+S 钱 全 花光 了。|Tiền tiêu sạch.
+S 他 说 的 话 我 全 明白。|Lời anh ấy nói tôi hiểu hết.
+S 我们 全 是 学生。|Chúng tôi đều là học sinh.
+S 房间 里 全 是 烟。|Phòng toàn khói.
+S 蛋糕 全 吃光 了。|Bánh ăn hết sạch.
+S 这件事 大家 全 知道。|Việc này ai cũng biết.
+S 衣服 全 湿 了。|Quần áo ướt hết.
+S 他 把 菜 全 吃 了。|Anh ấy ăn hết thức ăn.
+S 我 的 朋友 全 来 了。|Bạn tôi đến hết.
+G 雨太大，我的鞋___湿了。|Mưa to, giày ướt hết.|全|仅 稍 光是
+G 客人___都走了。|Khách về hết.|全|仅 稍 偶尔
+G 盘子里___是水果。|Đĩa toàn hoa quả.|全|共 仅仅的 稍
+G 这些问题我全回___对了。|Tôi trả lời đúng hết.|答|到 打 达
+G 灯全灭___。|Đèn tắt hết.|了|过的 得 地
+G 他把事情全忘___了。|Anh ấy quên sạch.|光|广 逛 黄
+G 全班同学___通过了考试。|Cả lớp đều đỗ.|都|被 把 太
+G 票全卖___了。|Vé bán hết.|完|玩 晚 万
+X 全人到了。|人全到了。|全 (phó từ) đứng sau chủ ngữ.
+X 作业我做完全了的。|作业我全做完了。|全 đứng trước động từ.
+X 房间里是全烟。|房间里全是烟。|Cụm là 全是.
+## 3
+S 光 说 不做 没用。|Chỉ nói không làm thì vô ích.
+S 别 光 看着，快 帮忙。|Đừng chỉ đứng nhìn, giúp mau.
+S 他 光 吃肉，不吃 菜。|Anh ấy chỉ ăn thịt, không ăn rau.
+S 光 靠 我 一个人 不行。|Chỉ dựa mình tôi không được.
+S 她 光 哭，不说话。|Cô ấy chỉ khóc, không nói.
+S 光 学习 不 休息 不好。|Chỉ học không nghỉ thì không tốt.
+S 光 这件 衣服 就 五百块。|Chỉ riêng cái áo này đã 500 tệ.
+S 光 我们 班 就 有 十个 越南人。|Riêng lớp tôi đã có 10 người Việt.
+S 你 别 光 顾 着 工作。|Bạn đừng chỉ lo làm việc.
+S 光 喝水 不能 减肥。|Chỉ uống nước không giảm cân được.
+S 他 光 知道 玩儿。|Nó chỉ biết chơi.
+S 光 有钱 是 不够 的。|Chỉ có tiền thôi thì chưa đủ.
+G 学语言___靠看书不行。|Học ngữ chỉ đọc sách không được.|光|全 共 更加
+G 别___笑，说说怎么回事。|Đừng chỉ cười, nói xem.|光|全 共 尤其
+G 光车费___花了一百块。|Riêng tiền xe đã 100 tệ.|就|却 再 太
+G 他光看电___，不做作业。|Chỉ xem tivi.|视|是 市 事
+G 光靠运___是不够的。|Chỉ nhờ may mắn thì không đủ.|气|汽 器 弃
+G 你别光想自___。|Đừng chỉ nghĩ cho mình.|己|几 级 记
+G 光听不___，很难学好。|Chỉ nghe không nói khó giỏi.|说|睡 吃 穿
+G 她光喝咖啡，不___早饭。|Chỉ uống cà phê, không ăn sáng.|吃|看 写 穿
+X 说光不做没用。|光说不做没用。|光 đứng trước động từ.
+X 他肉光吃不菜吃。|他光吃肉，不吃菜。|光 đứng trước động từ.
+X 别看光着。|别光看着。|Thứ tự: 别光 + động từ.
+## 4
+S 他 仅 用了 三天 就 学会 了。|Anh ấy chỉ mất ba ngày đã học được.
+S 这次 考试 仅 有 两个 人 得 满分。|Lần này chỉ hai người điểm tối đa.
+S 房间 里 仅 有 一张 床。|Phòng chỉ có một chiếc giường.
+S 这 仅 是 我 个人 的 看法。|Đây chỉ là ý riêng của tôi.
+S 票价 仅 十元。|Giá vé chỉ 10 tệ.
+S 他 仅 会 说 几句 汉语。|Anh ấy chỉ nói được vài câu tiếng Hán.
+S 离 考试 仅 剩 一个 星期。|Chỉ còn một tuần nữa thi.
+S 这本 书 仅 供 参考。|Sách này chỉ để tham khảo.
+S 不仅 漂亮，而且 聪明。|Không chỉ đẹp mà còn thông minh.
+S 她 仅 睡了 四个 小时。|Cô ấy chỉ ngủ bốn tiếng.
+S 公司 仅 有 五名 员工。|Công ty chỉ có năm nhân viên.
+S 仅 靠 工资 不够 生活。|Chỉ dựa vào lương không đủ sống.
+G 这样的机会一生___有一次。|Cơ hội thế này đời chỉ có một.|仅|至少 更加 全都
+G 他___花了五分钟就做完了。|Chỉ năm phút đã xong.|仅|共共 稍微 尤其
+G 全校___三个学生参加了比赛。|Cả trường chỉ ba em dự thi.|仅|至少 全 各
+G 此票___限本人使用。|Vé chỉ dành cho chính chủ.|仅|全 共 稍
+G 不___他知道，大家都知道。|Không chỉ anh ấy.|仅|共 全 稍
+G 仅此一___。|Chỉ lần này thôi.|次|本 页 条
+G 温度仅有零___。|Nhiệt độ chỉ 0 độ.|度|读 肚 独
+G 钱包里仅___十块钱。|Ví chỉ còn 10 tệ.|剩|生 声 胜
+X 他用了仅三天。|他仅用了三天。|仅 đứng trước động từ.
+X 仅他会说汉语一点儿的吗很。|他仅会说几句汉语。|仅 + động từ + số lượng nhỏ.
+X 房间里有仅一张床。|房间里仅有一张床。|仅 đứng trước 有.
+## 5
+S 仅仅 一天，他 就 看完 了。|Chỉ một ngày anh ấy đã đọc xong.
+S 这 仅仅 是 开始。|Đây mới chỉ là bắt đầu.
+S 他 仅仅 十八岁。|Anh ấy mới chỉ 18 tuổi.
+S 我们 仅仅 见过 一次 面。|Chúng tôi chỉ gặp một lần.
+S 仅仅 靠 努力 是 不够 的。|Chỉ cố gắng thôi chưa đủ.
+S 她 仅仅 笑了 笑。|Cô ấy chỉ cười nhẹ.
+S 票 仅仅 剩下 两张。|Vé chỉ còn hai tấm.
+S 这 不仅仅 是 钱的问题。|Đây không chỉ là chuyện tiền.
+S 仅仅 三年，这里 变化 很大。|Chỉ ba năm, nơi này đổi nhiều.
+S 我 仅仅 是 问 一下。|Tôi chỉ hỏi thôi.
+S 他 仅仅 会 一点儿 英语。|Anh ấy chỉ biết chút tiếng Anh.
+S 房租 仅仅 五百块。|Tiền nhà chỉ 500 tệ.
+G 我___仅是开个玩笑。|Tôi chỉ đùa thôi.|仅|今 紧急 进
+G 仅仅两个月，她瘦了十公___。|Chỉ hai tháng gầy 10 kg.|斤|今 金 进
+G 这仅仅是个别现___。|Đây chỉ là hiện tượng cá biệt.|象|向 像 相
+G 成功不仅仅靠运___。|Thành công không chỉ nhờ may.|气|汽 器 弃
+G 他仅仅看了一___就明白了。|Chỉ nhìn một cái đã hiểu.|眼|本 页 条
+G 仅仅几分___，票就卖完了。|Vài phút đã hết vé.|钟|中 终 种
+G 我们仅仅认识几___。|Mới quen vài ngày.|天|个 本 页
+G 这仅仅是一___分。|Đây chỉ là một phần.|部|不 步 布
+X 一天仅仅他就看完了的。|仅仅一天他就看完了。|仅仅 + thời lượng đứng đầu câu.
+X 他十八岁仅仅。|他仅仅十八岁。|仅仅 đứng trước số lượng.
+X 这是仅仅开始。|这仅仅是开始。|仅仅 đứng trước 是.
+## 6
+S 从 这儿 到 机场 至少 要 一个 小时。|Ra sân bay mất ít nhất một tiếng.
+S 每天 至少 喝 八杯 水。|Mỗi ngày uống ít nhất tám cốc nước.
+S 这件 衣服 至少 三百块。|Áo này ít nhất 300 tệ.
+S 你 至少 应该 打个 电话。|Ít ra bạn nên gọi điện.
+S 来的 人 至少 有 一百。|Người đến ít nhất một trăm.
+S 我们 至少 要 住 三天。|Chúng ta ít nhất ở ba ngày.
+S 至少 他 还 记得 你。|Ít ra anh ấy còn nhớ bạn.
+S 学会 开车 至少 要 两个 月。|Học lái ít nhất hai tháng.
+S 房间 虽小，至少 很 干净。|Phòng tuy nhỏ, ít ra sạch.
+S 他 至少 四十岁 了。|Anh ấy ít nhất 40 rồi.
+S 每个 星期 至少 运动 两次。|Mỗi tuần tập ít nhất hai lần.
+S 至少 你 要 试一试。|Ít nhất bạn phải thử.
+G 成年人每天___少睡七个小时。|Người lớn ngủ ít nhất 7 tiếng.|至|最 之 多
+G 这个工作至___要做一周。|Việc này ít nhất một tuần.|少|多 好 快
+G 你不来也行，___少告诉我一声。|Không đến cũng được, ít ra báo tôi.|至|最 之 多
+G 修好它至少需___两天。|Sửa ít nhất hai ngày.|要|有 是 过
+G 他至少比我___五岁。|Anh ấy hơn tôi ít nhất 5 tuổi.|大|高 长 重
+G 考大学至少要考六百___。|Thi đại học ít nhất 600 điểm.|分|份 粉 纷
+G 这本书我至少看___三遍。|Sách này tôi đọc ít nhất ba lần.|过|着 得 地
+G 至少今天没下___。|Ít ra hôm nay không mưa.|雨|风景 太阳 课
+X 少至喝八杯水。|至少喝八杯水。|Cụm là 至少.
+X 要一个小时至少。|至少要一个小时。|至少 đứng trước động từ/số lượng.
+X 我至少只有多十块钱。|我只有十块钱。|至少 nói mức tối thiểu, không đi với 只有.
+## 7
+S 请 你 重新 写 一遍。|Xin viết lại một lượt.
+S 我们 重新 开始 吧。|Chúng ta bắt đầu lại nhé.
+S 他 重新 找了 一份 工作。|Anh ấy tìm lại công việc khác.
+S 房子 重新 装修 了。|Nhà được sửa sang lại.
+S 电脑 要 重新 启动。|Máy tính cần khởi động lại.
+S 我 重新 检查了 一次。|Tôi kiểm tra lại một lần.
+S 老师 让 我 重新 做 作业。|Thầy bảo tôi làm lại bài.
+S 她 决定 重新 考虑。|Cô ấy quyết định cân nhắc lại.
+S 时间 改了，要 重新 安排。|Giờ đổi, phải sắp xếp lại.
+S 衣服 没 洗干净，重新 洗。|Áo chưa sạch, giặt lại.
+S 经过 休息，他 重新 有了 力气。|Nghỉ xong anh ấy lại có sức.
+S 请 重新 输入 密码。|Vui lòng nhập lại mật khẩu.
+G 这个字写错了，___新写。|Chữ sai, viết lại.|重|从 更 又
+G 病好以后，他重___开始锻炼。|Khỏi bệnh lại tập.|新|心 信 欣
+G 密码不对，请重新输___。|Sai mật khẩu, nhập lại.|入|人 八 如
+G 请把这个句子重新翻___一下。|Dịch lại câu này.|译|意 义 易
+G 我们需要重新认___这个问题。|Cần nhìn nhận lại vấn đề.|识|是 时 实
+G 会议时间要重新决___。|Phải định lại giờ họp.|定|订 顶 丁
+G 房间重新布___了一下。|Phòng được bày lại.|置|只 直 知
+G 录音不清楚，重新___一次。|Ghi âm không rõ, ghi lại.|录|路 绿 旅
+X 请写重新一遍。|请重新写一遍。|重新 đứng trước động từ.
+X 我们开始重新吧。|我们重新开始吧。|重新 đứng trước 开始.
+X 他新重找了工作。|他重新找了工作。|Từ đúng là 重新.
+## 8
+S 他 往往 工作 到 很 晚。|Anh ấy thường làm đến khuya.
+S 天气 一冷，老人 往往 容易 生病。|Trời lạnh người già thường dễ ốm.
+S 冬天 这里 往往 下 大雪。|Mùa đông ở đây thường có tuyết lớn.
+S 成功 往往 需要 时间。|Thành công thường cần thời gian.
+S 周末 他 往往 睡到 中午。|Cuối tuần anh ấy thường ngủ đến trưa.|他 周末 往往 睡到 中午。
+S 人 累 的 时候 往往 脾气 不好。|Lúc mệt người ta thường cáu.
+S 便宜 的 东西 往往 质量 不好。|Đồ rẻ thường chất lượng kém.
+S 父母 往往 最 了解 孩子。|Cha mẹ thường hiểu con nhất.
+S 越 着急，往往 越 容易 出错。|Càng vội thường càng dễ sai.
+S 这种 病 往往 在 春天 发生。|Bệnh này thường phát vào mùa xuân.
+S 第一 印象 往往 很 重要。|Ấn tượng đầu thường rất quan trọng.
+S 下雨天 往往 堵车。|Ngày mưa thường tắc đường.
+G 节日的时候，商店___往人很多。|Ngày lễ cửa hàng thường đông.|往|常常的 经 通
+G 他紧张时往___说不出话。|Lúc căng thẳng thường không nói được.|往|来 常 过
+G 胖的人往往怕___。|Người béo thường sợ nóng.|热|看 喝 去
+G 失败往往让人学到经___。|Thất bại thường cho kinh nghiệm.|验|眼 言 严
+G 年轻人往往喜欢尝___新东西。|Người trẻ thường thích thử cái mới.|试|是 市 事
+G 性格开朗的人往往朋友很___。|Người cởi mở thường nhiều bạn.|多|大 高 长
+G 睡得太晚，第二天往往没精___。|Ngủ muộn hôm sau thường uể oải.|神|身 深 什
+G 问题往往出在细___上。|Vấn đề thường ở chi tiết.|节|结 接 街
+X 明天他往往会来。|明天他可能会来。|往往 nói quy luật, không dự đoán một lần.
+X 往往他工作到很晚要。|他往往工作到很晚。|往往 đứng sau chủ ngữ.
+X 你往往要喝水吧！|你要常常喝水！|往往 không dùng để khuyên.
+## 9
+S 我 偶尔 喝酒。|Tôi thỉnh thoảng uống rượu.|偶尔 我 喝酒。
+S 他 偶尔 来 看 我。|Anh ấy thỉnh thoảng đến thăm tôi.|偶尔 他 来 看 我。
+S 我们 偶尔 一起 吃饭。|Chúng tôi thỉnh thoảng ăn cùng.|偶尔 我们 一起 吃饭。
+S 周末 偶尔 加班。|Cuối tuần đôi khi làm thêm.
+S 她 偶尔 也 迟到。|Cô ấy đôi khi cũng đến muộn.|偶尔 她 也 迟到。
+S 爸爸 偶尔 做饭。|Bố thỉnh thoảng nấu ăn.
+S 这里 偶尔 下雪。|Ở đây đôi khi có tuyết.
+S 我 偶尔 想起 小时候。|Tôi đôi lúc nhớ thời bé.|偶尔 我 想起 小时候。
+S 只是 偶尔 头疼。|Chỉ thỉnh thoảng đau đầu.
+S 他 很 忙，偶尔 才 运动。|Anh ấy bận, lâu lâu mới tập.
+S 偶尔 看看 电影 很 好。|Thỉnh thoảng xem phim cũng hay.
+S 老朋友 偶尔 打 个 电话。|Bạn cũ thỉnh thoảng gọi điện.
+G 我不常看电视，只是___尔看看。|Không hay xem, thỉnh thoảng thôi.|偶|然 哪 或是
+G 他偶___回老家。|Anh ấy thỉnh thoảng về quê.|尔|然 耳 二
+G 她平时很安静，偶尔也开玩___。|Bình thường trầm, đôi khi đùa.|笑|校 消 小
+G 偶尔吃一点儿甜的没关___。|Thỉnh thoảng ăn ngọt không sao.|系|喜 洗 戏
+G 我偶尔去公园散___。|Thỉnh thoảng ra công viên đi dạo.|步|不 部 布
+G 偶尔___一次，不要紧。|Lâu lâu muộn một lần không sao.|迟到|很早 高兴 漂亮
+G 他工作很忙，偶尔___给家里打电话。|Bận, lâu lâu mới gọi về.|才|太 很 更
+G 这种情况只是偶尔发___。|Tình huống này chỉ thỉnh thoảng xảy ra.|生|声 胜 省
+X 我喝偶尔酒。|我偶尔喝酒。|偶尔 đứng trước động từ.
+X 他很偶尔常常来。|他偶尔来。|偶尔 không đi với 常常.
+X 尔偶我们吃饭。|我们偶尔吃饭。|Từ đúng là 偶尔.
+## 10
+S 欢迎 您 再次 光临。|Mời ông lần sau lại đến.
+S 我 再次 向 您 表示 感谢。|Tôi một lần nữa cảm ơn ông.
+S 他 再次 获得 第一名。|Anh ấy lại đạt giải nhất.
+S 两人 再次 见面 了。|Hai người lại gặp nhau.
+S 请 再次 确认 时间。|Vui lòng xác nhận lại giờ.
+S 天气 再次 变冷。|Trời lại trở lạnh.
+S 公司 再次 提高了 工资。|Công ty lại tăng lương.
+S 他 再次 来到 北京。|Anh ấy lại đến Bắc Kinh.
+S 老师 再次 强调 了 这一点。|Thầy lại nhấn mạnh điểm này.
+S 我们 再次 合作。|Chúng ta lại hợp tác.
+S 她 再次 拒绝了 他。|Cô ấy lại từ chối anh ta.
+S 比赛 再次 开始。|Trận đấu lại bắt đầu.
+G 问题___次出现了。|Vấn đề lại xuất hiện.|再|又再 重复的 更
+G 再___祝你生日快乐。|Một lần nữa chúc sinh nhật vui.|次|此 词 刺
+G 请再次检___您的行李。|Xin kiểm tra lại hành lý.|查|茶 插 差
+G 他再次证___了自己。|Anh ấy lại chứng tỏ mình.|明|名 鸣 命
+G 希望能再次见___您。|Mong được gặp lại ông.|到|出 起 开
+G 价格再次上___。|Giá lại tăng.|涨|张 章 掌
+G 再次提___大家注意安全。|Một lần nữa nhắc mọi người.|醒|星 姓 性
+G 他们的产品再次受到欢___。|Sản phẩm lại được ưa chuộng.|迎|营 赢 影
+X 他来到再次北京。|他再次来到北京。|再次 đứng trước động từ.
+X 我次再感谢您。|我再次感谢您。|Từ đúng là 再次.
+X 欢迎光临再次您。|欢迎您再次光临。|Người đứng trước 再次.
+## 11
+S 你 别 老 看 手机。|Bạn đừng cứ xem điện thoại.
+S 他 老 迟到。|Anh ấy suốt ngày đến muộn.
+S 我 最近 老 头疼。|Dạo này tôi cứ đau đầu.|最近 我 老 头疼。
+S 她 老 说 忙。|Cô ấy cứ bảo bận.
+S 这台 电脑 老 出 问题。|Máy tính này cứ trục trặc.
+S 妈妈 老 担心 我。|Mẹ cứ lo cho tôi.
+S 你 怎么 老 忘记 带 钥匙？|Sao bạn cứ quên chìa khoá?
+S 孩子 老 哭，是不是 病 了？|Con khóc mãi, ốm chăng?
+S 他 老 跟 我 开玩笑。|Anh ấy cứ trêu tôi.
+S 这几天 老 下雨。|Mấy hôm nay mưa suốt.
+S 别 老 坐着，出去 走走。|Đừng ngồi mãi, ra ngoài đi.
+S 爷爷 老 讲 过去 的 事。|Ông cứ kể chuyện xưa.
+G 你别___吃方便面，对身体不好。|Đừng cứ ăn mì gói.|老|仅 稍 全
+G 他上课___睡觉。|Trong lớp nó cứ ngủ.|老|仅仅 稍微 至少
+G 最近我老是睡不___。|Dạo này cứ mất ngủ.|着|过 得 地
+G 别老生___，对身体不好。|Đừng giận mãi.|气|汽 器 弃
+G 她老喜欢问为什___。|Cô ấy cứ thích hỏi tại sao.|么|吗 呢 的
+G 你老是这样，我很失___。|Bạn cứ thế, tôi thất vọng.|望|忘 王 往
+G 这条路老堵___。|Đường này cứ tắc.|车|扯 彻 撤
+G 别老麻___别人。|Đừng cứ làm phiền người khác.|烦|反 饭 返
+X 你别看老手机。|你别老看手机。|老 đứng trước động từ.
+X 他很老迟到。|他老迟到。|老 (cứ) không đi với 很.
+X 迟到老他。|他老迟到。|Chủ ngữ + 老 + động từ.
+## 12
+S 本 公司 自 今天 起 放假。|Công ty nghỉ từ hôm nay.
+S 自 古 以来，人们 都 喜欢 花。|Xưa nay người ta đều thích hoa.
+S 自 去年 以来，物价 上涨。|Từ năm ngoái vật giá tăng.
+S 新 规定 自 一月 起 实行。|Quy định mới áp dụng từ tháng Giêng.
+S 他 自 小 就 喜欢 读书。|Từ nhỏ anh ấy đã thích đọc sách.
+S 自 那 以后，我们 没有 联系。|Từ đó chúng tôi không liên lạc.
+S 这班 火车 开 自 北京。|Chuyến tàu này từ Bắc Kinh.
+S 这封 信 来 自 上海。|Thư này đến từ Thượng Hải.
+S 自 下周 起，商店 八点 开门。|Từ tuần sau tiệm mở lúc 8 giờ.
+S 自 开业 以来，生意 很好。|Từ khi khai trương làm ăn tốt.
+S 她 来 自 越南。|Cô ấy đến từ Việt Nam.
+S 自 此 他 不再 抽烟。|Từ đó anh ấy không hút thuốc nữa.
+G 本规定___发布之日起生效。|Quy định có hiệu lực từ ngày ban hành.|自|至 在过 离
+G 自古以___，中国人爱喝茶。|Xưa nay người Trung thích trà.|来|后 前 上
+G 自三月___，图书馆晚上开放。|Từ tháng Ba.|起|过 着 得
+G 我们来___不同的国家。|Chúng tôi đến từ các nước khác nhau.|自|至 到 离
+G 自从认识他以___，我变了很多。|Từ khi quen anh ấy.|后|前个 上 为
+G ___小他身体就很好。|Từ nhỏ đã khoẻ.|自|至 到 离
+G 自开学以来，他一___很努力。|Từ khai giảng luôn chăm.|直|起 样 定
+G 自明天起，停止营___。|Từ mai ngừng kinh doanh.|业|叶 页 夜
+X 起今天自放假。|自今天起放假。|Mẫu: 自 + mốc + 起.
+X 她自来越南。|她来自越南。|"Đến từ" là 来自.
+X 以来自去年物价上涨。|自去年以来物价上涨。|Mẫu: 自…以来.
+## 13
+S 当 我 到 的 时候，会议 已经 开始 了。|Khi tôi đến, họp đã bắt đầu.
+S 当 你 累 的 时候，就 休息 一下。|Khi mệt thì nghỉ chút.
+S 当 老师 进来 时，大家 都 站起来。|Khi thầy vào, mọi người đứng dậy.
+S 当 我 小 的 时候，住在 农村。|Hồi nhỏ tôi sống ở nông thôn.
+S 当 春天 来 时，花 都 开 了。|Khi xuân đến, hoa nở.
+S 当 他 离开 时，天 已经 黑 了。|Khi anh ấy đi, trời đã tối.
+S 当 你 需要 帮助 时，请 告诉 我。|Khi cần giúp hãy báo tôi.
+S 当 我 看到 她 时，她 在 哭。|Khi thấy cô ấy thì cô ấy đang khóc.
+S 当 遇到 困难 时，不要 放弃。|Gặp khó đừng bỏ cuộc.
+S 当 电话 响 时，我 正在 洗澡。|Khi điện thoại reo tôi đang tắm.
+S 当 天气 不好 时，飞机 会 晚点。|Trời xấu máy bay sẽ trễ.
+S 当 别人 说话 时，不要 打断。|Khi người khác nói đừng ngắt lời.
+G ___他回来时，我已经睡了。|Khi anh ấy về tôi đã ngủ.|当|从 对 往
+G 当我生病的时___，妈妈照顾我。|Khi tôi ốm, mẹ chăm.|候|间 代 节
+G 当下雨___，要带伞。|Khi mưa phải mang ô.|时|是 事 市
+G 当你考试___时候，别紧张。|Khi thi đừng căng thẳng.|的|得 地 了
+G 当火车到站时，他___经等在那儿了。|Khi tàu đến anh ấy đã đợi sẵn.|已|正 要 将
+G 当我们工作时，请不要打___。|Khi chúng tôi làm việc xin đừng quấy.|扰|绕 饶 脑
+G 当听到这个消___时，她笑了。|Nghe tin cô ấy cười.|息|西 习 喜
+G 当过马___时，要左右看。|Qua đường phải nhìn hai bên.|路|录 绿 旅
+X 当时他回来，我睡了。|当他回来时，我已经睡了。|Mẫu: 当 + mệnh đề + 时.
+X 我到时当，会议开始了。|当我到时，会议已经开始了。|当 đứng đầu mệnh đề.
+X 当你累时候的，就休息。|当你累的时候，就休息。|Thứ tự: 的时候.

@@ -1,6 +1,6 @@
 // Dữ liệu trong máy (IndexedDB): 'luot' là các lượt trả lời, 'xu' là sổ xu.
 // Mỗi kho một cơ sở dữ liệu riêng: khỏi phải nâng cấp (nâng cấp bị treo khi còn tab cũ đang mở).
-const STORES = { luot: ['azur', { autoIncrement: true }], xu: ['azur-xu', { keyPath: 'id', autoIncrement: true }], so: ['azur-so', { keyPath: 'key' }] };
+const STORES = { luot: ['azur', { autoIncrement: true }], xu: ['azur-xu', { keyPath: 'id', autoIncrement: true }], so: ['azur-so', { keyPath: 'key' }], dongbo: ['azur-dongbo', { keyPath: 'uid' }] };
 const dbs = {};
 function open(store) {
   const [name, options] = STORES[store];
@@ -40,6 +40,11 @@ export const all = async (store) => {
     return [];
   }
 };
+// ai cần biết máy vừa ghi thêm (để đồng bộ)
+const writers = [];
+export const onWrite = (fn) => writers.push(fn);
+const told = (store) => { for (const fn of writers) fn(store); };
+
 export async function add(store, row) {
   const before = luot;
   const key = await run(store, 'readwrite', (s) => s.add(row));
@@ -48,9 +53,11 @@ export async function add(store, row) {
     else luot = null;
     changed(store);
   }
+  told(store);
   return key;
 }
-const write = (store, work) => run(store, 'readwrite', work).then((out) => { if (store === 'luot') { luot = null; changed(store); } return out; });
+const write = (store, work) => run(store, 'readwrite', work).then((out) => { if (store === 'luot') { luot = null; changed(store); } told(store); return out; });
+export const addMany = (store, rows) => write(store, (s) => { for (const row of rows) s.add(row); });
 export const put = (store, row) => write(store, (s) => s.put(row));
 export const del = (store, key) => write(store, (s) => s.delete(key));
 

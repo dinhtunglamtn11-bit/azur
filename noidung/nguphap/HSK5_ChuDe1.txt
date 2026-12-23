@@ -1,0 +1,336 @@
+## 1
+S 运动 固然 很 好，但是 也 要 注意 休息。|Vận động tuy tốt, nhưng cũng phải chú ý nghỉ.
+S 钱 固然 重要，但是 健康 更 重要。|Tiền tuy quan trọng nhưng sức khoẻ quan trọng hơn.
+S 成绩 固然 重要，但 能力 也 很 重要。|Điểm số quan trọng, nhưng năng lực cũng vậy.
+S 这个 办法 固然 好，但是 太 费钱 了。|Cách này tuy hay nhưng tốn quá.
+S 网上 购物 固然 方便，但是 也 有 风险。|Mua mạng tuy tiện nhưng cũng có rủi ro.
+S 他 固然 聪明，但是 不够 努力。|Anh ấy thông minh đấy, nhưng chưa đủ chăm.
+S 城市 生活 固然 方便，但是 压力 很大。|Sống thành phố tiện thật, nhưng áp lực lớn.
+S 经验 固然 有用，但是 不能 只 靠 经验。|Kinh nghiệm có ích, nhưng không thể chỉ dựa vào nó.
+S 这件 衣服 固然 漂亮，但是 太 贵 了。|Áo này đẹp đấy nhưng đắt quá.
+S 天赋 固然 重要，但 练习 更 重要。|Năng khiếu quan trọng, luyện tập quan trọng hơn.
+S 批评 固然 难听，但是 对 你 有好处。|Lời phê khó nghe nhưng có lợi cho bạn.
+S 工作 固然 要 紧，但是 身体 不能 不顾。|Công việc gấp thật, nhưng không thể bỏ mặc sức khoẻ.
+G 这本书固___不错，但是太长了。|Sách này hay đấy nhưng dài quá.|然|后 而 且
+G 手机固然方便，___是看久了眼睛累。|Điện thoại tiện, nhưng xem lâu mỏi mắt.|但|因 所 于
+G 速度固然重要，但质___更重要。|Tốc độ quan trọng, chất lượng hơn.|量|亮 两 辆
+G 这样做___然可以，但是太麻烦。|Làm thế được, nhưng phiền.|固|故 顾 古
+G 失败固然让人难过，但也能让人成___。|Thất bại buồn nhưng giúp trưởng thành.|长|常 场 厂
+G 他的话固然有道___，但是不全面。|Lời anh ấy có lý nhưng chưa đủ.|理|里 礼 李
+G 出国留学固然好，但是费___很高。|Du học tốt nhưng phí cao.|用|永 勇 泳
+G 这份工作固然辛苦，___是我很喜欢。|Việc vất vả nhưng tôi thích.|但|因 所 如
+X 运动固然很好，所以也要休息。|运动固然很好，但是也要休息。|固然 đi với 但是.
+X 固然钱重要吗，健康更重要。|钱固然重要，但是健康更重要。|Cấu trúc: A 固然…，但是 B.
+X 他聪明固然，但是不努力。|他固然聪明，但是不努力。|固然 đứng trước vị ngữ.
+## 2
+S 他 找 你 无非 是 想 借钱。|Anh ta tìm bạn chẳng qua là muốn vay tiền.
+S 她 哭 无非 是 想 让 你 注意 她。|Cô ấy khóc chẳng qua muốn bạn để ý.
+S 成功 的 方法 无非 是 多 练习。|Cách thành công chẳng gì ngoài luyện nhiều.
+S 周末 我 无非 是 看看 书、睡睡 觉。|Cuối tuần tôi chỉ đọc sách, ngủ thôi.|我 周末 无非 是 看看 书、睡睡 觉。
+S 他 说 来 说 去，无非 是 不 想 去。|Nói đi nói lại, chẳng qua là không muốn đi.
+S 最 坏 的 结果 无非 是 重考 一次。|Kết quả tệ nhất cũng chỉ là thi lại.
+S 这些 广告 无非 是 为了 赚钱。|Mấy quảng cáo này chẳng qua để kiếm tiền.
+S 他们 吵架 无非 是 因为 一点儿 小事。|Họ cãi nhau chẳng qua vì chuyện nhỏ.
+S 过年 无非 是 一家人 一起 吃饭。|Tết chẳng qua là cả nhà ăn cơm cùng.
+S 减肥 无非 是 少吃 多动。|Giảm cân chẳng qua là ăn ít vận động nhiều.
+S 他 担心 的 无非 是 钱的问题。|Điều anh ấy lo chẳng ngoài chuyện tiền.
+S 她 来 无非 是 看看 孩子。|Cô ấy đến chẳng qua thăm con.
+G 他请客___非是想让你帮忙。|Anh ta mời chẳng qua muốn bạn giúp.|无|不过 没有 未
+G 他这样说，无___是开玩笑。|Anh ấy nói thế chẳng qua đùa thôi.|非|飞 费 肥
+G 这次旅行无非___换个地方睡觉。|Chuyến này chẳng qua là đổi chỗ ngủ.|是|有 在 把
+G 他迟到的理由无非是堵___。|Lý do muộn chẳng ngoài tắc đường.|车|扯 彻 撤
+G 问题无非有两___可能。|Vấn đề chỉ có hai khả năng.|种|钟 中 重
+G 大家喜欢他，无非是因为他很热___。|Ai cũng quý vì anh ấy nhiệt tình.|情|请 清 晴
+G 他最近忙的无非是找工___。|Dạo này bận chẳng qua tìm việc.|作|做 坐 座
+G 她要的无非是一句道___。|Cô ấy chỉ cần một lời xin lỗi.|歉|欠 钱 浅
+X 他找你非无是想借钱。|他找你无非是想借钱。|Từ đúng là 无非.
+X 无非是他借钱想。|他无非是想借钱。|无非是 đứng trước cụm vị ngữ.
+X 他无非是很不想去吗是。|他无非是不想去。|无非是 + điều được nói rõ, một 是.
+## 3
+S 他 看起来 很 年轻，其实 已经 四十 了。|Trông trẻ thế, thật ra đã 40.
+S 这道 题 其实 很 简单。|Câu này thật ra rất dễ.
+S 其实 我 不 喜欢 喝 咖啡。|Thật ra tôi không thích cà phê.|我 其实 不 喜欢 喝 咖啡。
+S 大家 以为 她 很 冷，其实 她 很 热情。|Tưởng cô ấy lạnh lùng, thật ra rất nhiệt tình.
+S 其实 事情 不是 这样 的。|Thật ra chuyện không phải vậy.
+S 他 嘴上 说 不要，其实 很 想要。|Miệng bảo không, thật ra rất muốn.
+S 其实 我 早就 知道 了。|Thật ra tôi biết từ lâu rồi.|我 其实 早就 知道 了。
+S 汉语 其实 没有 那么 难。|Tiếng Hán thật ra không khó đến thế.
+S 其实 你 可以 问 老师。|Thật ra bạn có thể hỏi thầy.|你 其实 可以 问 老师。
+S 他 没 生气，其实 是 太 累 了。|Anh ấy không giận, thật ra là mệt quá.
+S 这件 衣服 看着 贵，其实 很 便宜。|Áo nhìn đắt, thật ra rẻ.
+S 其实 我 也 想 跟 你们 一起 去。|Thật ra tôi cũng muốn đi cùng.|我 其实 也 想 跟 你们 一起 去。
+G 他说自己很忙，其___天天在玩儿。|Bảo bận, thật ra ngày nào cũng chơi.|实|是 时 十
+G ___实，我们早就认识了。|Thật ra chúng tôi quen từ lâu.|其|期 齐 骑
+G 看上去很难，其实很容___。|Nhìn khó, thật ra dễ.|易|意 义 艺
+G 大家以为他是日本人，其实他是韩___人。|Tưởng người Nhật, hoá ra người Hàn.|国|过 果 锅
+G 我其实不___他的名字。|Thật ra tôi không biết tên anh ấy.|知道|认为 喜欢吃 打算
+G 这个办法其实不___用。|Cách này thật ra không hiệu quả.|管|关 观 馆
+G 她笑得很开心，其实心里很难___。|Cười vui mà trong lòng buồn.|过|果 国 锅
+G 其实你不用这么客___。|Thật ra bạn không cần khách sáo.|气|汽 器 弃
+X 实其我不喜欢。|其实我不喜欢。|Từ đúng là 其实.
+X 我不其实知道。|我其实不知道。|其实 đứng trước phủ định.
+X 这道题很其实简单。|这道题其实很简单。|其实 đứng trước 很.
+## 4
+S 事实上，他 并 没有 离开。|Trên thực tế, anh ấy không hề rời đi.
+S 事实上，问题 比 想象 的 复杂。|Thực tế, vấn đề phức tạp hơn tưởng.
+S 他 说 很 简单，事实上 很 难。|Anh ta bảo dễ, thực tế rất khó.
+S 事实上，我们 早就 决定 了。|Thực ra chúng tôi đã quyết từ lâu.
+S 事实上，没有人 能 做到 完美。|Thực tế không ai hoàn hảo được.
+S 这个 计划 事实上 已经 失败 了。|Kế hoạch này thực tế đã thất bại.
+S 事实上，大多数人 都 不 同意。|Thực tế đa số không đồng ý.
+S 他 是 名义上 的 经理，事实上 什么 也 不管。|Anh ta là giám đốc trên danh nghĩa, thực tế không quản gì.
+S 事实上，运动 时间 长 不 一定 好。|Thực tế tập lâu chưa chắc tốt.
+S 事实上，她 帮了 我们 很 多。|Thực tế cô ấy giúp chúng tôi rất nhiều.
+S 大家 担心 会 下雨，事实上 天气 很 好。|Ai cũng lo mưa, thực tế trời đẹp.
+S 事实上，这个 城市 变化 很大。|Thực tế thành phố này thay đổi nhiều.
+G 事___上，他一点儿也不了解。|Thực tế anh ta chẳng hiểu gì.|实|是 时 十
+G 事实___，这件事跟我没关系。|Thực tế việc này không liên quan tôi.|上|下 里 外
+G 很多人以为很贵，事实上价___不高。|Tưởng đắt, thực tế giá không cao.|格|各 个 隔
+G 事实上，成功没有那么容___。|Thực tế thành công không dễ thế.|易|意 义 艺
+G 事实上，我们没有别的选___。|Thực tế không còn lựa chọn khác.|择|则 责 泽
+G 事实上，他早就辞___了。|Thực ra anh ấy đã nghỉ việc từ lâu.|职|直 只 值
+G 事实证___，他是对的。|Sự thật chứng minh anh ấy đúng.|明|名 鸣 命
+G 这只是传说，不是事___。|Đây chỉ là truyền thuyết, không phải sự thật.|实|是 时 识
+X 事上实他没走。|事实上他没走。|Cụm là 事实上.
+X 他没有事实上的走离开过吗走。|事实上，他没有离开。|事实上 đứng đầu câu hoặc trước vị ngữ.
+X 事实在他很忙。|事实上他很忙。|Dùng 上, không dùng 在.
+## 5
+S 天气 确实 越来越 热 了。|Trời quả thật ngày càng nóng.
+S 这件事 我 确实 不 知道。|Việc này tôi thật sự không biết.
+S 他 的 进步 确实 很大。|Tiến bộ của anh ấy quả là lớn.
+S 这 确实 是 个 好 主意。|Đây đúng là ý hay.
+S 我 确实 有点儿 累 了。|Tôi quả có hơi mệt.
+S 她 确实 来 过 这里。|Cô ấy quả đã đến đây.
+S 现在 找 工作 确实 不 容易。|Giờ tìm việc quả không dễ.
+S 你 的 担心 确实 有 道理。|Lo lắng của bạn quả có lý.
+S 这家 饭店 的 菜 确实 不错。|Món quán này đúng là ngon.
+S 经过 调查，情况 确实 如此。|Qua điều tra, tình hình đúng như vậy.
+S 这个 问题 确实 值得 注意。|Vấn đề này quả đáng chú ý.
+S 我 确实 说过 这句话。|Tôi quả có nói câu này.
+G 他的水平确___提高了。|Trình độ anh ấy quả đã lên.|实|是 时 识
+G 你说得___实对。|Bạn nói đúng thật.|确|缺 却 雀
+G 这样做确实有风___。|Làm thế đúng là có rủi ro.|险|现 线 限
+G 他确实对我很照___。|Anh ấy quả rất chăm lo tôi.|顾|故 固 古
+G 这本书确实值___一读。|Sách này đáng đọc thật.|得|的 地 了过
+G 现在的___确实比以前方便。|Cuộc sống giờ quả tiện hơn.|生活|睡觉 吃饭 走路
+G 问题确实存___。|Vấn đề quả có tồn tại.|在|再 载 灾
+G 我确实没有收到邮___。|Tôi thật sự không nhận được thư.|件|见 建 间
+X 确我实不知道。|我确实不知道。|确实 là một từ.
+X 他进步确实大很。|他进步确实很大。|很 đứng trước tính từ.
+X 我不知道确实这件事。|我确实不知道这件事。|确实 đứng trước vị ngữ.
+## 6
+S 他 毕竟 还是 个 孩子。|Dù sao nó vẫn là đứa trẻ.|毕竟 他 还是 个 孩子。
+S 毕竟 我们 是 多年 的 朋友。|Dù sao chúng ta là bạn lâu năm.|我们 毕竟 是 多年 的 朋友。
+S 他 毕竟 有 经验，做 得 很快。|Dù sao anh ấy có kinh nghiệm, làm rất nhanh.|毕竟 他 有 经验，做 得 很快。
+S 你 别 怪 他，他 毕竟 是 新来 的。|Đừng trách, dù sao anh ấy mới đến.
+S 毕竟 年纪 大 了，身体 不如 从前。|Dù sao cũng có tuổi, sức không như trước.
+S 这里 毕竟 不是 自己 的 家。|Dù sao đây không phải nhà mình.
+S 钱 毕竟 不是 万能 的。|Dù sao tiền không phải vạn năng.
+S 她 毕竟 学过 三年，说 得 不错。|Dù sao cũng học ba năm, nói khá.|毕竟 她 学过 三年，说 得 不错。
+S 冬天 毕竟 快 过去 了。|Dù sao mùa đông cũng sắp qua.
+S 父母 毕竟 是 为 你 好。|Dù sao bố mẹ cũng vì bạn tốt.
+S 他 毕竟 帮过 我，我 不能 忘。|Dù sao anh ấy từng giúp tôi, tôi không quên được.|毕竟 他 帮过 我，我 不能 忘。
+S 毕竟 时间 有限，我们 快点儿 吧。|Dù sao thời gian có hạn, nhanh lên.
+G 别生气了，他___竟是你弟弟。|Đừng giận, dù sao là em bạn.|毕|必 比 笔
+G 毕___第一次做，有错很正常。|Dù sao lần đầu, sai là thường.|竟|境 静 镜
+G 价钱贵一点儿，毕竟质___好。|Đắt chút, dù sao chất lượng tốt.|量|亮 两 辆
+G 他毕竟是经理，你应该尊___他。|Dù sao là giám đốc, nên tôn trọng.|重|种 众 中
+G 毕竟天黑了，路上要小___。|Dù sao trời tối, đi cẩn thận.|心|新 信 欣
+G 南方毕竟比北方暖___。|Dù sao miền Nam ấm hơn.|和|何 河 合
+G 这毕竟是大事，要好好考___。|Dù sao việc lớn, cân nhắc kỹ.|虑|律 绿 旅
+G 爷爷毕竟八十岁了，走得很___。|Dù sao ông 80 rồi, đi chậm.|慢|高 甜 热
+X 毕竟他是孩子吗？|他毕竟是个孩子。|毕竟 không dùng trong câu hỏi.
+X 他是毕竟个孩子。|他毕竟是个孩子。|毕竟 đứng trước 是.
+X 竟毕他有经验。|他毕竟有经验。|Từ đúng là 毕竟.
+## 7
+S 他 居然 把 这么 重要 的 事 忘 了。|Anh ta vậy mà quên việc quan trọng thế.
+S 这么 晚 了，他 居然 还在 工作。|Muộn thế mà anh ấy vẫn làm.
+S 她 居然 一个字 也 不 认识。|Cô ấy vậy mà không biết chữ nào.
+S 我 居然 考了 第一名。|Tôi vậy mà đứng nhất.
+S 你 居然 相信 这种 话。|Bạn vậy mà tin lời kiểu này.
+S 六月 居然 这么 冷。|Tháng Sáu mà lạnh thế.
+S 他 居然 敢 跟 老板 吵架。|Anh ta dám cãi sếp.
+S 这个 小 孩子 居然 会 做饭。|Đứa bé này mà biết nấu ăn.
+S 三天 时间，他 居然 写完了 一本书。|Ba ngày mà viết xong một cuốn.
+S 她 居然 没有 认出 自己的 老师。|Cô ấy vậy mà không nhận ra thầy mình.
+S 我们 居然 是 同一天 生 的。|Không ngờ chúng ta sinh cùng ngày.
+S 这么 好 的 机会，他 居然 放弃 了。|Cơ hội tốt thế mà bỏ.
+G 他平时很懒，今天___然起得很早。|Lười mà nay dậy sớm.|居|句 剧 巨
+G 这么贵的手机，你居___买了两个！|Đắt thế mà bạn mua hai cái!|然|后 而 且
+G 他学了五年，居然连这个字也不___写。|Học 5 năm mà không viết được chữ này.|会|是 在 有
+G 大家都没想到，他居然成___了。|Không ai ngờ anh ấy thành công.|功|工 公 攻
+G 找了半天，钥匙居然在我口___里。|Tìm mãi, chìa khoá ở trong túi.|袋|带 代 待
+G 路这么近，他居然迟___了。|Gần thế mà đến muộn.|到|道 倒 导
+G 这么大的雨，她居然没带___。|Mưa to thế mà không mang ô.|伞|三 散 山
+G 他居然拒___了我的邀请。|Anh ta dám từ chối lời mời.|绝|决 觉 角
+X 居然他忘了。|他居然忘了。|居然 đứng sau chủ ngữ.
+X 这么小的孩子会居然做饭。|这么小的孩子居然会做饭。|居然 đứng trước 会.
+X 他忘居然了。|他居然忘了。|居然 đứng trước động từ.
+## 8
+S 你 明明 知道，却 不 告诉 我。|Rõ ràng bạn biết mà không nói cho tôi.|明明 你 知道，却 不 告诉 我。
+S 他 明明 在家，却 说 不在。|Rõ ràng ở nhà mà bảo không.|明明 他 在家，却 说 不在。
+S 我 明明 关了 灯，现在 却 亮着。|Rõ ràng tôi tắt đèn, giờ lại sáng.|明明 我 关了 灯，现在 却 亮着。
+S 她 明明 很 累，却 说 没事。|Rõ ràng mệt mà bảo không sao.|明明 她 很 累，却 说 没事。
+S 明明 是 你的 错，却 怪 别人。|Rõ ràng lỗi bạn mà đổ cho người.
+S 天气 预报 明明 说 晴天，却 下雨 了。|Dự báo rõ ràng nắng mà lại mưa.
+S 他 明明 听见 了，却 装作 没听见。|Rõ ràng nghe thấy mà giả vờ không.|明明 他 听见 了，却 装作 没听见。
+S 我 明明 记得 放在 这儿，现在 却 找不到。|Rõ ràng tôi nhớ để đây mà giờ không thấy.|明明 我 记得 放在 这儿，现在 却 找不到。
+S 这件事 明明 很 简单，他 却 办不好。|Việc rõ ràng dễ mà anh ta làm không xong.
+S 你 明明 喜欢 她，为什么 不说？|Rõ ràng bạn thích cô ấy, sao không nói?|明明 你 喜欢 她，为什么 不说？
+S 他 明明 没钱，却 总是 请客。|Rõ ràng không có tiền mà cứ mời.|明明 他 没钱，却 总是 请客。
+S 明明 是 春天，却 像 冬天 一样。|Rõ ràng là xuân mà như đông.
+G 他___明吃过饭了，却说没吃。|Rõ ràng ăn rồi mà bảo chưa.|明|名 鸣 命
+G 我明明通知他了，他___说不知道。|Rõ ràng báo rồi mà bảo không biết.|却|再 就要 所以
+G 这道题明明学___，我却忘了。|Rõ ràng học rồi mà quên.|过|着 得 地
+G 她明明很高兴，却故意装___不在乎。|Rõ ràng vui mà giả vờ không quan tâm.|作|做 坐 座
+G 明明说好八点，他却九点___到。|Rõ ràng hẹn 8 giờ mà 9 giờ mới đến.|才|就 已 早
+G 你明明答应___我，怎么又不去了？|Rõ ràng bạn hứa rồi, sao lại không đi?|了|着 得 地
+G 门明明锁着，他是怎么进___的？|Cửa rõ ràng khoá, anh ta vào kiểu gì?|来|上 过 起
+G 他明明错了，却不肯承___。|Rõ ràng sai mà không chịu nhận.|认|任 人 忍
+X 他却明明在家说不在。|他明明在家，却说不在。|明明 ở vế trước, 却 ở vế sau.
+X 明他明知道。|他明明知道。|明明 đứng liền, sau chủ ngữ.
+X 他明明知道，所以不告诉我却。|他明明知道，却不告诉我。|Vế trái ngược dùng 却.
+## 9
+S 天气 这么 好，干脆 出去 走走 吧。|Trời đẹp thế, ra ngoài đi dạo luôn đi.
+S 他 不来，我们 干脆 别 等 了。|Anh ấy không đến, khỏi đợi luôn.
+S 电脑 太 旧 了，干脆 换 一台 新的。|Máy cũ quá, đổi cái mới luôn.
+S 这么 远，干脆 打车 去。|Xa thế, đi taxi luôn.
+S 她 干脆 辞职 不干 了。|Cô ấy nghỉ việc luôn.|干脆 她 辞职 不干 了。
+S 太 晚 了，你 干脆 住在 我家。|Muộn quá, bạn ở lại nhà tôi luôn.
+S 找不到 就 干脆 重新 买 一个。|Không tìm thấy thì mua cái mới luôn.
+S 他 回答 得 很 干脆。|Anh ấy trả lời rất dứt khoát.
+S 既然 不 喜欢，干脆 别 做。|Đã không thích thì đừng làm luôn.
+S 我们 干脆 自己 做饭 吧。|Chúng ta tự nấu luôn đi.|干脆 我们 自己 做饭 吧。
+S 雨 停不了，干脆 明天 再 去。|Mưa không ngớt, thôi mai đi.
+S 她 做事 一向 很 干脆。|Cô ấy làm việc luôn dứt khoát.
+G 这么麻烦，___脆不办了。|Phiền thế, khỏi làm luôn.|干|赶 敢 感
+G 反正睡不着，干___起来看书。|Đằng nào không ngủ được, dậy đọc sách.|脆|催 翠 崔
+G 他说话很干___，从不绕弯子。|Anh ấy nói thẳng, không vòng vo.|脆|催 翠 崔
+G 衣服破成这样，干脆扔___吧。|Áo rách thế, vứt luôn đi.|掉|到 倒 道
+G 你那么想他，干脆给他打个电___。|Nhớ thế thì gọi luôn đi.|话|画 化 花
+G 走路太累，干脆坐公交___去。|Đi bộ mệt, đi buýt luôn.|车|扯 彻 撤
+G 问题想不出来，干脆问老___。|Nghĩ không ra, hỏi thầy luôn.|师|诗 失 十
+G 既然来了，干脆吃了饭再___。|Đã đến thì ăn rồi hẵng về.|走|看 睡 穿
+X 干脆昨天他来了吗？|昨天他来了吗？|干脆 dùng cho quyết định dứt khoát.
+X 我们去干脆吧打车。|我们干脆打车去吧。|干脆 đứng trước động từ.
+X 他脆干辞职了。|他干脆辞职了。|Từ đúng là 干脆.
+## 10
+S 你 说 得 倒是 容易，做起来 很 难。|Bạn nói thì dễ đấy, làm mới khó.
+S 这件 衣服 漂亮 倒是 漂亮，就是 太 贵。|Áo đẹp thì đẹp đấy, chỉ đắt quá.
+S 别人 都 忙，他 倒是 很 清闲。|Ai cũng bận, anh ta lại rảnh rang.
+S 房子 小了点儿，位置 倒是 不错。|Nhà hơi nhỏ, vị trí thì lại được.
+S 你 倒是 快 说 啊！|Bạn nói mau đi chứ!
+S 这个 主意 倒是 可以 试试。|Ý này thì thử được đấy.
+S 我 倒是 想 去，可是 没 时间。|Tôi thì muốn đi, mà không có giờ.
+S 他 嘴上 不说，心里 倒是 很 清楚。|Miệng không nói, trong lòng lại rõ lắm.
+S 天气 预报 说 下雨，今天 倒是 晴天。|Dự báo mưa, hôm nay lại nắng.
+S 菜 不多，味道 倒是 很好。|Món không nhiều, vị thì lại ngon.
+S 你 倒是 说说 为什么。|Bạn thử nói xem vì sao.
+S 弟弟 比 哥哥 倒是 更 懂事。|Em lại hiểu chuyện hơn anh.
+G 价钱便宜___是便宜，可是质量不好。|Rẻ thì rẻ đấy nhưng kém.|倒|到 道 导
+G 他学习不怎么样，打球倒___很厉害。|Học thường, bóng thì giỏi.|是|有 在过 很
+G 你倒是给我个回___啊！|Bạn trả lời tôi đi chứ!|答|达 打 搭
+G 东西不错倒是不错，___是太重了。|Tốt thì tốt, chỉ nặng quá.|就|才 再 又
+G 本以为很难，做起来倒是很轻___。|Tưởng khó, làm lại nhẹ nhàng.|松|送 宋 诵
+G 夏天别处很热，这里倒是很凉___。|Nơi khác nóng, đây lại mát.|快|块 会 筷
+G 我倒是没意___，你问问他吧。|Tôi thì không ý kiến, hỏi anh ấy đi.|见|建 件 间
+G 他年纪小，胆子倒是不___。|Nhỏ tuổi mà gan không nhỏ.|小|少 晓 笑
+X 是倒你说得容易。|你说得倒是容易。|Từ đúng là 倒是.
+X 倒是衣服漂亮漂亮，就是贵。|衣服漂亮倒是漂亮，就是贵。|Mẫu: A 倒是 A.
+X 你快说倒是啊！|你倒是快说啊！|倒是 đứng trước động từ.
+## 11
+S 我 以为 他 会 生气，相反，他 笑 了。|Tưởng anh ấy giận, ngược lại anh ấy cười.
+S 他 没有 放弃，相反，更加 努力 了。|Anh ấy không bỏ, trái lại còn cố hơn.
+S 运动 不会 让 人 累，相反 能 让人 精神。|Vận động không làm mệt, trái lại làm tỉnh táo.
+S 我 不 讨厌 他，相反，很 喜欢 他。|Tôi không ghét, trái lại rất quý anh ấy.
+S 价格 没有 下降，相反 上涨 了。|Giá không giảm, trái lại tăng.
+S 哥哥 很 安静，相反，弟弟 很 活泼。|Anh trầm, ngược lại em hoạt bát.
+S 批评 不是 坏事，相反 是 好事。|Phê bình không xấu, trái lại là tốt.
+S 雨 没有 变小，相反 越下越大。|Mưa không nhỏ đi, trái lại càng to.
+S 他 不是 不关心 你，相反，他 很担心。|Không phải thờ ơ, trái lại rất lo cho bạn.
+S 这样 不能 解决 问题，相反 会 更麻烦。|Thế không giải quyết được, trái lại còn rắc rối.
+S 她 的 看法 和 我 相反。|Ý cô ấy ngược với tôi.
+S 我们 走 的 是 相反 的 方向。|Chúng tôi đi hướng ngược nhau.
+G 他不但没帮忙，相___，还添了麻烦。|Không giúp, trái lại gây thêm phiền.|反|返 饭 范
+G 事情没有结束，___反才刚刚开始。|Chưa kết thúc, trái lại mới bắt đầu.|相|想 向 象
+G 结果跟我想的正好相___。|Kết quả ngược hẳn tôi nghĩ.|反|返 饭 范
+G 吃得少不一定瘦，相反可能对身体有___。|Ăn ít chưa chắc gầy, trái lại hại.|害|还 海 孩
+G 两个人的性格完全相___。|Tính hai người trái ngược.|反|返 翻 凡
+G 他没有骄傲，相反变得更谦___了。|Không kiêu, trái lại khiêm tốn hơn.|虚|需 许 续
+G 休息不是浪费时间，相反能提高效___。|Nghỉ không phí giờ, trái lại tăng hiệu suất.|率|律 绿 虑
+G 你走错了，应该往相反的方___走。|Bạn đi nhầm, phải đi hướng ngược.|向|相 想 象
+X 他没生气，反相笑了。|他没生气，相反，笑了。|Từ đúng là 相反.
+X 我以为他会哭，反相他笑了。|我以为他会哭，相反，他笑了。|Từ đúng là 相反.
+X 我的看法相反和他。|我的看法和他相反。|Mẫu: A 和 B 相反.
+## 12
+S 努力 就 会 进步，反之 就 会 落后。|Cố thì tiến, ngược lại thì tụt.
+S 气温 高，水 蒸发 快，反之 则 慢。|Nóng thì nước bay hơi nhanh, ngược lại chậm.
+S 心情 好 工作 就 快，反之 就 慢。|Vui thì làm nhanh, ngược lại chậm.
+S 需求 多 价格 就 高，反之 就 低。|Cầu nhiều giá cao, ngược lại thấp.
+S 休息 好 精神 就 好，反之 就 容易 累。|Nghỉ tốt thì tỉnh, ngược lại dễ mệt.
+S 多 运动 对 身体 有利，反之 有害。|Vận động nhiều có lợi, ngược lại có hại.
+S 尊重 别人 会 得到 尊重，反之 亦然。|Tôn trọng người thì được tôn trọng, ngược lại cũng vậy.
+S 天气 好 客人 就 多，反之 就 少。|Trời đẹp khách đông, ngược lại vắng.
+S 认真 准备 就 能 通过，反之 可能 失败。|Chuẩn bị kỹ thì đỗ, ngược lại có thể trượt.
+S 温度 低 时 会 结冰，反之 则 不会。|Nhiệt độ thấp thì đóng băng, ngược lại không.
+S 懂得 节约 就 有钱，反之 就 没钱。|Biết tiết kiệm thì có tiền, ngược lại không.
+S 态度 好 就 受 欢迎，反之 就 被 讨厌。|Thái độ tốt được mến, ngược lại bị ghét.
+G 睡眠充足记忆力就好，___之就差。|Ngủ đủ nhớ tốt, ngược lại kém.|反|返 饭 范
+G 利大于弊就做，反___就不做。|Lợi hơn hại thì làm, ngược lại không.|之|知 只 支
+G 左边的数大就写大于号，反之写小于___。|Trái lớn thì dấu lớn, ngược lại dấu nhỏ.|号|好 毫 耗
+G 朋友对你好，你也对他好，反之亦___。|Bạn tốt với mình, ngược lại cũng thế.|然|后 而 且
+G 雨水多收成就好，反之就不___。|Mưa nhiều được mùa, ngược lại không tốt.|好|号 毫 耗
+G 说话客气让人舒服，反之让人生___。|Lịch sự dễ chịu, ngược lại gây giận.|气|汽 器 弃
+G 经常练习就熟练，反之就会生___。|Luyện thì thạo, ngược lại lạ lẫm.|疏|书 输 舒
+G 价格合理就卖得快，反之卖得___。|Giá hợp lý bán nhanh, ngược lại chậm.|慢|高 甜 热
+X 努力就进步，之反就落后。|努力就进步，反之就落后。|Từ đúng là 反之.
+X 气温高蒸发快，反则之慢。|气温高蒸发快，反之则慢。|Thứ tự: 反之则.
+X 气温高蒸发快，反之的吗慢。|气温高蒸发快，反之则慢。|反之 + 则/就 + kết quả.
+## 13
+S 大人 都 不会，何况 是 小孩子。|Người lớn còn không biết, huống chi trẻ con.
+S 走路 都 难，何况 跑步。|Đi còn khó, huống chi chạy.
+S 一个字 都 不认识，何况 一本书。|Một chữ còn không biết, huống chi cả cuốn.
+S 平时 都 堵车，何况 节假日。|Ngày thường còn tắc, huống chi ngày lễ.
+S 这么 重 的 箱子，男人 都 搬不动，何况 她。|Thùng nặng thế đàn ông còn không bê nổi, huống chi cô ấy.
+S 陌生人 有 困难 都 要 帮，何况 朋友。|Người lạ gặp khó còn giúp, huống chi bạn bè.
+S 我 连 汉语 都 说不好，何况 写 文章。|Tiếng Hán còn nói chưa sõi, huống chi viết văn.
+S 三天 都 做不完，何况 一天。|Ba ngày còn không xong, huống chi một ngày.
+S 老师 都 回答不了，何况 学生。|Thầy còn không trả lời được, huống chi trò.
+S 冬天 南方 都 很冷，何况 北方。|Đông miền Nam còn lạnh, huống chi miền Bắc.
+S 他 自己 的 钱 都 不够，何况 借给 你。|Tiền của anh ta còn không đủ, nói gì cho vay.
+S 坐飞机 都 要 五个 小时，何况 坐火车。|Đi máy bay còn 5 tiếng, huống chi đi tàu.
+G 白天都找不到，___况晚上。|Ban ngày còn không thấy, huống chi đêm.|何|河 和 合
+G 连专家都没办法，何___我呢？|Chuyên gia còn chịu, huống chi tôi.|况|矿 框 狂
+G 自己的孩子都不管，何况别人___孩子。|Con mình còn mặc, huống chi con người.|的|得 地 了
+G 这点儿路，老人都走得___，何况年轻人。|Đoạn này người già còn đi được.|动|懂 冬 东
+G 五块钱都没有，___况五百块。|5 tệ còn không có, huống chi 500.|何|河 和 合
+G 成年人都害怕，何况是个孩___。|Người lớn còn sợ, huống chi trẻ.|子|人 头 儿
+G 一个人吃都不够，何况两个人___呢。|Một người ăn còn thiếu, huống chi hai.|吃|看 写 穿
+G 他病得连床都起不来，何况上___。|Ốm đến không dậy nổi, nói gì đi làm.|班|般 搬 板
+X 大人都不会，况何小孩。|大人都不会，何况小孩。|Từ đúng là 何况.
+X 何况小孩，大人都不会。|大人都不会，何况小孩。|Nêu mức dễ trước, 何况 ở vế sau.
+X 大人都不会，何况小孩都很会。|大人都不会，何况小孩。|何况 suy ra cùng chiều.
+## 14
+S 他 平时 就 不爱 运动，更何况 下雨天。|Ngày thường đã không tập, huống chi ngày mưa.
+S 这种 菜 闻着 都 难受，更何况 吃。|Món này ngửi đã khó chịu, nói gì ăn.
+S 本地人 都 会 迷路，更何况 外地人。|Người bản địa còn lạc, huống chi người ngoài.
+S 一百块 我 都 嫌 贵，更何况 一千块。|100 tệ tôi còn chê đắt, huống chi 1000.
+S 健康 的 人 都 受不了，更何况 病人。|Người khoẻ còn không chịu nổi, huống chi người bệnh.
+S 他 对 自己 都 很 严，更何况 对 学生。|Với mình còn nghiêm, huống chi với trò.
+S 走平路 都 累，更何况 爬山。|Đi đường bằng còn mệt, huống chi leo núi.
+S 这事 大人 听了 都 哭，更何况 孩子。|Chuyện này người lớn nghe còn khóc, huống chi trẻ.
+S 写 一页 都 要 一小时，更何况 十页。|Một trang còn mất một giờ, huống chi mười.
+S 朋友 之间 都 要 客气，更何况 第一次 见面。|Bạn bè còn lịch sự, huống chi lần đầu gặp.
+S 名字 都 记不住，更何况 电话号码。|Tên còn không nhớ, huống chi số điện thoại.
+S 春天 都 这么 热，更何况 夏天。|Xuân đã nóng thế, huống chi hè.
+G 中国人都觉得难，更___况外国人。|Người Trung còn thấy khó, huống chi người nước ngoài.|何|河 和 合
+G 小雨都不出门，___何况大雨。|Mưa nhỏ còn không ra, huống chi mưa to.|更|很 太 最
+G 一个都买不起，更何况两___。|Một cái còn không mua nổi.|个|本 页 条
+G 开车都来不及，更何况走___。|Đi xe còn không kịp, huống chi đi bộ.|路|录 绿 旅
+G 清醒的时候都说不清，更何况喝___了。|Tỉnh còn nói không rõ, huống chi say.|醉|最 嘴 罪
+G 他连饭都不想吃，更何况出去___。|Cơm còn chẳng muốn ăn, nói gì đi chơi.|玩|完 晚 万
+G 这么近都看不清，更何况那么___。|Gần còn nhìn không rõ, huống chi xa.|远|高 快 早
+G 老朋友都不告诉，更何况新同___。|Bạn cũ còn không nói, huống chi đồng nghiệp mới.|事|是 市 试
+X 本地人都迷路，何况更外地人。|本地人都迷路，更何况外地人。|Thứ tự: 更何况.
+X 更何况外地人都，本地人会迷路。|本地人都会迷路，更何况外地人。|更何况 ở vế sau.
+X 大人都搬不动，更况何孩子。|大人都搬不动，更何况孩子。|Thứ tự: 更何况.

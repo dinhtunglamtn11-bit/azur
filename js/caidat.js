@@ -26,8 +26,15 @@ export const SETTINGS = [
 
 const KEY = 'azur.caidat';
 
+// nhớ bản đã giải: nhiều màn hỏi cài đặt hàng nghìn lần liền nhau
+let raw;
+let parsed = {};
 function load() {
-  try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; }
+  try {
+    const now = localStorage.getItem(KEY);
+    if (now !== raw) { parsed = JSON.parse(now) || {}; raw = now; }
+    return parsed;
+  } catch { return {}; }
 }
 
 // Đổi sang giao diện mới một lần: phong cách lưu từ trước được bỏ, muốn dùng lại thì chọn trong Cài đặt.
@@ -35,8 +42,8 @@ function load() {
   try {
     const old = load();
     if (old.d2) return;
-    for (const k of Object.keys(old)) if (k === 'theme' || k.startsWith('theme_')) delete old[k];
-    localStorage.setItem(KEY, JSON.stringify({ ...old, d2: 1 }));
+    const kept = Object.fromEntries(Object.entries(old).filter(([k]) => k !== 'theme' && !k.startsWith('theme_')));
+    localStorage.setItem(KEY, JSON.stringify({ ...kept, d2: 1 }));
   } catch { /* không lưu được thì dùng mặc định */ }
 })();
 

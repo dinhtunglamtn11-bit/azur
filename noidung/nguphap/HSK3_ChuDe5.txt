@@ -1,0 +1,264 @@
+## 1
+S 我 本来 想 去，可是 下雨 了。|Tôi vốn định đi, nhưng trời mưa.|本来 我 想 去，可是 下雨 了。
+S 他 曾经 在 北京 工作。|Anh ấy từng làm việc ở Bắc Kinh.
+S 我 从来 不 抽烟。|Tôi xưa nay không hút thuốc.
+S 你 赶紧 走 吧。|Bạn đi mau đi.
+S 听到 消息，他 立刻 回家 了。|Nghe tin, anh ấy lập tức về.
+S 她 连忙 站起来。|Cô ấy vội đứng dậy.
+S 他 始终 没 说话。|Anh ấy từ đầu đến cuối không nói.
+S 电影 早已 开始 了。|Phim chiếu từ lâu rồi.
+S 我们 赶快 出发 吧。|Chúng ta mau lên đường.
+S 作业 我 已 做完。|Bài tập tôi đã làm xong.
+S 十二点 他 才 回来。|12 giờ anh ấy mới về.
+S 我 从来 没 见过 这么 大 的 鱼。|Tôi chưa từng thấy cá to thế.
+G 他___经是一名老师。|Anh ấy từng là giáo viên.|曾|正 始 本
+G 我___来不喝酒。|Tôi xưa nay không uống rượu.|从|本 后 未
+G 天要黑了，___紧回家吧。|Trời sắp tối, về mau.|赶|快 很 要
+G 医生来了以后，___刻开始检查。|Bác sĩ đến là kiểm tra ngay.|立|时 马 片
+G 看见老人上车，他___忙让座。|Thấy cụ già, anh ấy vội nhường ghế.|连|很 太 被
+G 我___终相信你。|Tôi trước sau đều tin bạn.|始|本 常 初
+G 这件事我___已知道了。|Chuyện này tôi biết từ lâu.|早|刚 才 未
+G 我___来打算明天走，现在改了。|Vốn định mai đi.|本|从 曾 原因
+X 我从来不见过他。|我从来没见过他。|从来 + 没 + V + 过.
+X 他曾经明天来。|他明天来。|曾经 chỉ dùng cho quá khứ.
+X 你走赶紧吧。|你赶紧走吧。|赶紧 đứng trước động từ.
+## 2
+S 请 你 再 说 一遍。|Xin bạn nói lại.
+S 我们 明天 再 来。|Mai chúng tôi lại đến.|明天 我们 再 来。
+S 吃了 饭 再 走。|Ăn xong rồi đi.
+S 再 等 一会儿。|Đợi thêm lát nữa.
+S 做完 作业 再 看 电视。|Làm xong bài rồi xem tivi.
+S 今天 太 晚 了，以后 再 说。|Muộn rồi, để sau tính.
+S 你 再 喝 一杯 吧。|Uống thêm cốc nữa đi.
+S 等 天气 好 了 再 去。|Đợi trời đẹp rồi đi.
+S 别 再 迟到 了。|Đừng đến muộn nữa.
+S 我 不想 再 见 他。|Tôi không muốn gặp anh ấy nữa.
+S 再 便宜 一点儿 吧。|Rẻ thêm chút đi.
+S 你 想 好 了 再 回答。|Nghĩ kỹ rồi hãy trả lời.
+G 我没听清楚，请___说一次。|Xin nói lại.|再|又 还是 才
+G 先洗手，___吃东西。|Rửa tay rồi ăn.|再|又 还是 更
+G 明天有时间___聊。|Mai rảnh nói tiếp.|再|又 才能是 还是
+G 别___哭了。|Đừng khóc nữa.|再|又要是 才 还是吗
+G 请___给我一张纸。|Cho tôi thêm tờ giấy.|再|又 才 还是
+G 昨天他来过，今天___来了。（đã xảy ra）|Hôm nay lại đến.|又|再 才能 还是
+G 等他回来___决定吧。|Đợi anh ấy về rồi quyết.|再|又 才能 就是
+G 这个问题以后___讨论。|Để sau bàn.|再|又 才能 就是
+X 明天请你又来。|明天请你再来。|Việc chưa xảy ra dùng 再.
+X 吃了饭走再。|吃了饭再走。|再 đứng trước động từ.
+X 昨天他再来了。|昨天他又来了。|Việc đã xảy ra dùng 又.
+## 3
+S 他 大概 三十 岁。|Anh ấy khoảng 30 tuổi.
+S 恐怕 要 下雨 了。|E là sắp mưa.
+S 明天 我 大概 不 去。|Mai có lẽ tôi không đi.|我 明天 大概 不 去。
+S 恐怕 来不及 了。|E là không kịp.
+S 她 大概 回家 了。|Chắc cô ấy về nhà rồi.
+S 这么 晚，他 恐怕 睡 了。|Muộn thế, e anh ấy ngủ rồi.
+S 从 这儿 到 那儿 大概 要 一个 小时。|Từ đây đến đó khoảng một tiếng.
+S 今天 恐怕 不行。|Hôm nay e là không được.
+S 你 大概 听错 了。|Chắc bạn nghe nhầm.
+S 这个 价钱 恐怕 买不到。|Giá này e không mua được.
+S 现在 大概 十点 了。|Giờ chắc 10 giờ rồi.
+S 我 恐怕 帮不了 你。|Tôi e không giúp được.|恐怕 我 帮不了 你。
+G 天这么黑，___怕要下大雨。|Trời tối, e sắp mưa to.|恐|害 可 担
+G 他大___不知道这件事。|Chắc anh ấy không biết.|概|约束 家 多
+G 路上很堵，我们恐___要迟到了。|Tắc đường, e muộn.|怕|惧 心 惊
+G 会议___概三点结束。|Họp khoảng 3 giờ xong.|大|太 多 很
+G 这么难，我恐怕做不___。|Khó thế, e làm không được.|了|过 着 的
+G 看样子，她大概病___。|Xem ra cô ấy ốm rồi.|了|吗过 着 得
+G 现在去恐怕买不___票了。|Giờ e không mua được vé.|到|来过 了的 上去
+G 我大概下个月回___。|Chắc tháng sau tôi về nước.|国|家里的 来到 去过
+X 他很高兴恐怕吧的。|他大概很高兴。|Suy đoán trung tính dùng 大概, đặt trước vị ngữ.
+X 要下雨恐怕了。|恐怕要下雨了。|恐怕 đứng trước vị ngữ.
+X 他三十岁大概吗很。|他大概三十岁。|大概 đứng trước số.
+## 4
+S 这 件 事 由 我 负责。|Việc này do tôi phụ trách.
+S 我们 由 这里 出发。|Chúng ta xuất phát từ đây.
+S 他 朝 我 笑 了 笑。|Anh ấy cười với tôi.
+S 房子 朝 南。|Nhà quay hướng nam.
+S 会议 由 经理 主持。|Họp do giám đốc chủ trì.
+S 你 朝 前 看。|Bạn nhìn về phía trước.
+S 晚饭 由 爸爸 来 做。|Cơm tối do bố nấu.
+S 她 朝 门口 走去。|Cô ấy đi về phía cửa.
+S 去不去 由 你 决定。|Đi hay không do bạn quyết.
+S 水 由 高 处 往 低 处 流。|Nước chảy từ cao xuống thấp.
+S 窗户 朝 着 花园。|Cửa sổ hướng ra vườn.
+S 小狗 朝 他 跑过来。|Chó con chạy về phía anh ấy.
+G 这次活动___学生会组织。|Hoạt động do hội sinh viên tổ chức.|由|朝 离 从
+G 他___我点了点头。|Anh ấy gật đầu với tôi.|朝|由 离 自
+G 我的房间___东。|Phòng tôi quay hướng đông.|朝|由 离 自
+G 费用___公司出。|Chi phí do công ty chi.|由|朝 离 向往
+G 请___右边走。|Đi về bên phải.|朝|由 离 自
+G 一切___你安排。|Tất cả bạn sắp xếp.|由|朝 离 自
+G 孩子___着妈妈喊。|Đứa bé gọi về phía mẹ.|朝|由 离 自
+G 问题___我来回答。|Câu hỏi để tôi trả lời.|由|朝 离 向
+X 我由负责这件事。|这件事由我负责。|由 + người phụ trách.
+X 他笑朝我了笑。|他朝我笑了笑。|朝 + đối tượng đứng trước động từ.
+X 房子南朝。|房子朝南。|朝 + hướng.
+## 5
+S 由于 天气 不好，飞机 晚点 了。|Do thời tiết xấu, máy bay trễ.
+S 因为 他 生病，所以 请假 了。|Vì ốm nên anh ấy xin nghỉ.
+S 由于 大家 的 努力，我们 成功 了。|Nhờ mọi người cố gắng, chúng ta thành công.
+S 由于 堵车，因此 来晚 了。|Do tắc đường nên đến muộn.
+S 因为 太 忙，所以 忘 了。|Vì bận quá nên quên.
+S 由于 价格 太 高，很少 人 买。|Vì giá cao, ít người mua.
+S 因为 喜欢，所以 经常 来。|Vì thích nên hay đến.
+S 由于 经验 不够，他 没 做好。|Do thiếu kinh nghiệm, anh ấy làm chưa tốt.
+S 他 迟到 了，因为 起床 晚。|Anh ấy muộn vì dậy muộn.
+S 由于 下 大雪，学校 停课。|Do tuyết lớn, trường nghỉ.
+S 因为 没 复习，所以 考得 不好。|Vì không ôn nên thi kém.
+S 由于 时间 不够，会议 结束 了。|Do không đủ thời gian, họp kết thúc.
+G ___于身体原因，他不参加了。|Vì lý do sức khoẻ, không tham gia.|由|对 关 至
+G 由于下雨，___此比赛改到明天。|Do mưa, vì thế dời sang mai.|因|如 由 从
+G 因为车坏了，___以我走路来。|Vì xe hỏng nên đi bộ.|所|可 难 加
+G 因___认识路，所以我带你去。|Vì biết đường nên dẫn bạn.|为|此 果 而
+G 由___工作需要，他去了上海。|Do công việc cần.|于|是 此 而
+G 由于他很认真，___以进步很快。|Vì chăm nên tiến bộ nhanh.|所|可 难 加
+G ___为天气热，大家都去游泳。|Vì nóng mọi người đi bơi.|因|认 行 成
+G 由于没带伞，她全身都___了。|Không mang ô nên ướt hết.|湿|干净 渴 饿
+X 由于下雨，但是比赛取消了。|由于下雨，所以比赛取消了。|由于 đi với 所以/因此.
+X 所以他生病，因为请假了。|因为他生病，所以请假了。|因为 nêu nguyên nhân.
+X 因此由于堵车我迟到。|由于堵车，因此我迟到了。|由于 ở vế nguyên nhân.
+## 6
+S 从 明天 起，我 每天 跑步。|Từ mai, ngày nào tôi cũng chạy.
+S 从 现在 起，别 看 手机。|Từ giờ đừng xem điện thoại.
+S 从 那天 起，他 变 了。|Từ hôm đó anh ấy thay đổi.
+S 从 下周 起，商店 九点 开门。|Từ tuần sau tiệm mở lúc 9 giờ.
+S 从 小 起，她 就 喜欢 音乐。|Từ nhỏ cô ấy đã thích nhạc.
+S 从 今天 起，我们 是 朋友 了。|Từ hôm nay là bạn.
+S 从 三月 起，天气 暖和 了。|Từ tháng Ba trời ấm.
+S 从 第一课 起 复习。|Ôn từ bài một.
+S 从 今年 起，他 不 抽烟 了。|Từ năm nay anh ấy không hút thuốc.
+S 从 他 走 的 那天 起，我 就 很 想 他。|Từ ngày anh ấy đi, tôi nhớ lắm.
+S 从 下个 月 起，房租 上涨。|Từ tháng sau tiền nhà tăng.
+S 从 开学 起，我 很 忙。|Từ khai giảng tôi rất bận.
+G ___明天起，我早睡早起。|Từ mai tôi ngủ sớm dậy sớm.|从|离 朝 由于
+G 从现在___，不许说话。|Từ giờ không được nói.|起|到了的 过 着
+G 从那以后___，我们常见面。|Từ đó về sau.|起|过 着 得
+G ___小起他就很聪明。|Từ nhỏ đã thông minh.|从|离 朝 对
+G 从下星期起，我们___始上课。|Từ tuần sau bắt đầu học.|开|要 打 起
+G 从今天起，我再___不迟到了。|Từ nay không muộn nữa.|也|又 就 才
+G 从周一___，图书馆晚上开放。|Từ thứ Hai.|起|过 着 得
+G 从那时起，他___喜欢上了汉语。|Từ lúc đó thích tiếng Hán.|就|才能是 却 但
+X 起明天从，我每天跑步。|从明天起，我每天跑步。|Mẫu: 从 + mốc + 起.
+X 离今天起我们是朋友。|从今天起我们是朋友。|Mốc bắt đầu dùng 从.
+X 从现在别起看手机。|从现在起别看手机。|起 đứng ngay sau mốc.
+## 7
+S 他 走了 三天 了。|Anh ấy đi được ba ngày rồi.
+S 我 毕业 两年 了。|Tôi tốt nghiệp hai năm rồi.
+S 他们 结婚 五年 了。|Họ cưới năm năm rồi.
+S 我 来 中国 一个 月 了。|Tôi đến Trung Quốc một tháng rồi.
+S 电影 开始 十分钟 了。|Phim chiếu mười phút rồi.
+S 爷爷 去世 很多 年 了。|Ông mất nhiều năm rồi.
+S 商店 关门 半个 小时 了。|Tiệm đóng nửa tiếng rồi.
+S 我 起床 一个 小时 了。|Tôi dậy một tiếng rồi.
+S 她 离开 北京 三个 星期 了。|Cô ấy rời Bắc Kinh ba tuần rồi.
+S 雨 停了 很 久 了。|Mưa tạnh lâu rồi.
+S 我们 认识 十年 了。|Chúng tôi quen mười năm rồi.
+S 他 回国 半年 了。|Anh ấy về nước nửa năm rồi.
+G 我来这儿两年___。|Tôi đến đây hai năm rồi.|了|过 的 着
+G 他死了三___月了。|Mất ba tháng rồi.|个|号 天 次
+G 会议结束一个小___了。|Họp xong một tiếng.|时|钟 间 刻
+G 他睡___两个小时了。|Ngủ hai tiếng rồi.|了|吗 呢 得
+G 我大学毕业五___了。|Tốt nghiệp 5 năm.|年|个 岁 号
+G 火车开走十分___了。|Tàu đi 10 phút.|钟|点 时 间
+G 她出去很___了。|Cô ấy ra ngoài lâu rồi.|久|多 高 远
+G 我们分手一个星___了。|Chia tay một tuần.|期|天 月 年
+X 他三天走了了。|他走了三天了。|Thời lượng đứng sau động từ.
+X 我来三年了中国。|我来中国三年了。|Tân ngữ đứng trước thời lượng.
+X 他们结五年婚了的。|他们结婚五年了。|结婚 không chen thời lượng khi tính từ lúc cưới.
+## 8
+S 他 笑着 跟 我 打招呼。|Anh ấy cười chào tôi.
+S 我 去 超市 买 东西。|Tôi đi siêu thị mua đồ.
+S 她 坐着 看 书。|Cô ấy ngồi đọc sách.
+S 我 打电话 通知 他。|Tôi gọi điện báo anh ấy.
+S 他们 坐车 去 长城 玩儿。|Họ đi xe đến Vạn Lý Trường Thành chơi.
+S 孩子 哭着 找 妈妈。|Đứa bé vừa khóc vừa tìm mẹ.
+S 爸爸 开车 送 我 上学。|Bố lái xe đưa tôi đi học.
+S 她 用 汉语 回答 问题。|Cô ấy trả lời bằng tiếng Hán.
+S 我 上网 查 资料。|Tôi lên mạng tra tài liệu.
+S 他 站着 吃 早饭。|Anh ấy đứng ăn sáng.
+S 我们 找 个 地方 坐下 聊天。|Tìm chỗ ngồi nói chuyện.
+S 妈妈 拿着 伞 出门 了。|Mẹ cầm ô ra ngoài.
+G 她躺___看电视。|Nằm xem tivi.|着|过 得 地
+G 我去邮局___信。|Ra bưu điện gửi thư.|寄|吃 穿 睡
+G 他骑车___上班。|Đạp xe đi làm.|去|着 过 得
+G 我们用筷子___面条。|Dùng đũa ăn mì.|吃|看 写 穿
+G 他笑___说：“没问题。”|Cười nói: không sao.|着|过 得 地
+G 我上网___机票。|Lên mạng mua vé.|买|吃 穿 睡
+G 她去银行___钱。|Ra ngân hàng đổi tiền.|换|吃 穿 睡
+G 我陪朋友去医院___病。|Đưa bạn đi khám.|看|吃 穿 睡
+X 他跟我打招呼笑着。|他笑着跟我打招呼。|Hành động chỉ cách thức đứng trước.
+X 我超市去买东西。|我去超市买东西。|Thứ tự: 去 + nơi chốn + động từ.
+X 爸爸送我开车上学。|爸爸开车送我上学。|Phương tiện đứng trước.
+## 9
+S 一方面 我 想 去，另一方面 我 没 钱。|Một mặt tôi muốn đi, mặt khác tôi không có tiền.
+S 首先 洗菜，然后 做饭。|Trước hết rửa rau, rồi nấu.
+S 首先 请 王 老师 说话。|Đầu tiên mời thầy Vương phát biểu.
+S 运动 一方面 能 锻炼 身体，另一方面 能 交 朋友。|Thể thao một mặt rèn luyện, mặt khác kết bạn.
+S 首先 打开 电脑，然后 上网。|Đầu tiên mở máy, rồi lên mạng.
+S 一方面 天气 不好，另一方面 我 很 累。|Một mặt trời xấu, mặt khác tôi mệt.
+S 首先 要 了解 问题，然后 解决。|Trước hết hiểu vấn đề, rồi giải quyết.
+S 学 汉语 首先 要 学 拼音。|Học tiếng Hán trước hết học pinyin.
+S 我们 首先 去 北京，然后 去 西安。|Trước đến Bắc Kinh, rồi Tây An.
+S 一方面 价格 便宜，另一方面 质量 好。|Một mặt giá rẻ, mặt khác chất lượng tốt.
+S 首先 介绍 一下 自己，然后 回答 问题。|Giới thiệu bản thân trước, rồi trả lời.
+S 他 一方面 工作，另一方面 学习。|Anh ấy vừa làm vừa học.
+G 一___面我喜欢这个工作，另一方面太忙。|Một mặt thích, mặt khác bận.|方|边 地 头
+G 一方面要学习，另一___面要休息。|Một mặt học, mặt khác nghỉ.|方|边 地 头
+G 首___，我们要感谢大家。|Trước hết cảm ơn mọi người.|先|后 来 次
+G 首先预习，然___上课。|Chuẩn bị rồi học.|后|以 之 而
+G 首先买票，___后进站。|Mua vé rồi vào ga.|然|以 之 最
+G 住这儿一方面方便，___一方面安全。|Một mặt tiện, mặt khác an toàn.|另|别 其 又再
+G ___先要保证安全。|Trước tiên đảm bảo an toàn.|首|头 第 初
+G 他一方面想家，另一方___又想留下。|Một mặt nhớ nhà, mặt khác muốn ở.|面|边 向 法
+X 然后首先去北京。|首先去北京，然后去西安。|首先 ở vế đầu.
+X 一方面很便宜，另方面一很好。|一方面很便宜，另一方面很好。|Cụm đúng: 另一方面.
+X 方面一我想去。|一方面我想去。|Cụm đúng: 一方面.
+## 10
+S 大约 有 五十 个 人。|Có khoảng 50 người.
+S 他 三十 岁 左右。|Anh ấy khoảng 30 tuổi.
+S 八点 前后 到。|Đến khoảng 8 giờ.
+S 我 学了 两三 年 汉语。|Tôi học tiếng Hán hai ba năm.
+S 教室 里 有 十几 个 学生。|Trong lớp có mười mấy học sinh.
+S 大概 要 一个 星期。|Khoảng một tuần.
+S 这 件 衣服 一百 块 左右。|Áo này khoảng 100 tệ.
+S 春节 前后 车票 很 难 买。|Trước sau Tết khó mua vé.
+S 我 喝了 五六 杯 水。|Tôi uống năm sáu cốc nước.
+S 几十 个 人 在 排队。|Mấy chục người đang xếp hàng.
+S 从 这儿 走 大约 十分钟。|Đi bộ từ đây khoảng 10 phút.
+S 他 身高 一米 七 左右。|Anh ấy cao khoảng 1m70.
+G 这个箱子二十公斤左___。|Vali khoảng 20 kg.|右|边 上 后
+G 大___还要半个小时。|Còn khoảng nửa tiếng.|约|多 家 小
+G 国庆节前___，游客很多。|Trước sau Quốc khánh đông.|后|右 左 边
+G 房间里有三四___人。|Ba bốn người.|个|本 条 口气
+G 他二十___岁。（hai mươi mấy）|Anh ấy hai mươi mấy tuổi.|几|左右 大约 前后
+G 我每天睡七八个___时。|Ngủ bảy tám tiếng.|小|点 钟 大
+G ___概有一百多人。|Khoảng hơn 100 người.|大|太 多 很
+G 天气预报说气温三十度左___。|Khoảng 30 độ.|右|边 面 后
+X 左右三十岁。|三十岁左右。|左右 đứng sau số lượng.
+X 我学了三两年汉语。|我学了两三年汉语。|Số liền nhau theo thứ tự nhỏ đến lớn.
+X 大约五十个人左右吧的。|大约五十个人。|Không dùng 大约 cùng 左右.
+## 11
+S 从 家 到 公司 很 近。|Từ nhà đến công ty rất gần.
+S 学校 离 车站 不 远。|Trường cách bến xe không xa.
+S 一直 往 东 走。|Cứ đi về phía đông.
+S 向 左 拐 就 到 了。|Rẽ trái là đến.
+S 他 是 去年 来 的。|Anh ấy đến năm ngoái.
+S 先 坐 地铁，然后 换 公共汽车。|Đi tàu điện trước, rồi đổi xe buýt.
+S 从 八点 到 五点 上班。|Làm từ 8 giờ đến 5 giờ.
+S 银行 离 这儿 有 多 远？|Ngân hàng cách đây bao xa?
+S 这 是 在 哪儿 买 的？|Cái này mua ở đâu?
+S 先 复习，然后 考试。|Ôn rồi thi.
+S 从 这里 往 南 走。|Từ đây đi về nam.
+S 我 是 坐 飞机 回来 的。|Tôi bay về.
+G ___北京到上海坐高铁很快。|Từ Bắc Kinh đến Thượng Hải nhanh.|从|离 往 向
+G 我家___超市很近。|Nhà tôi gần siêu thị.|离|从 往 向
+G 到了路口___右拐。|Đến ngã tư rẽ phải.|往|从 离 由
+G 你是怎么来___？|Bạn đến bằng cách nào?|的|了 过 着
+G 我们先吃饭，___后去逛街。|Ăn rồi dạo phố.|然|以 之 最
+G 从星期一___星期五都有课。|Từ thứ Hai đến thứ Sáu.|到|离 往 向
+G 机场___市区三十公里。|Sân bay cách nội thành 30 km.|离|从 往 向
+G 他是昨天晚上走___。|Anh ấy đi tối qua.|的|了 过 着
+X 我家从超市很近。|我家离超市很近。|Khoảng cách dùng 离.
+X 走往东一直。|一直往东走。|往 + hướng + động từ.
+X 他是去年来了。|他是去年来的。|Mẫu 是…的.

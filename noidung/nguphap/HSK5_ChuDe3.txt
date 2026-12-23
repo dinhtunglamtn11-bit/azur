@@ -1,0 +1,336 @@
+## 1
+S 既然 来了，就 多 玩 几天 吧。|Đã đến thì chơi thêm vài ngày.
+S 既然 你 不 喜欢，就 别 买 了。|Đã không thích thì đừng mua.
+S 既然 决定了，就 不要 后悔。|Đã quyết thì đừng hối.
+S 既然 下雨了，我们 就 不 出去 了。|Đã mưa thì chúng ta khỏi ra.
+S 既然 他 很 忙，我 就 自己 做。|Anh ấy đã bận thì tôi tự làm.
+S 你 既然 知道，就 告诉 我 吧。|Bạn đã biết thì nói cho tôi.
+S 既然 身体 不 舒服，就 回家 休息。|Đã khó chịu thì về nghỉ.
+S 既然 大家 都 同意，就 这么 办。|Mọi người đã đồng ý thì làm thế.
+S 既然 要 学，就 学好。|Đã học thì học cho tốt.
+S 既然 票 买了，就 一定 要 去。|Vé mua rồi thì phải đi.
+S 既然 错了，就 应该 道歉。|Đã sai thì nên xin lỗi.
+S 既然 天 黑了，就 住 下来 吧。|Trời đã tối thì ở lại đi.
+G ___然你累了，就早点儿睡。|Đã mệt thì ngủ sớm.|既|即 及 级
+G 既___开始了，就要做完。|Đã bắt đầu thì làm cho xong.|然|后 而 且
+G 既然他不愿意，那___算了。|Anh ấy không muốn thì thôi.|就|被 把 太
+G 既然问题解决了，我们就可以放___了。|Vấn đề xong thì yên tâm được.|心|新 信 欣
+G 既然买了车，就要学会开___。|Mua xe rồi thì phải biết lái.|车|扯 彻 撤
+G 既然你答应了他，___应该做到。|Đã hứa thì phải làm.|就|被 把 太
+G 既然喜欢中国文化，就好好学汉___。|Đã thích văn hoá Trung thì học tiếng Hán.|语|雨 与 鱼
+G 既然来不及了，就不用着___了。|Không kịp nữa thì khỏi vội.|急|级 集 极
+X 就然你累了，既休息吧。|既然你累了，就休息吧。|既然 ở vế trước, 就 ở vế sau.
+X 既然来了，就但是走。|既然来了，就多坐一会儿。|Không chen 但是 sau 就.
+X 他既然就累了休息。|既然累了，就休息吧。|Hai vế tách rõ: 既然…，就….
+## 2
+S 他 之所以 成功，是因为 很 努力。|Sở dĩ anh ấy thành công là vì rất cố gắng.
+S 我 之所以 迟到，是因为 堵车。|Sở dĩ tôi muộn là do tắc đường.
+S 她 之所以 生气，是因为 你 没 告诉 她。|Cô ấy giận vì bạn không nói.
+S 我 之所以 学 汉语，是因为 喜欢 中国。|Tôi học tiếng Hán vì thích Trung Quốc.
+S 他 之所以 没来，是因为 生病了。|Anh ấy không đến vì ốm.
+S 这里 之所以 出名，是因为 风景美。|Nơi này nổi tiếng vì cảnh đẹp.
+S 我们 之所以 赢了，是因为 很 团结。|Chúng tôi thắng nhờ đoàn kết.
+S 天气 之所以 变暖，是因为 污染。|Trời ấm lên là do ô nhiễm.
+S 他 之所以 这么 胖，是因为 不 运动。|Anh ấy béo thế vì không vận động.
+S 公司 之所以 发展 快，是因为 管理 好。|Công ty phát triển nhanh nhờ quản lý tốt.
+S 她 之所以 哭，是因为 太 感动 了。|Cô ấy khóc vì quá xúc động.
+S 我 之所以 帮 你，是因为 我们 是 朋友。|Tôi giúp vì chúng ta là bạn.
+G 他___所以瘦了，是因为天天锻炼。|Gầy đi là vì ngày nào cũng tập.|之|知 只 支
+G 我之所以不买，___因为太贵。|Không mua vì đắt.|是|有 在 把
+G 她之所以高兴，是因___考上了大学。|Vui vì đỗ đại học.|为|位 未 胃
+G 他之所___受欢迎，是因为很幽默。|Được mến vì hài hước.|以|已 易 义
+G 路之所以这么滑，是因为下___了。|Đường trơn vì mưa.|雨|风景 太阳 课
+G 我之所以没接电话，是因为手机没___了。|Không nghe vì máy hết pin.|电|点 店 典
+G 菜之所以咸，是因为盐放___了。|Món mặn vì cho nhiều muối.|多|大 高 长
+G 他之所以进步快，是因为方___好。|Tiến nhanh nhờ cách học tốt.|法|发 罚 乏
+X 他之所以成功，所以很努力。|他之所以成功，是因为很努力。|Mẫu: 之所以…是因为….
+X 他之因为成功，是所以努力。|他之所以成功，是因为努力。|之所以 nêu kết quả, 是因为 nêu nguyên nhân.
+X 之所以他迟到吗是因为堵车。|他之所以迟到，是因为堵车。|Chủ ngữ đứng trước 之所以.
+## 3
+S 不管 多 忙，他 都 运动。|Dù bận thế nào anh ấy cũng tập.
+S 不管 天气 怎么样，我们 都 要 去。|Trời thế nào chúng ta cũng đi.
+S 不管 你 说 什么，我 都 不 相信。|Bạn nói gì tôi cũng không tin.
+S 不管 多 难，她 都 不 放弃。|Khó mấy cô ấy cũng không bỏ.
+S 不管 谁 来，我们 都 欢迎。|Ai đến chúng tôi cũng đón.
+S 不管 贵 不贵，我 都 要 买。|Đắt hay không tôi cũng mua.
+S 不管 在 哪里，我 都 会 想 你。|Ở đâu tôi cũng nhớ bạn.
+S 不管 什么时候，都 可以 给 我 打 电话。|Lúc nào cũng có thể gọi tôi.
+S 不管 下不下雨，比赛 都 进行。|Mưa hay không trận đấu vẫn diễn ra.
+S 不管 别人 怎么 看，他 都 坚持。|Người khác nghĩ sao anh ấy vẫn kiên trì.
+S 不管 结果 如何，我 都 接受。|Kết quả ra sao tôi cũng nhận.
+S 不管 你 去不去，我 都 去。|Bạn đi hay không tôi vẫn đi.
+G ___管多晚，他都等我。|Muộn mấy anh ấy cũng đợi.|不|别 很 太
+G 不___怎么说，她都不听。|Nói thế nào cô ấy cũng không nghe.|管|关 观 馆
+G 不管多么累，我___要写作业。|Mệt mấy tôi cũng làm bài.|都|被 把 太
+G 不管是老人___是孩子，都喜欢他。|Già hay trẻ đều quý anh ấy.|还|就 也有 但
+G 不管发生什___事，都要冷静。|Chuyện gì xảy ra cũng phải bình tĩnh.|么|吗 呢 的
+G 不管有没有钱，她都很快___。|Có tiền hay không cô ấy vẫn vui.|乐|约 月 越
+G 不管路多远，我都走着___。|Đường xa mấy tôi cũng đi bộ đến.|去|过 着 得
+G 不管他同不同___，我们都要开始。|Anh ấy đồng ý hay không ta vẫn bắt đầu.|意|义 以 已
+X 不管很忙，他都运动。|不管多忙，他都运动。|Sau 不管 dùng từ để hỏi hoặc câu chính phản, không dùng 很.
+X 不管天气好，我都去。|不管天气好不好，我都去。|不管 cần nhiều khả năng.
+X 不管你说什么，我但是不信。|不管你说什么，我都不信。|Vế sau dùng 都/也.
+## 4
+S 无论 多么 忙，我 都 要 锻炼。|Dù bận đến đâu tôi cũng phải tập.
+S 无论 晴天 还是 雨天，他 都 骑车。|Nắng hay mưa anh ấy đều đạp xe.
+S 无论 做 什么，都 要 认真。|Làm gì cũng phải nghiêm túc.
+S 无论 是 你 还是 我，都 有 责任。|Dù bạn hay tôi đều có trách nhiệm.
+S 无论 去 哪儿，她 都 带着 书。|Đi đâu cô ấy cũng mang sách.
+S 无论 价格 高低，质量 都 要 好。|Giá cao thấp, chất lượng đều phải tốt.
+S 无论 谁 问 他，他 都 不 回答。|Ai hỏi anh ấy cũng không đáp.
+S 无论 喜欢 还是 不 喜欢，都 得 做。|Thích hay không đều phải làm.
+S 无论 冬天 还是 夏天，公园 里 都 有 人。|Đông hay hè công viên đều có người.
+S 无论 怎么 努力，他 都 追不上。|Cố thế nào anh ấy cũng không đuổi kịp.
+S 无论 大事 小事，她 都 告诉 妈妈。|Chuyện lớn nhỏ cô ấy đều kể mẹ.
+S 无论 结果 怎样，我们 都 不 后悔。|Kết quả sao chúng tôi cũng không hối.
+G ___论多贵，他都要买。|Đắt mấy anh ấy cũng mua.|无|五 舞 午
+G 无___怎么样，先吃饭吧。|Thế nào thì cũng ăn đã.|论|轮 伦 仑
+G 无论坐车___是走路，都要半小时。|Đi xe hay đi bộ đều nửa tiếng.|还|就 也有 但
+G 无论什么困难，我们___能克服。|Khó gì cũng vượt được.|都|被 把 太
+G 无论男女老少，都喜欢看这个节___。|Già trẻ trai gái đều thích xem.|目|木 墓 幕
+G 无论在家还是在学___，她都很安静。|Ở nhà hay ở trường đều trầm.|校|笑 效 消
+G 无论成功还是失___，都要继续。|Thành hay bại đều tiếp tục.|败|拜 摆 百
+G 无论多晚，妈妈都等我回___。|Muộn mấy mẹ cũng đợi tôi về.|家|加 佳 夹
+X 无论很忙，我都锻炼。|无论多忙，我都锻炼。|Sau 无论 dùng 多/什么/还是, không dùng 很.
+X 无论晴天或者吗雨天，他骑车。|无论晴天还是雨天，他都骑车。|Mẫu: 无论 A 还是 B，都….
+X 无论做什么，认真就要是。|无论做什么，都要认真。|Vế sau dùng 都/也.
+## 5
+S 只要 努力，就 能 成功。|Chỉ cần cố gắng là thành công.
+S 只要 有 时间，我 就 去 看 你。|Chỉ cần rảnh là tôi đến thăm.
+S 只要 天气 好，我们 就 去 爬山。|Chỉ cần trời đẹp là đi leo núi.
+S 只要 你 愿意，我 就 帮 你。|Chỉ cần bạn muốn là tôi giúp.
+S 只要 多 练习，发音 就 会 好。|Chỉ cần luyện nhiều, phát âm sẽ tốt.
+S 只要 不 下雨，比赛 就 照常。|Chỉ cần không mưa thì trận đấu như thường.
+S 只要 坚持，身体 就 会 变好。|Chỉ cần kiên trì, sức khoẻ sẽ tốt lên.
+S 只要 价格 合适，我 就 买。|Chỉ cần giá hợp là tôi mua.
+S 你 只要 打 个 电话，我 就 来。|Bạn chỉ cần gọi là tôi đến.
+S 只要 大家 团结，就 不怕 困难。|Chỉ cần đoàn kết là không sợ khó.
+S 只要 认真 听，就 能 听懂。|Chỉ cần chăm chú là nghe hiểu.
+S 只要 有 希望，就 不要 放弃。|Còn hy vọng thì đừng bỏ.
+G 只___吃了药，病就会好。|Chỉ cần uống thuốc là khỏi.|要|药 耀 腰
+G 只要早点儿出发，___不会迟到。|Đi sớm là không muộn.|就|被 把 太
+G ___要有网，就能工作。|Có mạng là làm được.|只|至 之 直
+G 只要你开心，我就满___了。|Bạn vui là tôi mãn nguyện.|足|族 组 租
+G 只要不放弃，就有机___。|Không bỏ cuộc là còn cơ hội.|会|回 汇 慧
+G 只要认识路，我就能自己___。|Biết đường là tôi tự đến được.|去|过 着 得
+G 只要身体健___，别的都不重要。|Khoẻ là được, còn lại không quan trọng.|康|抗 扛 炕
+G 只要你一叫，它___跑过来。|Bạn gọi là nó chạy đến.|就|被 把 太
+X 只要努力，才能成功。|只要努力，就能成功。|只要 đi với 就 (只有 mới đi với 才).
+X 就要有时间，只我去。|只要有时间，我就去。|Thứ tự: 只要…就….
+X 只要天气好，我们但是去。|只要天气好，我们就去。|Vế sau dùng 就.
+## 6
+S 即便如此，我 还是 要 试试。|Dù vậy tôi vẫn muốn thử.
+S 医生 劝了 他，即便如此，他 还 抽烟。|Bác sĩ khuyên rồi, dù vậy anh ta vẫn hút.
+S 工作 很 累，即便如此，她 也 不 抱怨。|Việc mệt, dù vậy cô ấy không than.
+S 外面 下大雪，即便如此，他 还是 出门了。|Tuyết to, dù vậy anh ấy vẫn ra ngoài.
+S 价格 很高，即便如此，还是 有 很多人 买。|Giá cao, dù vậy vẫn nhiều người mua.
+S 他 病了，即便如此，也 坚持 上班。|Ốm, dù vậy vẫn đi làm.
+S 我 道歉了，即便如此，她 还 不 原谅 我。|Xin lỗi rồi, dù vậy cô ấy chưa tha.
+S 考试 很难，即便如此，他 也 通过了。|Thi khó, dù vậy anh ấy vẫn đỗ.
+S 即便如此，我们 也 不能 放弃。|Dù vậy ta cũng không bỏ cuộc.
+S 他 很有钱，即便如此，生活 很 简单。|Giàu, dù vậy sống giản dị.
+S 时间 很紧，即便如此，质量 也 不能 差。|Gấp, dù vậy chất lượng không được kém.
+S 失败 了 三次，即便如此，他 还在 努力。|Thất bại ba lần, dù vậy vẫn cố.
+G 路很远，即___如此，她也天天来。|Đường xa, dù vậy ngày nào cũng đến.|便|变 遍 边
+G 天很冷，即便如___，孩子们还在外面玩。|Lạnh, dù vậy trẻ vẫn chơi ngoài.|此|次 词 刺
+G ___便如此，我还是相信他。|Dù vậy tôi vẫn tin anh ấy.|即|既 及 级
+G 父母反对，即便如此，他___要去。|Bố mẹ phản đối, dù vậy vẫn đi.|还是|或者 因此 于是
+G 他学了很多年，即便如此，发音还不太标___。|Học nhiều năm, phát âm vẫn chưa chuẩn.|准|难 谁 最
+G 机会很小，即便如此，也值___试。|Cơ hội nhỏ, dù vậy đáng thử.|得|的 地 了
+G 房子又小又旧，即便如此，租金还很___。|Nhà nhỏ cũ, dù vậy thuê vẫn đắt.|贵|喝 看 去
+G 腿受伤了，即便如此，他也跑完了比___。|Chân đau, dù vậy vẫn chạy hết.|赛|塞 腮 色
+X 即如便此，我要试。|即便如此，我也要试试。|Thứ tự: 即便如此.
+X 他很累，即如此便还在工作。|他很累，即便如此，还在工作。|Thứ tự: 即便如此.
+X 天很冷，即便如此，所以他不出门。|天很冷，所以他不出门。|即便如此 báo hiệu ý ngược với dự đoán.
+## 7
+S 他 忙得 甚至 忘了 吃饭。|Bận đến mức quên cả ăn.
+S 这个 字 很难，甚至 老师 也 不认识。|Chữ này khó, đến thầy cũng không biết.
+S 她 很 累，甚至 不想 说话。|Mệt đến mức không muốn nói.
+S 天气 很冷，甚至 零下 二十度。|Trời lạnh, thậm chí âm 20 độ.
+S 他 喜欢 那本书，甚至 看了 五遍。|Thích sách đó, thậm chí đọc năm lần.
+S 很多人，甚至 孩子，都 知道 他。|Nhiều người, cả trẻ con, đều biết anh ấy.
+S 她 不但 不帮，甚至 还 笑 我。|Không giúp, thậm chí còn cười tôi.
+S 他 紧张得 甚至 说不出话。|Căng đến mức không nói nổi.
+S 这里 变化 很大，我 甚至 不认识 了。|Đổi nhiều, đến mức tôi không nhận ra.
+S 他 甚至 连 自己的 生日 都 忘了。|Anh ấy quên cả sinh nhật mình.
+S 房价 太高，有人 甚至 买不起 厕所。|Giá cao, có người còn chẳng mua nổi nhà vệ sinh.
+S 他 工作 到 很晚，甚至 通宵。|Làm đến khuya, thậm chí thâu đêm.
+G 他很饿，___至吃了五碗饭。|Đói đến ăn năm bát.|甚|什么 深 身
+G 她高兴得甚___哭了。|Vui đến phát khóc.|至|之 知 只
+G 这么简单的事，他甚至___不会。|Việc dễ thế anh ta cũng không biết.|都|被 把 太
+G 他病得很重，甚至起不___床。|Ốm đến không dậy nổi.|了|过 着 得
+G 忙的时候，我甚至连水都没时间___。|Bận đến không kịp uống nước.|喝|看 写 穿
+G 大家都支持他，甚至连经___也同意了。|Ai cũng ủng hộ, cả giám đốc cũng đồng ý.|理|里 礼 李
+G 他跑得太累，甚至站不___了。|Chạy mệt đến đứng không nổi.|住|注 主 祝
+G 这首歌很流行，甚至老人也会___。|Bài này phổ biến, cụ già cũng biết hát.|唱|长 场 常
+X 他忙得至甚忘了吃饭。|他忙得甚至忘了吃饭。|Từ đúng là 甚至.
+X 他忙得连甚至饭都没吃。|他忙得甚至连饭都没吃。|Thứ tự: 甚至连.
+X 他忘了甚至吃饭。|他甚至忘了吃饭。|甚至 đứng trước cụm được nhấn.
+## 8
+S 假如 明天 下雨，我 就 不去 了。|Nếu mai mưa thì tôi không đi.
+S 假如 我 是 你，我 就 接受。|Nếu tôi là bạn thì nhận.
+S 假如 有 很多钱，你 会 做 什么？|Nếu có nhiều tiền, bạn làm gì?
+S 假如 时间 能 倒回，我 会 努力 学习。|Nếu quay lại được, tôi sẽ học chăm.
+S 假如 你 不来，就 告诉 我。|Nếu bạn không đến thì báo tôi.
+S 假如 生活 没有 音乐，就 太 无聊 了。|Nếu không có nhạc thì chán lắm.
+S 假如 他 知道 了，会 很 生气。|Nếu anh ấy biết sẽ rất giận.
+S 假如 有 机会，我 想 去 西藏。|Nếu có cơ hội, tôi muốn đi Tây Tạng.
+S 假如 价格 再 便宜点，我 就 买。|Nếu rẻ hơn chút thì tôi mua.
+S 假如 没有 你 帮忙，我 就 完 了。|Nếu không có bạn giúp thì tôi xong đời.
+S 假如 天气 好，就 去 海边 吧。|Nếu trời đẹp thì đi biển đi.
+S 假如 发生 火灾，要 马上 离开。|Nếu cháy phải rời ngay.
+G ___如他不同意，我们就换个办法。|Nếu anh ấy không đồng ý thì đổi cách.|假|价 架 嫁
+G 假___我早知道，就不会这样了。|Nếu tôi biết sớm đã không vậy.|如|入 乳 儒
+G 假如你有时间，___来我家吧。|Nếu rảnh thì đến nhà tôi.|就|被 把 太
+G 假如重新选___，我还学医。|Nếu chọn lại, tôi vẫn học y.|择|则 责 泽
+G 假如世界上没有水，人就活不___。|Nếu không có nước, người không sống nổi.|了|过 着 得
+G 假如我忘了，请提___我。|Nếu tôi quên, nhắc giúp.|醒|星 姓 性
+G 假如他打电话来，就说我不___。|Nếu anh ấy gọi, bảo tôi vắng.|在|再 载 灾
+G 假如可以，我想请一天___。|Nếu được, tôi muốn xin nghỉ một ngày.|假|价 架 嫁
+X 如假下雨，我不去。|假如下雨，我就不去。|Từ đúng là 假如.
+X 我假如不去，下雨就。|假如下雨，我就不去。|Điều kiện đứng trước, 就 ở vế sau.
+X 昨天已经下雨了，假如就不去。|昨天下雨了，所以我没去。|假如 nói giả định, không dùng cho việc đã xảy ra như một sự thật.
+## 9
+S 一旦 决定，就 不能 改变。|Một khi đã quyết thì không đổi.
+S 一旦 发现 问题，就 马上 解决。|Phát hiện vấn đề là xử lý ngay.
+S 一旦 养成 习惯，就 很难 改。|Đã thành thói quen thì khó sửa.
+S 一旦 下雨，这里 就 会 堵车。|Cứ mưa là chỗ này tắc.
+S 一旦 有 消息，我 就 告诉 你。|Có tin là tôi báo ngay.
+S 一旦 失去 健康，钱 再多 也没用。|Mất sức khoẻ rồi, tiền bao nhiêu cũng vô ích.
+S 一旦 错过 机会，就 没有 了。|Lỡ cơ hội là hết.
+S 一旦 开始，就 要 坚持。|Đã bắt đầu thì phải kiên trì.
+S 一旦 爱上 他，就 忘不了。|Một khi yêu anh ấy thì khó quên.
+S 一旦 离开 父母，就 要 独立。|Rời bố mẹ là phải tự lập.
+S 秘密 一旦 说出去，就 收不回来。|Bí mật một khi nói ra là không thu lại được.
+S 一旦 电脑 坏了，资料 就 没了。|Máy mà hỏng là mất dữ liệu.
+G 一___发生意外，请马上报警。|Một khi có sự cố, báo cảnh sát ngay.|旦|但 蛋 淡
+G 一旦上了飞机，___不能打电话了。|Lên máy bay rồi là không gọi được.|就|被 把 太
+G 一旦感___，要多喝水。|Một khi bị cảm, uống nhiều nước.|冒|帽 貌 贸
+G 一旦他知道真___，后果很严重。|Anh ấy mà biết sự thật thì hậu quả lớn.|相|想 向 象
+G 机器一旦停下___，很难再启动。|Máy một khi dừng khó chạy lại.|来|上 过 起
+G 信任一旦失去，就很难恢___。|Niềm tin mất rồi khó lấy lại.|复|付 负 富
+G ___旦签了合同，就要负责。|Ký hợp đồng rồi phải chịu trách nhiệm.|一|二 三 几
+G 一旦天黑，山路就很危___。|Trời tối là đường núi nguy hiểm.|险|现 线 限
+X 旦一决定，就不变。|一旦决定，就不能改变。|Từ đúng là 一旦.
+X 一旦昨天他来了，就已经完。|昨天他来了。|一旦 nói điều chưa xảy ra hoặc quy luật.
+X 就发现问题，一旦解决。|一旦发现问题，就马上解决。|一旦 ở vế đầu, 就 ở vế sau.
+## 10
+S 除非 你 答应，我 才 去。|Trừ khi bạn đồng ý, tôi mới đi.
+S 除非 天气 好，我们 才 出发。|Chỉ khi trời đẹp chúng tôi mới đi.
+S 除非 有 急事，他 才 请假。|Trừ khi có việc gấp anh ấy mới xin nghỉ.
+S 除非 价格 便宜，我 才 买。|Trừ khi rẻ tôi mới mua.
+S 除非 亲自 试试，才 能 知道。|Phải tự thử mới biết.
+S 除非 他 道歉，她 才 会 原谅。|Trừ khi anh ta xin lỗi, cô ấy mới tha.
+S 除非 坐飞机，才 能 按时 到。|Chỉ có đi máy bay mới kịp giờ.
+S 除非 病得很重，爸爸 才 去 医院。|Trừ khi ốm nặng bố mới đi viện.
+S 除非 多 练习，才 能 说好。|Phải luyện nhiều mới nói giỏi.
+S 除非 老板 同意，我们 才 能 休息。|Sếp đồng ý chúng tôi mới được nghỉ.
+S 除非 你 告诉 我，我 才 知道。|Bạn nói tôi mới biết.
+S 除非 是 周末，他 才 有空。|Chỉ cuối tuần anh ấy mới rảnh.
+G ___非下雨，我才不去跑步。|Trừ khi mưa tôi mới không chạy.|除|初 厨 锄
+G 除___你陪我，我才敢去。|Có bạn đi cùng tôi mới dám đi.|非|飞 费 肥
+G 除非有票，___能进去。|Có vé mới vào được.|才|就 再 又
+G 除非他亲口说，我___相信。|Trừ khi chính anh ấy nói tôi mới tin.|才|就 再 又
+G 除非认真复习，才能通过考___。|Phải ôn kỹ mới đỗ.|试|是 市 事
+G 除非坚持治疗，病才能___。|Phải kiên trì chữa mới khỏi.|好|号 毫 耗
+G 除非有特别的事，我们才开___。|Có việc đặc biệt mới họp.|会|回 汇 慧
+G 除非工资提高，他才肯留___。|Tăng lương anh ấy mới chịu ở lại.|下|出 进 上
+X 除非你答应，我就不去才。|除非你答应，我才去。|Mẫu: 除非…，才….
+X 非除天气好，才走。|除非天气好，我们才走。|Từ đúng là 除非.
+X 才你答应，除非我去。|除非你答应，我才去。|除非 ở vế điều kiện.
+## 11
+S 除非 下大雨，否则 比赛 照常 进行。|Trừ khi mưa to, không thì trận đấu như thường.
+S 除非 你 去，否则 我 不去。|Trừ khi bạn đi, không thì tôi không đi.
+S 除非 有 急事，否则 别 给 他 打电话。|Trừ khi gấp, đừng gọi anh ấy.
+S 除非 马上 出发，否则 会 迟到。|Phải đi ngay, không thì muộn.
+S 除非 多 锻炼，否则 身体 不会 好。|Phải tập nhiều, không thì không khoẻ.
+S 除非 他 同意，否则 这事 办不成。|Trừ khi anh ấy đồng ý, không thì việc không xong.
+S 除非 打折，否则 我 买不起。|Trừ khi giảm giá, không thì tôi mua không nổi.
+S 除非 提前 订票，否则 买不到。|Phải đặt trước, không thì không mua được.
+S 除非 亲眼 看见，否则 我 不信。|Trừ khi tận mắt thấy, không thì tôi không tin.
+S 除非 改变 方法，否则 还会 失败。|Phải đổi cách, không thì lại thất bại.
+S 除非 生病，否则 她 从不 请假。|Trừ khi ốm, cô ấy không bao giờ nghỉ.
+S 除非 天气 变暖，否则 花 不会 开。|Trời phải ấm lên, không thì hoa không nở.
+G 除非你道歉，否___她不理你。|Bạn phải xin lỗi, không thì cô ấy mặc kệ.|则|责 择 泽
+G 除非有密码，___则打不开。|Có mật khẩu mới mở được.|否|不 没 非
+G ___非走快点儿，否则赶不上车。|Đi nhanh lên, không thì lỡ xe.|除|初 厨 锄
+G 除非雨停了，否则我们走不___。|Phải tạnh mưa mới đi được.|了|过 着 得
+G 除非努力工作，否则没有好收___。|Phải làm chăm mới có thu nhập.|入|人 八 如
+G 除非你帮我，否则我做不___。|Bạn không giúp tôi không xong.|完|玩 晚 万
+G 除非预约，否则医生不给看___。|Phải hẹn trước bác sĩ mới khám.|病|并 兵 冰
+G 除非带着证件，___则不能进考场。|Không mang giấy tờ không được vào.|否|不 没 非
+X 除非下雨，则否比赛进行。|除非下雨，否则比赛照常进行。|Từ đúng là 否则.
+X 否则下雨，除非比赛进行。|除非下雨，否则比赛照常进行。|除非 trước, 否则 sau.
+X 除非你去，否则我才不但是去。|除非你去，否则我不去。|Không chen 但是.
+## 12
+S 即便 很忙，我 也 要 回家 过年。|Dù rất bận tôi cũng về nhà ăn Tết.
+S 即便 下雨，我们 也 要 去。|Dù mưa chúng ta cũng đi.
+S 即便 你 不同意，我 也 要 做。|Dù bạn không đồng ý tôi vẫn làm.
+S 即便 失败 了，也 不 后悔。|Dù thất bại cũng không hối.
+S 即便 很贵，她 也 想 买。|Dù đắt cô ấy vẫn muốn mua.
+S 即便 是 周末，他 也 早起。|Dù là cuối tuần anh ấy vẫn dậy sớm.
+S 即便 没人 帮忙，我 也 能 完成。|Dù không ai giúp tôi vẫn làm xong.
+S 即便 天气 很热，他们 也 在 工作。|Dù nóng họ vẫn làm.
+S 即便 是 老师，也 会 犯错。|Dù là thầy cũng có lúc sai.
+S 即便 路 很远，我 也 走着 去。|Dù xa tôi vẫn đi bộ.
+S 即便 只有 一点 希望，也 要 试。|Dù chỉ chút hy vọng cũng thử.
+S 即便 他 道歉，我 也 不能 原谅。|Dù anh ta xin lỗi tôi cũng không tha.
+G ___便没钱，他也很快乐。|Dù không tiền anh ấy vẫn vui.|即|既 及 级
+G 即___再累，妈妈也给我做饭。|Dù mệt mẹ vẫn nấu cho tôi.|便|变 遍 边
+G 即便你不说，我___能猜到。|Bạn không nói tôi cũng đoán được.|也|被 把 太
+G 即便是小事，___要认真对待。|Dù việc nhỏ cũng phải nghiêm túc.|也|被 把 太
+G 即便有困难，也不能放___。|Dù khó cũng không bỏ.|弃|气 器 汽
+G 即便迟到，也应该告诉大___一声。|Dù muộn cũng nên báo mọi người.|家|加 佳 夹
+G 即便他是经理，也要遵___规定。|Dù là giám đốc cũng phải theo quy định.|守|手 首 受
+G 即便风很大，他也坚持跑___。|Gió to anh ấy vẫn chạy.|步|不 部 布
+X 即便下雨，我们就但是不去。|即便下雨，我们也要去。|即便 đi với 也.
+X 便即很忙，也去。|即便很忙，我也去。|Từ đúng là 即便.
+X 即便我也很忙去要。|即便很忙，我也要去。|Vế nhượng bộ tách riêng, 也 ở vế sau.
+## 13
+S 哪怕 只有 一天，我 也 要 回去。|Dù chỉ một ngày tôi cũng về.
+S 哪怕 再忙，也 要 吃 早饭。|Dù bận mấy cũng phải ăn sáng.
+S 哪怕 下 大雪，他 也 会 来。|Dù tuyết to anh ấy cũng đến.
+S 哪怕 失败 十次，她 也 不 放弃。|Dù thất bại mười lần cô ấy không bỏ.
+S 哪怕 花 很多 钱，也 要 治好 他。|Dù tốn nhiều tiền cũng chữa cho anh ấy.
+S 哪怕 没有人 看，他 也 认真 写。|Dù không ai đọc anh ấy vẫn viết cẩn thận.
+S 哪怕 说错 了，也 没 关系。|Dù nói sai cũng không sao.
+S 哪怕 是 朋友，也 不能 随便 借钱。|Dù là bạn cũng không vay bừa.
+S 哪怕 天 塌下来，他 也 不怕。|Trời sập anh ấy cũng không sợ.
+S 哪怕 走 三个 小时，我 也 要 去。|Dù đi ba tiếng tôi cũng đi.
+S 你 哪怕 打 个 电话 也 好 啊。|Bạn ít ra gọi một cuộc cũng được mà.
+S 哪怕 成绩 不好，父母 也 爱 你。|Dù điểm kém bố mẹ vẫn yêu bạn.
+G 哪___再难，我也要学会。|Dù khó mấy tôi cũng học.|怕|惧 心 惊
+G ___怕只剩一个人，他也要坚持。|Dù chỉ còn một người cũng kiên trì.|哪|那 拿 纳
+G 哪怕加班到半夜，也要做___。|Dù làm thêm đến nửa đêm cũng làm cho xong.|完|玩 晚 万
+G 哪怕你不喜欢，___要尊重别人。|Dù không thích cũng phải tôn trọng.|也|被 把 太
+G 哪怕睡十分钟，___能恢复精神。|Ngủ mười phút thôi cũng tỉnh.|也|被 把 太
+G 哪怕世界上没人相信我，我也相信自___。|Dù không ai tin, tôi tin mình.|己|几 级 记
+G 哪怕吃一点儿也___，别饿着。|Ăn chút cũng được, đừng nhịn.|好|号 毫 耗
+G 哪怕工资低，我也想干自己喜欢的工___。|Lương thấp cũng muốn làm việc mình thích.|作|做 坐 座
+X 哪怕再忙，也不要吗吃早饭。|哪怕再忙，也要吃早饭。|哪怕 đi với 也, câu khẳng định.
+X 怕哪下雪，他也来。|哪怕下雪，他也来。|Từ đúng là 哪怕.
+X 他哪怕来也下雪。|哪怕下雪，他也来。|哪怕 nêu điều giả định khó, đứng ở vế đầu.
+## 14
+S 就算 你 不来，我 也 能 理解。|Dù bạn không đến tôi cũng hiểu.
+S 就算 很难，也 要 试试。|Dù khó cũng thử.
+S 就算 下雨，他 也 去 跑步。|Dù mưa anh ấy vẫn chạy.
+S 就算 是 冬天，这里 也 不冷。|Dù là đông ở đây cũng không lạnh.
+S 就算 我 错了，你 也 不该 骂人。|Dù tôi sai, bạn cũng không nên mắng.
+S 就算 没有 工资，我 也 愿意。|Không lương tôi cũng muốn.
+S 就算 现在 出发，也 来不及 了。|Giờ đi cũng không kịp rồi.
+S 就算 他 知道，也 不会 说。|Anh ấy biết cũng không nói.
+S 就算 失败，也 是 一次 经验。|Dù thất bại cũng là một kinh nghiệm.
+S 就算 很忙，她 也 给 家里 打电话。|Bận cô ấy vẫn gọi về.
+S 就算 价格 降了，我 也 不 买。|Giá giảm tôi cũng không mua.
+S 就算 跑着 去，也 要 半个 小时。|Chạy đi cũng mất nửa tiếng.
+G ___算你有理，也别大声喊。|Dù bạn đúng cũng đừng quát.|就|才 再 又
+G 就___天天吃，我也不觉得腻。|Ngày nào ăn cũng không ngán.|算|酸 蒜 虽
+G 就算不睡觉，___做不完。|Thức cũng làm không xong.|也|被 把 太
+G 就算他再有钱，我___不羡慕。|Anh ta giàu mấy tôi cũng không ghen tị.|也|被 把 太
+G 就算考不上，也不要灰___。|Trượt cũng đừng nản.|心|新 信 欣
+G 就算是亲兄弟，也要算清___。|Anh em ruột cũng phải rạch ròi tiền bạc.|账|张 章 长
+G 就算路上堵车，九点以前也能___。|Tắc đường thì trước 9 giờ cũng tới.|到|道 倒 导
+G 就算没人知道，我也不能说___话。|Không ai biết cũng không nói dối.|假|价 架 嫁
+X 就算下雨，他但是去跑步。|就算下雨，他也去跑步。|就算 đi với 也.
+X 算就很难，也试试。|就算很难，也要试试。|Từ đúng là 就算.
+X 他也去，就算下雨跑步才。|就算下雨，他也去跑步。|就算 ở vế đầu.

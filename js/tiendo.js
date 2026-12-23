@@ -20,7 +20,7 @@ export function topicProgress(data, ok) {
 // Rễ: tỉ lệ từ vựng đã nghe đúng nghĩa hoặc viết đạt.
 export function rootProgress(words, ok) {
   if (!words.length) return 0;
-  return words.filter((w) => ok.has(`nghe-${w.word}`) || ok.has(`viet-${w.word}`)).length / words.length;
+  return words.filter((w) => ok.has(`nghe-${w.word}`) || ok.has(`tu-${w.word}`) || ok.has(`viet-${w.word}`)).length / words.length;
 }
 
 // Chọn câu cho bài kiểm tra: một bảng nối tính bằng số cặp của nó, không vượt quá "max" lượt chấm.

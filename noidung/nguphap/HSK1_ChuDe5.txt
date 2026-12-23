@@ -1,0 +1,216 @@
+## 02
+S 我 会 说 汉语。|Tôi biết nói tiếng Hán.
+S 我 病 了，不 能 上班。|Tôi ốm, không thể đi làm.
+S 他 会 开 车。|Anh ấy biết lái xe.
+S 你 能 帮 我 吗？|Bạn giúp tôi được không?
+S 我 不会 写 这个 字。|Tôi không biết viết chữ này.
+S 她 会 做 中国 菜。|Cô ấy biết nấu món Trung.
+S 今天 我 能 去。|Hôm nay tôi đi được.|我今天能去
+S 你 会 游泳 吗？|Bạn biết bơi không?
+S 弟弟 能 吃 三 碗 米饭。|Em trai ăn được ba bát cơm.
+S 这里 不 能 打 电话。|Ở đây không được gọi điện.
+S 爸爸 不会 做 饭。|Bố không biết nấu ăn.
+S 明天 会 下雨。|Ngày mai sẽ mưa.
+G 我学过汉语，我___说一点儿。|Tôi học rồi, biết nói một chút.|会|是 很 的
+G 我很忙，不___去。|Tôi bận, không đi được.|能|是 很 的
+G 她___开车，她学过。|Cô ấy biết lái xe.|会|是 很 了
+G 手机没电了，不___打电话。|Điện thoại hết pin, không gọi được.|能|很 是 太
+G 你___不能来？|Bạn có đến được không?|能|会不 很 是
+G 他不___游泳，他没学过。|Anh ấy không biết bơi.|会|是 很 了
+G 看天气，明天___下雨。|Xem trời thì mai sẽ mưa.|会|是 很 的
+G 医生说我现在___喝水，不能吃饭。|Bác sĩ bảo giờ uống nước được.|能|是 很 的
+X 我说会汉语。|我会说汉语。|会 đứng trước động từ.
+X 我能不会上班。|我不能上班。|不 đứng trước 能.
+X 你会游泳不会吗？|你会游泳吗？|Chỉ dùng một cách hỏi.
+## 14
+S 我 不 喝 茶。|Tôi không uống trà.
+S 我 没 吃 早饭。|Tôi chưa ăn sáng.
+S 别 说话！|Đừng nói!
+S 他 没有 车。|Anh ấy không có xe.
+S 我 不 是 学生。|Tôi không phải học sinh.
+S 昨天 我 没 去 学校。|Hôm qua tôi không đến trường.|我 昨天 没 去 学校。
+S 别 看 手机 了。|Đừng xem điện thoại nữa.
+S 她 不 喜欢 运动。|Cô ấy không thích thể thao.
+S 爸爸 还 没 回家。|Bố vẫn chưa về nhà.
+S 今天 不 热。|Hôm nay không nóng.
+S 我 没有 时间。|Tôi không có thời gian.
+S 你 别 生气。|Bạn đừng giận.
+G 我___喜欢咖啡。|Tôi không thích cà phê.|不|没 别 没有的
+G 昨天他___来。|Hôm qua anh ấy không đến.|没|不会了 别 不是
+G ___睡觉了，快起来！|Đừng ngủ nữa, dậy mau!|别|不是 没有 没
+G 我___有钱。|Tôi không có tiền.|没|不 别 很
+G 这个___贵。|Cái này không đắt.|不|没 别 没有
+G 我还___看那个电影。|Tôi chưa xem phim đó.|没|不是 别 很
+G 她___是老师。|Cô ấy không phải giáo viên.|不|没 别 没有
+G 请___在这儿抽烟。|Xin đừng hút thuốc ở đây.|别|没 不是 没有
+X 我不有时间。|我没有时间。|Phủ định của 有 là 没有.
+X 昨天我不去了学校。|昨天我没去学校。|Việc đã qua phủ định bằng 没, không dùng 了.
+X 不有说话！|不要说话！|Ngăn cấm dùng 别 hoặc 不要.
+## 18
+S 我 比 你 高。|Tôi cao hơn bạn.
+S 哥哥 比 我 大 三 岁。|Anh trai lớn hơn tôi ba tuổi.
+S 我 比 他 多 买 一 本 书。|Tôi mua nhiều hơn anh ấy một quyển sách.
+S 今天 比 昨天 热。|Hôm nay nóng hơn hôm qua.
+S 这个 比 那个 贵 一点儿。|Cái này đắt hơn cái kia một chút.
+S 她 比 我 忙。|Cô ấy bận hơn tôi.
+S 这 本 书 比 那 本 贵 五 块。|Quyển này đắt hơn quyển kia 5 tệ.
+S 北京 比 这里 冷。|Bắc Kinh lạnh hơn ở đây.
+S 弟弟 比 哥哥 高 一点儿。|Em cao hơn anh một chút.
+S 我 的 房间 比 你 的 大。|Phòng tôi to hơn phòng bạn.
+S 他 比 我 少 喝 一 杯。|Anh ấy uống ít hơn tôi một cốc.
+S 苹果 比 香蕉 好吃。|Táo ngon hơn chuối.
+G 我___他高。|Tôi cao hơn anh ấy.|比|跟 和 很
+G 今天比昨天冷一___。|Hôm nay lạnh hơn hôm qua một chút.|点儿|个 下儿 本
+G 姐姐比我大两___。|Chị hơn tôi hai tuổi.|岁|点 个 本
+G 他比我___买两本书。|Anh ấy mua nhiều hơn tôi hai quyển.|多|很 太 最
+G 这个___那个便宜。|Cái này rẻ hơn cái kia.|比|从 在 很
+G 这件衣服比那件___十块。|Áo này đắt hơn áo kia 10 tệ.|贵|高 忙 饿
+G 我比他___吃一个包子。|Tôi ăn ít hơn anh ấy một cái.|少|很 太 最
+G 他跑得___我快。|Anh ấy chạy nhanh hơn tôi.|比|跟很 和 从
+X 我比你很高。|我比你高。|Câu 比 không dùng 很.
+X 我高比你。|我比你高。|A + 比 + B + tính từ.
+X 哥哥比我三岁大。|哥哥比我大三岁。|Số lượng đứng sau tính từ.
+## 20
+S 这 是 我 的 书。|Đây là sách của tôi.
+S 这 本 书 是 我 的。|Quyển sách này là của tôi.
+S 他 高兴 地 说：“谢谢！”|Anh ấy vui vẻ nói: "Cảm ơn!"
+S 这 是 妈妈 做 的 菜。|Đây là món mẹ nấu.
+S 红色 的 是 我 的。|Cái màu đỏ là của tôi.
+S 她 慢慢 地 走。|Cô ấy đi chầm chậm.
+S 我 买 的 衣服 很 漂亮。|Áo tôi mua rất đẹp.
+S 学生们 认真 地 听课。|Học sinh chăm chú nghe giảng.
+S 喝 茶 的 人 是 我 爸爸。|Người đang uống trà là bố tôi.
+S 那个 手机 是 谁 的？|Cái điện thoại kia của ai?
+S 弟弟 开心 地 笑 了。|Em trai cười vui vẻ.
+S 我 喜欢 大 的。|Tôi thích cái to.
+G 这是老师___电脑。|Đây là máy tính của thầy.|的|地 了 吗
+G 她高兴___笑了。|Cô ấy cười vui vẻ.|地|吗 了过 呢
+G 这个杯子是我___。|Cái cốc này của tôi.|的|地 吗 呢
+G 请慢慢___说。|Xin nói từ từ.|地|吗 了 呢
+G 昨天买___书很好看。|Sách mua hôm qua rất hay.|的|地 吗 呢
+G 他认真___写汉字。|Anh ấy chăm chú viết chữ Hán.|地|吗 了 呢
+G 大的贵，小___便宜。|Cái to đắt, cái nhỏ rẻ.|的|地 吗 了
+G 穿红衣服___人是我姐姐。|Người mặc áo đỏ là chị tôi.|的|地 吗 了
+X 这是书的我。|这是我的书。|Định ngữ + 的 + danh từ.
+X 她高兴的说了“谢谢”地。|她高兴地说：“谢谢！”|Trạng ngữ trước động từ dùng 地.
+X 这本书是的我。|这本书是我的。|的 đứng sau đại từ.
+## 22
+S 我们 走 吧。|Chúng ta đi thôi.
+S 下雨 了。|Mưa rồi.
+S 你 是 学生 吗？|Bạn là học sinh à?
+S 我 很 好，你 呢？|Tôi khỏe, còn bạn?
+S 你 是 王 老师 吧？|Thầy là thầy Vương phải không ạ?
+S 天 黑 了。|Trời tối rồi.
+S 我 的 书 呢？|Sách của tôi đâu?
+S 我们 喝 茶 吧。|Chúng ta uống trà đi.
+S 你 忙 吗？|Bạn bận không?
+S 妈妈 呢？|Mẹ đâu?
+S 好 吧，我 去。|Được thôi, tôi đi.
+S 他 在 做 饭 呢。|Anh ấy đang nấu cơm đấy.
+G 太晚了，我们回家___。|Muộn rồi, chúng ta về nhà đi.|吧|吗 呢 的
+G 你喜欢看电影___？|Bạn thích xem phim không?|吗|吧啊 的 了过
+G 我是越南人，你___？|Tôi là người Việt, còn bạn?|呢|吗 吧 了
+G 看，下雪___！|Nhìn kìa, tuyết rơi rồi!|了|吗 呢 的
+G 你累了___？休息一下吧。|Chắc bạn mệt rồi nhỉ? Nghỉ chút đi.|吧|呢 的 个
+G 我的手机___？|Điện thoại của tôi đâu?|呢|吧 了 的
+G 她睡觉___。|Cô ấy ngủ rồi.|了|吗过 呢吗 的
+G 这是你的书___？——是的。|Đây là sách của bạn à?|吗|呢 了 地
+X 你是学生呢吗？|你是学生吗？|Chỉ dùng một trợ từ hỏi.
+X 我很好，你吗？|我很好，你呢？|Hỏi "còn … thì sao" dùng 呢.
+X 吧我们走。|我们走吧。|Trợ từ ngữ khí đứng cuối câu.
+## 31
+S 下雨 了。|Mưa rồi.
+S 请 坐！|Mời ngồi!
+S 小 王！|Tiểu Vương ơi!
+S 刮风 了。|Nổi gió rồi.
+S 下雪 了。|Tuyết rơi rồi.
+S 太 好 了！|Tuyệt quá!
+S 上课 了。|Vào học rồi.
+S 走 吧！|Đi thôi!
+S 出 太阳 了。|Mặt trời ló rồi.
+S 别 客气！|Đừng khách sáo!
+S 吃饭 了！|Ăn cơm thôi!
+S 老师 呢？|Thầy giáo đâu?
+G 下___了，带伞吧。|Mưa rồi, mang ô đi.|雨|风 太阳 课
+G 刮___了。|Nổi gió rồi.|风|雨 雪 课
+G 下___了，真漂亮！|Tuyết rơi rồi, đẹp quá!|雪|风 课 班
+G 下___了，我们回家吧。|Tan học rồi, về nhà thôi.|课|风 门 书
+G 出___了，天气很好。|Có nắng rồi, trời đẹp.|太阳|雨 雪 风
+G 太好___！|Tuyệt quá!|了|吗 呢 个
+G 请___！（mời ngồi）|Mời ngồi!|坐|走 看 喝
+G 吃饭___！快来！|Ăn cơm thôi! Mau lại!|了|吗过 的 个
+X 雨下了它。|下雨了。|Câu thời tiết không cần chủ ngữ, động từ đứng trước.
+X 是下雪了的。|下雪了。|Không thêm 是…的.
+X 了好太！|太好了！|太 + tính từ + 了.
+## 33
+S 你 喜欢 学 汉语 吗？|Bạn thích học tiếng Hán không?
+S 你 叫 什么 名字？|Bạn tên gì?
+S 你 喝 茶 还是 喝 水？|Bạn uống trà hay nước?|你喝水还是喝茶
+S 你 去不去？|Bạn đi không?
+S 这个 菜 好不好 吃？|Món này ngon không?
+S 你 家 有 几 口 人？|Nhà bạn mấy người?
+S 谁 在 房间 里？|Ai ở trong phòng?
+S 他 是不是 医生？|Anh ấy có phải bác sĩ không?
+S 你 今天 忙不忙？|Hôm nay bạn bận không?|今天 你 忙不忙？
+S 你 怎么 来 学校？|Bạn đến trường bằng gì?
+S 这 是 你 的 笔 吗？|Đây là bút của bạn à?
+S 你 喜欢 红色 还是 白色？|Bạn thích màu đỏ hay trắng?
+G 你是老师___？|Bạn là giáo viên à?|吗|呢 吧吗 的
+G 你喜欢___？——我喜欢喝茶。|Bạn thích gì?|什么|吗 谁 几
+G 你去商店___去学校？|Bạn đi cửa hàng hay đi học?|还是|吗 呢 的
+G 他来___来？|Anh ấy có đến không?|不|吗 很 也
+G ___是你的爸爸？|Ai là bố bạn?|谁|吗 几 怎么
+G 你要米饭___面条？|Bạn lấy cơm hay mì?|还是|和 跟 也
+G 你们班有___个学生？|Lớp bạn mấy học sinh?|几|吗 谁 哪儿
+G 你有___有手机？|Bạn có điện thoại không?|没|不 很 也
+X 你去不去吗？|你去不去？|Câu chính phản không thêm 吗.
+X 你叫什么名字吗？|你叫什么名字？|Có từ để hỏi thì không thêm 吗.
+X 你有不有手机？|你有没有手机？|Phủ định của 有 là 没.
+## 38
+S 这个 书包 比 那个 贵。|Cái cặp này đắt hơn cái kia.
+S 我 没有 哥哥 高。|Tôi không cao bằng anh trai.
+S 我 跟 他 一样 高。|Tôi cao bằng anh ấy.|他跟我一样高
+S 今天 没有 昨天 冷。|Hôm nay không lạnh bằng hôm qua.
+S 我 的 手机 跟 你 的 一样。|Điện thoại tôi giống của bạn.
+S 妹妹 比 我 漂亮。|Em gái xinh hơn tôi.
+S 这里 没有 北京 大。|Ở đây không rộng bằng Bắc Kinh.
+S 她 跟 我 一样 喜欢 音乐。|Cô ấy thích âm nhạc giống tôi.
+S 汉语 比 英语 难 吗？|Tiếng Hán khó hơn tiếng Anh à?
+S 香蕉 没有 苹果 贵。|Chuối không đắt bằng táo.
+S 爸爸 比 妈妈 忙。|Bố bận hơn mẹ.
+S 这 两 本 书 一样 好。|Hai quyển sách này hay như nhau.
+G 他___我高。|Anh ấy cao hơn tôi.|比|跟 没 很
+G 我___有他高。|Tôi không cao bằng anh ấy.|没|比 别 很
+G 我跟他___高。|Tôi cao bằng anh ấy.|一样|一起 一下 一点
+G 这个___那个一样贵。|Cái này đắt bằng cái kia.|跟|比 没 很
+G 今天比昨天___。|Hôm nay nóng hơn hôm qua.|热|不热一样 喜欢 是
+G 弟弟没有我___。|Em không lớn bằng tôi.|大|不大的 一样 是
+G 我的书跟你的一___。|Sách tôi giống sách bạn.|样|起 下 共
+G 坐地铁___坐车快。|Đi tàu điện nhanh hơn đi xe.|比|跟 没 和
+X 我不有哥哥高。|我没有哥哥高。|"Không bằng" dùng 没有.
+X 我跟他高一样。|我跟他一样高。|一样 đứng trước tính từ.
+X 这个比那个很贵。|这个比那个贵。|Câu 比 không dùng 很.
+## 48
+S 你 去不去？|Bạn đi không?
+S 你 有没有 手机？|Bạn có điện thoại không?
+S 你 能不能 来？|Bạn đến được không?
+S 你 吃饭 了 没有？|Bạn ăn cơm chưa?
+S 这个 菜 好吃 不 好吃？|Món này ngon không?
+S 他 会不会 开 车？|Anh ấy biết lái xe không?
+S 你 想不想 家？|Bạn có nhớ nhà không?
+S 你 要不要 喝 水？|Bạn có muốn uống nước không?
+S 明天 你 忙不忙？|Ngày mai bạn bận không?|你 明天 忙不忙？
+S 学校 里 有没有 书店？|Trong trường có hiệu sách không?
+S 她 是不是 你 姐姐？|Cô ấy có phải chị bạn không?
+S 你 看 那个 电影 了 没有？|Bạn xem phim đó chưa?
+G 你喝___喝咖啡？|Bạn uống cà phê không?|不|没 吗 很
+G 你有___有时间？|Bạn có thời gian không?|没|不 吗 很
+G 他来了没___？|Anh ấy đến chưa?|有|是 要 会
+G 你会___会游泳？|Bạn biết bơi không?|不|没 吗 很
+G 天气热___热？|Trời nóng không?|不|没 吗 很
+G 你是___是学生？|Bạn có phải học sinh không?|不|没 吗 很
+G 你要___要米饭？|Bạn lấy cơm không?|不|没 吗 很
+G 你买票了___有？|Bạn mua vé chưa?|没|不 吗 很
+X 你去不去吗？|你去不去？|Đã hỏi chính phản thì không thêm 吗.
+X 你有不有手机？|你有没有手机？|Với 有 dùng 有没有.
+X 你能来不能吗？|你能不能来？|能不能 + động từ.

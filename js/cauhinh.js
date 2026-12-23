@@ -1,5 +1,5 @@
 // Tên app chỉ đặt ở đây (và manifest.webmanifest cho màn hình chính).
-export const APP_NAME = 'AZUR';
+export const APP_NAME = 'OCASO';
 
 // ----- Xu: mọi con số chỉnh ở đây -----
 export const XU = {

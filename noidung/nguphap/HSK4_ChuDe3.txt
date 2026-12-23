@@ -1,0 +1,312 @@
+## 1
+S 我 买了 一打 鸡蛋。|Tôi mua một tá trứng.
+S 这 是 一打 铅笔。|Đây là một tá bút chì.
+S 请 给 我 两打 啤酒。|Cho tôi hai tá bia.
+S 一打 是 十二个。|Một tá là mười hai cái.
+S 他 送了 我 一打 袜子。|Anh ấy tặng tôi một tá tất.
+S 一打 鸡蛋 多少 钱？|Một tá trứng bao nhiêu tiền?
+S 我们 需要 三打 杯子。|Chúng tôi cần ba tá cốc.
+S 妈妈 买了 半打 鸡蛋。|Mẹ mua nửa tá trứng.
+S 这家 店 按 打 卖 毛巾。|Tiệm này bán khăn theo tá.
+S 一打 铅笔 二十块。|Một tá bút chì hai mươi tệ.
+S 她 订了 五打 本子。|Cô ấy đặt năm tá vở.
+S 那 一打 鸡蛋 都 坏 了。|Cả tá trứng kia hỏng hết.
+G 两___鸡蛋一共二十四个。|Hai tá trứng là 24 quả.|打|双 对 斤
+G 半打就是___个。|Nửa tá là sáu cái.|六|十二 五 三
+G 一打啤酒有十二___。|Một tá bia có 12 chai.|瓶|本 页 条
+G 一打铅笔有十二___。|Một tá bút chì có 12 cây.|支|张 本 页
+G 三打杯子是三十六___。|Ba tá cốc là 36 cái.|个|本 页 条
+G 我想买一打___蛋。|Tôi muốn mua một tá trứng.|鸡|机 几 级
+G 这种袜子按打___。|Loại tất này bán theo tá.|卖|买进 埋 麦
+G 请帮我拿一___毛巾。（12 cái）|Lấy giúp một tá khăn.|打|条 块 张
+X 一打个鸡蛋。|一打鸡蛋。|打 đã là lượng từ, không thêm 个.
+X 一打是十个。|一打是十二个。|Một tá là 12.
+X 我买了鸡蛋一打了的。|我买了一打鸡蛋。|Số + 打 + danh từ.
+## 2
+S 我 买了 一袋 大米。|Tôi mua một bao gạo.
+S 她 吃了 两袋 饼干。|Cô ấy ăn hai túi bánh quy.
+S 请 给 我 一袋 盐。|Cho tôi một gói muối.
+S 这 袋 水果 很 重。|Túi hoa quả này nặng.
+S 一袋 糖 多少 钱？|Một gói đường bao nhiêu tiền?
+S 他 提着 一袋 垃圾。|Anh ấy xách một túi rác.
+S 桌子 上 有 一袋 面包。|Trên bàn có một túi bánh mì.
+S 妈妈 带回来 一袋 苹果。|Mẹ mang về một túi táo.
+S 每天 早上 我 喝 一袋 牛奶。|Mỗi sáng tôi uống một túi sữa.
+S 那 三袋 东西 是 谁的？|Ba túi đồ kia của ai?
+S 超市 一袋 盐 两块 钱。|Ở siêu thị một gói muối 2 tệ.
+S 我 把 一袋 衣服 送给 他 了。|Tôi tặng anh ấy một túi quần áo.
+G 我每天喝一___牛奶。（túi）|Mỗi ngày một túi sữa.|袋|本 页 棵
+G 家里还有半___米。|Nhà còn nửa bao gạo.|袋|本 页 台
+G 他买了一袋糖___。|Anh ấy mua một gói kẹo.|果|过 锅 国
+G 两袋饼___放在桌子上。|Hai túi bánh quy để trên bàn.|干|敢 感 赶
+G 这袋大米有五公___。|Bao gạo này 5 kg.|斤|今 金 进
+G 请帮我扔一下那袋垃___。|Vứt giúp túi rác kia.|圾|及 级 集
+G 一袋面包够两个人___。|Một túi bánh đủ hai người ăn.|吃|看 写 穿
+G 她手里提___一袋菜。|Tay cô ấy xách túi rau.|着|得 地 的话
+X 一个袋大米。|一袋大米。|袋 là lượng từ, đứng ngay sau số.
+X 我买了大米一袋了的。|我买了一袋大米。|Số + 袋 + danh từ.
+X 一袋的个盐。|一袋盐。|Không thêm 的个 sau lượng từ.
+## 3
+S 门前 有 一棵 大树。|Trước cửa có một cây to.
+S 他 种了 三棵 苹果树。|Anh ấy trồng ba cây táo.
+S 这棵 树 很 高。|Cây này rất cao.
+S 妈妈 买了 一棵 白菜。|Mẹ mua một cây cải thảo.
+S 院子 里 有 两棵 花。|Trong sân có hai cây hoa.
+S 那棵 树 已经 一百 年 了。|Cây kia đã trăm năm.
+S 我们 坐在 一棵 树 下 休息。|Chúng tôi ngồi nghỉ dưới gốc cây.
+S 每个 学生 种 一棵 树。|Mỗi học sinh trồng một cây.
+S 一棵 小草 也 有 生命。|Một ngọn cỏ cũng có sự sống.
+S 这棵 白菜 有 三斤。|Cây cải này nặng ba cân.
+S 路 两边 种着 很多棵 树。|Hai bên đường trồng nhiều cây.
+S 春天 那棵 树 开花 了。|Mùa xuân cây kia nở hoa.
+G 学校里有一___老树。|Trường có một cây cổ thụ.|棵|本 页 条
+G 爸爸在院子里种了五___树。|Bố trồng năm cây trong sân.|棵|张 本 件
+G 这棵树的叶___黄了。|Lá cây này vàng.|子|人 头 儿
+G 我想买两棵___菜。|Tôi muốn mua hai cây cải thảo.|白|百 摆 拜
+G 树上有很多小___。|Trên cây có nhiều chim.|鸟|马 鸟儿们的 鱼
+G 这棵树比房子还___。|Cây này còn cao hơn nhà.|高|早 快 饿
+G 夏天大家喜欢在那棵树___聊天。|Mọi người thích trò chuyện dưới gốc cây.|下|里 外 中
+G 春天到了，小草都绿___。|Xuân đến, cỏ xanh.|了|过的 得 地
+X 一本树。|一棵树。|Cây cối dùng 棵.
+X 一棵书。|一本书。|棵 chỉ dùng cho cây.
+X 树一棵有门前。|门前有一棵树。|Nơi chốn + 有 + số + lượng từ + danh từ.
+## 4
+S 办公室 有 三台 电脑。|Văn phòng có ba máy tính.
+S 我 家 买了 一台 空调。|Nhà tôi mua một máy lạnh.
+S 这台 机器 坏 了。|Cái máy này hỏng rồi.
+S 房间 里 有 一台 电视。|Trong phòng có một tivi.
+S 他 想 买 一台 洗衣机。|Anh ấy muốn mua máy giặt.
+S 这台 冰箱 很 旧。|Tủ lạnh này cũ.
+S 学校 送来 两台 新 电脑。|Trường gửi đến hai máy tính mới.
+S 那台 电脑 是 经理 的。|Máy tính kia của giám đốc.
+S 一台 空调 多少 钱？|Một máy lạnh bao nhiêu tiền?
+S 他 会 修 这台 机器。|Anh ấy biết sửa máy này.
+S 教室 里 没有 一台 电扇。|Trong lớp không có cái quạt nào.
+S 工厂 有 几十台 机器。|Nhà máy có mấy chục cỗ máy.
+G 我需要一___打印机。|Tôi cần một máy in.|台|本 张 棵
+G 这台电___开不了。|Máy tính này không mở được.|脑|恼 闹 老
+G 天太热，应该装一台空___。|Nóng quá, nên lắp máy lạnh.|调|条 跳 挑
+G 那台冰___里有水果。|Tủ lạnh kia có hoa quả.|箱|想 向 相
+G 两台洗衣___都坏了。|Hai máy giặt đều hỏng.|机|鸡 级 几
+G 爸爸把旧电___卖了。|Bố bán tivi cũ.|视|是 市 事
+G 这台机器需要修___。|Máy này cần sửa.|理|里 礼 李
+G 新买的那台电脑很___。|Máy tính mới mua chạy nhanh.|快|饿 高 渴
+X 一棵电脑。|一台电脑。|Máy móc dùng 台.
+X 台一机器。|一台机器。|Số đứng trước lượng từ.
+X 一台书。|一本书。|台 không dùng cho sách.
+## 5
+S 墙上 挂着 一幅 画。|Trên tường treo một bức tranh.
+S 他 送了 我 一幅 地图。|Anh ấy tặng tôi một tấm bản đồ.
+S 这幅 画 很 漂亮。|Bức tranh này đẹp.
+S 爷爷 写了 一幅 字。|Ông viết một bức thư pháp.
+S 教室 里 有 两幅 地图。|Trong lớp có hai tấm bản đồ.
+S 那幅 画儿 是 谁 画的？|Bức tranh kia ai vẽ?
+S 我 想 买 一幅 中国画。|Tôi muốn mua một bức tranh Trung Quốc.
+S 这幅 照片 让 我 想起 童年。|Tấm ảnh này gợi tôi nhớ tuổi thơ.
+S 一幅 名画 值 很多 钱。|Một bức tranh nổi tiếng đáng giá nhiều tiền.
+S 她 画了 三幅 画儿。|Cô ấy vẽ ba bức tranh.
+S 客厅 里 的 那幅 画 很 贵。|Bức tranh trong phòng khách rất đắt.
+S 老师 拿出 一幅 世界 地图。|Thầy lấy ra tấm bản đồ thế giới.
+G 他家墙上有一___山水画。|Tường nhà anh ấy có bức tranh sơn thuỷ.|幅|本 棵 台
+G 这幅___儿画的是一只猫。|Bức tranh vẽ một con mèo.|画|话 化 花
+G 请把那幅地___挂起来。|Treo tấm bản đồ kia lên.|图|土 途 兔
+G 这幅画是我自己___的。|Tranh này tôi tự vẽ.|画|话 吃 睡
+G 博物馆里有很多幅___画。|Bảo tàng có nhiều tranh nổi tiếng.|名|明 鸣 命
+G 他花了一天才画完这___画。|Vẽ một ngày mới xong bức này.|幅|棵 台 袋
+G 这幅字写___很好。|Bức chữ này viết đẹp.|得|的 地 了过
+G 那幅画挂___窗户旁边。|Bức tranh treo cạnh cửa sổ.|在|从 对 把
+X 一台画。|一幅画。|Tranh dùng 幅.
+X 一幅树。|一棵树。|幅 không dùng cho cây.
+X 画一幅墙上挂着。|墙上挂着一幅画。|Số + 幅 + danh từ.
+## 6
+S 他 一脸 不高兴。|Mặt anh ấy đầy vẻ không vui.
+S 孩子 一脸 好奇。|Đứa bé mặt đầy tò mò.
+S 她 一脸 惊讶。|Cô ấy mặt đầy ngạc nhiên.
+S 爸爸 一脸 严肃。|Bố mặt nghiêm nghị.
+S 他 一脸 是 汗。|Mặt anh ấy đầy mồ hôi.
+S 弟弟 一脸 泥。|Mặt em trai đầy bùn.
+S 老师 一脸 笑容。|Thầy tươi cười rạng rỡ.
+S 她 一脸 疲倦 地 回来 了。|Cô ấy trở về với vẻ mặt mệt mỏi.
+S 他 一脸 无奈。|Anh ấy vẻ mặt bất lực.
+S 妈妈 一脸 担心。|Mẹ đầy vẻ lo lắng.
+S 学生们 一脸 认真。|Học sinh vẻ mặt chăm chú.
+S 他 听了 以后 一脸 失望。|Nghe xong anh ấy mặt đầy thất vọng.
+G 听到好消息，她一___高兴。|Nghe tin vui, mặt cô ấy rạng rỡ.|脸|手 桌子 屋子
+G 他跑回来，一脸___汗。|Chạy về, mặt đầy mồ hôi.|是|有的 在 很
+G 孩子一脸不明___地看着我。|Đứa bé nhìn tôi vẻ không hiểu.|白|百 摆 拜
+G 他一脸紧___地等结果。|Anh ấy căng thẳng chờ kết quả.|张|章 长 掌
+G 她一脸幸___。|Cô ấy mặt đầy hạnh phúc.|福|服 扶 浮
+G 经理一脸生___。|Giám đốc mặt đầy tức giận.|气|汽 器 弃
+G 他一脸奇___地问我。|Anh ấy hỏi tôi vẻ lạ lùng.|怪|快 块 拐
+G 爷爷一脸满___。|Ông mặt đầy hài lòng.|意|义 以 已
+X 他脸一不高兴。|他一脸不高兴。|Cụm là 一脸 + trạng thái.
+X 他两脸高兴。|他一脸高兴。|脸 (đơn vị mượn) chỉ dùng với 一.
+X 一脸他是汗。|他一脸是汗。|Chủ ngữ đứng trước.
+## 7
+S 他 弄了 一手 泥。|Tay anh ấy dính đầy bùn.
+S 我 沾了 一手 油。|Tay tôi dính đầy dầu.
+S 孩子 一手 都是 颜色。|Tay đứa bé toàn màu.
+S 她 抓了 一手 糖果。|Cô ấy bốc một nắm đầy kẹo.
+S 他 画画儿 弄了 一手 黑。|Vẽ tranh làm tay đen hết.
+S 妈妈 做饭 沾了 一手 面。|Mẹ nấu ăn dính đầy bột.
+S 他 摸了 一手 灰。|Anh ấy sờ vào dính đầy bụi.
+S 我 一手 汗。|Tay tôi đầy mồ hôi.
+S 修车 的 师傅 一手 油。|Thợ sửa xe tay đầy dầu.
+S 弟弟 吃 蛋糕 吃得 一手 都是。|Em ăn bánh dính đầy tay.
+S 老师 写 黑板 弄了 一手 白。|Thầy viết bảng tay trắng phấn.
+S 他 洗掉了 一手 的 泥。|Anh ấy rửa sạch bùn đầy tay.
+G 他修完车，一___都是油。|Sửa xe xong, tay toàn dầu.|手|脸 屋子 桌子
+G 孩子玩儿得一手___泥。|Chơi đến mức tay đầy bùn.|是|有的 在 很
+G 快去洗洗，你弄了一手___。|Đi rửa đi, tay bạn bẩn hết.|灰|回 会 汇
+G 天太热，我拿着书都一手___。|Nóng quá, tay đầy mồ hôi.|汗|汉 喊 寒
+G 她切菜时沾了一手___。（máu）|Thái rau bị dính đầy máu.|血|雪 学 穴
+G 他打开盒子，沾了一手巧___力。|Tay dính đầy sô-cô-la.|克|客 刻 课
+G 写毛笔字弄了一手___。（mực）|Viết thư pháp tay đầy mực.|墨|默 摸 末
+G 你这一手泥，先去___手吧。|Tay đầy bùn, đi rửa đã.|洗|喜 西 习
+X 他弄了手一泥。|他弄了一手泥。|Cụm là 一手 + danh từ.
+X 一手他是油。|他一手是油。|Chủ ngữ đứng trước.
+X 他弄了五手泥。|他弄了一手泥。|手 (đơn vị mượn) chỉ dùng với 一.
+## 8
+S 我 买了 一盒 巧克力。|Tôi mua một hộp sô-cô-la.
+S 请 给 我 两盒 药。|Cho tôi hai hộp thuốc.
+S 这盒 茶叶 送给 你。|Hộp trà này tặng bạn.
+S 他 喝了 一盒 牛奶。|Anh ấy uống một hộp sữa.
+S 一盒 饼干 十块 钱。|Một hộp bánh quy 10 tệ.
+S 桌子 上 有 一盒 铅笔。|Trên bàn có một hộp bút chì.
+S 她 打开了 一盒 蛋糕。|Cô ấy mở một hộp bánh.
+S 爸爸 抽完了 一盒 烟。|Bố hút hết một bao thuốc.
+S 这盒 药 一天 吃 三次。|Hộp thuốc này ngày uống ba lần.
+S 生日 时 朋友 送了 我 一盒 糖。|Sinh nhật bạn tặng tôi hộp kẹo.
+S 冰箱 里 有 三盒 酸奶。|Tủ lạnh có ba hộp sữa chua.
+S 那盒 礼物 是 给 老师 的。|Hộp quà kia cho thầy.
+G 医生给了我一___感冒药。|Bác sĩ đưa tôi một hộp thuốc cảm.|盒|棵 台 幅
+G 他带来两盒___叶。|Anh ấy mang đến hai hộp trà.|茶|查 插 差
+G 这盒巧___力很甜。|Hộp sô-cô-la này ngọt.|克|客 刻 课
+G 一盒酸___三块钱。|Một hộp sữa chua 3 tệ.|奶|耐 乃 那
+G 盒子里有十支铅___。|Trong hộp có 10 bút chì.|笔|比 必 鼻
+G 妈妈买了一盒生日蛋___。|Mẹ mua hộp bánh sinh nhật.|糕|高 搞 告
+G 这盒药饭后___。|Thuốc này uống sau ăn.|吃|看 写 穿
+G 请把这盒饼干打___。|Mở hộp bánh ra.|开|看 过 着
+X 一盒个药。|一盒药。|盒 đã là lượng từ.
+X 药一盒给我了请。|请给我一盒药。|Số + 盒 + danh từ.
+X 一盒树。|一棵树。|盒 chỉ vật đựng trong hộp.
+## 9
+S 一屋子 人 都 笑 了。|Cả phòng người đều cười.
+S 他 弄了 一屋子 烟。|Anh ấy làm khói đầy phòng.
+S 房间 里 坐着 一屋子 客人。|Phòng ngồi đầy khách.
+S 她 买了 一屋子 家具。|Cô ấy mua đồ đạc đầy cả phòng.
+S 一屋子 的 书 都是 他的。|Cả phòng sách đều của anh ấy.
+S 妈妈 养了 一屋子 花。|Mẹ trồng hoa đầy phòng.
+S 一屋子 学生 正在 考试。|Cả phòng học sinh đang thi.
+S 灯 一开，一屋子 都 亮 了。|Bật đèn, cả phòng sáng.
+S 一屋子 的 人 都 在 看 他。|Cả phòng đều nhìn anh ấy.
+S 孩子 扔了 一屋子 玩具。|Con vứt đồ chơi đầy phòng.
+S 一屋子 香味儿。|Cả phòng thơm phức.
+S 他们 吵得 一屋子 人 睡不着。|Họ ồn đến cả phòng không ngủ được.
+G 老师一进来，一___子人都站起来。|Thầy vào, cả phòng đứng dậy.|屋|桌 盒 手
+G 一屋___都是书。|Cả phòng toàn sách.|子|人 头 儿
+G 他抽烟抽得一屋子烟___。|Hút thuốc khói mù cả phòng.|味|未 位 为
+G 一屋子客人都在___天。|Khách cả phòng đang trò chuyện.|聊|料 了 疗
+G 小孩儿把玩___扔了一屋子。|Trẻ vứt đồ chơi khắp phòng.|具|句 剧 据
+G 一屋子人___在等你。|Cả phòng đang đợi bạn.|都|被 把 太
+G 房间小，一屋子人很___。|Phòng nhỏ, đông người nên nóng.|热|饿 渴 高
+G 她做饭做得一屋子___。|Nấu ăn thơm cả phòng.|香|想 向 相
+X 屋子一人都笑了。|一屋子人都笑了。|Cụm là 一屋子 + danh từ.
+X 两屋子笑了人都一。|一屋子人都笑了。|Đơn vị mượn đi với 一.
+X 一屋子个人。|一屋子人。|Không thêm 个.
+## 10
+S 妈妈 做了 一桌子 菜。|Mẹ nấu cả bàn thức ăn.
+S 他 买了 一桌子 水果。|Anh ấy mua hoa quả đầy bàn.
+S 一桌子 书 都 没 看。|Cả bàn sách chưa đọc.
+S 一桌子 人 都 喝醉 了。|Cả bàn đều say.
+S 弟弟 弄了 一桌子 水。|Em làm nước đổ đầy bàn.
+S 爸爸 请了 一桌子 客人。|Bố mời cả bàn khách.
+S 过年 时 一桌子 好吃 的。|Tết có cả bàn đồ ngon.
+S 她 的 办公室 有 一桌子 文件。|Phòng cô ấy giấy tờ đầy bàn.
+S 一桌子 的 菜 都 凉 了。|Cả bàn món nguội hết.
+S 朋友 送来 一桌子 礼物。|Bạn bè tặng quà đầy bàn.
+S 他们 吃不完 这 一桌子 菜。|Họ ăn không hết cả bàn này.
+S 孩子 画了 一桌子 画儿。|Con vẽ tranh bày đầy bàn.
+G 为了欢迎他，我们准备了一___子菜。|Để đón anh ấy, chúng tôi làm cả bàn món.|桌|屋 盒 手
+G 一桌___都是纸。|Cả bàn toàn giấy.|子|人 头 儿
+G 一桌子客人都___得很开心。|Khách cả bàn ăn rất vui.|吃|看 写 穿
+G 菜太多了，一桌子菜吃不___。|Nhiều quá, ăn không hết.|完|玩 晚 万
+G 他喝水时不小心，弄了一桌子___。|Uống nước bất cẩn đổ đầy bàn.|水|睡 书 树
+G 这一桌子菜是谁___的？|Cả bàn này ai nấu?|做|坐 座 作
+G 收拾一下这一桌子的东___。|Dọn đồ đầy bàn đi.|西|习 喜 洗
+G 她看着一桌子礼物很高___。|Nhìn quà đầy bàn, cô ấy vui.|兴|姓 性 幸
+X 桌子一菜。|一桌子菜。|Cụm là 一桌子 + danh từ.
+X 一桌子个菜。|一桌子菜。|Không thêm 个.
+X 妈妈做菜了一桌子的个。|妈妈做了一桌子菜。|了 đứng sau động từ.
+## 11
+S 昨天 下了 一场 大雨。|Hôm qua có một trận mưa to.
+S 我们 看了 一场 足球 比赛。|Chúng tôi xem một trận bóng đá.
+S 他 听了 一场 讲座。|Anh ấy nghe một buổi toạ đàm.
+S 这场 电影 很 好看。|Suất phim này hay.
+S 她 病了 一场。|Cô ấy ốm một trận.
+S 今天 晚上 有 一场 音乐会。|Tối nay có một buổi hoà nhạc.
+S 这场 比赛 我们 赢 了。|Trận này chúng tôi thắng.
+S 下午 的 那场 电影 没 票 了。|Suất chiếu chiều hết vé.
+S 一场 雪 让 天气 变 冷 了。|Một trận tuyết làm trời lạnh.
+S 他们 大吵了 一场。|Họ cãi nhau một trận to.
+S 这场 考试 很 重要。|Kỳ thi này rất quan trọng.
+S 我 做了 一场 梦。|Tôi đã nằm mơ một giấc.
+G 周末我们去看一___比赛。|Cuối tuần đi xem một trận đấu.|场|本 棵 台
+G 这场雨下___很大。|Trận mưa này to.|得|的 地 了过
+G 学校请他来做一场报___。|Trường mời anh ấy nói chuyện một buổi.|告|高 搞 稿
+G 这场足___赛很精彩。|Trận bóng này đặc sắc.|球|求 秋 丘
+G 昨晚我做了一场奇怪的___。|Đêm qua mơ giấc kỳ lạ.|梦|猛 蒙 孟
+G 他为这事大哭了一___。|Anh ấy khóc một trận.|场|本 页 张
+G 晚上那场音___会很好听。|Buổi hoà nhạc hay.|乐|约 月 越
+G 一场大风把树刮___了。|Trận gió to quật đổ cây.|倒|到了 道 刀
+X 一本比赛。|一场比赛。|Trận đấu dùng 场.
+X 一场书。|一本书。|场 không dùng cho sách.
+X 下了雨一场大。|下了一场大雨。|Số + 场 + tính từ + danh từ.
+## 12
+S 我们 一起 吃 一顿 饭 吧。|Cùng ăn một bữa nhé.
+S 他 每天 吃 三顿 饭。|Anh ấy ngày ăn ba bữa.
+S 爸爸 打了 他 一顿。|Bố đánh nó một trận.
+S 老师 批评了 我 一顿。|Thầy mắng tôi một trận.
+S 这顿 饭 我 请。|Bữa này tôi mời.
+S 昨天 那顿 晚饭 很 丰盛。|Bữa tối qua rất thịnh soạn.
+S 她 今天 少吃了 一顿。|Hôm nay cô ấy nhịn một bữa.|今天 她 少吃了 一顿。
+S 妈妈 说了 弟弟 一顿。|Mẹ mắng em một trận.
+S 一顿 不吃 就 饿 了。|Nhịn một bữa là đói.
+S 我 想 请 您 吃 顿 便饭。|Tôi muốn mời ông bữa cơm thường.
+S 经理 把 他 骂了 一顿。|Giám đốc mắng anh ta một trận.
+S 这顿 饭 花了 两百块。|Bữa này hết 200 tệ.
+G 改天我请你吃一___饭。|Hôm khác tôi mời bạn ăn.|顿|本 棵 台
+G 他迟到了，被老师说了一___。|Đến muộn, bị thầy mắng.|顿|个 本 张
+G 减肥也不能不吃___饭。|Giảm cân cũng không được bỏ bữa sáng.|早|找 照 赵
+G 这顿饭真丰___。|Bữa này thịnh soạn.|盛|声 生 省
+G 爸爸生气了，打了他一___。|Bố giận, đánh nó một trận.|顿|次数 本 页
+G 一天三顿，一顿也不能___。|Ba bữa, không được thiếu bữa nào.|少|小 晓 笑
+G 这顿___太咸了。|Bữa cơm này mặn quá.|菜|才 材 财
+G 我们边吃这顿饭边___天。|Vừa ăn vừa trò chuyện.|聊|料 了 疗
+X 一本饭。|一顿饭。|Bữa ăn dùng 顿.
+X 请吃你一顿饭。|请你吃一顿饭。|Thứ tự: 请 + người + 吃.
+X 老师批评一顿了我。|老师批评了我一顿。|Người đứng trước 一顿.
+## 13
+S 我 要 去 一趟 银行。|Tôi phải đi ngân hàng một chuyến.
+S 他 来过 两趟。|Anh ấy đến hai lượt rồi.
+S 请 你 跑 一趟 邮局。|Phiền bạn chạy ra bưu điện.
+S 我 白 跑了 一趟。|Tôi đi mất công một chuyến.
+S 这趟 火车 开往 北京。|Chuyến tàu này đi Bắc Kinh.
+S 明天 我 回 一趟 老家。|Mai tôi về quê một chuyến.|我 明天 回 一趟 老家。
+S 你 有空 来 我 这儿 一趟。|Rảnh thì ghé chỗ tôi một chuyến.
+S 爸爸 去了 一趟 上海。|Bố đi Thượng Hải một chuyến.
+S 下一趟 车 几点 来？|Chuyến xe sau mấy giờ đến?
+S 她 每天 去 一趟 超市。|Ngày nào cô ấy cũng ra siêu thị.
+S 为 这件 事 我 跑了 三趟。|Vì việc này tôi chạy ba lượt.
+S 麻烦 您 再 来 一趟。|Phiền ông đến thêm chuyến nữa.
+G 我下午要去一___医院。|Chiều tôi phải đi viện.|趟|本 顿 棵
+G 东西忘了，我得回去一___。|Quên đồ, phải về một chuyến.|趟|个 本 张
+G 这趟公___汽车很挤。|Chuyến xe buýt này đông.|共|工 公园 功
+G 他没在家，我白跑了一___。|Anh ấy vắng, đi công cốc.|趟|场所 本 页
+G 有空请来办公___一趟。|Rảnh mời ghé văn phòng.|室|是 市 事
+G 最后一趟地___是十一点。|Chuyến tàu điện cuối lúc 11 giờ.|铁|贴 帖 天
+G 出差一趟很辛___。|Đi công tác một chuyến vất vả.|苦|哭 库 裤
+G 放假我想回一趟___。|Nghỉ tôi muốn về nhà một chuyến.|家|加 佳 夹
+X 我去银行一趟了的吗去。|我去了一趟银行。|V + 了 + 一趟 + nơi chốn.
+X 一趟饭。|一顿饭。|趟 dùng cho chuyến đi.
+X 请来一本我这儿。|请来我这儿一趟。|Lượt đi dùng 趟.

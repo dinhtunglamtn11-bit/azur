@@ -1,0 +1,240 @@
+## 1
+S 这 是 第一 次。|Đây là lần đầu.
+S 老师 好！|Chào thầy!
+S 小王 在 吗？|Tiểu Vương có đó không?
+S 这 朵 花儿 很 香。|Bông hoa này rất thơm.
+S 朋友们 都 来 了。|Các bạn đều đến.
+S 桌子 上 有 本子。|Trên bàn có vở.
+S 石头 很 重。|Hòn đá rất nặng.
+S 他 是 一 名 售货员。|Anh ấy là nhân viên bán hàng.
+S 我 妈妈 是 记者。|Mẹ tôi là phóng viên.
+S 这个 变化 很 大。|Sự thay đổi này rất lớn.
+S 老虎 是 很 重要 的 动物。|Hổ là động vật quan trọng.
+S 这 件 事 很 有 重要性。|Việc này rất quan trọng.
+G 他是我们班第___名。|Anh ấy đứng nhất lớp.|一|头 初 首个
+G 服务___很热情。|Nhân viên phục vụ nhiệt tình.|员|者 化 性
+G 科学技术现代___了。|Khoa học kỹ thuật đã hiện đại hoá.|化|员 者 性
+G 爱好音乐的人叫音乐爱好___。|Người yêu nhạc gọi là người yêu thích.|者|员 化 性
+G 孩___们在玩儿。|Bọn trẻ đang chơi.|子|员 者 化
+G 木___很便宜。|Gỗ rẻ.|头|员 者 性
+G ___虎很大。|Con hổ rất to.|老|小 第 初
+G 学生___应该努力。|Các em học sinh nên cố gắng.|们|个 员 化
+X 三个学生们来了。|三个学生来了。|Đã có số lượng thì không thêm 们.
+X 这是一第次。|这是第一次。|第 đứng trước số.
+X 他是一个售货者。|他是一个售货员。|Người làm nghề này dùng 员.
+## 2
+S 我 需要 帮助。|Tôi cần giúp đỡ.
+S 学 汉语 需要 时间。|Học tiếng Hán cần thời gian.
+S 你 需要 多 休息。|Bạn cần nghỉ nhiều.
+S 这里 不 需要 买 票。|Ở đây không cần mua vé.
+S 做 这个 菜 需要 鸡蛋。|Làm món này cần trứng.
+S 我们 需要 一个 新 电脑。|Chúng tôi cần một máy tính mới.
+S 你 需要 什么？|Bạn cần gì?
+S 去 那儿 需要 一个 小时。|Đến đó cần một tiếng.
+S 病人 需要 安静。|Người bệnh cần yên tĩnh.
+S 这 件 事 需要 大家 帮忙。|Việc này cần mọi người giúp.
+S 不 需要 担心。|Không cần lo.
+S 你 需不需要 一把 伞？|Bạn có cần ô không?
+G 我们___要更多的时间。|Chúng tôi cần thêm thời gian.|需|应 必 可
+G 这个工作不需___经验。|Việc này không cần kinh nghiệm.|要|该 能 会
+G 身体需要多喝___。|Cơ thể cần uống nhiều nước.|水|饭 书 路
+G 你需不需___我帮忙？|Bạn cần tôi giúp không?|要|该 会 能
+G 你___需要去，我去就行了。|Bạn không cần đi, tôi đi được.|不|别 吗 的
+G 解决这个问题需要大家的___力。|Cần mọi người cố gắng.|努|体 能 气
+G 出国需要护___。|Ra nước ngoài cần hộ chiếu.|照|书 证件的 本
+G 植物需要阳___和水。|Cây cần ánh nắng và nước.|光|亮 天 明
+X 我帮助需要。|我需要帮助。|需要 đứng trước tân ngữ.
+X 这里没需要买票。|这里不需要买票。|Phủ định dùng 不需要.
+X 你需要很什么？|你需要什么？|Không thêm 很.
+## 3
+S 为了 学 汉语，他 来到 中国。|Để học tiếng Hán, anh ấy đến Trung Quốc.
+S 我 真 为 你 高兴。|Tôi thật mừng cho bạn.
+S 为了 健康，他 每天 跑步。|Vì sức khoẻ, ngày nào anh ấy cũng chạy.
+S 妈妈 为 全 家 做饭。|Mẹ nấu cơm cho cả nhà.
+S 为了 不 迟到，我 很 早 起床。|Để không muộn, tôi dậy sớm.
+S 别 为 这 件 事 生气。|Đừng giận vì chuyện này.
+S 为了 买 房子，他们 很 节约。|Để mua nhà, họ tiết kiệm.
+S 大家 都 为 他 担心。|Ai cũng lo cho anh ấy.
+S 为了 你 的 身体，别 喝 酒 了。|Vì sức khoẻ, đừng uống rượu.
+S 服务员 为 客人 拿 行李。|Phục vụ xách hành lý cho khách.
+S 他 努力 工作，是 为了 孩子。|Anh ấy làm việc chăm là vì con.
+S 为了 看 比赛，我 请 了 假。|Để xem trận đấu, tôi xin nghỉ.
+G ___了学好汉语，我每天听广播。|Để học tốt, ngày nào tôi cũng nghe đài.|为|因 从 自
+G 我们都___你的成绩感到高兴。|Chúng tôi mừng về thành tích của bạn.|为|从 离 把
+G 为___保护环境，我们不用塑料袋。|Để bảo vệ môi trường.|了|过 的 着
+G 医生___病人检查身体。|Bác sĩ kiểm tra cho bệnh nhân.|为|从 离 被
+G 他这样做是___了帮你。|Anh ấy làm thế để giúp bạn.|为|因 从 由
+G 为了考试，他复习到很___。|Để thi, ôn đến rất khuya.|晚|早了 快 远
+G 你不用___我担心。|Không cần lo cho tôi.|为|从 离 把
+G 为了减肥，她___天运动。|Để giảm cân, ngày nào cũng tập.|每|各 全 整
+X 他来到中国学汉语为了。|为了学汉语，他来到中国。|为了 đứng trước mục đích.
+X 我高兴为你。|我为你高兴。|为 + người đứng trước động từ.
+X 他每天跑步了为健康了。|他为了健康每天跑步。|为了 + mục đích đứng trước hành động.
+## 4
+S 请 按时 吃 药。|Xin uống thuốc đúng giờ.
+S 按照 学校 的 要求，我们 穿 校服。|Theo yêu cầu của trường, chúng tôi mặc đồng phục.
+S 按 计划，我们 明天 出发。|Theo kế hoạch, mai xuất phát.
+S 请 按照 顺序 排队。|Xin xếp hàng theo thứ tự.
+S 按 老师 说 的 做。|Làm theo lời thầy.
+S 按照 习惯，春节 要 吃 饺子。|Theo tập quán, Tết ăn sủi cảo.
+S 你 要 按时 起床。|Bạn phải dậy đúng giờ.
+S 按照 规定，这里 不能 停车。|Theo quy định, không được đỗ xe.
+S 请 按 红 色 的 按钮。|Xin bấm nút đỏ.
+S 按 你 的 意思 办 吧。|Làm theo ý bạn.
+S 我们 按 时间 收费。|Chúng tôi thu phí theo thời gian.
+S 按照 天气 预报，明天 有 雨。|Theo dự báo, mai có mưa.
+G ___照医生的话，你应该休息。|Theo lời bác sĩ, bạn nên nghỉ.|按|依靠 对 从
+G 请___时完成作业。|Xin làm bài đúng hạn.|按|从 对 向
+G 按___要求填写表格。|Điền bảng theo yêu cầu.|照|着的 了 过
+G ___身高排队。|Xếp hàng theo chiều cao.|按|从 离 向
+G 按照计___，会议三点开始。|Theo kế hoạch, họp 3 giờ.|划|算 时 间
+G 按规___，上课不能用手机。|Theo quy định.|定|则的 矩阵 格
+G 他按___我说的做了。|Anh ấy làm theo lời tôi.|照|过 了 得
+G 吃药要按时，不___忘记。|Uống thuốc đúng giờ, đừng quên.|要|没 是 很
+X 我们吃药按时。|我们按时吃药。|按时 đứng trước động từ.
+X 要求按照学校的，我们穿校服。|按照学校的要求，我们穿校服。|按照 đứng trước căn cứ.
+X 按照从规定，这里不能停车。|按照规定，这里不能停车。|Không dùng hai giới từ liền nhau.
+## 5
+S 他 不但 会 唱歌，并且 会 跳舞。|Anh ấy không những biết hát mà còn biết nhảy.
+S 她 不光 漂亮，还 很 聪明。|Cô ấy không chỉ xinh mà còn thông minh.
+S 这里 不仅 安静，而且 干净。|Ở đây không chỉ yên mà còn sạch.
+S 我 同意，并且 支持 你。|Tôi đồng ý và ủng hộ bạn.
+S 房子 很 大，另外 也 很 新。|Nhà to, ngoài ra còn mới.
+S 不仅 我 喜欢，大家 也 喜欢。|Không chỉ tôi, mọi người cũng thích.
+S 他 不光 会 说，还 会 写。|Anh ấy không chỉ biết nói mà còn biết viết.
+S 天气 很 冷，并且 下 着 雨。|Trời lạnh và đang mưa.
+S 我 要 一 杯 茶，另外 再 要 一个 蛋糕。|Cho tôi cốc trà, thêm một cái bánh.
+S 这个 办法 不仅 简单，而且 有效。|Cách này đơn giản mà còn hiệu quả.
+S 他 不光 迟到，还 忘 了 带 书。|Nó không chỉ muộn mà còn quên sách.
+S 会议 通过 并且 公布 了 这个 计划。|Họp thông qua và công bố kế hoạch.
+G 他不___会汉语，还会日语。|Anh ấy không chỉ biết tiếng Hán mà còn tiếng Nhật.|仅|过 但是 了
+G 不光价格便宜，质量___很好。|Không chỉ rẻ mà chất lượng tốt.|也|被 把 太
+G 她找到了工作，并___很喜欢它。|Cô ấy tìm được việc và rất thích.|且|是 非 不
+G 房间很贵，___外也不安静。|Phòng đắt, ngoài ra không yên.|另|以 例 之
+G 不仅学生参加了，老师___参加了。|Không chỉ học sinh, thầy cũng dự.|也|被 把 太
+G 他不___唱得好，跳得也好。|Không chỉ hát hay.|光|亮 只要 是
+G 这本书不仅有意思，___且很有用。|Sách hay mà còn có ích.|而|但 所 就
+G 我带了伞，另___还带了雨衣。|Mang ô, ngoài ra mang áo mưa.|外|内 处 边
+X 不但他会唱歌，但是会跳舞。|他不但会唱歌，而且会跳舞。|Tăng tiến dùng 而且/并且.
+X 她并且不光漂亮很聪明。|她不光漂亮，还很聪明。|Mẫu: 不光…还….
+X 他不仅会说，所以会写。|他不仅会说，还会写。|不仅 đi với 还/而且.
+## 6
+S 只有 努力，才能 成功。|Chỉ có cố gắng mới thành công.
+S 要是 有 时间，我 就 去。|Nếu rảnh thì tôi đi.
+S 由于 下雨，比赛 取消 了。|Do mưa, trận đấu bị huỷ.
+S 他 病 了，因此 没 来。|Anh ấy ốm, vì thế không đến.
+S 只有 多 练习，才能 说 好。|Chỉ có luyện nhiều mới nói tốt.
+S 要是 你 喜欢，就 带走 吧。|Nếu thích thì cầm đi.
+S 由于 工作 忙，我 很少 运动。|Vì bận việc, tôi ít tập.
+S 天气 不好，因此 我们 没 出门。|Trời xấu, vì thế không ra ngoài.
+S 只有 妈妈 才 知道。|Chỉ mẹ mới biết.
+S 要是 明天 下雪，我们 就 堆 雪人。|Mai tuyết thì đắp người tuyết.
+S 只有 到 那儿，才能 看到。|Chỉ đến đó mới thấy.
+S 由于 时间 关系，今天 到 这儿。|Do thời gian, hôm nay đến đây.
+G ___有认真学，才能学好。|Chỉ có học nghiêm túc mới giỏi.|只|要 如 由
+G 只有休息好，___能工作好。|Nghỉ đủ mới làm tốt.|才|就 也 都
+G 要___你不去，我也不去。|Nếu bạn không đi, tôi cũng không.|是|有 过 了
+G 他常迟到，___此老师批评了他。|Hay muộn, vì thế bị phê bình.|因|如 由 从
+G ___于天气原因，飞机晚点了。|Do thời tiết, máy bay trễ.|由|对 关 至
+G 要是累了，___休息吧。|Mệt thì nghỉ đi.|就|才 却 但
+G 只___他同意，这件事才能办。|Chỉ khi anh ấy đồng ý.|有|要 是 能
+G 由于准备得好，___以考得不错。|Do chuẩn bị tốt nên thi tốt.|所|可 难 加
+X 只有努力，就能成功。|只有努力，才能成功。|只有 đi với 才.
+X 要是下雨，所以不去了。|要是下雨，就不去了。|要是 đi với 就.
+X 由于下雨，但是比赛取消了。|由于下雨，所以比赛取消了。|由于 đi với 所以/因此.
+## 7
+S 老师 让 我们 读 课文。|Thầy bảo chúng tôi đọc bài.
+S 妈妈 叫 我 回家 吃饭。|Mẹ gọi tôi về ăn cơm.
+S 公司 派 他 去 北京。|Công ty cử anh ấy đi Bắc Kinh.
+S 我 请 你 喝 咖啡。|Tôi mời bạn uống cà phê.
+S 爸爸 不 让 我 看 电视。|Bố không cho tôi xem tivi.
+S 这 件 事 让 我 很 高兴。|Việc này làm tôi vui.
+S 他 请 我 帮忙。|Anh ấy nhờ tôi giúp.
+S 医生 叫 他 多 喝 水。|Bác sĩ bảo anh ấy uống nhiều nước.
+S 经理 让 你 去 办公室。|Giám đốc bảo bạn đến văn phòng.
+S 学校 派 两个 学生 参加 比赛。|Trường cử hai học sinh đi thi.
+S 请 让 我 想一想。|Xin để tôi nghĩ.
+S 她 的 话 让 大家 笑 了。|Lời cô ấy làm mọi người cười.
+G 妈妈___我去买菜。|Mẹ bảo tôi đi mua rau.|让|把 被 给
+G 我们___王老师吃饭。|Chúng tôi mời thầy Vương ăn cơm.|请|把 被 给
+G 公司___小李去上海出差。|Công ty cử Tiểu Lý đi công tác.|派|把 被 吃
+G 他___我别告诉别人。|Anh ấy bảo tôi đừng nói ai.|叫|把 被 对
+G 这个消息___我很难过。|Tin này làm tôi buồn.|让|把 被 给
+G 老师不___我们用手机。|Thầy không cho dùng điện thoại.|让|把 被 对
+G 朋友请我___他家玩儿。|Bạn mời tôi đến nhà chơi.|去|是 很 在
+G 他让我___他一会儿。|Anh ấy bảo tôi đợi.|等|睡 穿 写
+X 妈妈让不我看电视。|妈妈不让我看电视。|Phủ định đặt trước 让.
+X 老师叫读课文我们。|老师叫我们读课文。|Thứ tự: 叫 + người + động từ.
+X 我请喝你咖啡。|我请你喝咖啡。|Thứ tự: 请 + người + động từ.
+## 8
+S 我 学 汉语 学 了 一年 了。|Tôi học tiếng Hán được một năm rồi.
+S 他 等 了 你 两个 小时。|Anh ấy đợi bạn hai tiếng.
+S 我们 聊 了 一个 晚上。|Chúng tôi trò chuyện cả tối.
+S 她 看 电视 看 了 半天。|Cô ấy xem tivi lâu lắm.
+S 我 在 这儿 住 了 三年 了。|Tôi ở đây ba năm rồi.
+S 爸爸 开 了 一天 车。|Bố lái xe cả ngày.
+S 他 睡 觉 睡 了 十个 小时。|Anh ấy ngủ mười tiếng.
+S 我 找 了 你 半个 小时。|Tôi tìm bạn nửa tiếng.
+S 会议 开 了 一个 上午。|Họp cả buổi sáng.
+S 他们 结婚 十年 了。|Họ cưới mười năm rồi.
+S 我 写 作业 写 了 两个 小时。|Tôi làm bài hai tiếng.
+S 雨 下 了 三天 三夜。|Mưa ba ngày ba đêm.
+G 我游泳游___一个小时。|Tôi bơi một tiếng.|了|吗 呢 的话
+G 他当老师当了二十___了。|Làm giáo viên 20 năm.|年|个 岁 号
+G 我跑步跑了半个___时。|Chạy nửa tiếng.|小|点 大 长
+G 她哭了一个晚___。|Cô ấy khóc cả đêm.|上|天 点 时
+G 我们认识很多年___。|Quen nhiều năm rồi.|了|过 的 着
+G 他打电话___了很长时间。|Anh ấy gọi điện lâu.|打|电 话 拿
+G 我等他等了三___钟头。|Đợi anh ấy 3 tiếng.|个|本 次 天
+G 我想再住几___。|Muốn ở thêm mấy ngày.|天|个 号 点
+X 我学汉语一年学了。|我学汉语学了一年了。|Thời lượng đứng sau động từ.
+X 他等了两个小时你的。|他等了你两个小时。|Tân ngữ chỉ người đứng trước thời lượng.
+X 我们聊个晚上了一。|我们聊了一个晚上。|了 + số + lượng từ + thời gian.
+## 9
+S 我 喜欢 看 中国 电影。|Tôi thích xem phim Trung Quốc.
+S 他 买 了 一本 新 出版 的 书。|Anh ấy mua một quyển sách mới xuất bản.
+S 会 说 汉语 的 人 很 多。|Người biết nói tiếng Hán rất nhiều.
+S 昨天 来 的 那个 人 是 谁？|Người đến hôm qua là ai?
+S 我们 学校 的 图书馆 很 大。|Thư viện trường chúng tôi rất lớn.
+S 学习 一门 外语 需要 时间。|Học một ngoại ngữ cần thời gian.
+S 她 高兴 得 跳 了 起来。|Cô ấy vui đến nhảy cẫng lên.
+S 桌子 上 的 那 本 红色 的 书 是 我 的。|Quyển sách đỏ trên bàn là của tôi.
+S 我 朋友 的 妈妈 是 医生。|Mẹ bạn tôi là bác sĩ.
+S 他 每天 早上 在 公园 打 太极拳。|Sáng nào ông ấy cũng tập thái cực quyền ở công viên.
+S 站 在 门口 的 女孩儿 很 漂亮。|Cô gái đứng ở cửa rất xinh.
+S 我 妈妈 做 的 菜 最 好吃。|Món mẹ tôi nấu ngon nhất.
+G 穿红衣服___那个人是我姐姐。|Người mặc áo đỏ kia là chị tôi.|的|地 得 了
+G 他认真___听老师讲课。|Anh ấy chăm chú nghe giảng.|地|的话 了过 吗
+G 她跑___很快。|Cô ấy chạy nhanh.|得|地 了过 吗
+G 我买的那___书很贵。|Quyển sách tôi mua đắt.|本|个件 条位 张只
+G 学汉语的学生越___越多。|Học sinh học tiếng Hán ngày càng đông.|来|去 上 过
+G 我们班___三十个学生。|Lớp có 30 học sinh.|有|在 叫 很
+G 对面那座白色的楼___图书馆。|Toà trắng đối diện là thư viện.|是|很 有 在过
+G 昨天看___电影很有意思。|Phim xem hôm qua hay.|的|地 得 了
+X 书的我买很贵。|我买的书很贵。|Cụm định ngữ + 的 + danh từ.
+X 我朋友妈妈的是医生。|我朋友的妈妈是医生。|的 đặt sau người sở hữu.
+X 他在公园打太极拳每天早上的。|他每天早上在公园打太极拳。|Thời gian, nơi chốn đứng trước động từ.
+## 10
+S 作业 我 做完 了。|Bài tập tôi làm xong rồi.
+S 你 可以 进来 了。|Bạn vào được rồi.
+S 学生 必须 遵守 学校 的 规定。|Học sinh phải tuân thủ quy định.
+S 老师 教 我们 唱歌。|Thầy dạy chúng tôi hát.
+S 我 还 没 看懂 这个 句子。|Tôi chưa hiểu câu này.
+S 你 应该 把 话 说清楚。|Bạn nên nói cho rõ.
+S 他 送 给 我 一张 电影票。|Anh ấy tặng tôi một vé phim.
+S 衣服 洗干净 了 吗？|Quần áo giặt sạch chưa?
+S 这里 可以 停车 吗？|Ở đây đỗ xe được không?
+S 医生 告诉 他 一个 好 消息。|Bác sĩ báo anh ấy một tin vui.
+S 明天 你 必须 早点儿 到。|Mai bạn phải đến sớm.|你 明天 必须 早点儿 到。
+S 我 看见 他 进 图书馆 了。|Tôi thấy anh ấy vào thư viện.
+G 饭做___了，快吃吧。|Cơm chín rồi.|好|懂 会 见
+G 你___该多喝热水。|Bạn nên uống nước ấm.|应|可 必 能
+G 进考场___须带证件。|Vào phòng thi phải mang giấy tờ.|必|应 可 能
+G 请问，这儿___以拍照吗？|Ở đây chụp được không?|可|应 必 所
+G 王老师教___汉语。|Thầy Vương dạy chúng tôi.|我们|我们的 很 吗
+G 我听___了他的话。|Tôi nghe hiểu lời anh ấy.|懂|好吃 干净 完饭
+G 他给我一___礼物。|Anh ấy cho tôi một món quà.|件|个页 本 口
+G 我没听___楚，请再说一遍。|Tôi nghe không rõ.|清|懂 好 见
+X 我做完没作业。|我没做完作业。|没 đứng trước động từ.
+X 老师教唱歌我们。|老师教我们唱歌。|Thứ tự: 教 + người + nội dung.
+X 你必须应该来可以。|你必须来。|Chỉ dùng một động từ năng nguyện.

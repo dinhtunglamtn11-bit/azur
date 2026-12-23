@@ -2,10 +2,10 @@
 import { glyph } from './icons.js';
 import { get } from './caidat.js';
 import { grade, rightAnswer, toneMarks, norm } from './cham.js';
-import { markdown, esc } from './md.js';
+import { markdown, esc, inline } from './md.js';
 import { record } from './kho.js';
 import { beep } from './am.js';
-import { speak, hush, noVoice } from './doc.js';
+import { speak, hush, noVoice, chiChu } from './doc.js';
 import { burst, banner } from './fx.js';
 import { openPad, closePad, answerPad, writable } from './viet.js';
 import { saveButton } from './so.js';
@@ -21,13 +21,13 @@ const shuffle = (a) => {
   return r;
 };
 
-export function startQuiz(box, { deck, list, back, mix, exam, he, full }) {
+export function startQuiz(box, { deck, list, back, mix, exam, he, full, retry, onDone }) {
   let qs = mix || get('tron') === 'bat' ? shuffle(list) : list;
   const max = exam || full ? 0 : Number(get('socau'));
   if (max) qs = qs.slice(0, max);
   const minutes = exam || full ? 0 : Number(get('dongho'));
   clearInterval(state?.timer);
-  state = { box, deck, back, exam, he, qs, at: 0, done: [], combo: 0, instant: get('cham') === 'ngay', end: minutes ? Date.now() + minutes * 60000 : 0 };
+  state = { box, deck, back, exam, he, qs, at: 0, done: [], combo: 0, retry, onDone, instant: retry || get('cham') === 'ngay', end: minutes ? Date.now() + minutes * 60000 : 0 };
   if (state.end) state.timer = setInterval(tick, 500);
   question();
 }
@@ -52,7 +52,7 @@ function play(q) {
   const box = state?.box.querySelector('.listen');
   if (!box) return;
   const rate = Number(box.querySelector('.rates .on')?.dataset.rate || get('tocdo'));
-  speak(q.listen.text, q.listen.lang, rate, (s) => {
+  speak(q.listen.type === 'tu' ? chiChu(q.listen.text) : q.listen.text, q.listen.lang, rate, (s) => {
     box.querySelector('.play').classList.toggle('playing', s === 'start');
     if (s === 'none') box.querySelector('.say-note').textContent = noVoice(q.listen.lang);
   });
@@ -88,7 +88,7 @@ function question() {
   const context = item.passage && !tableOnly && !q.listen
     ? `<article class="card md passage">${markdown(item.passage)}</article>` : '';
   state.box.innerHTML = `${bar()}
-    <p class="hint">${state.combo > 1 ? `<span class="combo">Liên tiếp ×${state.combo}</span> ` : ''}${section.kind} ${section.num}. ${esc(section.title)}</p>
+    <p class="hint">${state.combo > 1 ? `<span class="combo">Liên tiếp ×${state.combo}</span> ` : ''}${[section.kind, section.num].filter(Boolean).join(' ')}. ${esc(section.title)}</p>
     <div class="quiz ${context ? 'two' : ''}">${context}
     <section class="card ask">
       ${item.guide ? `<p class="hint">${esc(item.guide)}</p>` : ''}
@@ -243,6 +243,8 @@ function submit() {
     record({ qid: item.id, deck: entry.deck || state.deck, sec: section.key, kind: q.listen ? 'nghe' : q.kind, given, ok, he: state.he, self: Boolean(state.box.querySelector('.blank[data-tay]')) });
     state.combo = ok ? state.combo + 1 : 0;
   }
+  // luyện từ: trả lời sai thì câu đó quay lại cuối lượt
+  if (state.retry && scored && !ok) state.qs.push(entry);
   if (!state.instant && scored) { next(); return; }
 
   state.answered = true;
@@ -256,8 +258,8 @@ function submit() {
   const show = !ok || q.kind === 'fill' || q.kind === 'order';
   feedback.innerHTML = scored
     ? `<div class="verdict ${ok ? 'right' : 'wrong'}">${ok ? '★ Chính xác!' : '✖ Chưa đúng'}</div>
-       ${show ? `<p>Đáp án: <b>${esc(rightAnswer(q))}</b></p>` : ''}${explain ? `<p class="explain">${esc(explain)}</p>` : ''}`
-    : `${given ? `<p><small>Bạn viết:</small> ${esc(given).replace(/\n/g, '<br>')}</p>` : ''}<p class="hint">Đáp án mẫu:</p><div class="ans">${markdown(q.sample)}</div>${q.note ? `<p class="explain">${esc(q.note)}</p>` : ''}<p class="hint">Câu này chỉ xem mẫu, không chấm.</p>`;
+       ${show ? `<p>Đáp án: <b>${esc(rightAnswer(q))}</b></p>` : ''}${explain ? `<p class="explain">${inline(explain)}</p>` : ''}`
+    : `${given ? `<p><small>Bạn viết:</small> ${esc(given).replace(/\n/g, '<br>')}</p>` : ''}<p class="hint">Đáp án mẫu:</p><div class="ans">${markdown(q.sample)}</div>${q.note ? `<p class="explain">${inline(q.note)}</p>` : ''}<p class="hint">Câu này chỉ xem mẫu, không chấm.</p>`;
   if (scored) {
     if (ok) burst(state.box.querySelector('.verdict'), Math.min(14 + state.combo * 4, 40));
     if (ok && state.combo && state.combo % 5 === 0) banner(`${state.combo} câu liên tiếp!`);
@@ -286,11 +288,13 @@ function next() {
 function result() {
   clearInterval(state.timer);
   state.end = 0;
+  if (!state.timeUp) state.onDone?.();
   const scored = state.done.filter((d) => d.q.kind !== 'mau');
   const right = scored.filter((d) => d.ok).length;
   const ratio = scored.length ? right / scored.length : 0;
   const stars = !scored.length ? 0 : ratio >= 0.9 ? 3 : ratio >= 0.7 ? 2 : ratio >= 0.4 ? 1 : 0;
-  const wrong = scored.filter((d) => !d.ok);
+  // câu sai nhiều lần trong một lượt chỉ liệt kê một lần
+  const wrong = [...new Map(scored.filter((d) => !d.ok).map((d) => [d.q, d])).values()];
   const given = (d) => (d.q.kind === 'match' ? d.given : d.q.kind === 'tf' ? (d.given === 'Đ' ? 'Đúng' : 'Sai') : d.given.join(d.q.kind === 'mc' ? ', ' : d.q.kind === 'order' ? (d.q.options ? ' – ' : ' ') : ' · '));
   state.box.innerHTML = `<header class="top"><a class="key" href="${state.back}" aria-label="Thoát">${glyph('dong')}</a><h1>Kết quả</h1><span class="key ghost"></span></header>
     <section class="card score">
@@ -300,7 +304,7 @@ function result() {
     </section>
     ${wrong.length ? '<button class="big" id="again">Làm lại câu sai</button>' : ''}
     <a class="big plain" href="${state.back}">Xong</a>
-    ${wrong.map((d) => `<article class="card q"><p>${esc(d.q.text)}</p>${d.q.listen ? `<p class="transcript">🎧 ${esc(d.q.listen.text)}</p>` : ''}<p class="bad">Bạn trả lời: ${esc(given(d))}</p><p class="good">Đáp án: ${esc(rightAnswer(d.q.kind === 'match' ? { ...d.q, kind: 'mau' } : d.q))}</p>${d.q.explain || d.q.note ? `<p class="explain">${esc([d.q.explain, d.q.note].filter(Boolean).join(' · '))}</p>` : ''}${d.q.kind === 'match' ? '' : saveButton(d.deck || state.deck, d.item.id)}</article>`).join('')}`;
+    ${wrong.map((d) => `<article class="card q"><p>${esc(d.q.text)}</p>${d.q.listen ? `<p class="transcript">🎧 ${esc(d.q.listen.text)}</p>` : ''}<p class="bad">Bạn trả lời: ${esc(given(d))}</p><p class="good">Đáp án: ${esc(rightAnswer(d.q.kind === 'match' ? { ...d.q, kind: 'mau' } : d.q))}</p>${d.q.explain || d.q.note ? `<p class="explain">${inline([d.q.explain, d.q.note].filter(Boolean).join(' · '))}</p>` : ''}${d.q.kind === 'match' ? '' : saveButton(d.deck || state.deck, d.item.id)}</article>`).join('')}`;
   if (state.exam) {
     const passed = ratio >= state.exam;
     if (passed) record({ qid: `kt:${state.deck}`, deck: state.deck, sec: 'kt', kind: 'kiemtra', given: '', ok: true });

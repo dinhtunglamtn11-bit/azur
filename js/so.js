@@ -21,6 +21,11 @@ export function saveButton(deck, qid) {
   return `<button type="button" class="chip save" data-luu="${esc(key)}" aria-pressed="${on}" aria-label="${hint(on)}" title="${hint(on)}">${label(on)}</button>`;
 }
 
+// Lúc bỏ lưu từng mục: để máy khác biết mà bỏ theo, không thêm lại.
+const XOA = 'azur.xoaso';
+export const tombs = () => { try { return JSON.parse(localStorage.getItem(XOA)) || {}; } catch { return {}; } };
+export const saveTombs = (all) => { try { localStorage.setItem(XOA, JSON.stringify(all)); } catch { /* dùng tạm */ } };
+
 globalThis.document?.addEventListener('click', async (e) => {
   const button = e.target.closest?.('[data-luu]');
   if (!button) return;
@@ -29,7 +34,7 @@ globalThis.document?.addEventListener('click', async (e) => {
   const cut = key.indexOf('|');
   try {
     if (on) await put('so', { key, deck: key.slice(0, cut), qid: key.slice(cut + 1), at: Date.now() });
-    else await del('so', key);
+    else { saveTombs({ ...tombs(), [key]: Date.now() }); await del('so', key); }
   } catch { return; }
   saved[on ? 'add' : 'delete'](key);
   for (const b of document.querySelectorAll('[data-luu]')) {

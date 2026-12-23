@@ -1,0 +1,288 @@
+## 05
+S 我 是 学生。|Tôi là học sinh.
+S 你 是 老师。|Bạn là giáo viên.
+S 她 是 我 妈妈。|Cô ấy là mẹ tôi.
+S 他 是 我 爸爸。|Anh ấy là bố tôi.
+S 我们 都 是 学生。|Chúng tôi đều là học sinh.
+S 他们 是 医生。|Họ là bác sĩ.
+S 您 是 王 老师 吗？|Thầy (cô) có phải thầy Vương không ạ?
+S 您 好！|Chào ông (bà) ạ!
+S 你们 好！|Chào các bạn!
+S 她们 是 我 朋友。|Các cô ấy là bạn của tôi.
+S 请 您 喝 茶。|Mời ông (bà) uống trà.
+S 他 是 中国人。|Anh ấy là người Trung Quốc.
+G 我___学生。|Tôi là học sinh.|是|们 吗 的
+G 我___都是越南人。|Chúng tôi đều là người Việt Nam.|们|是 吗 很
+G ___好，王老师！|Chào thầy Vương ạ! (kính trọng)|您|我 们 是
+G ___是我妈妈。|Cô ấy là mẹ tôi.|她|他 您 我们
+G ___是我爸爸。|Anh ấy (ông ấy) là bố tôi.|他|她 你们 我们
+G 你___好！|Chào các bạn!|们|是 的 吗
+G ___是学生吗？——是，我是学生。|Bạn là học sinh à? — Vâng, tôi là học sinh.|你|我 她 他们
+G 他___是老师。|Họ là giáo viên.|们|吗 很 的
+X 我很是学生。|我是学生。|Trước 是 không thêm 很.
+X 我是们学生。|我们是学生。|们 đứng ngay sau đại từ.
+X 您们好是！|您好！|Câu chào không có 是.
+## 07
+S 我 今年 二十 岁。|Năm nay tôi 20 tuổi.
+S 我 有 两 个 哥哥。|Tôi có hai anh trai.
+S 这个 学校 有 一百 个 老师。|Trường này có 100 giáo viên.
+S 他 有 三 本 书。|Anh ấy có ba quyển sách.
+S 我 要 两 杯 水。|Tôi muốn hai cốc nước.
+S 她 今年 十八 岁。|Năm nay cô ấy 18 tuổi.
+S 现在 是 两 点。|Bây giờ là 2 giờ.
+S 我 爸爸 四十五 岁。|Bố tôi 45 tuổi.
+S 我们 班 有 十二 个 学生。|Lớp chúng tôi có 12 học sinh.
+S 一 个 星期 有 七 天。|Một tuần có bảy ngày.
+S 我 等 了 半 个 小时。|Tôi đã đợi nửa tiếng.
+S 今天 是 五 月 二十 号。|Hôm nay là ngày 20 tháng 5.
+G 我有___个姐姐。|Tôi có hai chị gái.|两|二 第 半
+G 十、十一、十___、十三。|Mười, mười một, mười hai, mười ba.|二|两 第 半
+G 我今年二___岁。|Năm nay tôi 20 tuổi.|十|百 个 两
+G 学校有一___个学生。|Trường có 100 học sinh.|百|十个 两 半
+G 请给我___杯茶。|Cho tôi hai cốc trà.|两|二 十二个 第
+G 现在___点。|Bây giờ là hai giờ.|两|二 俩个 第
+G 我们等了___个小时。|Chúng tôi đợi nửa tiếng.|半|分 两半 第
+G 星期___是星期一后面的一天。|Thứ Ba là ngày sau thứ Hai.|二|两 半 百
+X 我有二个哥哥。|我有两个哥哥。|Trước lượng từ dùng 两, không dùng 二.
+X 今天是星期两。|今天是星期二。|Thứ, ngày, số thứ tự dùng 二.
+X 他今年两十岁。|他今年二十岁。|Số hàng chục dùng 二十.
+## 24
+S 妈妈 在 家。|Mẹ ở nhà.
+S 我 喜欢 茶。|Tôi thích trà.
+S 我 的 朋友 是 医生。|Bạn của tôi là bác sĩ.
+S 这个 学生 很 好。|Học sinh này rất tốt.
+S 爸爸 和 妈妈 都 很 忙。|Bố và mẹ đều rất bận.|妈妈和爸爸都很忙
+S 那 是 我 的 书。|Kia là sách của tôi.
+S 三 个 学生 在 学校。|Ba học sinh ở trường.
+S 老师 不 在。|Thầy giáo không có ở đây.
+S 谁 是 王 老师？|Ai là thầy Vương?
+S 我 哥哥 很 高。|Anh trai tôi rất cao.
+S 他 的 妹妹 喜欢 唱歌。|Em gái của anh ấy thích hát.
+S 这 本 书 很 好看。|Quyển sách này rất hay.
+G ___的朋友是老师。|Bạn của tôi là giáo viên.|我|很 在 不
+G 爸爸___妈妈都在家。|Bố và mẹ đều ở nhà.|和|很 的 是
+G 这___学生很高兴。|Học sinh này rất vui.|个|很 吗 都
+G ___是你的老师？|Ai là thầy giáo của bạn?|谁|吗 呢 很
+G 我___妈妈是医生。|Mẹ của tôi là bác sĩ.|的|很 吗 在
+G 三___学生在学校。|Ba học sinh ở trường.|个|的 很 了
+G ___很忙。|Anh ấy rất bận.|他|吗 很 的
+G 那___书是我的。|Quyển sách kia là của tôi.|本|很 在 吗
+X 是妈妈在家。|妈妈在家。|Chủ ngữ đứng đầu, không cần 是 phía trước.
+X 朋友的我是医生。|我的朋友是医生。|Định ngữ đứng trước danh từ chính.
+X 在家妈妈。|妈妈在家。|Chủ ngữ đứng trước vị ngữ.
+## 25
+S 我 学习 汉语。|Tôi học tiếng Hán.
+S 他 喝 茶。|Anh ấy uống trà.
+S 妈妈 去 商店。|Mẹ đi cửa hàng.
+S 我们 都 去 学校。|Chúng tôi đều đến trường.
+S 我 很 忙。|Tôi rất bận.
+S 他 很 高兴。|Anh ấy rất vui.
+S 她 不 饿。|Cô ấy không đói.
+S 我 也 不 去。|Tôi cũng không đi.
+S 他们 都 很 好。|Họ đều khỏe.
+S 我 妈妈 非常 忙。|Mẹ tôi vô cùng bận.
+S 爸爸 吃 米饭。|Bố ăn cơm.
+S 今天 很 冷。|Hôm nay lạnh.
+G 我___汉语。|Tôi học tiếng Hán.|学习|很 忙 高兴
+G 他___忙。|Anh ấy rất bận.|很|是 吗 的
+G 妈妈___商店。|Mẹ đi cửa hàng.|去|很 是 忙
+G 她___喝茶。|Cô ấy không uống trà.|不|很 是 的
+G 我们___是学生。|Chúng tôi đều là học sinh.|都|很 的 吗
+G 你去学校，我___去学校。|Bạn đi học, tôi cũng đi học.|也|很 是 的
+G 今天很___。|Hôm nay lạnh.|冷|喝 去 吃
+G 我___饭。|Tôi ăn cơm.|吃|很 忙 喝
+X 我是很忙。|我很忙。|Tính từ làm vị ngữ không cần 是.
+X 她饿不。|她不饿。|不 đứng trước tính từ.
+X 我们学校都去。|我们都去学校。|都 và động từ đứng trước tân ngữ.
+## 26
+S 我 喝 茶。|Tôi uống trà.
+S 我 认识 他。|Tôi quen anh ấy.
+S 我 买 三 本 书。|Tôi mua ba quyển sách.
+S 她 喜欢 中国 菜。|Cô ấy thích món Trung Quốc.
+S 你 找 谁？|Bạn tìm ai?
+S 爸爸 看 电视。|Bố xem tivi.
+S 我 爱 我 妈妈。|Tôi yêu mẹ tôi.
+S 他 写 汉字。|Anh ấy viết chữ Hán.
+S 我们 认识 王 老师。|Chúng tôi quen thầy Vương.
+S 她 有 一 个 漂亮 的 书包。|Cô ấy có một chiếc cặp đẹp.
+S 你 喜欢 什么？|Bạn thích gì?
+S 我 想 你。|Tôi nhớ bạn.
+G 我认识___。|Tôi quen cô ấy.|她|很 的 吗
+G 他喝___。|Anh ấy uống nước.|水|书 很 看
+G 你找___？|Bạn tìm ai?|谁|吗 很 的
+G 我看___。|Tôi đọc sách.|书|水 很 谁
+G 她买两___书。|Cô ấy mua hai quyển sách.|本|很 的 吗
+G 你喜欢___？——我喜欢茶。|Bạn thích gì? — Tôi thích trà.|什么|吗 谁 很
+G 爸爸___电视。|Bố xem tivi.|看|喝 写 吃
+G 我写___。|Tôi viết chữ Hán.|汉字|电视 水 米饭
+X 我茶喝。|我喝茶。|Tân ngữ đứng sau động từ.
+X 你谁找？|你找谁？|Từ để hỏi đứng đúng vị trí tân ngữ, sau động từ.
+X 我认识很他。|我认识他。|Không chen 很 giữa động từ và tân ngữ.
+## 27
+S 他 是 汉语 老师。|Anh ấy là giáo viên tiếng Hán.
+S 我 有 一 个 新 手机。|Tôi có một chiếc điện thoại mới.
+S 我 有 三 个 朋友。|Tôi có ba người bạn.
+S 这 是 我 的 书。|Đây là sách của tôi.
+S 她 是 一 个 好 学生。|Cô ấy là một học sinh giỏi.
+S 那 是 中国 茶。|Kia là trà Trung Quốc.
+S 这 是 老师 的 电脑。|Đây là máy tính của thầy giáo.
+S 我 喜欢 红色 的 衣服。|Tôi thích quần áo màu đỏ.
+S 他 买 了 两 本 汉语 书。|Anh ấy đã mua hai quyển sách tiếng Hán.
+S 漂亮 的 姐姐 在 学校。|Người chị xinh đẹp ở trường.
+S 这 是 很 大 的 学校。|Đây là ngôi trường rất to.
+S 我们 的 老师 很 好。|Giáo viên của chúng tôi rất tốt.
+G 这是我___书。|Đây là sách của tôi.|的|很 吗 是
+G 我有一___新手机。|Tôi có một chiếc điện thoại mới.|个|很 的 吗
+G 他是汉语___。|Anh ấy là giáo viên tiếng Hán.|老师|很 喝 的
+G 她是一个___学生。|Cô ấy là một học sinh giỏi.|好|是 吗 的
+G 我喜欢漂亮___衣服。|Tôi thích quần áo đẹp.|的|很 了 吗
+G 我买三___书。|Tôi mua ba quyển sách.|本|的 很 是
+G 这是很大___学校。|Đây là ngôi trường rất to.|的|很 是 吗
+G 那是老师___电脑。|Kia là máy tính của thầy giáo.|的|是 很 吗
+X 这是书我的。|这是我的书。|Định ngữ đứng trước danh từ.
+X 我有个三朋友。|我有三个朋友。|Thứ tự: số + lượng từ + danh từ.
+X 这是很大学校。|这是很大的学校。|Tính từ có 很 làm định ngữ phải thêm 的.
+## 29
+S 我 喝 茶。|Tôi uống trà.
+S 我 不 喝 茶。|Tôi không uống trà.
+S 我 也 学 汉语。|Tôi cũng học tiếng Hán.
+S 我们 都 喜欢 音乐。|Chúng tôi đều thích âm nhạc.
+S 他 不 看 电视。|Anh ấy không xem tivi.
+S 妈妈 买 水果。|Mẹ mua hoa quả.
+S 他们 也 不 去 学校。|Họ cũng không đến trường.
+S 爸爸 开 车。|Bố lái xe.
+S 她 学习 中文。|Cô ấy học tiếng Trung.
+S 我 都 不 认识。|Tôi đều không quen.
+S 弟弟 喝 牛奶。|Em trai uống sữa.
+S 老师 也 喝 茶。|Thầy giáo cũng uống trà.
+G 我___喝茶，我喝水。|Tôi không uống trà, tôi uống nước.|不|很 是 的
+G 爸爸___车。|Bố lái xe.|开|喝 吃 看
+G 妈妈___水果。|Mẹ mua hoa quả.|买|开 写 很
+G 你喜欢茶，我___喜欢。|Bạn thích trà, tôi cũng thích.|也|很 是 的
+G 我们___学习汉语。|Chúng tôi đều học tiếng Hán.|都|很 是 的
+G 弟弟喝___。|Em trai uống sữa.|牛奶|电视 汉字 车
+G 他___不看书。|Anh ấy cũng không đọc sách.|也|很 是 的
+G 她___中文。|Cô ấy học tiếng Trung.|学习|很 是 喝
+X 我是喝茶。|我喝茶。|Câu vị ngữ động từ không thêm 是.
+X 我喝不茶。|我不喝茶。|不 đứng trước động từ.
+X 我学汉语也。|我也学汉语。|也 đứng trước động từ.
+## 30
+S 我 很 忙。|Tôi rất bận.
+S 我 不 忙。|Tôi không bận.
+S 他 非常 高。|Anh ấy vô cùng cao.
+S 今天 天气 很 好。|Hôm nay thời tiết rất đẹp.
+S 这个 菜 很 好吃。|Món này rất ngon.
+S 我 不 太 累。|Tôi không mệt lắm.
+S 你 的 书包 真 漂亮。|Cặp của bạn đẹp thật.
+S 天气 太 热 了。|Trời nóng quá rồi.
+S 中国 很 大。|Trung Quốc rất rộng.
+S 这 本 书 不 贵。|Quyển sách này không đắt.
+S 她 非常 高兴。|Cô ấy vô cùng vui.
+S 那个 学校 真 大。|Ngôi trường kia to thật.
+G 我___忙。|Tôi rất bận.|很|是 在 个
+G 这个菜___好吃。|Món này ngon thật.|真|是 个 的
+G 天气太热___。|Trời nóng quá.|了|的 吗 个
+G 我不___累。|Tôi không mệt lắm.|太|是 了 个
+G 他___高兴。|Anh ấy vô cùng vui.|非常|是 个 在
+G 这本书___贵。|Quyển sách này không đắt.|不|是 个 的
+G 今天天气很___。|Hôm nay thời tiết đẹp.|好|吃 喝 看
+G 你很___。|Bạn rất xinh.|漂亮|学习 认识 买
+X 他是很高。|他很高。|Không dùng 是 trước tính từ.
+X 天气热太了。|天气太热了。|太 + tính từ + 了.
+X 我忙不。|我不忙。|不 đứng trước tính từ.
+## 32
+S 我 是 越南人。|Tôi là người Việt Nam.
+S 我 不 是 老师。|Tôi không phải giáo viên.
+S 老师 好！|Chào thầy (cô)!
+S 我 没有 钱。|Tôi không có tiền.
+S 谢谢 你！|Cảm ơn bạn!
+S 对不起，我 来 晚 了。|Xin lỗi, tôi đến muộn rồi.
+S 他 不 喜欢 咖啡。|Anh ấy không thích cà phê.
+S 明天 见！|Mai gặp!
+S 没 关系。|Không sao.
+S 不 客气。|Không có gì (đáp lời cảm ơn).
+S 我 叫 王 明。|Tôi tên là Vương Minh.
+S 再见，老师！|Tạm biệt thầy!
+G 我___是学生，我是老师。|Tôi không phải học sinh, tôi là giáo viên.|不|没 很 吗
+G 我___有哥哥。|Tôi không có anh trai.|没|不 很 是
+G 谢谢！——不___。|Cảm ơn! — Không có gì.|客气|关系 好 见
+G 对不起！——没___。|Xin lỗi! — Không sao.|关系|客气 有 事儿的
+G 明天___！|Mai gặp!|见|看 是 有
+G 我___王明。|Tôi tên là Vương Minh.|叫|是叫 很 有
+G 他___喜欢喝茶。|Anh ấy không thích uống trà.|不|没是 很不是 吗
+G 我是越南___。|Tôi là người Việt Nam.|人|个 的 们
+X 我不有钱。|我没有钱。|Phủ định của 有 là 没有.
+X 我没是老师。|我不是老师。|Phủ định của 是 là 不是.
+X 我是不越南人。|我不是越南人。|不 đứng trước 是.
+## 36
+S 我 是 学生。|Tôi là học sinh.
+S 他 不 是 老师。|Anh ấy không phải giáo viên.
+S 这个 杯子 是 白 的。|Cái cốc này màu trắng.
+S 她 是 医生。|Cô ấy là bác sĩ.
+S 这 本 书 是 我 的。|Quyển sách này là của tôi.
+S 那 不 是 我 的 手机。|Kia không phải điện thoại của tôi.
+S 学校 前面 是 商店。|Trước trường là cửa hàng.
+S 今天 是 星期三。|Hôm nay là thứ Tư.
+S 他 是 我 哥哥。|Anh ấy là anh trai tôi.
+S 我们 都 是 朋友。|Chúng ta đều là bạn bè.
+S 那个 人 是 谁？|Người kia là ai?
+S 这 是 中国 茶。|Đây là trà Trung Quốc.
+G 我___学生。|Tôi là học sinh.|是|很 有 在
+G 他___是医生，他是老师。|Anh ấy không phải bác sĩ, anh ấy là giáo viên.|不|没 很 有
+G 这个杯子是白___。|Cái cốc này màu trắng.|的|了 吗 个
+G 这本书是我___。|Quyển sách này là của tôi.|的|了 很 个
+G 学校前面___一个商店。|Trước trường là một cửa hàng.|是|很 叫 喜欢
+G 那个人是___？|Người kia là ai?|谁|吗 很 的
+G 我们___是朋友。|Chúng ta đều là bạn bè.|都|很 的 吗
+G 今天___星期五。|Hôm nay là thứ Sáu.|是|很 有 在
+X 他没是老师。|他不是老师。|Phủ định 是 dùng 不.
+X 这个杯子很是白的。|这个杯子是白的。|Không thêm 很 trước 是.
+X 我学生是。|我是学生。|A + 是 + B.
+## 37
+S 我 有 一 个 哥哥。|Tôi có một anh trai.
+S 我 没有 姐姐。|Tôi không có chị gái.
+S 桌子 上 有 一 本 书。|Trên bàn có một quyển sách.
+S 他 有 很 多 朋友。|Anh ấy có rất nhiều bạn.
+S 你 有 手机 吗？|Bạn có điện thoại không?
+S 学校 里 有 很 多 学生。|Trong trường có rất nhiều học sinh.
+S 我 家 有 三 口 人。|Nhà tôi có ba người.
+S 房间 里 没有 电视。|Trong phòng không có tivi.
+S 她 有 一 只 小 狗。|Cô ấy có một chú chó nhỏ.
+S 我们 没有 课。|Chúng tôi không có tiết học.
+S 这里 有 一 家 饭店。|Ở đây có một quán ăn.
+S 杯子 里 有 水。|Trong cốc có nước.
+G 我___一个妹妹。|Tôi có một em gái.|有|是 在 很
+G 我___有钱。|Tôi không có tiền.|没|不 很 别
+G 桌子上___一本书。|Trên bàn có một quyển sách.|有|是的 很 叫
+G 你有没___手机？|Bạn có điện thoại không?|有|是 在 要
+G 我家有四___人。|Nhà tôi có bốn người.|口|本 杯 块
+G 他有很___朋友。|Anh ấy có rất nhiều bạn.|多|大 好看 高
+G 杯子___有水。|Trong cốc có nước.|里|很 吗 的
+G 她有一___狗。|Cô ấy có một con chó.|只|本 杯 页
+X 我不有姐姐。|我没有姐姐。|Phủ định của 有 là 没有.
+X 一本书有桌子上。|桌子上有一本书。|Nơi chốn + 有 + vật.
+X 我有哥哥一个。|我有一个哥哥。|Số lượng đứng trước danh từ.
+## 45
+S 你 好 吗？|Bạn khỏe không?
+S 你 是 中国人 吗？|Bạn là người Trung Quốc à?
+S 我们 一起 去，好 吗？|Chúng ta cùng đi, được không?
+S 你 喜欢 喝 茶 吗？|Bạn thích uống trà không?
+S 他 在 家 吗？|Anh ấy có ở nhà không?
+S 你 有 哥哥 吗？|Bạn có anh trai không?
+S 明天 你 来 吗？|Ngày mai bạn đến không?|你明天来吗
+S 你 是 王明，对 吗？|Bạn là Vương Minh, đúng không?
+S 我 用 一下 你 的 笔，行 吗？|Tôi dùng bút của bạn một chút, được không?
+S 这 是 你 的 书 吗？|Đây là sách của bạn à?
+S 老师 忙 吗？|Thầy giáo có bận không?
+S 你 认识 她 吗？|Bạn có quen cô ấy không?
+G 你是学生___？|Bạn là học sinh à?|吗|呢 的 了
+G 我们去商店，好___？|Chúng ta đi cửa hàng, được không?|吗|的 了 个
+G 你喜欢茶吗？——喜___。|Bạn thích trà không? — Thích.|欢|吗 是 了
+G 你有书吗？——没___。|Bạn có sách không? — Không có.|有|是 要 会
+G 你是中国人吗？——不___，我是越南人。|Bạn là người Trung Quốc à? — Không phải.|是|有 要 会
+G 他忙吗？——他___忙。|Anh ấy bận không? — Anh ấy không bận.|不|没 别 吗
+G 你是王老师，___吗？|Thầy là thầy Vương, đúng không ạ?|对|要 有 想
+G 你去吗？——我___，我很忙。|Bạn đi không? — Tôi không đi, tôi rất bận.|不去|没是 别了 不是
+X 你吗是学生？|你是学生吗？|吗 đứng cuối câu.
+X 你是不是学生吗？|你是学生吗？|Đã hỏi 是不是 thì không thêm 吗.
+X 你叫什么名字吗？|你叫什么名字？|Đã có từ để hỏi thì không thêm 吗.

@@ -1,0 +1,288 @@
+## 1
+S 请 按时 吃药。|Xin uống thuốc đúng giờ.
+S 他 每天 按时 上班。|Ngày nào anh ấy cũng đi làm đúng giờ.
+S 学生 应该 按时 交 作业。|Học sinh nên nộp bài đúng hạn.
+S 你 要 按时 睡觉。|Bạn phải đi ngủ đúng giờ.
+S 火车 没有 按时 到达。|Tàu hoả không đến đúng giờ.
+S 我们 一定 按时 完成 任务。|Chúng tôi nhất định hoàn thành nhiệm vụ đúng hạn.
+S 她 从来 不 按时 吃饭。|Cô ấy chẳng bao giờ ăn đúng bữa.
+S 会议 按时 开始 了。|Cuộc họp bắt đầu đúng giờ.
+S 请 大家 按时 到 学校。|Mời mọi người đến trường đúng giờ.
+S 他 没 按时 还 书。|Anh ấy không trả sách đúng hạn.
+S 病人 需要 按时 检查。|Người bệnh cần khám đúng lịch.
+S 只要 按时 出发，就 不会 迟到。|Chỉ cần đi đúng giờ là không muộn.
+G 医生让他按___吃药。|Bác sĩ bảo anh ấy uống thuốc đúng giờ.|时|是 事 市
+G 房租必须按时___。|Tiền nhà phải nộp đúng hạn.|交|教 叫 较
+G 你应该按时起___。|Bạn nên dậy đúng giờ.|床|船 穿 创
+G 比赛___时举行。|Trận đấu diễn ra đúng giờ.|按|安 暗 岸
+G 他没有按时完___工作。|Anh ấy không xong việc đúng hạn.|成|城 程 诚
+G 请按时到机___。|Xin đến sân bay đúng giờ.|场|长 常 厂
+G 妈妈每天按时做___。|Mẹ ngày nào cũng nấu cơm đúng bữa.|饭|反 返 范
+G 我们按时下___回家。|Tan làm đúng giờ về nhà.|班|般 搬 板
+X 请吃药按时。|请按时吃药。|按时 đứng trước động từ.
+X 他很按时上班很。|他每天按时上班。|按时 không đi với 很.
+X 按时他交作业了的吗。|他按时交作业了吗？|Chủ ngữ đứng trước 按时.
+## 2
+S 我 从来 不 抽烟。|Tôi xưa nay không hút thuốc.
+S 他 从来 没 迟到 过。|Anh ấy chưa từng đến muộn.
+S 我 从来 没 去过 西藏。|Tôi chưa bao giờ đến Tây Tạng.
+S 她 从来 不 说 假话。|Cô ấy không bao giờ nói dối.
+S 爸爸 从来 不 喝酒。|Bố tôi xưa nay không uống rượu.
+S 我 从来 没 见过 这么 大 的 雪。|Tôi chưa từng thấy tuyết lớn thế.
+S 他 从来 不 吃 辣 的。|Anh ấy không bao giờ ăn cay.
+S 我们 从来 没 吵过 架。|Chúng tôi chưa từng cãi nhau.
+S 老师 从来 不 发脾气。|Thầy không bao giờ nổi nóng.
+S 我 从来 没 听说 过 这个 人。|Tôi chưa từng nghe nói về người này.
+S 弟弟 从来 不 自己 洗 衣服。|Em trai chẳng bao giờ tự giặt đồ.
+S 她 从来 没 坐过 飞机。|Cô ấy chưa từng đi máy bay.
+G 我___来不看恐怖电影。|Tôi không bao giờ xem phim kinh dị.|从|本 后 未
+G 他从___没给我打过电话。|Anh ấy chưa từng gọi tôi.|来|前 后 今
+G 我从来没吃___这种水果。|Tôi chưa ăn loại quả này bao giờ.|过|了 着 得
+G 她从来___迟到。（thói quen）|Cô ấy không bao giờ đến muộn.|不|别 很 太
+G 我从来___有骗过你。|Tôi chưa từng lừa bạn.|没|不 别 很
+G 爷爷从来不用手___。|Ông xưa nay không dùng điện thoại.|机|鸡 几 级
+G 这样的事我从来没遇___。|Chuyện thế này tôi chưa gặp.|到|出 起 开
+G 他从来不___别人帮忙。|Anh ấy chẳng bao giờ nhờ ai.|请|清 轻 晴
+X 我从来没抽烟了。|我从来没抽过烟。|从来没 đi với 过, không dùng 了.
+X 他不从来喝酒。|他从来不喝酒。|从来 đứng trước 不.
+X 我从来去过西藏。|我从来没去过西藏。|从来 thường đi với phủ định.
+## 3
+S 快 下雨 了，我们 赶紧 走 吧。|Sắp mưa rồi, đi mau thôi.
+S 你 赶紧 起床 吧。|Bạn mau dậy đi.
+S 听说 妈妈 病 了，他 赶紧 回家。|Nghe mẹ ốm, anh ấy vội về.
+S 赶紧 把 门 关上。|Mau đóng cửa lại.
+S 看到 老人 上车，她 赶紧 让座。|Thấy cụ lên xe, cô ấy vội nhường ghế.
+S 发烧 了 就 赶紧 去 医院。|Sốt thì mau đi viện.
+S 你 赶紧 给 他 打 个 电话。|Bạn mau gọi cho anh ấy.
+S 菜 要 凉 了，赶紧 吃。|Thức ăn sắp nguội, ăn mau.
+S 我 赶紧 向 他 道歉。|Tôi vội xin lỗi anh ấy.
+S 作业 还 没 做完，赶紧 做。|Bài chưa xong, làm mau.
+S 火车 快 开 了，赶紧 上车。|Tàu sắp chạy, lên mau.
+S 他 赶紧 把 手机 收起来。|Anh ấy vội cất điện thoại.
+G 要迟到了，___紧走！|Muộn rồi, đi mau!|赶|快要 很 要
+G 天黑了，你赶___回家吧。|Trời tối, về mau đi.|紧|近 进 仅
+G 他一看见老师，赶紧站起___。|Thấy thầy, vội đứng dậy.|来|去 上 过
+G 赶紧把衣服收___来，下雨了。|Cất quần áo vào mau.|回|去过 了 的
+G 水开了，赶紧关___。|Nước sôi, tắt bếp mau.|火|水 灯泡 门口
+G 发现错了，他赶紧改___来。|Thấy sai, vội sửa lại.|过|上去 出去 下去
+G 客人来了，赶紧___茶。|Khách đến, mau pha trà.|倒|到 道 刀
+G 机会很好，赶紧报___吧。|Cơ hội tốt, đăng ký mau.|名|明 鸣 命
+X 你起床赶紧吧。|你赶紧起床吧。|赶紧 đứng trước động từ.
+X 昨天赶紧我们走。|昨天我们赶紧走了。|赶紧 đứng sau chủ ngữ.
+X 他很赶紧回家。|他赶紧回家。|Không thêm 很.
+## 4
+S 赶快 走，要 迟到 了。|Đi mau, sắp muộn rồi.
+S 你 赶快 过来 看看。|Bạn mau qua đây xem.
+S 赶快 把 作业 写完。|Mau viết xong bài tập.
+S 天 冷 了，赶快 穿上 衣服。|Trời lạnh, mau mặc áo vào.
+S 我们 赶快 出发 吧。|Chúng ta mau lên đường thôi.
+S 赶快 叫 救护车！|Mau gọi xe cứu thương!
+S 电影 开始 了，赶快 进去。|Phim bắt đầu rồi, vào mau.
+S 你 赶快 告诉 大家。|Bạn mau báo cho mọi người.
+S 趁 便宜，赶快 买 吧。|Đang rẻ, mua mau đi.
+S 赶快 把 窗户 关上。|Mau đóng cửa sổ.
+S 身体 不 舒服 就 赶快 休息。|Khó chịu thì mau nghỉ.
+S 时间 不多 了，赶快 决定 吧。|Sắp hết giờ, quyết mau đi.
+G 汽车来了，___快上车！|Xe đến rồi, lên mau!|赶|很 太 越
+G 要下雨了，赶___把东西拿进去。|Sắp mưa, mau mang đồ vào.|快|块 会 筷
+G 你赶快去睡___吧。|Bạn đi ngủ mau đi.|觉|叫 较 教
+G 赶快打开书，开始上___了。|Mở sách mau, vào học rồi.|课|可 刻 克
+G 菜都上来了，赶快___吧。|Món lên rồi, ăn mau.|吃|看 写 穿
+G 赶快把垃圾扔出___。|Mau vứt rác ra ngoài.|去|着 过 得
+G 爸爸在等你，你赶快___电话。|Bố đợi, nghe máy mau.|接|街 节 结
+G 别看了，赶快复___吧，明天考试。|Đừng xem nữa, ôn bài mau.|习|席 喜 西
+X 走赶快！|赶快走！|赶快 đứng trước động từ.
+X 昨天他赶快了回家。|昨天他赶快回家了。|了 đặt cuối câu, không sau 赶快.
+X 你把作业赶快的吗写完。|你赶快把作业写完。|赶快 đứng trước 把, không thêm 的吗.
+## 5
+S 通知 已 发出。|Thông báo đã gửi đi.
+S 他 已 离开 北京。|Anh ấy đã rời Bắc Kinh.
+S 会议 已 结束。|Hội nghị đã kết thúc.
+S 报名 时间 已 过。|Đã quá hạn đăng ký.
+S 车票 已 卖完。|Vé xe đã bán hết.
+S 问题 已 解决。|Vấn đề đã được giải quyết.
+S 人 已 到齐。|Người đã đến đủ.
+S 天 色 已 晚。|Trời đã muộn.
+S 名单 已 公布。|Danh sách đã công bố.
+S 工作 已 完成。|Công việc đã hoàn thành.
+S 他 已 不是 学生。|Anh ấy không còn là sinh viên.
+S 这家 店 已 关门 三天。|Cửa hàng này đã đóng ba ngày.
+G 火车五分钟前___开走了。|Tàu chạy mất từ năm phút trước rồi.|已|将 要 再
+G 房间已___打扫干净。|Phòng đã dọn sạch.|经|过 的 着
+G 此事已___。（đã quyết định）|Việc này đã quyết.|定|订 顶 丁
+G 票已售___。|Vé đã bán hết.|完|玩 晚 万
+G 开会时间已___改。|Giờ họp đã đổi.|修|休 秀 袖
+G 他已___三十岁。|Anh ấy đã 30 tuổi.|年|念 粘 黏
+G 报告已交给经___。|Báo cáo đã nộp giám đốc.|理|里 礼 李
+G 雨已___了，可以出发。|Mưa đã tạnh.|停|听 庭 厅
+X 他离开已北京。|他已离开北京。|已 đứng trước động từ.
+X 明天他已会来。|明天他会来。|已 chỉ việc đã xảy ra.
+X 会议已没结束。|会议还没结束。|"Chưa" dùng 还没, không nói 已没.
+## 6
+S 我 已经 吃过 饭 了。|Tôi ăn cơm rồi.
+S 他 已经 走 了。|Anh ấy đi rồi.
+S 天 已经 黑 了。|Trời tối rồi.
+S 她 已经 三十 岁 了。|Cô ấy đã ba mươi tuổi.
+S 我们 已经 认识 十年 了。|Chúng tôi quen mười năm rồi.
+S 电影 已经 开始 了。|Phim đã bắt đầu.
+S 我 已经 告诉 他 了。|Tôi đã báo anh ấy.
+S 作业 已经 做完 了。|Bài tập làm xong rồi.
+S 他的 病 已经 好 了。|Bệnh anh ấy khỏi rồi.
+S 春天 已经 来 了。|Mùa xuân đã đến.
+S 已经 十二点 了，快 睡 吧。|12 giờ rồi, ngủ đi.
+S 我 已经 决定 去 中国 留学。|Tôi đã quyết định du học Trung Quốc.
+G 你不用买了，我___经买了。|Khỏi mua, tôi mua rồi.|已|未 曾 正
+G 客人已___到了。|Khách đến rồi.|经|过 常 是
+G 孩子已经睡___了。|Con ngủ rồi.|着|过 得 地
+G 我已经学___一年汉语了。|Tôi học tiếng Hán một năm rồi.|了|吗 呢 得
+G 房子已经卖出___了。|Nhà bán rồi.|去|着 过 得
+G 饭已经做___了。|Cơm nấu xong rồi.|好|懂 会 见
+G 他已经不抽___了。|Anh ấy không hút thuốc nữa.|烟|盐 眼 研
+G 这件事大家已经知___了。|Mọi người biết chuyện này rồi.|道|到 倒 导
+X 我吃过已经饭了。|我已经吃过饭了。|已经 đứng trước động từ.
+X 我已经没去过了。|我还没去过。|"Chưa" dùng 还没.
+X 他已经明天走了。|他明天走。|已经 chỉ việc đã xảy ra.
+## 7
+S 忽然 下起 雨 来 了。|Bỗng đổ mưa.
+S 灯 忽然 灭 了。|Đèn đột nhiên tắt.
+S 他 忽然 笑 了。|Anh ấy bỗng cười.|忽然 他 笑 了。
+S 天气 忽然 变 冷 了。|Trời bỗng trở lạnh.
+S 我 忽然 想起 一件事。|Tôi chợt nhớ ra một việc.|忽然 我 想起 一件事。
+S 汽车 忽然 停下来 了。|Xe bỗng dừng lại.
+S 她 忽然 站起来。|Cô ấy bỗng đứng dậy.|忽然 她 站起来。
+S 我 的 电脑 忽然 坏 了。|Máy tính tôi đột nhiên hỏng.
+S 忽然 有人 敲门。|Bỗng có người gõ cửa.
+S 孩子 忽然 大哭 起来。|Đứa bé bỗng khóc oà.
+S 他 忽然 不说话 了。|Anh ấy bỗng im lặng.|忽然 他 不说话 了。
+S 我 忽然 觉得 头 很 疼。|Tôi bỗng thấy đau đầu.|忽然 我 觉得 头 很 疼。
+G 正在看书，___然停电了。|Đang đọc sách thì bỗng mất điện.|忽|当 必 仍
+G 他忽___不见了。|Anh ấy bỗng biến mất.|然|后 而 且
+G 忽然刮起大___来。|Bỗng nổi gió to.|风|雨衣 雪人 云
+G 我忽然想___来了，钥匙在车里。|Tôi chợt nhớ ra.|起|出 上 过
+G 电话忽然响___。|Điện thoại bỗng reo.|了|吗过 得 地
+G 天忽然黑了下___。|Trời bỗng tối sầm.|来|去 上 过
+G 她忽然哭了起来，大家都很吃___。|Cô ấy bỗng khóc, ai cũng ngạc nhiên.|惊|经 京 精
+G 忽然从后面跑___一个人来。|Bỗng từ sau chạy ra một người.|出|入 回 开
+X 下雨忽然了起来。|忽然下起雨来了。|忽然 đứng trước động từ.
+X 灯灭忽然了。|灯忽然灭了。|忽然 đứng trước vị ngữ.
+X 明天忽然会下雨。|明天可能会下雨。|忽然 không dùng cho dự đoán.
+## 8
+S 会议 将 在 明天 举行。|Hội nghị sẽ tổ chức ngày mai.
+S 公司 将 搬到 上海。|Công ty sẽ chuyển đến Thượng Hải.
+S 明天 将 有 大雨。|Mai sẽ có mưa to.
+S 他 将 成为 一名 医生。|Anh ấy sẽ trở thành bác sĩ.
+S 新 图书馆 将 于 九月 开放。|Thư viện mới sẽ mở cửa vào tháng Chín.
+S 我们 将 继续 努力。|Chúng tôi sẽ tiếp tục cố gắng.
+S 气温 将 明显 下降。|Nhiệt độ sẽ giảm rõ.
+S 比赛 将 按时 开始。|Trận đấu sẽ bắt đầu đúng giờ.
+S 学校 将 举办 运动会。|Trường sẽ tổ chức hội thao.
+S 这条 路 将 在 下月 通车。|Con đường này sẽ thông xe tháng sau.
+S 本店 将 休息 三天。|Cửa hàng sẽ nghỉ ba ngày.
+S 他们 将 于 年底 结婚。|Họ sẽ cưới vào cuối năm.
+G 代表团___于下周访问中国。|Đoàn sẽ thăm Trung Quốc tuần sau.|将|已 曾 刚
+G 火车票价将要上___。|Giá vé sẽ tăng.|涨|张 章 掌
+G 考试将在下星期举___。|Kỳ thi sẽ tổ chức tuần sau.|行|形 型 兴
+G 明天将___小雪。|Mai sẽ có tuyết nhẹ.|有|在 是 了
+G 新产品将___年初上市。|Sản phẩm mới sẽ ra mắt đầu năm.|于|与 鱼 雨
+G 经济将继续发___。|Kinh tế sẽ tiếp tục phát triển.|展|站 战 占
+G 这个问题将得到解___。|Vấn đề sẽ được giải quyết.|决|结 节 接
+G 我们将按计___进行。|Sẽ tiến hành theo kế hoạch.|划|话 画 化
+X 昨天会议将举行了。|昨天会议举行了。|将 chỉ việc tương lai.
+X 公司搬将到上海。|公司将搬到上海。|将 đứng trước động từ.
+X 明天有将大雨。|明天将有大雨。|将 đứng trước 有.
+## 9
+S 天 将要 黑 了。|Trời sắp tối.
+S 他 将要 离开 这里。|Anh ấy sắp rời nơi này.
+S 我们 将要 毕业 了。|Chúng tôi sắp tốt nghiệp.
+S 电影 将要 开始 了。|Phim sắp chiếu.
+S 火车 将要 进站 了。|Tàu sắp vào ga.
+S 她 将要 做 妈妈 了。|Cô ấy sắp làm mẹ.
+S 冬天 将要 过去 了。|Mùa đông sắp qua.
+S 会议 将要 结束 了。|Cuộc họp sắp kết thúc.
+S 新的 一年 将要 到来。|Năm mới sắp đến.
+S 飞机 将要 起飞 了。|Máy bay sắp cất cánh.
+S 爷爷 将要 过 八十岁 生日。|Ông sắp mừng thọ 80.
+S 商店 将要 关门 了。|Cửa hàng sắp đóng cửa.
+G 太阳___要下山了。|Mặt trời sắp lặn.|将|已 刚 曾
+G 比赛将___开始了。|Trận đấu sắp bắt đầu.|要|过 得 着
+G 她将要出___留学了。|Cô ấy sắp ra nước ngoài học.|国|过 锅 果
+G 春天将要来___。|Mùa xuân sắp đến.|了|过 着 得
+G 我将要___班了，晚点儿说。|Tôi sắp vào làm, nói sau.|上|尚 伤 商
+G 学校将要放___了。|Trường sắp nghỉ.|假|价 架 嫁
+G 船将要___开码头了。|Thuyền sắp rời bến.|离|里 理 礼
+G 花将要开___。|Hoa sắp nở.|了|过 的 地
+X 天黑将要了。|天将要黑了。|将要 đứng trước vị ngữ.
+X 昨天火车将要进站了的过。|火车将要进站了。|将要 chỉ việc sắp xảy ra.
+X 我们毕业了将要。|我们将要毕业了。|将要 đứng trước động từ.
+## 10
+S 我 本来 想 去，可是 没 时间。|Tôi vốn định đi nhưng không có thời gian.|本来 我 想 去，可是 没 时间。
+S 他 本来 很 胖，现在 瘦 了。|Anh ấy vốn béo, giờ gầy rồi.|本来 他 很 胖，现在 瘦 了。
+S 本来 我 打算 明天 走。|Vốn tôi định mai đi.|我 本来 打算 明天 走。
+S 这件事 本来 就 很 简单。|Việc này vốn đã đơn giản.
+S 她 本来 是 医生，后来 当了 老师。|Cô ấy vốn là bác sĩ, sau làm giáo viên.|本来 她 是 医生，后来 当了 老师。
+S 我们 本来 不 认识。|Chúng tôi vốn không quen.|本来 我们 不 认识。
+S 这里 本来 是 一个 公园。|Chỗ này vốn là công viên.
+S 本来 天气 很 好，忽然 下雨 了。|Trời vốn đẹp, bỗng đổ mưa.
+S 学生 本来 就 应该 学习。|Học sinh thì vốn phải học.
+S 我 本来 不 想 告诉 你。|Tôi vốn không muốn nói cho bạn.|本来 我 不 想 告诉 你。
+S 他 本来 说 要 来，结果 没 来。|Anh ấy vốn bảo đến, rốt cuộc không.|本来 他 说 要 来，结果 没 来。
+S 这个 价钱 本来 不 贵。|Giá này vốn không đắt.
+G 我___来想给你打电话，后来忘了。|Tôi vốn định gọi, sau quên.|本|从 原因 曾
+G 他本___不同意，现在同意了。|Anh ấy vốn không đồng ý, giờ đồng ý.|来|身 人 子
+G 你本来___应该道歉。（đương nhiên）|Bạn vốn phải xin lỗi.|就|才 却 再
+G 本来想买，可是太___了。|Định mua mà đắt quá.|贵|便宜 好看 大方
+G 她本来在北京，后___去了上海。|Vốn ở Bắc Kinh, sau đến Thượng Hải.|来|面 天 年
+G 我本来以___他是学生。|Tôi vốn tưởng anh ấy là sinh viên.|为|认 位 维
+G 本来八点开会，现在改___九点了。|Vốn họp 8 giờ, giờ đổi 9 giờ.|到|从 对 把
+G 这本书本来是___的。|Sách này vốn là của tôi.|我|很 吗 在
+X 我想本来去。|我本来想去。|本来 đứng trước vị ngữ.
+X 明天本来我想已经去。|我本来打算明天去。|本来 nói dự định ban đầu, không đi với 已经.
+X 他本很来胖。|他本来很胖。|本来 là một từ, không tách.
+## 11
+S 他 从不 迟到。|Anh ấy không bao giờ đến muộn.
+S 我 从没 见过 他。|Tôi chưa từng gặp anh ấy.
+S 她 从不 说 别人 的 坏话。|Cô ấy không bao giờ nói xấu người khác.
+S 爸爸 从不 抽烟。|Bố không bao giờ hút thuốc.
+S 我 从没 喝过 酒。|Tôi chưa từng uống rượu.
+S 他 从不 放弃。|Anh ấy không bao giờ bỏ cuộc.
+S 我们 从没 去过 海边。|Chúng tôi chưa từng ra biển.
+S 老师 从不 批评 他。|Thầy không bao giờ phê bình nó.
+S 这样 的 事 我 从没 听说。|Chuyện thế này tôi chưa từng nghe.
+S 她 从不 一个人 出门。|Cô ấy không bao giờ ra ngoài một mình.
+S 弟弟 从不 早起。|Em trai không bao giờ dậy sớm.
+S 他 从没 给 我 写过 信。|Anh ấy chưa từng viết thư cho tôi.
+G 我___不吃早饭以外的零食。|Tôi không bao giờ ăn quà vặt.|从|本 未曾 别
+G 他从___玩游戏。（thói quen）|Anh ấy không bao giờ chơi game.|不|别 很 太
+G 我从___去过那个地方。（chưa lần nào）|Tôi chưa từng đến đó.|没|别 很 太
+G 她从不浪___时间。|Cô ấy không bao giờ lãng phí thời gian.|费|非 飞 肥
+G 我从没后___过。|Tôi chưa từng hối hận.|悔|回 会 汇
+G 爷爷从不生___。|Ông không bao giờ giận.|气|汽 器 弃
+G 他从没迟到___。|Anh ấy chưa từng muộn.|过|着 得 地
+G 她从不借钱给陌生___。|Cô ấy không bao giờ cho người lạ vay tiền.|人|头 儿 子
+X 他不从迟到。|他从不迟到。|Cụm là 从不.
+X 我从没见过他了。|我从没见过他。|从没…过 không thêm 了.
+X 他从不抽过烟。|他从没抽过烟。|Có 过 thì dùng 从没.
+## 12
+S 他 六点 就 起床 了。|Mới 6 giờ anh ấy đã dậy.
+S 他 十点 才 起床。|Mãi 10 giờ anh ấy mới dậy.
+S 会议 八点 就 开始 了。|8 giờ họp đã bắt đầu.
+S 她 三十岁 才 结婚。|Cô ấy mãi ba mươi tuổi mới cưới.
+S 我 昨天 就 做完 了。|Hôm qua tôi đã làm xong rồi.|昨天 我 就 做完 了。
+S 他 明天 才 能 回来。|Mai anh ấy mới về được.|明天 他 才 能 回来。
+S 五岁 他 就 会 游泳。|Năm tuổi nó đã biết bơi.
+S 我 看了 三遍 才 懂。|Tôi xem ba lần mới hiểu.
+S 电影 很快 就 结束 了。|Phim chẳng mấy chốc đã hết.
+S 你 怎么 现在 才 告诉 我？|Sao giờ mới nói cho tôi?
+S 我 一下课 就 回来。|Tan học tôi về ngay.
+S 走了 两个 小时 才 到。|Đi hai tiếng mới đến.
+G 他很早___来了。|Anh ấy đến từ sớm.|就|才 又要 再
+G 我等到半夜他___回来。|Đợi đến nửa đêm anh ấy mới về.|才|就 都 已
+G 这么简单，我一看___会了。|Dễ thế, nhìn cái là biết.|就|才 再 太
+G 她学了三年___会开车。（lâu）|Học ba năm mới biết lái.|才|就 已 早
+G 天没亮他___走了。|Trời chưa sáng anh ấy đã đi.|就|才 再 又
+G 我现在___知道这个消息。（muộn）|Giờ tôi mới biết tin.|才|就 早 已经
+G 不用急，十分钟___到了。|Khỏi vội, mười phút là đến.|就|才 再 又
+G 只有多练习，___能说好。|Chỉ luyện nhiều mới nói giỏi.|才|就 又 也
+X 他十点才起床了。|他十点才起床。|Câu 才 không dùng 了.
+X 就他六点起床了。|他六点就起床了。|就 đứng trước động từ.
+X 她三十岁结婚才。|她三十岁才结婚。|才 đứng trước động từ.

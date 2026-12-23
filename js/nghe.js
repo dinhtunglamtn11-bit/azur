@@ -45,13 +45,17 @@ export function fromSection(section) {
 const shuffle = (a, rand) => a.map((x) => [rand(), x]).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
 
 // Nghe một từ, chọn nghĩa. Lựa chọn sai lấy từ nghĩa của các từ khác trong cùng chủ đề.
+// Cách đọc để so đồng âm; không có phiên âm thì coi như không trùng ai.
+export const soundOf = (e) => (e.pinyin ? e.pinyin.toLowerCase().replace(/\s+/g, '') : e.word);
+
 export function fromVocab(entries, rand = Math.random) {
   const list = [...new Map(entries.map((e) => [e.word, e])).values()];
   const meanings = [...new Set(list.map((e) => e.meaning))];
   if (meanings.length < 4) return [];
   const section = { kind: 'Từ vựng', num: '', title: 'Nghe từ, chọn nghĩa', key: 'tuvung' };
   return list.map((e) => {
-    const wrong = shuffle(meanings.filter((m) => m !== e.meaning), rand).slice(0, 3);
+    const same = new Set(list.filter((o) => soundOf(o) === soundOf(e)).map((o) => o.meaning));
+    const wrong = shuffle(meanings.filter((m) => !same.has(m)), rand).slice(0, 3);
     const options = shuffle([e.meaning, ...wrong], rand).map((text, i) => ({ key: 'ABCD'[i], text }));
     const id = `nghe-${e.word}`;
     return {

@@ -2,7 +2,7 @@
 import { BAI, APP_NAME, TU_MOI_NGAY } from './cauhinh.js';
 import { esc } from './md.js';
 import { all, put } from './kho.js';
-import { speak } from './doc.js';
+import { speak, chiChu } from './doc.js';
 import { langOf } from './tudien.js';
 import { plane, glyph } from './icons.js';
 import { dangToi, get, langMenu } from './caidat.js';
@@ -63,7 +63,7 @@ export async function loungeScreen(ctx) {
   const today = slot < 0 ? [] : wordsOfDay(words, slot + 1);
   const writes = mastery(rows).filter((e) => !e.done && e.qid.startsWith('viet-'));
   const milestone = (d) => levelsOn(d, last).reverse().find((b) => b.ngay > 1);
-  const html = `<header class="top lounge"><h1>${APP_NAME}</h1>${langMenu()}
+  const html = `<header class="top lounge"><h1><span class="hieu">${APP_NAME}</span></h1>${langMenu()}
     <button class="key" data-set="sang" data-value="${dangToi() ? 'sang' : 'toi'}" aria-label="Đổi sáng tối">${glyph(dangToi() ? 'sang' : 'toi')}</button>
     <a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>
   <section class="card board-fly">${tests.some((t) => t.left.length) ? '<i class="ring" aria-hidden="true"></i>' : ''}<h2>Hôm nay</h2><p class="hint">${weekday}, ${now}/${m}</p>
@@ -92,7 +92,7 @@ export async function loungeScreen(ctx) {
   return {
     html,
     bind(box) {
-      box.querySelectorAll('[data-say]').forEach((b) => b.addEventListener('click', () => speak(b.dataset.say, langOf(b.dataset.say), 0.85)));
+      box.querySelectorAll('[data-say]').forEach((b) => b.addEventListener('click', () => speak(chiChu(b.dataset.say), langOf(b.dataset.say), 0.85)));
       box.querySelectorAll('[data-fly]').forEach((b) => b.addEventListener('click', async () => {
         b.disabled = true;
         const t = tests[b.dataset.fly];

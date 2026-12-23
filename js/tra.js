@@ -1,7 +1,7 @@
 // Tra từ khi làm bài: ấn giữ vào chữ, hoặc bật nút 📖 rồi chạm vào chữ.
 import { lookupAt, langOf, isCJK } from './tudien.js';
 import { get } from './caidat.js';
-import { speak, noVoice } from './doc.js';
+import { speak, noVoice, chiChu } from './doc.js';
 import { openPad } from './viet.js';
 import { esc } from './md.js';
 import { beep } from './am.js';
@@ -103,7 +103,7 @@ async function show(x, y, target) {
     const b = e.target.closest('button');
     if (e.target === sheet || b?.classList.contains('close')) { closeSheet(); return; }
     if (b?.dataset.say) {
-      speak(b.dataset.say, langOf(b.dataset.say), 0.85, (s) => { if (s === 'none') sheet.querySelector('.say-note').textContent = noVoice(langOf(b.dataset.say)); });
+      speak(chiChu(b.dataset.say), langOf(b.dataset.say), 0.85, (s) => { if (s === 'none') sheet.querySelector('.say-note').textContent = noVoice(langOf(b.dataset.say)); });
     }
     if (b?.dataset.write) { closeSheet(); openPad(b.dataset.write, hits.find((h) => h.word === b.dataset.write)); }
   });

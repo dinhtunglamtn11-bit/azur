@@ -1,0 +1,360 @@
+## 1
+S 从 某种 意义上 说，失败 是 一种 收获。|Xét theo một nghĩa nào đó, thất bại là một thu hoạch.
+S 从 某种 意义上 说，他 是 对 的。|Theo một nghĩa nào đó, anh ấy đúng.
+S 从 某种 意义上 说，读书 就是 旅行。|Theo một nghĩa nào đó, đọc sách là du lịch.
+S 从 某种 意义上 说，我们 都 是 学生。|Theo một nghĩa, ai cũng là học trò.
+S 从 某种 意义上 说，手机 改变了 生活。|Theo nghĩa nào đó, điện thoại đã đổi cuộc sống.
+S 从 某种 意义上 说，这 是 好事。|Theo một nghĩa nào đó, đây là việc tốt.
+S 从 某种 意义上 说，时间 就是 金钱。|Theo nghĩa nào đó, thời gian là tiền bạc.
+S 从 某种 意义上 说，孩子 是 父母 的 老师。|Theo nghĩa nào đó, con là thầy của cha mẹ.
+S 从 某种 意义上 说，环境 决定了 习惯。|Theo nghĩa nào đó, môi trường quyết định thói quen.
+S 从 某种 意义上 说，放弃 也是 一种 选择。|Theo nghĩa nào đó, từ bỏ cũng là lựa chọn.
+S 从 某种 意义上 说，语言 就是 文化。|Theo nghĩa nào đó, ngôn ngữ là văn hoá.
+S 从 某种 意义上 说，健康 比 成功 重要。|Theo nghĩa nào đó, sức khoẻ quan trọng hơn thành công.
+G ___某种意义上说，你帮了我。|Theo nghĩa nào đó, bạn đã giúp tôi.|从|自动 离 往
+G 从某___意义上说，他没有错。|Theo nghĩa nào đó, anh ấy không sai.|种|钟 中 重
+G 从某种意___上说，这是进步。|Theo nghĩa nào đó, đây là tiến bộ.|义|以 已 艺
+G 从某种意义___说，旅行是学习。|Theo nghĩa nào đó, du lịch là học.|上|下 里 外
+G 从___种意义上说，音乐没有国界。|Theo một nghĩa nào đó, âm nhạc không biên giới.|某|谋 煤 梅
+G 从某种意义上___，困难让人成长。|Xét theo nghĩa nào đó, khó khăn giúp trưởng thành.|说|写 看着 叫
+G 从某种意义上说，习惯就是性___。|Theo nghĩa nào đó, thói quen là tính cách.|格|各 个 隔
+G 从某种意义上说，这也是一种成___。|Theo nghĩa nào đó, đây cũng là thành công.|功|工 公 攻
+X 从某种意义下说，他是对的。|从某种意义上说，他是对的。|Cụm cố định: 意义上.
+X 在从某种意义上说的他对。|从某种意义上说，他是对的。|Cụm đứng đầu câu, không thêm 在.
+X 从意义某种上说，这是好事。|从某种意义上说，这是好事。|Thứ tự: 从某种意义上说.
+## 2
+S 就 某种 程度 而言，他 已经 成功 了。|Xét ở mức độ nào đó, anh ấy đã thành công.
+S 就 某种 程度 而言，这个 办法 有效。|Ở mức độ nào đó, cách này hiệu quả.
+S 就 某种 程度 而言，压力 是 动力。|Ở mức độ nào đó, áp lực là động lực.
+S 就 某种 程度 而言，网络 让 人 更 孤单。|Ở mức độ nào đó, mạng khiến người cô đơn hơn.
+S 就 某种 程度 而言，钱 能 带来 安全感。|Ở mức độ nào đó, tiền mang lại cảm giác an toàn.
+S 就 某种 程度 而言，你 说 得 有 道理。|Ở mức độ nào đó, bạn nói có lý.
+S 就 某种 程度 而言，兴趣 决定 成绩。|Ở mức độ nào đó, hứng thú quyết định kết quả.
+S 就 某种 程度 而言，父母 也 有 责任。|Ở mức độ nào đó, cha mẹ cũng có trách nhiệm.
+S 就 某种 程度 而言，经验 比 学历 重要。|Ở mức độ nào đó, kinh nghiệm hơn bằng cấp.
+S 就 某种 程度 而言，这 是 不可 避免 的。|Ở mức độ nào đó, đây là không tránh được.
+S 就 某种 程度 而言，他 代表了 年轻人。|Ở mức độ nào đó, anh ấy đại diện giới trẻ.
+S 就 某种 程度 而言，科技 改变了 人。|Ở mức độ nào đó, công nghệ đã đổi con người.
+G ___某种程度而言，你是对的。|Ở mức độ nào đó, bạn đúng.|就|才 再 又
+G 就某种程___而言，问题解决了。|Ở mức độ nào đó, vấn đề đã xong.|度|读 肚 独
+G 就某种程度___言，这很正常。|Ở mức độ nào đó, việc này bình thường.|而|儿 尔 耳
+G 就某种程度而___，他帮了大忙。|Ở mức độ nào đó, anh ấy giúp lớn.|言|盐 颜 研
+G 就某___程度而言，天气影响心情。|Ở mức độ nào đó, thời tiết ảnh hưởng tâm trạng.|种|钟 中 重
+G 就某种程度而言，孩子需要自___。|Ở mức độ nào đó, trẻ cần tự do.|由|油 游 邮
+G 就某种程度而言，竞争是好___。|Ở mức độ nào đó, cạnh tranh là tốt.|事|是 市 试
+G 就某种程度而言，健康靠自___。|Ở mức độ nào đó, sức khoẻ nhờ bản thân.|己|几 级 记
+X 就某种程度而说言他对。|就某种程度而言，他是对的。|Cụm cố định: 而言.
+X 就程度某种而言，有效。|就某种程度而言，有效。|Thứ tự: 某种程度.
+X 他就某种程度而言吗成功了。|就某种程度而言，他成功了。|Cụm đứng đầu câu.
+## 3
+S 运动 在 一定 程度上 能 减轻 压力。|Vận động ở mức nhất định giảm áp lực.
+S 在 一定 程度上，他 解决了 问题。|Ở mức độ nhất định, anh ấy giải quyết được.
+S 天气 在 一定 程度上 影响 心情。|Thời tiết ảnh hưởng tâm trạng ở mức nhất định.
+S 这个 政策 在 一定 程度上 有用。|Chính sách này có ích ở mức nhất định.
+S 读书 在 一定 程度上 改变了 我。|Đọc sách đã thay đổi tôi phần nào.
+S 在 一定 程度上，价格 反映 质量。|Phần nào giá phản ánh chất lượng.
+S 科技 在 一定 程度上 减少了 工作。|Công nghệ giảm bớt công việc phần nào.
+S 家庭 在 一定 程度上 决定 性格。|Gia đình quyết định tính cách phần nào.
+S 休息 在 一定 程度上 能 提高 效率。|Nghỉ ngơi phần nào tăng hiệu suất.
+S 这次 经历 在 一定 程度上 帮助了 她。|Trải nghiệm này phần nào giúp cô ấy.
+S 在 一定 程度上，你 说 得 对。|Ở mức độ nào đó, bạn nói đúng.
+S 网络 在 一定 程度上 代替了 报纸。|Mạng phần nào thay thế báo.
+G 药在一定程度___能减轻疼痛。|Thuốc giảm đau phần nào.|上|下 里 外
+G 这在一___程度上是我的错。|Phần nào là lỗi của tôi.|定|订 顶 丁
+G 在一定___度上，成功靠机会。|Phần nào thành công nhờ cơ hội.|程|成 城 诚
+G ___一定程度上，经济决定生活。|Phần nào kinh tế quyết định đời sống.|在|从 对 把
+G 他的努力在一定程度上得到了回___。|Nỗ lực được đền đáp phần nào.|报|抱 爆 暴
+G 这个方法在一定程度上解决了困___。|Phương pháp giải quyết khó khăn phần nào.|难|南 男 暖
+G 语言能力在一定程度上影响工___。|Ngôn ngữ ảnh hưởng công việc phần nào.|作|做 坐 座
+G 睡眠在一定程度上关系到健___。|Giấc ngủ liên quan sức khoẻ.|康|抗 扛 炕
+X 在一定程度下，他对。|在一定程度上，他是对的。|Cụm cố định: 程度上.
+X 运动能减轻压力在一定程度上的。|运动在一定程度上能减轻压力。|Cụm đứng trước động từ.
+X 在程度一定上，有用。|在一定程度上，有用。|Thứ tự: 一定程度.
+## 4
+S 相对 来说，这里 的 房租 比较 便宜。|So ra thì tiền nhà ở đây khá rẻ.
+S 相对 来说，汉语 语法 不难。|Tương đối thì ngữ pháp Hán không khó.
+S 坐 地铁 相对 来说 更 方便。|Đi tàu điện tương đối tiện hơn.
+S 相对 来说，他 是 个 安静 的 人。|So ra anh ấy là người trầm.
+S 南方 相对 来说 比较 湿。|Miền Nam tương đối ẩm.
+S 相对 来说，这份 工作 轻松 一些。|So ra việc này nhẹ hơn.
+S 晚上 去 相对 来说 人 少。|Đi buổi tối tương đối vắng.
+S 相对 来说，小城市 压力 比较 小。|So ra thành phố nhỏ ít áp lực.
+S 网上 买 相对 来说 便宜。|Mua mạng tương đối rẻ.
+S 相对 来说，上午 学习 效果 好。|So ra học buổi sáng hiệu quả.
+S 这个 牌子 相对 来说 质量 好。|Hiệu này chất lượng tương đối tốt.
+S 相对 来说，走路 比 开车 安全。|So ra đi bộ an toàn hơn lái xe.
+G 相___来说，冬天机票便宜。|So ra vé máy bay mùa đông rẻ.|对|队 堆 兑
+G 相对___说，这道题容易。|So ra câu này dễ.|来|上 过 起
+G ___对来说，他的经验更多。|So ra anh ấy nhiều kinh nghiệm hơn.|相|想 向 象
+G 相对来___，农村空气好。|So ra không khí nông thôn tốt.|说|写 看着 叫
+G 相对来说，这条路比较安___。|So ra đường này khá yên.|静|净 敬 境
+G 相对来说，喝茶比喝酒健___。|So ra uống trà lành hơn rượu.|康|抗 扛 炕
+G 周一相对来说游客比较___。|Thứ Hai tương đối ít khách.|少|小 晓 笑
+G 相对来说，老房子的价格比较___。|So ra nhà cũ giá thấp.|低|地 底 第
+X 相对来说他是最最绝对第一。|他是第一。|相对来说 nói sự so sánh tương đối, không dùng với "tuyệt đối".
+X 对相来说，便宜。|相对来说，便宜。|Cụm là 相对来说.
+X 相对说来来说的吗这里便宜。|相对来说，这里便宜。|Dùng đúng cụm một lần.
+## 5
+S 他 会 说 汉语，不仅如此，还 会 写。|Anh ấy nói được tiếng Hán, không chỉ thế, còn viết được.
+S 这里 风景 美，不仅如此，人 也 热情。|Cảnh đẹp, không những thế, người còn nhiệt tình.
+S 她 很 聪明，不仅如此，还 很 努力。|Cô ấy thông minh, hơn nữa còn chăm.
+S 运动 能 减肥，不仅如此，还 能 改善 心情。|Vận động giảm cân, còn cải thiện tâm trạng.
+S 这部 电影 好看，不仅如此，还 很 有 意义。|Phim hay, hơn nữa rất ý nghĩa.
+S 他 帮我 找 房子，不仅如此，还 帮我 搬家。|Anh ấy tìm nhà giúp, còn giúp chuyển.
+S 这家 店 便宜，不仅如此，服务 也 好。|Tiệm rẻ, phục vụ cũng tốt.
+S 读书 能 增长 知识，不仅如此，还 能 放松。|Đọc sách tăng hiểu biết, còn thư giãn.
+S 天气 很冷，不仅如此，还 刮 大风。|Trời lạnh, hơn nữa còn gió to.
+S 他 迟到 了，不仅如此，还 忘了 带 书。|Nó đi muộn, còn quên sách.
+S 新 手机 好看，不仅如此，拍照 也 清楚。|Máy mới đẹp, chụp ảnh cũng nét.
+S 她 会 做饭，不仅如此，还 做 得 很好。|Cô ấy biết nấu, lại nấu rất ngon.
+G 他很高，不___如此，还很帅。|Cao, không những thế còn đẹp trai.|仅|紧 进 近
+G 房子很大，不仅如___，交通也方便。|Nhà to, giao thông cũng tiện.|此|次 词 刺
+G 她唱歌好，不仅___此，跳舞也好。|Hát hay, múa cũng giỏi.|如|入 乳 儒
+G 不仅如此，他___会弹钢琴。|Không chỉ thế, anh ấy còn biết chơi đàn.|还|太 最 被
+G 这个工作工资高，不仅如此，假期也___。|Lương cao, nghỉ cũng nhiều.|多|大 高 长
+G 这本词典很全，不仅如此，价钱___很便宜。|Đầy đủ, giá còn rẻ.|也|太 最 被
+G 他承认了错误，不仅如此，还向大家道了___。|Nhận lỗi, còn xin lỗi mọi người.|歉|欠 钱 浅
+G 喝水对皮肤好，不仅如此，对身___也好。|Tốt cho da, cho cơ thể nữa.|体|提 题 替
+X 他很聪明，如此不仅，还很努力。|他很聪明，不仅如此，还很努力。|Thứ tự: 不仅如此.
+X 他很高，不仅如此的很帅。|他很高，不仅如此，还很帅。|Sau 不仅如此 thêm 还, không dùng 的.
+X 房子很大，不仅如此，但是很小。|房子很大，不仅如此，交通也方便。|不仅如此 nối ý cùng chiều.
+## 6
+S 他 很 有 能力，更重要的是，他 很 诚实。|Anh ấy giỏi, quan trọng hơn là trung thực.
+S 这份 工作 工资高，更重要的是，我 喜欢。|Việc này lương cao, quan trọng hơn là tôi thích.
+S 运动 能 减肥，更重要的是，能 保持 健康。|Tập giảm cân, quan trọng hơn là giữ sức khoẻ.
+S 房子 便宜，更重要的是，离 公司 近。|Nhà rẻ, quan trọng hơn là gần công ty.
+S 更重要的是，我们 要 互相 信任。|Quan trọng hơn là chúng ta phải tin nhau.
+S 学习 要 努力，更重要的是 方法 要 对。|Học phải chăm, quan trọng hơn là đúng phương pháp.
+S 她 漂亮，更重要的是，心地 善良。|Cô ấy đẹp, quan trọng hơn là tốt bụng.
+S 更重要的是，你 不能 放弃。|Quan trọng hơn là bạn không được bỏ cuộc.
+S 旅行 能 看 风景，更重要的是 认识 朋友。|Du lịch ngắm cảnh, quan trọng hơn là kết bạn.
+S 这件事 花钱 多，更重要的是 浪费 时间。|Việc này tốn tiền, tệ hơn là phí thời gian.
+S 读书 很 有用，更重要的是 让 人 思考。|Đọc sách có ích, quan trọng hơn là khiến ta suy nghĩ.
+S 更重要的是，大家 都 平安 回来 了。|Quan trọng hơn là mọi người về an toàn.
+G 这药便宜，更重___的是效果好。|Thuốc rẻ, quan trọng hơn là hiệu quả.|要|药 耀 腰
+G 我们赢了，___重要的是大家很团结。|Thắng rồi, quan trọng hơn là đoàn kết.|更|很 太 最
+G 更重要___是，要注意安全。|Quan trọng hơn là chú ý an toàn.|的|得 地 了
+G 他帮了忙，更重要的___，没要钱。|Giúp rồi, quan trọng hơn là không lấy tiền.|是|有 在 把
+G 好工作要工资高，更重要的是有发___机会。|Quan trọng hơn là có cơ hội phát triển.|展|站 战 占
+G 成绩不错，更重要的是他进___很大。|Quan trọng hơn là tiến bộ nhiều.|步|不 部 布
+G 更重要的是，我们从中学到了经___。|Quan trọng hơn là học được kinh nghiệm.|验|眼 言 严
+G 菜好吃，更重要的是很干___。|Quan trọng hơn là sạch.|净|静 敬 境
+X 更的重要是，安全。|更重要的是，要注意安全。|Cụm: 更重要的是.
+X 他很诚实更重要，的是能力。|他有能力，更重要的是，他很诚实。|更重要的是 đứng đầu vế sau.
+X 很更重要的是健康。|更重要的是健康。|Không thêm 很.
+## 7
+S 经济 发展了，与此同时，污染 也 多了。|Kinh tế phát triển, cùng lúc đó ô nhiễm tăng.
+S 他 上大学，与此同时，在 公司 实习。|Anh ấy học đại học, đồng thời thực tập.
+S 收入 增加了，与此同时，花钱 也 多了。|Thu nhập tăng, cùng lúc chi tiêu cũng tăng.
+S 学习 语言，与此同时，要 了解 文化。|Học ngôn ngữ, đồng thời phải hiểu văn hoá.
+S 人口 增加，与此同时，房价 上涨。|Dân số tăng, cùng lúc giá nhà lên.
+S 我们 要 发展 经济，与此同时 保护 环境。|Phát triển kinh tế, đồng thời bảo vệ môi trường.
+S 她 照顾 孩子，与此同时，还 坚持 工作。|Cô ấy chăm con, đồng thời vẫn đi làm.
+S 手机 方便了 生活，与此同时 也 带来 问题。|Điện thoại tiện, đồng thời gây vấn đề.
+S 公司 扩大 了，与此同时，招了 很多人。|Công ty mở rộng, cùng lúc tuyển nhiều người.
+S 比赛 在 进行，与此同时，外面 下起 大雨。|Trận đấu diễn ra, cùng lúc ngoài trời mưa to.
+S 价格 降低了，与此同时，质量 提高了。|Giá giảm, đồng thời chất lượng tăng.
+S 他 在 北京 开会，与此同时，我 在 上海。|Anh ấy họp ở Bắc Kinh, cùng lúc tôi ở Thượng Hải.
+G 天气变暖，与___同时，冰川在减少。|Trời ấm lên, cùng lúc băng giảm.|此|次 词 刺
+G 科技进步了，与此___时，竞争更激烈了。|Công nghệ tiến, cạnh tranh gắt hơn.|同|童 铜 桐
+G ___此同时，我们也要注意健康。|Đồng thời cũng phải chú ý sức khoẻ.|与|于 雨 鱼
+G 他完成了学业，与此同___，找到了工作。|Học xong, đồng thời có việc.|时|是 事 市
+G 旅游业发展快，与此同时，环境问题也增___了。|Du lịch phát triển, vấn đề môi trường tăng.|多|大 高 长
+G 出口增加，与此同时，进口___在增加。|Xuất tăng, nhập cũng tăng.|也|被 把 太
+G 我们改进产品，与此同时，加强服___。|Cải tiến sản phẩm, đồng thời tăng dịch vụ.|务|物 误 雾
+G 他减少了工作，与此同时，增加了锻___时间。|Giảm việc, đồng thời tăng giờ tập.|炼|练 恋 链
+X 经济发展了，此与同时污染多了。|经济发展了，与此同时，污染也多了。|Thứ tự: 与此同时.
+X 收入增加了，同时与此花钱也多了。|收入增加了，与此同时，花钱也多了。|Cụm cố định: 与此同时.
+X 经济发展，与此的同时的污染。|经济发展，与此同时，污染增加。|Không chèn 的.
+## 8
+S 天气 不好，因此 比赛 取消 了。|Trời xấu, vì thế trận đấu bị huỷ.
+S 他 工作 很 努力，因此 得到了 表扬。|Anh ấy chăm, nên được khen.
+S 她 病 了，因此 没来 上课。|Cô ấy ốm nên không đi học.
+S 路上 堵车，因此 我们 迟到 了。|Tắc đường nên chúng tôi muộn.
+S 他 经常 锻炼，因此 身体 很 好。|Anh ấy hay tập nên khoẻ.
+S 房价 太高，因此 很多人 买不起。|Giá nhà cao nên nhiều người không mua nổi.
+S 我 没 带 钱，因此 只好 回去。|Tôi không mang tiền nên đành về.
+S 这里 交通 方便，因此 游客 很多。|Giao thông tiện nên khách đông.
+S 他 会 三种 语言，因此 很 容易 找工作。|Biết ba thứ tiếng nên dễ xin việc.
+S 准备 不够，因此 考试 失败 了。|Chuẩn bị chưa đủ nên thi trượt.
+S 网络 很 发达，因此 联系 很 方便。|Mạng phát triển nên liên lạc tiện.
+S 产品 质量 好，因此 很 受 欢迎。|Sản phẩm tốt nên được ưa chuộng.
+G 他睡得太晚，因___早上起不来。|Ngủ muộn nên sáng không dậy nổi.|此|次 词 刺
+G 下了大雪，___此飞机晚点了。|Tuyết to nên máy bay trễ.|因|音 阴 银
+G 由于价格合理，因___很多人来买。|Do giá hợp lý nên nhiều người mua.|此|次 词 刺
+G 她对人热情，因此朋___很多。|Cô ấy nhiệt tình nên nhiều bạn.|友|有 又 右
+G 这个问题很复杂，因此需要时___。|Vấn đề phức tạp nên cần thời gian.|间|件 见 建
+G 他缺少经验，因此常常出___。|Thiếu kinh nghiệm nên hay sai.|错|措 搓 挫
+G 天气干燥，因此要多喝___。|Trời khô nên uống nhiều nước.|水|睡 书 树
+G 票卖完了，因此我们没看___。|Hết vé nên không xem được.|成|城 程 诚
+X 因此天气不好，比赛取消了。|天气不好，因此比赛取消了。|因此 đứng ở vế kết quả.
+X 他病了，因此因为没来。|他病了，因此没来。|Không dùng chồng 因为.
+X 路上堵车，此因我迟到了。|路上堵车，因此我迟到了。|Từ đúng là 因此.
+## 9
+S 他 每天 来 得 最早，由此可见 他 很 认真。|Ngày nào cũng đến sớm nhất, đủ thấy anh ấy chăm.
+S 店里 总是 很多人，由此可见 菜 很 好吃。|Quán luôn đông, đủ thấy món ngon.
+S 她 能 看 中文报纸，由此可见 水平 很高。|Đọc được báo Trung, đủ thấy trình cao.
+S 书 一天 就 卖完，由此可见 很 受 欢迎。|Sách hết trong ngày, đủ thấy được ưa chuộng.
+S 他 连 名字 都 忘了，由此可见 多 紧张。|Quên cả tên, đủ thấy căng thẳng thế nào.
+S 房间 很 乱，由此可见 他 很 懒。|Phòng bừa bộn, đủ thấy anh ta lười.
+S 票价 涨了 一倍，由此可见 需求 很大。|Vé tăng gấp đôi, đủ thấy cầu lớn.
+S 老人 也 用 手机，由此可见 网络 很 普及。|Người già cũng dùng, đủ thấy mạng phổ biến.
+S 他们 天天 联系，由此可见 关系 很好。|Ngày nào cũng liên lạc, đủ thấy thân.
+S 公司 又 招人 了，由此可见 生意 不错。|Công ty lại tuyển, đủ thấy làm ăn khá.
+S 孩子 吃了 三碗，由此可见 饿坏 了。|Ăn ba bát, đủ thấy đói lắm.
+S 大家 都 来 帮忙，由此可见 他 人缘 好。|Ai cũng giúp, đủ thấy anh ấy được mến.
+G 他三次都考第一，由___可见他很优秀。|Ba lần đứng nhất, đủ thấy giỏi.|此|次 词 刺
+G 路上没什么车，由此可___大家都回家过年了。|Đường vắng, đủ thấy mọi người về Tết.|见|建 件 间
+G ___此可见，运动很重要。|Đủ thấy vận động quan trọng.|由|油 游 邮
+G 她哭了一夜，由此___见有多难过。|Khóc cả đêm, đủ thấy buồn.|可|渴 课 刻
+G 气温连续上升，由此可见夏天快到___。|Nhiệt độ tăng liên tục, đủ thấy hè gần.|了|过 着 得
+G 他一口气爬到山顶，由此可见身体很___。|Leo một hơi, đủ thấy khoẻ.|好|号 毫 耗
+G 商品很快卖光，由此可见价格很合___。|Bán hết nhanh, đủ thấy giá hợp lý.|理|里 礼 李
+G 书房里都是书，由此可见他爱读___。|Phòng toàn sách, đủ thấy thích đọc.|书|树 输 舒
+X 由可见此他很认真。|由此可见他很认真。|Cụm: 由此可见.
+X 他每天来得最早，由此可以见他很认真。|他每天来得最早，由此可见他很认真。|Cụm cố định: 由此可见.
+X 他很认真，从由此可见。|他每天早到，由此可见他很认真。|Sau 由此可见 phải có kết luận.
+## 10
+S 综上所述，我们 应该 保护 环境。|Tóm lại những điều trên, ta nên bảo vệ môi trường.
+S 综上所述，运动 对 健康 很 重要。|Tóm lại, vận động quan trọng cho sức khoẻ.
+S 综上所述，这个 计划 是 可行 的。|Tổng kết lại, kế hoạch này khả thi.
+S 综上所述，网络 有利 也 有弊。|Tóm lại, mạng có lợi có hại.
+S 综上所述，问题 主要 出在 管理上。|Tóm lại, vấn đề chủ yếu ở quản lý.
+S 综上所述，读书 是 一个 好 习惯。|Tóm lại, đọc sách là thói quen tốt.
+S 综上所述，我们 决定 接受 这个 建议。|Tổng kết, chúng tôi nhận đề xuất này.
+S 综上所述，学习 语言 需要 坚持。|Tóm lại, học ngoại ngữ cần kiên trì.
+S 综上所述，价格 不是 唯一 的 原因。|Tóm lại, giá không phải nguyên nhân duy nhất.
+S 综上所述，安全 应该 放在 第一位。|Tóm lại, an toàn phải đặt hàng đầu.
+S 综上所述，这次 活动 很 成功。|Tóm lại, hoạt động lần này thành công.
+S 综上所述，父母 的 教育 非常 关键。|Tóm lại, giáo dục của cha mẹ rất then chốt.
+G ___上所述，应该早睡早起。|Tóm lại, nên ngủ sớm dậy sớm.|综|总 宗 踪
+G 综___所述，这个办法最好。|Tóm lại, cách này tốt nhất.|上|下 里 外
+G 综上___述，我同意你的看法。|Tóm lại, tôi đồng ý ý bạn.|所|锁 索 缩
+G 综上所___，健康最重要。|Tóm lại, sức khoẻ quan trọng nhất.|述|树 数 束
+G 综上所述，我们还需要继续努___。|Tóm lại, còn phải cố tiếp.|力|利 历 立
+G 综上所述，两种方案各有优___。|Tóm lại, hai phương án đều có ưu điểm.|点|电 店 典
+G 综上所述，减少污染是大家的责___。|Tóm lại, giảm ô nhiễm là trách nhiệm chung.|任|认 人 忍
+G 综上所述，这项研究很有价___。|Tóm lại, nghiên cứu này có giá trị.|值|直 只 职
+X 综所述上，安全第一。|综上所述，安全第一。|Cụm: 综上所述.
+X 安全第一，综上所述。|综上所述，安全第一。|综上所述 đứng trước kết luận.
+X 综上所说述的吗，安全第一。|综上所述，安全第一。|Không thêm chữ vào cụm cố định.
+## 11
+S 总而言之，身体 健康 最 重要。|Nói tóm lại, sức khoẻ là nhất.
+S 总而言之，我 不 同意。|Tóm lại là tôi không đồng ý.
+S 总而言之，这次 旅行 很 愉快。|Tóm lại chuyến đi rất vui.
+S 总而言之，学习 要 靠 自己。|Tóm lại học phải dựa vào mình.
+S 总而言之，他 是 个 好人。|Tóm lại anh ấy là người tốt.
+S 总而言之，网上 购物 很 方便。|Tóm lại mua mạng rất tiện.
+S 总而言之，我们 要 做好 准备。|Tóm lại phải chuẩn bị tốt.
+S 总而言之，这件事 不能 着急。|Tóm lại việc này không vội được.
+S 总而言之，结果 让 人 满意。|Tóm lại kết quả khiến người hài lòng.
+S 总而言之，环保 人人 有责。|Tóm lại bảo vệ môi trường là trách nhiệm mọi người.
+S 总而言之，开车 不能 喝酒。|Tóm lại lái xe không được uống rượu.
+S 总而言之，时间 比 金钱 宝贵。|Tóm lại thời gian quý hơn tiền.
+G 总___言之，安全第一。|Tóm lại an toàn là trên hết.|而|儿 尔 耳
+G ___而言之，这本书值得读。|Tóm lại sách này đáng đọc.|总|综 宗 踪
+G 总而___之，我们赢了。|Tóm lại chúng ta thắng.|言|盐 颜 研
+G 总而言___，方法很重要。|Tóm lại phương pháp quan trọng.|之|知 只 支
+G 总而言之，坚持就是胜___。|Tóm lại kiên trì là thắng.|利|力 历 立
+G 总而言之，不能浪费粮___。|Tóm lại không được phí lương thực.|食|时 十 实
+G 总而言之，诚实是最好的选___。|Tóm lại trung thực là lựa chọn tốt nhất.|择|则 责 泽
+G 总而言之，家是最温___的地方。|Tóm lại nhà là nơi ấm nhất.|暖|南 男 难
+X 总言而之，安全第一。|总而言之，安全第一。|Cụm: 总而言之.
+X 安全第一总而言之的。|总而言之，安全第一。|Đứng đầu câu kết.
+X 总而言之之，好。|总而言之，很好。|Không lặp 之.
+## 12
+S 换句话说，我们 失败 了。|Nói cách khác, chúng ta thất bại rồi.
+S 他 不来 了，换句话说，计划 取消 了。|Anh ấy không đến, nói cách khác, kế hoạch huỷ.
+S 她 是 我 妈妈 的 妹妹，换句话说，是 我 阿姨。|Cô ấy là em gái mẹ, tức là dì tôi.
+S 价格 涨了 一倍，换句话说，贵了 很多。|Giá tăng gấp đôi, tức là đắt lên nhiều.
+S 这 是 免费 的，换句话说，不用 花钱。|Cái này miễn phí, nghĩa là không tốn tiền.
+S 他 每天 工作 十二个 小时，换句话说，很 辛苦。|Ngày làm 12 tiếng, nói cách khác là rất cực.
+S 名额 满 了，换句话说，不能 报名 了。|Hết suất, nghĩa là không đăng ký được.
+S 换句话说，你 还是 不 相信 我。|Nói cách khác, bạn vẫn không tin tôi.
+S 火车 开走 了，换句话说，我们 晚 了。|Tàu chạy rồi, tức là ta muộn.
+S 只剩 一天，换句话说，时间 很 紧。|Còn một ngày, tức là rất gấp.
+S 换句话说，这个 办法 行不通。|Nói cách khác, cách này không được.
+S 她 拒绝 了，换句话说，她 不 愿意。|Cô ấy từ chối, tức là không muốn.
+G 换___话说，你错了。|Nói cách khác, bạn sai rồi.|句|具 剧 据
+G ___句话说，就是没办法。|Nói cách khác là hết cách.|换|还 环 缓
+G 换句___说，他不同意。|Nói cách khác, anh ấy không đồng ý.|话|画 化 花
+G 商店关门了，换句话说，今天买不___了。|Tiệm đóng, tức là nay không mua được.|到|道 倒 导
+G 他出国了，换句话说，短时间见不___他了。|Ra nước ngoài, tức là lâu mới gặp.|到|道 倒 导
+G 考试提前了，换句话说，复习时间少___。|Thi sớm hơn, tức là ít giờ ôn.|了|过 着 得
+G 这个月没有收入，换句话说，要省着花___。|Không có thu nhập, tức là phải tiết kiệm.|钱|前 钳 潜
+G 天气预报说有台风，换句话说，不能出___。|Có bão, tức là không ra biển.|海|害 还 孩
+X 换话句说，你错了。|换句话说，你错了。|Cụm: 换句话说.
+X 你错了换句话说的吗对。|换句话说，你错了。|换句话说 diễn đạt lại cùng ý.
+X 换个句话的说，失败。|换句话说，我们失败了。|Không thêm 个 và 的.
+## 13
+S 我们 一方面 要 工作，另一方面 要 休息。|Một mặt phải làm, mặt khác phải nghỉ.
+S 他 一方面 想 去，另一方面 又 怕 花钱。|Một mặt muốn đi, mặt khác sợ tốn tiền.
+S 运动 一方面 能 减肥，另一方面 能 减压。|Tập một mặt giảm cân, mặt khác giảm áp lực.
+S 网络 一方面 带来 方便，另一方面 浪费 时间。|Mạng một mặt tiện, mặt khác tốn giờ.
+S 一方面 天气 不好，另一方面 我 也 很忙。|Một phần trời xấu, phần khác tôi bận.
+S 学汉语 一方面 要 多听，另一方面 要 多说。|Học tiếng Hán một mặt nghe nhiều, mặt khác nói nhiều.
+S 我们 一方面 发展 经济，另一方面 保护 环境。|Một mặt phát triển kinh tế, mặt khác bảo vệ môi trường.
+S 她 一方面 很 高兴，另一方面 也 有点 担心。|Một mặt vui, mặt khác hơi lo.
+S 旅游 一方面 能 放松，另一方面 能 增长 见识。|Du lịch vừa thư giãn vừa mở mang.
+S 他 辞职 一方面 是 累，另一方面 是 工资低。|Nghỉ một phần vì mệt, phần vì lương thấp.
+S 父母 一方面 要 关心 孩子，另一方面 要 尊重 孩子。|Cha mẹ một mặt quan tâm, mặt khác tôn trọng con.
+S 这样做 一方面 省钱，另一方面 省时间。|Làm thế vừa đỡ tiền vừa đỡ giờ.
+G 一方___他很忙，另一方面身体不好。|Một mặt bận, mặt khác sức yếu.|面|名 命 民
+G 一方面要保证质量，___一方面要控制价格。|Một mặt giữ chất lượng, mặt khác kìm giá.|另|令 零 领
+G 读书一方面增加知识，另一方面也提高写作能___。|Đọc sách vừa thêm kiến thức vừa giỏi viết.|力|利 历 立
+G 我不去，一___面没时间，另一方面没兴趣。|Tôi không đi, một mặt bận, mặt khác không thích.|方|房 放 访
+G 一方面我想帮他，另一方___我又帮不了。|Muốn giúp nhưng lại không giúp được.|面|名 命 民
+G 住在城里一方面方便，另一方面很___。|Ở phố vừa tiện vừa ồn.|吵|炒 超 抄
+G 节约用水一方面省钱，另一方面保护环___。|Tiết kiệm nước vừa đỡ tiền vừa bảo vệ môi trường.|境|静 净 敬
+G 他成功一方面靠努力，另一方面靠运___。|Thành công nhờ cố gắng và may mắn.|气|汽 器 弃
+X 一方面他很忙，一面另方身体不好。|一方面他很忙，另一方面身体不好。|Vế hai: 另一方面.
+X 他一方面想去，另方面一又怕。|他一方面想去，另一方面又怕。|Thứ tự: 另一方面.
+X 另一方面要工作，一方面要休息以后。|一方面要工作，另一方面要休息。|一方面 đứng trước 另一方面.
+## 14
+S 价格 太高，因而 很少 有人 买。|Giá quá cao, do đó ít ai mua.
+S 他 缺乏 经验，因而 遇到 不少 困难。|Thiếu kinh nghiệm, do đó gặp khó.
+S 气温 升高，因而 冰川 融化。|Nhiệt độ tăng, do đó băng tan.
+S 她 热爱 音乐，因而 选择了 这个 专业。|Yêu nhạc nên chọn ngành này.
+S 这里 水质 好，因而 出产 好茶。|Nước tốt nên sản xuất trà ngon.
+S 他 工作 出色，因而 得到 提升。|Làm việc xuất sắc nên được thăng chức.
+S 天气 干燥，因而 容易 发生 火灾。|Khô hạn nên dễ cháy.
+S 人口 增加，因而 住房 紧张。|Dân tăng nên thiếu nhà.
+S 她 从小 学习 外语，因而 发音 很好。|Học ngoại ngữ từ nhỏ nên phát âm tốt.
+S 交通 不便，因而 发展 较慢。|Giao thông khó nên phát triển chậm.
+S 他 睡眠 不足，因而 精神 很差。|Thiếu ngủ nên uể oải.
+S 产品 更新 快，因而 竞争 激烈。|Sản phẩm đổi nhanh nên cạnh tranh gắt.
+G 雨水太多，因___庄稼受到影响。|Mưa nhiều nên mùa màng bị ảnh hưởng.|而|儿 尔 耳
+G 他很自信，___而表现得很好。|Tự tin nên thể hiện tốt.|因|音 阴 银
+G 网络普及，因而信息传播很___。|Mạng phổ biến nên tin lan nhanh.|快|块 会 筷
+G 她性格内向，因而朋友不___。|Hướng nội nên ít bạn.|多|大 高 长
+G 这种水果营养丰富，因而受到欢___。|Quả bổ nên được ưa chuộng.|迎|营 赢 影
+G 长期不运动，因而体重增___。|Lâu không tập nên tăng cân.|加|家 佳 夹
+G 污染严重，因而政府采取了措___。|Ô nhiễm nặng nên chính phủ ra biện pháp.|施|师 诗 失
+G 他受伤了，因而不能参加比___。|Bị thương nên không dự thi.|赛|塞 腮 色
+X 因而价格高，很少人买。|价格高，因而很少人买。|因而 đứng ở vế kết quả.
+X 价格高，而因很少人买。|价格高，因而很少人买。|Từ đúng là 因而.
+X 价格高，因而因为很少人买。|价格高，因而很少人买。|Không chồng 因为.
+## 15
+S 他 改进 了 方法，从而 提高了 效率。|Cải tiến phương pháp, từ đó tăng hiệu suất.
+S 公司 减少 成本，从而 降低了 价格。|Giảm chi phí, từ đó hạ giá.
+S 我们 多 交流，从而 增进了 了解。|Trao đổi nhiều, từ đó hiểu nhau hơn.
+S 政府 修了 路，从而 改善了 交通。|Làm đường, từ đó cải thiện giao thông.
+S 他 坚持 锻炼，从而 恢复了 健康。|Kiên trì tập, nhờ đó hồi phục.
+S 她 读了 很多 书，从而 开阔了 眼界。|Đọc nhiều, từ đó mở mang.
+S 学校 增加 图书，从而 满足了 需要。|Thêm sách, đáp ứng nhu cầu.
+S 工厂 更换 设备，从而 减少了 污染。|Thay thiết bị, giảm ô nhiễm.
+S 通过 练习，从而 掌握了 技能。|Qua luyện tập mà nắm được kỹ năng.
+S 我们 合理 安排 时间，从而 节省了 时间。|Sắp xếp hợp lý, từ đó tiết kiệm giờ.
+S 他 认真 总结，从而 避免了 错误。|Đúc kết kỹ, từ đó tránh sai.
+S 网店 改进 服务，从而 吸引了 顾客。|Cải thiện dịch vụ, từ đó hút khách.
+G 他们采用新技术，从___提高了产量。|Dùng kỹ thuật mới, tăng sản lượng.|而|儿 尔 耳
+G 她每天听广播，___而提高了听力。|Nghe đài hằng ngày, tăng khả năng nghe.|从|丛 虫 重
+G 公司扩大生产，从而增加了收___。|Mở rộng sản xuất, tăng thu nhập.|入|人 八 如
+G 我们了解问题，从而找到解决办___。|Hiểu vấn đề, tìm ra cách.|法|发 罚 乏
+G 他调整饮食，从而减轻了体___。|Chỉnh ăn uống, giảm cân.|重|种 众 中
+G 经过讨论，大家统一了认识，从而做出了决___。|Bàn xong thống nhất, ra quyết định.|定|订 顶 丁
+G 城市种树，从而改善了空___质量。|Trồng cây, cải thiện không khí.|气|汽 器 弃
+G 他学会了电脑，从而找到了工___。|Biết máy tính, tìm được việc.|作|做 坐 座
+X 从而他改进方法，提高了效率。|他改进了方法，从而提高了效率。|从而 đứng ở vế kết quả.
+X 他改进方法，而从提高效率。|他改进方法，从而提高了效率。|Từ đúng là 从而.
+X 他坚持锻炼，从从而恢复了健康。|他坚持锻炼，从而恢复了健康。|Không lặp 从.

@@ -23,6 +23,15 @@ export async function voiceFor(lang) {
 
 export const noVoice = (lang) => `Máy này chưa có giọng đọc ${NAMES[lang]}. Windows: Cài đặt → Thời gian và ngôn ngữ → Giọng nói → Thêm giọng nói. Android: cài "Dịch vụ giọng nói của Google". iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói.`;
 
+// Đọc một từ: chỉ đọc chữ, bỏ ghi chú trong ngoặc và dấu gạch, chấm, phẩy.
+// Giữ dấu nằm giữa chữ (l'eau, grand-père).
+export const chiChu = (text) => text
+  .replace(/[(（[【][^()（）[\]【】]*[)）\]】]/g, ' ')
+  .replace(/(?<!\p{L})['’-]|['’-](?!\p{L})/gu, ' ')
+  .replace(/[^\p{L}\p{M}\p{N}'’\-\s]+/gu, ' ')
+  .replace(/\s+/g, ' ')
+  .trim() || text;
+
 export async function speak(text, lang, rate = 1, onState = () => {}) {
   const voice = await voiceFor(lang);
   if (!voice) { onState('none'); return false; }

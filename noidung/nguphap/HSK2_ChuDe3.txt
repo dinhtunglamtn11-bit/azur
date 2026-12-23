@@ -1,0 +1,312 @@
+## 1
+S 这个 手机 两千 块。|Cái điện thoại này 2000 tệ.
+S 我们 学校 有 三千 个 学生。|Trường chúng tôi có 3000 học sinh.
+S 这 辆 车 十万 元。|Chiếc xe này 100 nghìn tệ.
+S 中国 有 十四亿 人。|Trung Quốc có 1,4 tỷ người.
+S 一万 是 十个 一千。|Một vạn là mười lần một nghìn.
+S 他 一个月 挣 八千 块。|Anh ấy mỗi tháng kiếm 8000 tệ.
+S 这个 城市 有 两百万 人。|Thành phố này có 2 triệu người.
+S 图书馆 有 五万 本 书。|Thư viện có 50 nghìn cuốn sách.
+S 一年 有 三百六十五 天。|Một năm có 365 ngày.
+S 这 套 房子 三百万。|Căn nhà này 3 triệu.
+S 我 花 了 一千零五十 块。|Tôi tiêu 1050 tệ.
+S 全 国 有 九亿 人 上网。|Cả nước có 900 triệu người lên mạng.
+G 10000 đọc là 一___。|10000|万|千 亿 百
+G 2000 đọc là 两___。|2000|千|万 百 亿
+G 100000000 đọc là 一___。|100 triệu|亿|万 千 兆个
+G 1000000 đọc là 一百___。|1 triệu|万|千 亿 百
+G 1005 đọc là 一千___五。|1005|零|一 两 半
+G 20000 đọc là 两___。|20000|万|千 百 亿
+G 1500 đọc là 一千五___。|1500|百|十 万 零
+G 100000 đọc là 十___。|100 nghìn|万|千 百 亿
+X 这个手机二千块两。|这个手机两千块。|Trước 千 thường dùng 两.
+X 他有十千块钱。|他有一万块钱。|10 000 là 一万, không nói 十千.
+X 我花了一千五十零块。|我花了一千零五十块。|零 đứng ở chỗ thiếu hàng trăm.
+## 2
+S 我 要 一 封 信。|Tôi cần một bức thư.
+S 她 买 了 一 件 衣服。|Cô ấy mua một cái áo.
+S 这 是 一 条 裤子。|Đây là một cái quần.
+S 我们 住 在 三 层。|Chúng tôi ở tầng ba.
+S 今天 来 了 一 位 客人。|Hôm nay có một vị khách đến.
+S 那 条 河 很 长。|Con sông kia rất dài.
+S 请 给 我 两 件 行李。|Đưa tôi hai kiện hành lý.
+S 这 位 是 王 经理。|Vị này là giám đốc Vương.
+S 桌子 上 有 三 封 信。|Trên bàn có ba lá thư.
+S 这 座 楼 有 十 层。|Toà nhà này có mười tầng.
+S 街 上 有 一 条 狗。|Trên phố có một con chó.
+S 他 有 一 件 重要 的 事。|Anh ấy có một việc quan trọng.
+G 一___信|một bức thư|封|条 件 位
+G 一___裤子|một cái quần|条|封 位 层
+G 一___老师（kính trọng）|một vị giáo viên|位|条 封 层
+G 一___衬衫|một cái áo sơ mi|件|条 封 层
+G 这座楼有六___。|Toà nhà có sáu tầng.|层|条 封 位
+G 一___鱼|một con cá|条|封 位 层
+G 我有一___事想问你。|Tôi có việc muốn hỏi.|件|封 层 位
+G 您好，请问几___？|Xin hỏi mấy vị ạ?|位|条 封 层
+X 一个位老师。|一位老师。|Chỉ dùng một lượng từ.
+X 一件裤子。|一条裤子。|Quần dùng lượng từ 条.
+X 一条信。|一封信。|Thư dùng lượng từ 封.
+## 3
+S 我 只 有 十 块 钱。|Tôi chỉ có 10 tệ.
+S 这里 一共 有 二十 个 人。|Ở đây tổng cộng 20 người.
+S 我们 全 家 都 喜欢 旅游。|Cả nhà tôi đều thích du lịch.
+S 他 只 会 说 汉语。|Anh ấy chỉ biết nói tiếng Hán.
+S 一共 多少 钱？|Tổng cộng bao nhiêu tiền?
+S 全 班 同学 都 来 了。|Cả lớp đều đến.
+S 我 只 喝 水，不 喝 酒。|Tôi chỉ uống nước, không uống rượu.
+S 这 两 本 书 一共 五十 块。|Hai quyển này tổng 50 tệ.
+S 她 只 睡 了 三 个 小时。|Cô ấy chỉ ngủ ba tiếng.
+S 全 世界 的 人 都 知道。|Người cả thế giới đều biết.
+S 我们 班 一共 有 三十 个 学生。|Lớp chúng tôi tổng cộng 30 học sinh.
+S 他 全 知道 了。|Anh ấy biết hết rồi.
+G 我___有一个哥哥，没有姐姐。|Tôi chỉ có một anh trai.|只|全 一共 都是
+G 三个苹果___十块钱。|Ba quả táo tổng 10 tệ.|一共|只全 全都是 一起是
+G ___家人都很好。|Cả nhà đều khoẻ.|全|只 一共 就
+G 他___喜欢看书，别的不喜欢。|Anh ấy chỉ thích đọc sách.|只|全 一共 都要
+G 您好，一___一百块。|Tổng cộng 100 tệ ạ.|共|起 样 直
+G ___班同学都参加了。|Cả lớp đều tham gia.|全|只 一共 就
+G 我___睡了四个小时，很困。|Tôi chỉ ngủ 4 tiếng, buồn ngủ.|只|全 很 最
+G 这个月我们___花了三千块。|Tháng này tổng cộng tiêu 3000 tệ.|一共|全是 只要是 全部个
+X 我有只一个哥哥。|我只有一个哥哥。|只 đứng trước động từ.
+X 一共钱多少？|一共多少钱？|Thứ tự: 一共 + 多少钱.
+X 家全都很好我。|我全家都很好。|全 đứng trước danh từ: 全家.
+## 4
+S 你 可以 坐 车 或者 走路。|Bạn có thể đi xe hoặc đi bộ.
+S 周末 我 看 书 或者 看 电视。|Cuối tuần tôi đọc sách hoặc xem tivi.|我 周末 看 书 或者 看 电视。
+S 你 喝 茶 还是 咖啡？|Bạn uống trà hay cà phê?
+S 明天 或 后天 都 可以。|Mai hoặc ngày kia đều được.
+S 你 可以 打 电话 或者 发 邮件。|Bạn có thể gọi điện hoặc gửi mail.
+S 我们 坐 飞机 还是 坐 火车？|Chúng ta đi máy bay hay tàu?
+S 晚饭 吃 米饭 或者 面条 都 行。|Bữa tối ăn cơm hay mì đều được.
+S 你 喜欢 夏天 还是 冬天？|Bạn thích mùa hè hay mùa đông?
+S 有 问题 可以 问 老师 或者 同学。|Có gì thì hỏi thầy hoặc bạn.
+S 你 今天 走 还是 明天 走？|Bạn đi hôm nay hay mai?|今天 你 走 还是 明天 走？
+S 红 的 或者 蓝 的，我 都 喜欢。|Đỏ hay xanh tôi đều thích.
+S 他 是 越南人 还是 中国人？|Anh ấy là người Việt hay Trung?
+G 你要茶___要水？|Bạn muốn trà hay nước?|还是|或者 和 跟
+G 周末我常常打球___游泳。|Cuối tuần tôi thường chơi bóng hoặc bơi.|或者|还是 但是 跟着
+G 今天去___明天去都可以。|Đi hôm nay hoặc mai đều được.|或者|还是呢 但是 跟
+G 你是坐车来___走路来的？|Bạn đến bằng xe hay đi bộ?|还是|或者 或 和
+G 我们可以喝点儿茶___者咖啡。|Uống chút trà hoặc cà phê.|或|还 就 再
+G 你喜欢看书___是看电影？|Bạn thích đọc sách hay xem phim?|还|或 就 再
+G 你给我打电话___发短信都行。|Gọi hay nhắn đều được.|或者|还是呢 但是 所以
+G 那个人是男的___女的？|Người kia nam hay nữ?|还是|或者 或 和
+X 你喝茶或者咖啡呢吗？|你喝茶还是咖啡？|Câu hỏi lựa chọn dùng 还是, không thêm 吗.
+X 周末我看书还是看电视。|周末我看书或者看电视。|Câu trần thuật "hoặc" dùng 或者.
+X 你要茶还是咖啡吗？|你要茶还是咖啡？|Câu 还是 không thêm 吗.
+## 5
+S 有 时间 的话，请 来 我 家。|Nếu có thời gian, mời đến nhà tôi.
+S 我 买 了 书、笔、本子 等。|Tôi mua sách, bút, vở, v.v.
+S 他 喜欢 打 球、游泳 什么的。|Anh ấy thích chơi bóng, bơi lội các kiểu.
+S 不 舒服 的话，就 休息 吧。|Khó chịu thì nghỉ đi.
+S 下雨 的话，我们 不 去。|Trời mưa thì chúng ta không đi.
+S 桌子 上 有 茶、水果 什么的。|Trên bàn có trà, hoa quả các thứ.
+S 北京、上海 等 城市 很 大。|Các thành phố như Bắc Kinh, Thượng Hải rất lớn.
+S 你 忙 的话，不用 来。|Bạn bận thì không cần đến.
+S 我 会 做 饺子、面条 什么的。|Tôi biết làm sủi cảo, mì các kiểu.
+S 喜欢 的话，就 买 吧。|Thích thì mua đi.
+S 他 学 汉语、英语 等。|Anh ấy học tiếng Hán, tiếng Anh, v.v.
+S 有 问题 的话，问 我。|Có thắc mắc thì hỏi tôi.
+G 你有空的___，给我打电话。|Rảnh thì gọi cho tôi.|话|事 人 时
+G 周末我常常看书、听音乐什么___。|Cuối tuần tôi đọc sách, nghe nhạc các kiểu.|的|了 地 得
+G 我喜欢苹果、香蕉___水果。|Tôi thích táo, chuối, v.v.|等|的话 吗 呢
+G 累了的___，就早点儿睡。|Mệt thì ngủ sớm.|话|事 人 时
+G 他会唱歌、跳舞___的。|Anh ấy biết hát, nhảy các thứ.|什么|怎么 多么 这样
+G 学校有汉语、数学___课。|Trường có các môn Hán, Toán.|等|的话 过 得
+G 如果不忙的话，___来吧。|Nếu không bận thì đến.|就|才能是 但 却是
+G 下雪的___，路上很难走。|Có tuyết thì đường khó đi.|话|事 人 处
+X 的话你有时间，来吧。|你有时间的话，来吧。|的话 đứng cuối mệnh đề điều kiện.
+X 我买了书、笔的等话。|我买了书、笔等。|Liệt kê kết thúc bằng 等.
+X 他喜欢打球什么。|他喜欢打球什么的。|Cụm đầy đủ là 什么的.
+## 6
+S 我们 还是 坐 地铁 吧。|Thôi chúng ta đi tàu điện đi.
+S 天气 不 好，还是 别 去 了。|Trời xấu, thôi đừng đi.
+S 这 件 太 贵，还是 买 那 件 吧。|Cái này đắt, thôi mua cái kia.
+S 你 身体 不 好，还是 休息 吧。|Bạn không khoẻ, thôi nghỉ đi.
+S 太 远 了，还是 打车 吧。|Xa quá, thôi bắt taxi đi.
+S 我 想 了 想，还是 喝 茶 吧。|Nghĩ lại, thôi uống trà vậy.
+S 现在 太 晚，还是 明天 去 吧。|Muộn quá, thôi mai đi.
+S 你 还是 问问 老师 吧。|Bạn nên hỏi thầy đi.
+S 我们 还是 在 家 吃 吧。|Thôi mình ăn ở nhà.
+S 外面 很 热，还是 别 出去 了。|Ngoài nóng, thôi đừng ra.
+S 这 件 事 还是 你 决定 吧。|Việc này thôi bạn quyết đi.
+S 还是 早 点儿 走 吧。|Thôi đi sớm chút đi.
+G 下雨了，我们___是打车吧。|Mưa rồi, thôi bắt taxi.|还|被 把 太
+G 你还___去看看医生吧。|Bạn nên đi khám đi.|是|有 过 要
+G 路太远了，还是坐车___。|Đường xa, thôi đi xe.|吧|吗 呢 过
+G 那个太辣，还是点这个___。|Món kia cay, thôi gọi món này.|吧|吗 呢 地
+G 今天太累了，___是明天做吧。|Mệt quá, thôi mai làm.|还|被 把 太
+G 太贵了，还是___买了。|Đắt quá, thôi đừng mua.|别|没 不是 很
+G 想来想去，___是你去吧。|Nghĩ đi nghĩ lại, thôi bạn đi.|还|被 把 太
+G 天气这么冷，还是多穿点儿___。|Trời lạnh, mặc ấm vào đi.|吧|吗 呢 过
+X 我们坐地铁还是吧。|我们还是坐地铁吧。|还是 đứng trước động từ.
+X 还是别去吗了。|还是别去了。|Khuyên nhủ không dùng 吗.
+X 太晚了，还是没去吧。|太晚了，还是别去吧。|Khuyên đừng làm dùng 别.
+## 7
+S 这 本 书 又 便宜 又 好。|Sách này vừa rẻ vừa hay.
+S 她 又 高 又 漂亮。|Cô ấy vừa cao vừa xinh.
+S 今天 又 冷 又 下雨。|Hôm nay vừa lạnh vừa mưa.
+S 他 跑 得 又 快 又 好。|Anh ấy chạy vừa nhanh vừa giỏi.
+S 这个 菜 又 香 又 辣。|Món này vừa thơm vừa cay.
+S 房间 又 大 又 干净。|Phòng vừa to vừa sạch.
+S 孩子 又 哭 又 闹。|Đứa bé vừa khóc vừa quấy.
+S 坐 地铁 又 快 又 方便。|Đi tàu điện vừa nhanh vừa tiện.
+S 他 又 累 又 饿。|Anh ấy vừa mệt vừa đói.
+S 天气 又 热 又 干。|Trời vừa nóng vừa hanh.
+S 她 又 会 唱歌 又 会 跳舞。|Cô ấy vừa biết hát vừa biết nhảy.
+S 这 家 店 又 远 又 贵。|Tiệm này vừa xa vừa đắt.
+G 这个苹果___大又甜。|Táo này vừa to vừa ngọt.|又|和 跟 比
+G 她又聪明___努力。|Cô ấy vừa thông minh vừa chăm.|又|和 跟 比
+G 房子又旧___小。|Nhà vừa cũ vừa nhỏ.|又|和 跟 再
+G 我现在又渴又___。|Giờ tôi vừa khát vừa đói.|饿|吃 喝 饭
+G 这件衣服又好看又便___。|Áo vừa đẹp vừa rẻ.|宜|利 当 易
+G 他___说又笑。|Anh ấy vừa nói vừa cười.|又|很 再 和
+G 走路又慢又___。|Đi bộ vừa chậm vừa mệt.|累|看 去 是
+G 这个房间又安静又___亮。|Phòng vừa yên vừa sáng.|明|光很 很 灯
+X 她又很高又很漂亮。|她又高又漂亮。|Sau 又 không thêm 很.
+X 这本书又便宜和好。|这本书又便宜又好。|Cặp đúng là 又…又….
+X 他又高再瘦。|他又高又瘦。|Phải dùng 又 cả hai vế.
+## 8
+S 如果 下雨，我们 就 不 去 了。|Nếu mưa thì chúng ta không đi nữa.
+S 如果 你 有 时间，就 来 吧。|Nếu rảnh thì đến nhé.
+S 明天 天气 好 的话，我们 就 去。|Mai đẹp trời thì chúng ta đi.
+S 如果 太 贵，我 就 不 买。|Nếu đắt quá tôi sẽ không mua.
+S 你 累 的话，就 休息 一下。|Mệt thì nghỉ chút.
+S 如果 不 懂，就 问 老师。|Không hiểu thì hỏi thầy.
+S 如果 他 来，请 告诉 我。|Nếu anh ấy đến, báo tôi nhé.
+S 喜欢 的话，就 送 你 吧。|Thích thì tặng bạn.
+S 如果 有 钱，我 就 去 旅游。|Nếu có tiền tôi sẽ đi du lịch.
+S 你 不 舒服 的话，就 别 上班 了。|Khó chịu thì đừng đi làm.
+S 如果 现在 走，还 来得及。|Nếu đi ngay thì còn kịp.
+S 如果 你 同意，我们 就 开始。|Nếu bạn đồng ý thì bắt đầu.
+G ___果明天下雪，我就不出门。|Nếu mai tuyết rơi tôi không ra ngoài.|如|结 效 成
+G 如果你喜欢，___买吧。|Thích thì mua.|就|才 却是 但
+G 有问题的___，就给我打电话。|Có vấn đề thì gọi tôi.|话|事 时 人
+G 如___你不来，我们会很想你。|Nếu bạn không đến, chúng tôi nhớ lắm.|果|过 是 要是是
+G 天气不好的话，我们___在家。|Trời xấu thì ở nhà.|就|才 却 但
+G ___果有时间，请帮我一下。|Nếu rảnh giúp tôi chút.|如|因 虽 结
+G 如果你不相信，可___去问他。|Không tin thì đi hỏi anh ấy.|以|能是 爱 会是
+G 你去的话，我___去。|Bạn đi thì tôi cũng đi.|也|才 却 但
+X 如果下雨，所以我们不去。|如果下雨，我们就不去。|如果 đi với 就.
+X 就如果你有时间来吧。|如果你有时间就来吧。|如果 đứng đầu mệnh đề điều kiện.
+X 下雨话的，我们就不去。|下雨的话，我们就不去。|Cụm đúng là 的话.
+## 9
+S 只要 你 努力，就 能 学好。|Chỉ cần bạn cố gắng là học tốt được.
+S 只要 有 时间，我 就 去 运动。|Hễ có thời gian là tôi đi tập.
+S 只要 不 下雨，我们 就 走。|Chỉ cần không mưa là đi.
+S 只要 便宜，我 就 买。|Chỉ cần rẻ là tôi mua.
+S 只要 你 愿意，就 可以 参加。|Chỉ cần bạn muốn là tham gia được.
+S 只要 吃 药，就 会 好。|Chỉ cần uống thuốc là khỏi.
+S 只要 你 打 电话，我 就 来。|Chỉ cần bạn gọi là tôi đến.
+S 只要 天气 好，他 就 去 走路。|Hễ trời đẹp là anh ấy đi bộ.
+S 只要 多 听 多 说，汉语 就 不 难。|Chỉ cần nghe nói nhiều thì tiếng Hán không khó.
+S 只要 大家 高兴，就 好。|Chỉ cần mọi người vui là được.
+S 只要 早 点儿 起床，就 不 会 迟到。|Chỉ cần dậy sớm là không muộn.
+S 只要 你 喜欢，都 可以。|Chỉ cần bạn thích thì gì cũng được.
+G 只___你来，我就高兴。|Chỉ cần bạn đến là tôi vui.|要|有 是 能
+G 只要认真学，___能学会。|Chỉ cần học nghiêm túc là biết.|就|但 却 却是
+G ___要有钱，就什么都能买吗？|Chỉ cần có tiền là mua được hết à?|只|不 虽 因
+G 只要不忙，我___给妈妈打电话。|Hễ không bận là tôi gọi mẹ.|就|但 却 可是
+G 只要天晴，我们就___公园。|Hễ trời nắng là đi công viên.|去|很 是 了
+G 只要你说，我就___忙。|Chỉ cần bạn nói là tôi giúp.|帮|很 喝 看
+G ___要坚持，就会成功。|Chỉ cần kiên trì sẽ thành công.|只|但 虽 所
+G 只要每天运动，身体就___好。|Chỉ cần tập mỗi ngày sẽ khoẻ.|会|是 在 把
+X 只要你努力，但是能学好。|只要你努力，就能学好。|只要 đi với 就.
+X 就只要你来，我高兴。|只要你来，我就高兴。|就 đứng ở vế sau.
+X 只要下雨不，我们就走。|只要不下雨，我们就走。|不 đứng trước động từ.
+## 10
+S 因为 下雨，所以 我 没 去。|Vì mưa nên tôi không đi.
+S 因为 太 贵，所以 他 没 买。|Vì đắt quá nên anh ấy không mua.
+S 因为 我 病 了，所以 没 上班。|Vì ốm nên tôi không đi làm.
+S 她 很 高兴，因为 考试 很 好。|Cô ấy vui vì thi tốt.
+S 因为 堵车，所以 来 晚 了。|Vì tắc đường nên đến muộn.
+S 因为 喜欢 中国，所以 学 汉语。|Vì thích Trung Quốc nên học tiếng Hán.
+S 因为 天 冷，所以 多 穿 点儿。|Vì trời lạnh nên mặc thêm.
+S 他 没 来，因为 很 忙。|Anh ấy không đến vì bận.
+S 因为 没 时间，所以 不 能 去。|Vì không có thời gian nên không đi được.
+S 因为 运动，所以 身体 很 好。|Vì tập thể dục nên khoẻ.
+S 因为 昨天 睡 得 晚，所以 很 困。|Vì hôm qua ngủ muộn nên buồn ngủ.
+S 为什么 迟到？因为 起床 晚 了。|Sao muộn? Vì dậy muộn.
+G ___为下雨，所以比赛停了。|Vì mưa nên trận đấu dừng.|因|认 成 作
+G 因为太累，___以我睡了。|Vì mệt nên tôi ngủ.|所|可 难 加
+G 他没来，___为病了。|Anh ấy không đến vì ốm.|因|认 作 成
+G 因为很便宜，___我买了两件。|Vì rẻ nên tôi mua hai cái.|所以|但是 虽然 如果
+G ___什么哭？——因为想家。|Sao khóc? — Vì nhớ nhà.|为|因 怎 多
+G 因为天气好，___以出去走走。|Vì trời đẹp nên ra ngoài.|所|可 难 加
+G ___他很忙，所以不常回家。|Vì anh ấy bận nên ít về.|因为|虽然 如果 只要
+G 因为路上车多，所以走得很___。|Vì xe đông nên đi chậm.|慢|快很 早了 好吗
+X 因为下雨，但是我没去。|因为下雨，所以我没去。|因为 đi với 所以.
+X 所以天冷，因为多穿点儿。|因为天冷，所以多穿点儿。|因为 nêu nguyên nhân, 所以 nêu kết quả.
+X 因为我病了，就没所以上班。|因为我病了，所以没上班。|Vế kết quả mở đầu bằng 所以.
+## 11
+S 他 三十 多 岁。|Anh ấy hơn 30 tuổi.
+S 这里 有 二十 多 个 人。|Ở đây hơn 20 người.
+S 一 斤 多 苹果。|Hơn một cân táo.
+S 我 学 了 两 年 多 汉语。|Tôi học tiếng Hán hơn hai năm.
+S 这 本 书 五十 多 块。|Sách này hơn 50 tệ.
+S 现在 十 点 多 了。|Bây giờ hơn 10 giờ rồi.
+S 我 等 了 一 个 多 小时。|Tôi đợi hơn một tiếng.
+S 学校 有 一千 多 个 学生。|Trường hơn 1000 học sinh.
+S 他 走 了 五 天 多。|Anh ấy đi hơn 5 ngày.|他走了五天多
+S 两 块 多 钱 一 个。|Hơn hai tệ một cái.
+S 爸爸 四十 多 了。|Bố hơn 40 rồi.
+S 离 这儿 有 十 多 公里。|Cách đây hơn 10 km.
+G 他二十___岁。（hơn 20 tuổi）|Anh ấy hơn 20 tuổi.|多|很 太 更
+G 我睡了八个___小时。|Tôi ngủ hơn 8 tiếng.|多|很 更 太
+G 这件衣服一百多___。|Áo hơn 100 tệ.|块|岁 天 次
+G 我来中国三___多月了。|Tôi đến Trung Quốc hơn 3 tháng.|个|天 次 本
+G 现在七___多。|Bây giờ hơn 7 giờ.|点|号 岁 块
+G 我们班有三十多___人。|Lớp hơn 30 người.|个|本 页 条
+G 他工作了十多___。|Anh ấy làm hơn 10 năm.|年|个 本 岁
+G 这条鱼两斤___。|Con cá hơn hai cân.|多|很 更 太
+X 他三十岁多了的个。|他三十多岁。|Số tròn chục: số + 多 + lượng từ.
+X 我等了一多个小时。|我等了一个多小时。|Số lẻ: số + lượng từ + 多.
+X 这里有多二十个人。|这里有二十多个人。|多 đứng sau số.
+## 12
+S 我们 一起 去，好 吗？|Cùng đi được không?
+S 我 用 一下，可以 吗？|Tôi dùng chút được không?
+S 明天 见，行 吗？|Mai gặp được không?
+S 这 件 衣服 怎么样？|Cái áo này thế nào?
+S 喝 杯 茶 怎么样？|Uống cốc trà nhé?
+S 你 帮 我 一下，行 吗？|Giúp tôi chút được không?
+S 我们 休息 一会儿，好 吗？|Nghỉ một lát được không?
+S 在 这儿 拍照，可以 吗？|Chụp ảnh ở đây được không?
+S 晚上 吃 饺子 怎么样？|Tối ăn sủi cảo thì sao?
+S 请 你 等 一下，好 吗？|Xin đợi chút được không?
+S 这个 办法 行不行？|Cách này được không?
+S 周末 去 爬山，怎么样？|Cuối tuần đi leo núi thì sao?
+G 我们明天去，好___？|Mai đi được không?|吗|呢 吧 的
+G 这本书___么样？|Quyển sách này thế nào?|怎|什 这 那
+G 我可以坐这儿，可___吗？|Được không?|以|能是 爱 会是
+G 借你的笔用用，___吗？|Mượn bút được không?|行|走 要 能是
+G 喝点儿什么？喝咖啡___么样？|Uống gì? Cà phê nhé?|怎|什 这 那
+G 你觉得这个房间怎么___？|Bạn thấy phòng này thế nào?|样|办 做 时
+G 晚一点儿走，行不___？|Đi muộn chút được không?|行|要 走 好吗
+G 我们先吃饭，___吗？|Ăn trước được không?|好|很 是 了
+X 这件衣服吗怎么样？|这件衣服怎么样？|怎么样 đã là câu hỏi, không thêm 吗.
+X 好吗我们一起去？|我们一起去，好吗？|好吗 đứng cuối câu.
+X 你帮我一下，行不行吗？|你帮我一下，行不行？|行不行 không thêm 吗.
+## 13
+S 这 是 我 的。|Cái này của tôi.
+S 红 的 很 好看。|Cái màu đỏ rất đẹp.
+S 卖 水果 的 是 我 叔叔。|Người bán hoa quả là chú tôi.
+S 我 喜欢 吃 甜 的。|Tôi thích ăn đồ ngọt.
+S 这 本 书 是 老师 的。|Sách này của thầy.
+S 大 的 给 你，小 的 给 我。|Cái to cho bạn, cái nhỏ cho tôi.
+S 穿 白 衣服 的 是 医生。|Người mặc áo trắng là bác sĩ.
+S 这些 菜 都 是 我 做 的。|Mấy món này đều tôi nấu.
+S 你 要 热 的 吗？|Bạn lấy đồ nóng không?
+S 新 的 比 旧 的 贵。|Cái mới đắt hơn cái cũ.
+S 开车 的 是 我 爸爸。|Người lái xe là bố tôi.
+S 那个 杯子 是 谁 的？|Cốc kia của ai?
+G 这个手机是我___。|Điện thoại này của tôi.|的|了 吗 地
+G 我不要大的，我要小___。|Lấy cái nhỏ.|的|了 吗 地
+G 唱歌___是我妹妹。|Người đang hát là em gái tôi.|的|了 得 地
+G 这本书是___的？——是他的。|Sách của ai?|谁|什么很 哪儿 怎么
+G 甜的我喜欢，辣___我不喜欢。|Đồ cay tôi không thích.|的|了 过 地
+G 送牛奶___今天没来。|Người giao sữa hôm nay không đến.|的|了 得 地
+G 这些都是妈妈买___。|Đều là mẹ mua.|的|吗 呢 过
+G 红的___蓝的好看。|Cái đỏ đẹp hơn cái xanh.|比|跟很 从 在
+X 这个是的我。|这个是我的。|的 đứng sau từ sở hữu.
+X 的红很好看。|红的很好看。|的 đứng sau tính từ.
+X 是我爸爸开车的个。|开车的是我爸爸。|Cụm 的 làm chủ ngữ đứng đầu câu.

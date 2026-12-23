@@ -1,0 +1,216 @@
+## 03
+S 我 想 喝 茶。|Tôi muốn uống trà.
+S 我 要 一 杯 茶。|Tôi muốn một cốc trà.
+S 我 不想 吃 肉。|Tôi không muốn ăn thịt.
+S 你 想 吃 什么？|Bạn muốn ăn gì?
+S 他 要 去 商店。|Anh ấy phải đi cửa hàng.
+S 你 想不想 喝 水？|Bạn có muốn uống nước không?
+S 我 想 买 水果。|Tôi muốn mua hoa quả.
+S 她 想 学 汉语。|Cô ấy muốn học tiếng Hán.
+S 你 要不要 米饭？|Bạn có lấy cơm không?
+S 我们 要 三 个 包子。|Chúng tôi lấy ba cái bánh bao.
+S 弟弟 想 看 电视。|Em trai muốn xem tivi.
+S 我 不想 去 医院。|Tôi không muốn đi bệnh viện.
+G 我___喝水。|Tôi muốn uống nước.|想|很 是 了
+G 我___两个包子。|Cho tôi hai cái bánh bao.|要|很 会是 在
+G 我很累，___想去。|Tôi mệt, không muốn đi.|不|别 吗 的
+G 你想___想吃米饭？|Bạn có muốn ăn cơm không?|不|没 很 也
+G 你要___？——我要茶。|Bạn lấy gì? — Tôi lấy trà.|什么|吗 很 的
+G 她想___汉语。|Cô ấy muốn học tiếng Hán.|学|吃 喝 买
+G 请问，您要几___包子？|Xin hỏi, ông lấy mấy cái bánh bao?|个|本 页 口
+G 爸爸___喝咖啡吗？|Bố có muốn uống cà phê không?|想|很 的 了
+X 我喝想茶。|我想喝茶。|想 đứng trước động từ.
+X 我想肉不吃。|我不想吃肉。|Thứ tự: 不想 + động từ + tân ngữ.
+X 你想不想喝水吗？|你想不想喝水？|Đã hỏi 想不想 thì không thêm 吗.
+## 08
+S 我 想 喝 一 杯 水。|Tôi muốn uống một cốc nước.
+S 这个 杯子 很 贵。|Cái cốc này rất đắt.
+S 我 想 吃 一 块 面包。|Tôi muốn ăn một miếng bánh mì.
+S 她 有 两 本 书。|Cô ấy có hai quyển sách.
+S 这 是 一 家 饭店。|Đây là một quán ăn.
+S 那 间 房间 很 大。|Căn phòng kia rất to.
+S 我 喝 一 口 茶。|Tôi uống một ngụm trà.
+S 请 看 第 五 页。|Mời xem trang 5.
+S 哪 本 书 是 你 的？|Quyển sách nào là của bạn?
+S 我们 班 有 八 个 女 学生。|Lớp chúng tôi có tám học sinh nữ.
+S 那 家 商店 很 小。|Cửa hàng kia rất nhỏ.
+S 给 我 三 个 鸡蛋。|Cho tôi ba quả trứng.
+G 一___书|một quyển sách|本|杯 口 间
+G 一___水|một cốc nước|杯|本 页 间
+G 一___饭店|một quán ăn|家|本 块 页
+G 一___房间|một gian phòng|间|本 口 杯
+G 一___蛋糕|một miếng bánh ga-tô|块|本 间 家
+G 三___朋友|ba người bạn|个|本 页 块
+G 喝一___茶|uống một ngụm trà|口|本 间 家
+G 这本书有两百___。|Quyển sách này có 200 trang.|页|杯 间 家
+X 我有两书。|我有两本书。|Giữa số và danh từ phải có lượng từ.
+X 这本杯子很贵。|这个杯子很贵。|杯子 dùng lượng từ 个, không dùng 本.
+X 一水杯我想喝。|我想喝一杯水。|Số + lượng từ + danh từ, đứng sau động từ.
+## 09
+S 我 很 饿。|Tôi rất đói.
+S 这个 太 贵 了。|Cái này đắt quá.
+S 我 最 喜欢 吃 肉。|Tôi thích ăn thịt nhất.
+S 今天 非常 热。|Hôm nay vô cùng nóng.
+S 这个 菜 真 好吃。|Món này ngon thật.
+S 我 不 太 渴。|Tôi không khát lắm.
+S 他 最 高。|Anh ấy cao nhất.
+S 那个 房间 太 小 了。|Căn phòng kia nhỏ quá.
+S 她 非常 漂亮。|Cô ấy vô cùng xinh đẹp.
+S 我 最 爱 妈妈。|Tôi yêu mẹ nhất.
+S 咖啡 不 太 好喝。|Cà phê không ngon lắm.
+S 我 今天 真 高兴。|Hôm nay tôi vui thật.|今天我真高兴
+G 这个太贵___。|Cái này đắt quá.|了|的 吗 个
+G 我___喜欢喝茶。|Tôi thích uống trà nhất.|最|太了 是 的
+G 我不___饿。|Tôi không đói lắm.|太|最是 了 个
+G 天气___热。|Trời vô cùng nóng.|非常|是 个 了
+G 这个菜___好吃！|Món này ngon thật!|真|是 个 不太了
+G 他是我们班___高的。|Anh ấy cao nhất lớp.|最|太 了 是
+G ___贵了，我不买。|Đắt quá, tôi không mua.|太|最了 是 个
+G 我___累。|Tôi rất mệt.|很|是 了 个
+X 这个贵太了。|这个太贵了。|太 đứng trước tính từ.
+X 我喜欢最吃肉。|我最喜欢吃肉。|最 đứng trước 喜欢.
+X 他是很高。|他很高。|Không dùng 是 trước 很 + tính từ.
+## 13
+S 我 要 米饭，他 也 要 米饭。|Tôi lấy cơm, anh ấy cũng lấy cơm.|他要米饭我也要米饭
+S 我 不 吃 肉，他 也 不 吃。|Tôi không ăn thịt, anh ấy cũng không ăn.
+S 我 还 要 一 杯 茶。|Tôi còn muốn thêm một cốc trà.
+S 你 还 要 什么？|Bạn còn muốn gì nữa?
+S 她 喜欢 唱歌，也 喜欢 跳舞。|Cô ấy thích hát, cũng thích nhảy.|她喜欢跳舞也喜欢唱歌
+S 桌子 上 有 书，还有 笔。|Trên bàn có sách, còn có bút.
+S 我 也 没有 钱。|Tôi cũng không có tiền.
+S 他 还 在 睡觉。|Anh ấy vẫn đang ngủ.
+S 爸爸 也 很 忙。|Bố cũng rất bận.
+S 我们 还 想 去 商店。|Chúng tôi còn muốn đi cửa hàng.
+S 还有 别的 吗？|Còn gì khác không?
+S 我 也 是 越南人。|Tôi cũng là người Việt Nam.
+G 你喝茶，我___喝茶。|Bạn uống trà, tôi cũng uống trà.|也|太 最 个
+G 我___要一个包子。|Tôi còn muốn thêm một cái bánh bao.|还|太 最了 个
+G 他不去，我___不去。|Anh ấy không đi, tôi cũng không đi.|也|很 太 个
+G 我有一个哥哥，___有一个妹妹。|Tôi có một anh trai, còn có một em gái.|还|太 最 很
+G 现在他___在工作。|Bây giờ anh ấy vẫn đang làm việc.|还|太 很 最
+G 她___没有手机。|Cô ấy cũng không có điện thoại.|也|被 把 太
+G 我们要面条，___有鸡蛋。|Chúng tôi lấy mì, còn có trứng.|还|很 太 是
+G 您好，___要别的吗？|Chào ông, còn lấy gì khác không?|还|被 把 太
+X 他要米饭也。|他也要米饭。|也 đứng trước động từ.
+X 我不也喜欢他。|我也不喜欢他。|也 đứng trước 不.
+X 我要还一杯茶。|我还要一杯茶。|还 đứng trước 要.
+## 19
+S 我 想 买 水果 和 牛奶。|Tôi muốn mua hoa quả và sữa.|我想买牛奶和水果
+S 我 跟 朋友 一起 吃饭。|Tôi ăn cơm cùng bạn.
+S 你 喝 茶 还是 喝 水？|Bạn uống trà hay uống nước?|你喝水还是喝茶
+S 爸爸 和 妈妈 都 在 家。|Bố và mẹ đều ở nhà.|妈妈和爸爸都在家
+S 她 跟 老师 说话。|Cô ấy nói chuyện với thầy giáo.
+S 你 去 还是 他 去？|Bạn đi hay anh ấy đi?|他去还是你去
+S 我 要 米饭 和 鸡蛋。|Tôi lấy cơm và trứng.
+S 弟弟 跟 我 一起 看 电视。|Em trai xem tivi cùng tôi.
+S 你 要 大 的 还是 小 的？|Bạn lấy cái to hay cái nhỏ?
+S 我 和 他 是 同学。|Tôi và anh ấy là bạn học.
+S 今天 是 星期三 还是 星期四？|Hôm nay là thứ Tư hay thứ Năm?
+S 我 想 跟 你 去。|Tôi muốn đi với bạn.
+G 我要茶___咖啡，两个都要。|Tôi lấy trà và cà phê, cả hai.|和|还是 很 的
+G 你要茶___咖啡？|Bạn lấy trà hay cà phê?|还是|和 也 都
+G 我___妈妈一起去商店。|Tôi đi cửa hàng cùng mẹ.|跟|还是 也是 很
+G 米饭___面条，你喜欢哪个？|Cơm và mì, bạn thích cái nào?|和|很 吗 的
+G 你喜欢米饭___喜欢面条？|Bạn thích cơm hay thích mì?|还是|和 跟 也
+G 我跟他___学习。|Tôi học cùng anh ấy.|一起|还是 一下是 很
+G 哥哥___弟弟都很高。|Anh và em đều rất cao.|和|还是 很 的
+G 他___我说汉语。|Anh ấy nói tiếng Hán với tôi.|跟|还是 的 吗
+X 你喝茶和喝水呢吗？|你喝茶还是喝水？|Hỏi lựa chọn dùng 还是, không thêm 吗.
+X 我一起跟朋友吃饭。|我跟朋友一起吃饭。|跟 + người + 一起 + động từ.
+X 你喝茶还是水吗？|你喝茶还是喝水？|Câu có 还是 không thêm 吗.
+## 23
+S 我 要 三 个 包子。|Tôi lấy ba cái bánh bao.
+S 我 有 两 个 妹妹。|Tôi có hai em gái.
+S 我 想 喝 一 口 水。|Tôi muốn uống một ngụm nước.
+S 你 要 几 个 鸡蛋？|Bạn lấy mấy quả trứng?
+S 请 给 我 一 碗 米饭。|Cho tôi một bát cơm.
+S 他 买 了 五 本 书。|Anh ấy mua năm quyển sách.
+S 这里 有 十 个 杯子。|Ở đây có mười cái cốc.
+S 她 喝 了 两 杯 牛奶。|Cô ấy uống hai cốc sữa.
+S 我 住 在 第 二 间 房间。|Tôi ở phòng thứ hai.
+S 我们 去 过 一 次。|Chúng tôi đã đi một lần.
+S 你 家 有 几 口 人？|Nhà bạn có mấy người?
+S 我 吃 了 一 块 蛋糕。|Tôi đã ăn một miếng bánh.
+G 我有___个哥哥。|Tôi có hai anh trai.|两|二 第 几个
+G 你家有___口人？——三口。|Nhà bạn có mấy người?|几|吗 很 的
+G 请给我一___米饭。|Cho tôi một bát cơm.|碗|本 页 间
+G 我要四___包子。|Tôi lấy bốn cái bánh bao.|个|页 间 家
+G 今天是第___天。|Hôm nay là ngày thứ hai.|二|两 几个 半个
+G 他喝了两___咖啡。|Anh ấy uống hai cốc cà phê.|杯|本 间 页
+G 你想吃___个鸡蛋？|Bạn muốn ăn mấy quả trứng?|几|吗 多很 的
+G 我看了一___。|Tôi nhìn một cái.|下|个本 杯 口
+X 我有二个妹妹。|我有两个妹妹。|Trước lượng từ dùng 两.
+X 我要包子三个。|我要三个包子。|Số + lượng từ + danh từ.
+X 你家有几人口？|你家有几口人？|几 + lượng từ + danh từ.
+## 35
+S 这个 杯子 太 大 了！|Cái cốc này to quá!
+S 这 家 饭店 真 大！|Quán này to thật!
+S 这个 包子 多 好吃 啊！|Cái bánh bao này ngon biết bao!
+S 今天 太 热 了！|Hôm nay nóng quá!
+S 你 的 汉语 真 好！|Tiếng Hán của bạn giỏi thật!
+S 天气 好 冷！|Trời lạnh ghê!
+S 这个 孩子 多 高 啊！|Đứa bé này cao biết bao!
+S 这里 的 东西 太 贵 了！|Đồ ở đây đắt quá!
+S 她 真 漂亮！|Cô ấy xinh thật!
+S 我 太 高兴 了！|Tôi vui quá!
+S 这 杯 茶 真 好喝！|Cốc trà này ngon thật!
+S 北京 多 大 啊！|Bắc Kinh rộng lớn biết bao!
+G 太好___！|Tốt quá!|了|吗 呢 个
+G 这个菜___好吃啊！|Món này ngon biết bao!|多|太了 是 的
+G 你的手机___漂亮！|Điện thoại của bạn đẹp thật!|真|是 个 了
+G 今天___冷了！|Hôm nay lạnh quá!|太|真是了 是 个
+G 天气多好___！|Trời đẹp biết bao!|啊|吗 的 个
+G ___热啊！|Nóng ghê!|好|是 了 个
+G 这个太贵___！|Cái này đắt quá!|了|啊吗 的 个
+G 你爸爸真___！|Bố bạn cao thật!|高|认识 喜欢 是
+X 太热天气了！|天气太热了！|Chủ ngữ đứng trước 太 + tính từ + 了.
+X 这个菜真好吃了吗！|这个菜真好吃！|Câu cảm thán với 真 không thêm 了吗.
+X 多好吃这个菜啊！|这个菜多好吃啊！|Chủ ngữ đứng trước 多.
+## 43
+S 这 杯 茶 五 块。|Cốc trà này 5 tệ.
+S 这个 杯子 多少 钱？|Cái cốc này bao nhiêu tiền?
+S 这 本 书 是 二十八 元。|Quyển sách này 28 tệ.
+S 一共 十二 块 五 毛。|Tổng cộng 12 tệ rưỡi.
+S 面包 三 块 钱。|Bánh mì 3 tệ.
+S 水果 多少 钱 一 斤？|Hoa quả bao nhiêu tiền một cân?
+S 这个 太 贵，五十 块 吧。|Cái này đắt quá, 50 tệ nhé.
+S 我 只 有 一百 元。|Tôi chỉ có 100 tệ.
+S 一 个 鸡蛋 八 毛。|Một quả trứng 8 hào.
+S 米饭 两 块 一 碗。|Cơm 2 tệ một bát.
+S 这 件 衣服 九十九 块。|Cái áo này 99 tệ.
+S 您 给 我 十 块 钱。|Ông đưa tôi 10 tệ.
+G 这个杯子___钱？|Cái cốc này bao nhiêu tiền?|多少|什么 哪儿 怎么
+G 一杯茶五___。|Một cốc trà 5 tệ.|块|本 页 口
+G 三块五___。|3 tệ 5 hào.|毛|本 页 个
+G 这本书二十___。|Quyển sách này 20 tệ.|元|本 页 个
+G 面包多少钱一___？|Bánh mì bao nhiêu tiền một cái?|个|页 间 块钱
+G ___十八块。|Tổng cộng 18 tệ.|一共|一起是 一边 一下
+G 两___钱一瓶水。|2 tệ một chai nước.|块|个 本 页
+G 这个太___了，便宜一点儿吧。|Cái này đắt quá, rẻ chút đi.|贵|大 好 多
+X 这个杯子钱多少？|这个杯子多少钱？|Trật tự là 多少钱.
+X 这杯茶钱块五。|这杯茶五块钱。|Số + 块 + 钱.
+X 一个鸡蛋毛三。|一个鸡蛋三毛。|Số đứng trước đơn vị 毛.
+## 47
+S 你 要 茶 还是 水？|Bạn lấy trà hay nước?|你要水还是茶
+S 你 想 吃饭 还是 喝 茶？|Bạn muốn ăn cơm hay uống trà?|你想喝茶还是吃饭
+S 这个 贵 还是 那个 贵？|Cái này đắt hay cái kia đắt?|那个贵还是这个贵
+S 你 是 老师 还是 学生？|Bạn là giáo viên hay học sinh?|你是学生还是老师
+S 我们 今天 去 还是 明天 去？|Chúng ta đi hôm nay hay ngày mai?|我们明天去还是今天去|今天 我们 去 还是 明天 去？
+S 你 喜欢 猫 还是 狗？|Bạn thích mèo hay chó?|你喜欢狗还是猫
+S 他 是 中国人 还是 越南人？|Anh ấy là người Trung Quốc hay Việt Nam?
+S 你 吃 米饭 还是 面条？|Bạn ăn cơm hay mì?
+S 你 看 书 还是 看 电视？|Bạn đọc sách hay xem tivi?
+S 你 要 一 杯 还是 两 杯？|Bạn lấy một cốc hay hai cốc?
+S 她 是 你 姐姐 还是 妹妹？|Cô ấy là chị hay em gái bạn?
+S 我们 在 家 吃 还是 去 饭店 吃？|Chúng ta ăn ở nhà hay ra quán?
+G 你喝咖啡___喝茶？|Bạn uống cà phê hay trà?|还是|和 跟 也
+G 你要大的___要小的？|Bạn lấy to hay nhỏ?|还是|和 跟 都
+G 你去___我去？|Bạn đi hay tôi đi?|还是|和 也 都
+G 今天是一号还是二号___？|Hôm nay mùng 1 hay mùng 2?|呢|吗 的 了
+G 你喜欢这个还是那___？|Bạn thích cái này hay cái kia?|个|本的 页 口
+G 茶和水，你要___个？|Trà và nước, bạn lấy cái nào?|哪|几吗 吗 很
+G 他是医生___老师？|Anh ấy là bác sĩ hay giáo viên?|还是|和 跟 也
+G 你想今天去还是明天___？|Bạn muốn đi hôm nay hay mai?|去|是 了 吗
+X 你要茶还是水吗？|你要茶还是水？|Câu 还是 không thêm 吗.
+X 你要茶还是要水吗？|你要茶还是要水？|Câu có 还是 không thêm 吗.
+X 你要还是茶水？|你要茶还是水？|还是 đứng giữa hai lựa chọn.

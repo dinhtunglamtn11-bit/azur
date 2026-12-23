@@ -9,6 +9,7 @@ import { get, set, SETTINGS } from './caidat.js';
 import { schedule, resolve } from './onlai.js';
 import { loadSaved, saveButton } from './so.js';
 import { PLAN_KEY } from './sanh.js';
+import { syncCard, bindSync, syncing, forgetSync } from './dongbo.js';
 import { balance, transfer, refund, day } from './xu.js';
 import { stats, backup, readBackup } from './thongke.js';
 
@@ -59,7 +60,7 @@ export async function vocabStore(ctx) {
   const list = await ctx.allWords();
   const plain = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
   const keys = list.map((w) => plain(`${w.word} ${w.pinyin} ${w.meaning}`));
-  const row = (w) => `<article class="card"><p><b class="word">${esc(w.word)}</b> <span class="sound">${esc(w.pinyin)}</span></p><p>${esc(w.meaning)}</p>${saveButton('kho', `tu-${w.word}`)}</article>`;
+  const row = (w) => `<article class="card"><p><b class="word">${esc(w.word)}</b> <span class="sound">${esc(w.pinyin)}</span></p><p>${esc(w.meaning)}</p>${saveButton('kho', `tu-${w.word}`)} <button class="chip ico-btn" data-doc="${esc(w.word)}" aria-label="Nghe" title="Nghe">${glyph('loa')}</button></article>`;
   const show = (q) => {
     const hits = q ? list.filter((_, i) => keys[i].includes(plain(q))) : list;
     return `<p class="hint">${hits.length} từ${hits.length > 60 ? ', đang hiện 60 từ đầu' : ''}</p>${hits.slice(0, 60).map(row).join('')}`;
@@ -139,40 +140,47 @@ export async function statsScreen(ctx) {
     ${table('Theo bộ bài', [...s.byDeck].map(([id, t]) => [ctx.name(id), t]).filter(([n]) => n))}
     ${table('Theo dạng câu', [...s.byKind].map(([k, t]) => [KIND[k] || k, t]))}
     ${worstRows.length ? `<section class="card"><h2>Hay sai nhất</h2>${worstRows.map(([n, text]) => `<div class="row"><span class="clamp">${esc(text)}</span><b>${n} lần</b></div>`).join('')}</section>` : ''}
-    ${s.exams.length ? `<section class="card"><h2>Đề thi thử</h2>${s.exams.slice(-8).reverse().map((e) => `<div class="row"><span>${esc(ctx.group(e.deck))} · ${when(e.at)}</span><b class="${e.ok ? 'good' : 'bad'}">${esc(e.given)}</b></div>`).join('')}</section>` : ''}
-    <section class="card"><h2>Sao lưu</h2>
-      <button class="big" data-act="save">⬇ Xuất file sao lưu</button>
-      <label class="big plain filepick">⬆ Nạp file sao lưu<input type="file" accept=".json,application/json" hidden></label>
-      <p class="need" aria-live="polite"></p></section>`;
+    ${s.exams.length ? `<section class="card"><h2>Đề thi thử</h2>${s.exams.slice(-8).reverse().map((e) => `<div class="row"><span>${esc(ctx.group(e.deck))} · ${when(e.at)}</span><b class="${e.ok ? 'good' : 'bad'}">${esc(e.given)}</b></div>`).join('')}</section>` : ''}`;
   return {
     html,
-    bind(box) {
-      box.querySelector('[data-act="save"]').addEventListener('click', async () => {
-        const caidat = Object.fromEntries(SETTINGS.map((x) => [x.id, get(x.id)]));
-        const data = backup(await all('luot'), await all('xu'), caidat, Date.now(), await all('so'));
-        const a = document.createElement('a');
-        a.href = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: 'application/json' }));
-        a.download = `azur-sao-luu-${day()}.json`;
-        a.click();
-        setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-      });
-      const note = box.querySelector('.need');
-      box.querySelector('input[type="file"]').addEventListener('change', async (e) => {
-        const file = e.target.files[0];
-        e.target.value = '';
-        if (!file) return;
-        const data = readBackup(await file.text());
-        if (!data) { note.textContent = 'File này không phải bản sao lưu của AZUR hoặc bị hỏng. Dữ liệu cũ giữ nguyên.'; return; }
-        note.innerHTML = `File ngày ${when(data.luc)}: ${data.luot.length} lượt trả lời. Nạp sẽ <b>thay toàn bộ</b> dữ liệu đang có. <button class="chip">Đồng ý thay</button>`;
-        note.querySelector('button').addEventListener('click', async () => {
-          try {
-            await replaceAll(data);
-            for (const key of Object.keys(localStorage)) if (key.startsWith(PLAN_KEY)) localStorage.removeItem(key);
-            for (const [id, v] of Object.entries(data.caidat || {})) if (SETTINGS.some((x) => x.id === id)) set(id, v);
-            ctx.redraw();
-          } catch { note.textContent = 'Không nạp được. Dữ liệu cũ giữ nguyên.'; }
-        });
-      });
-    },
   };
+}
+
+// Đồng bộ và sao lưu, nằm trong màn Cài đặt.
+export const dataCard = () => `<section class="card"><h2>Dữ liệu</h2>
+  ${syncCard()}
+  <div class="cd-dong"><span>Sao lưu</span><div class="cd-nut">
+    <button type="button" class="chip" data-act="save" aria-label="Xuất file sao lưu" title="Xuất file sao lưu">⬇</button>
+    <label class="chip filepick" aria-label="Nạp file sao lưu" title="Nạp file sao lưu">⬆<input type="file" accept=".json,application/json" hidden></label></div></div>
+  <p class="need" aria-live="polite"></p></section>`;
+
+export function bindData(box, ctx) {
+  bindSync(box);
+  box.querySelector('[data-act="save"]').addEventListener('click', async () => {
+    const caidat = Object.fromEntries(SETTINGS.map((x) => [x.id, get(x.id)]));
+    const data = backup(await all('luot'), await all('xu'), caidat, Date.now(), await all('so'));
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: 'application/json' }));
+    a.download = `ocaso-sao-luu-${day()}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  });
+  const note = box.querySelector('.need');
+  box.querySelector('input[type="file"]').addEventListener('change', async (e) => {
+    const file = e.target.files[0];
+    e.target.value = '';
+    if (!file) return;
+    const data = readBackup(await file.text());
+    if (!data) { note.textContent = 'File này không phải bản sao lưu của OCASO hoặc bị hỏng. Dữ liệu cũ giữ nguyên.'; return; }
+    note.innerHTML = `File ngày ${when(data.luc)}: ${data.luot.length} lượt trả lời. Nạp sẽ <b>thay toàn bộ</b> dữ liệu đang có.${syncing() ? ' Đang đồng bộ nên dữ liệu trên mạng sẽ được gộp thêm vào.' : ''} <button class="chip">Đồng ý thay</button>`;
+    note.querySelector('button').addEventListener('click', async () => {
+      try {
+        await replaceAll(data);
+        await forgetSync();
+        for (const key of Object.keys(localStorage)) if (key.startsWith(PLAN_KEY)) localStorage.removeItem(key);
+        for (const [id, v] of Object.entries(data.caidat || {})) if (SETTINGS.some((x) => x.id === id)) set(id, v);
+        ctx.redraw();
+      } catch { note.textContent = 'Không nạp được. Dữ liệu cũ giữ nguyên.'; }
+    });
+  });
 }

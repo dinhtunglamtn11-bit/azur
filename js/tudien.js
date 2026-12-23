@@ -1,8 +1,8 @@
 // Từ điển lấy đúng từ các bảng từ vựng trong file. Không tự thêm nghĩa.
 import { get } from './caidat.js';
+import { cells as split } from './md.js';
 
-const cells = (line) => line.replace(/\\\|/g, '\u0001').split('|').slice(1, -1)
-  .map((c) => c.replace(/\u0001/g, '|').replace(/\*/g, '').trim());
+const cells = (line) => split(line).map((c) => c.replace(/\*/g, '').trim());
 
 export function parseVocab(text) {
   const out = [];
@@ -16,13 +16,16 @@ export function parseVocab(text) {
       const find = (re) => row.findIndex((c) => re.test(c));
       const word = find(/^(từ|mục từ|chữ hán|thuật ngữ|từ vựng|idiom|thành ngữ|cụm từ|word \/ phrase|phrase)$/i);
       const meaning = find(/^nghĩa/i);
-      cols = word >= 0 && meaning >= 0 ? { word, meaning, pinyin: find(/^(pinyin|phiên âm|cách đọc|kana)/i), pos: find(/^từ loại/i) } : null;
+      // cột trống ngay trước nghĩa là cột chữ cái a, b, c của bài nối
+      cols = word >= 0 && meaning >= 0 && row[meaning - 1] !== '' ? { word, meaning, pinyin: find(/^(pinyin|phiên âm|cách đọc|kana)/i), pos: find(/^từ loại/i) } : null;
       continue;
     }
     if (!cols || /^[\s|:-]+$/.test(line)) continue;
     const words = (row[cols.word] || '').split(/\s*[｜|]\s*/);
     const sounds = (row[cols.pinyin] || '').split(/\s*[｜|]\s*/);
     const meaning = row[cols.meaning] || '';
+    // bảng bài nối '1. từ | A. nghĩa' đã xáo cột nghĩa: không phải bảng từ
+    if (/^\d+\.\s/.test(row[cols.word] || '') && /^[A-La-l]\.\s/.test(meaning)) continue;
     words.forEach((w, i) => {
       const word = w.replace(/^[★◆\s]+/, '').replace(/\s*[(（][^()（）]*[)）]\s*$/, '').trim();
       if (!word || !meaning || meaning === '—') return;

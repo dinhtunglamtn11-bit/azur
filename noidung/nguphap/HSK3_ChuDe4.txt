@@ -1,0 +1,264 @@
+## 1
+S 各位 好！|Chào quý vị!
+S 每个 人 都 有 爱好。|Ai cũng có sở thích.
+S 商店 里 有 各种 水果。|Trong tiệm có đủ loại hoa quả.
+S 任何 人 都 可以 参加。|Bất cứ ai cũng tham gia được.
+S 我 每天 学习。|Ngày nào tôi cũng học.
+S 各 国 的 习惯 不 一样。|Tập quán các nước không giống nhau.
+S 他 没有 任何 问题。|Anh ấy không có vấn đề gì.
+S 各位 老师 辛苦 了。|Các thầy cô vất vả rồi.
+S 每次 他 都 迟到。|Lần nào anh ấy cũng muộn.
+S 学校 有 各种各样 的 活动。|Trường có đủ loại hoạt động.
+S 任何 时候 都 可以 给 我 打 电话。|Lúc nào cũng gọi tôi được.
+S 每 一个 学生 都 很 认真。|Mỗi học sinh đều chăm.
+G ___个星期我回一次家。|Mỗi tuần về một lần.|每|各位 任何 某些的
+G ___位客人，请注意。|Kính thưa quý khách.|各|每的 任 些
+G 超市里有___种饮料。|Siêu thị có đủ loại đồ uống.|各|每的 任何 位
+G ___何困难都可以解决。|Khó khăn nào cũng giải quyết được.|任|各 每 这
+G 每个人___有自己的想法。|Ai cũng có suy nghĩ riêng.|都|被 把 太
+G 我任___东西都不需要。|Tôi không cần gì cả.|何|什 么 些
+G 这里各种___样的花都有。|Đủ mọi loại hoa.|各|每 任 多
+G ___天早上我都跑步。|Sáng nào tôi cũng chạy.|每|各 任 些
+X 每个人们都有爱好。|每个人都有爱好。|Sau 每 không dùng 们.
+X 任何人就可以参加。|任何人都可以参加。|任何 đi với 都/也.
+X 各位们好！|各位好！|各位 đã chỉ số nhiều.
+## 2
+S 对 我 来说，健康 最 重要。|Với tôi, sức khoẻ quan trọng nhất.
+S 对 学生 来说，时间 很 宝贵。|Với học sinh, thời gian quý.
+S 对 他 来说，这 不难。|Với anh ấy, cái này không khó.
+S 对 我们 来说，是 个 好 机会。|Với chúng tôi là cơ hội tốt.
+S 对 老人 来说，运动 很 重要。|Với người già, vận động quan trọng.
+S 对 很多 人 来说，汉字 很 难。|Với nhiều người, chữ Hán khó.
+S 对 妈妈 来说，孩子 是 一切。|Với mẹ, con là tất cả.
+S 对 外国人 来说，筷子 不好用。|Với người nước ngoài, đũa khó dùng.
+S 对 她 来说，钱 不是 问题。|Với cô ấy, tiền không thành vấn đề.
+S 对 公司 来说，服务 很 关键。|Với công ty, dịch vụ là then chốt.
+S 对 孩子 来说，游戏 很 有意思。|Với trẻ con, trò chơi rất thú vị.
+S 对 爸爸 来说，工作 很 重要。|Với bố, công việc quan trọng.
+G ___我来说，汉语很有意思。|Với tôi tiếng Hán thú vị.|对|给 从 离
+G 对他___说，这是小事。|Với anh ấy là chuyện nhỏ.|来|去 上 过
+G 对病人来___，休息最重要。|Với bệnh nhân, nghỉ ngơi nhất.|说|看到 讲到 想
+G ___司机来说，安全第一。|Với tài xế, an toàn là trên hết.|对|给 从 把
+G 对我来说，这个工作太难___。|Với tôi việc này khó quá.|了|吗 过 着
+G 对年轻人来说，手机很___要。|Với người trẻ điện thoại quan trọng.|重|主 需 必
+G 对老师来说，学生的进步是最高___的事。|Với thầy, tiến bộ của trò là vui nhất.|兴|心 快 乐
+G 对___来说，一百块不算多。|Với anh ấy 100 tệ không nhiều.|他|很 吗 的
+X 我对来说，健康最重要。|对我来说，健康最重要。|Người đứng giữa 对 và 来说.
+X 给我来说，这不难。|对我来说，这不难。|Cụm cố định là 对…来说.
+X 对来说我健康最重要。|对我来说健康最重要。|Mẫu: 对 + người + 来说.
+## 3
+S 我 一点儿 也 不 累。|Tôi chẳng mệt tí nào.
+S 他 一句 话 也 没 说。|Anh ấy không nói câu nào.
+S 房间 里 一个 人 都 没有。|Trong phòng không một bóng người.
+S 我 一次 也 没 去 过。|Tôi chưa đi lần nào.
+S 她 一口 饭 都 没 吃。|Cô ấy không ăn miếng nào.
+S 我 一分 钱 也 没有。|Tôi không có đồng nào.
+S 这个 问题 一点儿 都 不 难。|Câu này chẳng khó tí nào.
+S 他 一天 也 没 休息。|Anh ấy không nghỉ ngày nào.
+S 书包 里 一本 书 也 没有。|Trong cặp không có quyển nào.
+S 今天 我 一杯 水 都 没 喝。|Hôm nay tôi chưa uống cốc nước nào.|我 今天 一杯 水 都 没 喝。
+S 一个 字 我 也 不认识。|Một chữ tôi cũng không biết.
+S 昨晚 我 一分钟 也 没 睡。|Đêm qua tôi không ngủ phút nào.
+G 我一个朋友___没有。|Tôi không có người bạn nào.|也|被 把 太
+G 他一点儿也___知道。|Anh ấy chẳng biết gì.|不|很 太 最
+G 教室里一___人都没有。|Lớp không một ai.|个|本 条 张
+G 她一___衣服也没买。|Cô ấy không mua cái áo nào.|件|本 条 口
+G 我一次都___见过他。|Tôi chưa gặp lần nào.|没|不会了 别 很
+G 这本书我一___也没看。|Trang nào cũng chưa xem.|页|个 条 口
+G 他一句话___不说。|Một câu cũng không nói.|都|被 把 太
+G ___点儿声音也没有。|Chẳng có chút tiếng động.|一|有 好 多
+X 我不一个朋友也有。|我一个朋友也没有。|Thứ tự: 一 + lượng từ + danh từ + 也 + 没.
+X 他没一句话也说。|他一句话也没说。|Số lượng đứng trước 也.
+X 我一点儿不都累。|我一点儿都不累。|都 đứng trước 不.
+## 4
+S 雨 越 下 越 大。|Mưa càng lúc càng to.
+S 汉语 越 学 越 有意思。|Tiếng Hán càng học càng thú vị.
+S 他 越 说 越 生气。|Anh ấy càng nói càng tức.
+S 风 越 刮 越 大。|Gió càng thổi càng mạnh.
+S 越 快 越 好。|Càng nhanh càng tốt.
+S 天气 越来越 暖和。|Trời càng ngày càng ấm.
+S 她 越 长 越 漂亮。|Cô ấy càng lớn càng xinh.
+S 东西 越 便宜，买 的 人 越 多。|Đồ càng rẻ, người mua càng đông.
+S 越 忙 越 容易 忘事。|Càng bận càng dễ quên.
+S 我 越 看 越 喜欢。|Tôi càng xem càng thích.
+S 孩子 越 大 越 懂事。|Con càng lớn càng hiểu chuyện.
+S 路 越 走 越 远。|Đường càng đi càng xa.
+G 这首歌我___听越喜欢。|Bài này càng nghe càng thích.|越|更 再 又
+G 他跑___越快。|Càng chạy càng nhanh.|得越来|得很 的 了
+G 水果越新鲜越___吃。|Càng tươi càng ngon.|好|可 难以 很
+G 越想越___得对。|Càng nghĩ càng thấy đúng.|觉|认 看 想
+G 天越来越___了。|Trời ngày càng tối.|黑|很黑 太黑 非常黑
+G 价钱越高，质量___好。|Giá càng cao chất lượng càng tốt.|越|被 把 比
+G 雪越___越大。|Tuyết càng rơi càng dày.|下|上 落下来 飞
+G 生活越___越幸福。|Sống càng ngày càng hạnh phúc.|过|是 了 得
+X 雨越下越很大。|雨越下越大。|Sau 越 không dùng 很.
+X 越雨下越大。|雨越下越大。|Chủ ngữ đứng trước 越.
+X 汉语越学有意思越。|汉语越学越有意思。|越 đứng trước tính từ.
+## 5
+S 他 从 房间 里 走出来。|Anh ấy từ phòng đi ra.
+S 请 坐下来。|Xin ngồi xuống.
+S 老师 走进来 了。|Thầy đi vào.
+S 她 跑过去 了。|Cô ấy chạy qua đó.
+S 把 书 拿出来。|Lấy sách ra.
+S 你 快 爬上来！|Bạn leo lên đây nhanh!
+S 他 从 楼上 走下去。|Anh ấy từ trên lầu đi xuống.
+S 妈妈 买回来 很 多 菜。|Mẹ mua về nhiều rau.
+S 小鸟 飞出去 了。|Chim bay ra ngoài.
+S 他 站起来 回答 问题。|Anh ấy đứng lên trả lời.
+S 我 想起来 了。|Tôi nhớ ra rồi.
+S 请 把 车 开过来。|Xin lái xe lại đây.
+G 外面冷，快走___来。（vào trong, người nói ở trong）|Vào đây nhanh.|进|出 下 过
+G 他从书包里拿___一本书。|Lấy ra một quyển sách.|出来|进来 上去 下去
+G 我在楼上，你走___来吧。|Tôi ở trên, bạn lên đi.|上|下 出 回
+G 天黑了，孩子们跑回家___了。（người nói ở ngoài）|Bọn trẻ chạy về nhà.|去|着 过 得
+G 请你把垃圾扔___去。|Vứt rác ra ngoài.|出|进 起 上
+G 听了他的话，大家都笑了起___。|Mọi người cười lên.|来|去 上 过
+G 汽车开过___了。（rời xa người nói）|Xe chạy qua đó.|去|着 得 了过
+G 这张照片让我想起___很多事。|Ảnh làm tôi nhớ nhiều việc.|来|去 过 着
+X 他走出去房间。|他走出房间去。|Nơi chốn đứng giữa 出 và 去.
+X 请坐来下。|请坐下来。|Thứ tự: động từ + 下 + 来.
+X 他跑进来教室了。|他跑进教室来了。|Nơi chốn đứng trước 来.
+## 6
+S 我 看过 他 两次。|Tôi gặp anh ấy hai lần.
+S 他 去过 两次 北京。|Anh ấy đến Bắc Kinh hai lần.
+S 请 再 读 一遍 课文。|Xin đọc lại bài một lượt.
+S 我 敲了 三下 门。|Tôi gõ cửa ba tiếng.
+S 她 给 妈妈 打了 两次 电话。|Cô ấy gọi mẹ hai lần.
+S 我们 见过 几次 面。|Chúng tôi gặp mấy lần.
+S 老师 问了 我 一次。|Thầy hỏi tôi một lần.
+S 他 请过 我 三次 客。|Anh ấy mời tôi ba lần.
+S 我 看了 两遍 这个 电影。|Tôi xem phim này hai lượt.
+S 弟弟 踢了 一下 椅子。|Em đá vào ghế một cái.
+S 这个 地方 我 来过 很 多 次。|Chỗ này tôi đến nhiều lần.
+S 爸爸 骂过 他 一次。|Bố mắng nó một lần.
+G 我吃过一___北京烤鸭。|Tôi ăn một lần.|次|本 页 口气的
+G 他找了你两___。|Anh ấy tìm bạn hai lần.|次|个 本 页
+G 这本书我读了三___。|Đọc ba lượt.|遍|场 本 页
+G 我给他打过几次___话。|Tôi gọi anh ấy mấy lần.|电|说 对 讲
+G 请你帮我看一___。|Xem giúp tôi chút.|下|本 页 场
+G 我们去过那儿很多___。|Đến đó nhiều lần.|次|个 本 页
+G 我见过___两次。|Tôi gặp anh ấy hai lần.|他|很 吗 的
+G 他出过三次___。|Anh ấy ra nước ngoài ba lần.|国|门口的 外面 去
+X 我看过两次他。|我看过他两次。|Tân ngữ là đại từ đứng trước số lần.
+X 我去过北京了两次的。|我去过两次北京。|Không thêm 了…的.
+X 他请过三次客我。|他请过我三次客。|Người đứng trước số lần.
+## 7
+S 他 会 唱歌，也 会 跳舞。|Anh ấy biết hát, cũng biết nhảy.
+S 孩子 一会儿 哭，一会儿 笑。|Đứa bé lúc khóc lúc cười.
+S 房间 又 大 又 亮。|Phòng vừa to vừa sáng.
+S 我 喜欢 茶，也 喜欢 咖啡。|Tôi thích trà, cũng thích cà phê.
+S 天气 一会儿 冷，一会儿 热。|Trời lúc lạnh lúc nóng.
+S 她 又 会 画画儿，又 会 弹琴。|Cô ấy vừa biết vẽ vừa biết đàn.
+S 他 一会儿 看书，一会儿 看手机。|Anh ấy lúc đọc sách lúc xem điện thoại.
+S 这 里 冬天 不 冷，夏天 也 不 热。|Ở đây đông không lạnh, hè cũng không nóng.
+S 弟弟 又 累 又 饿。|Em vừa mệt vừa đói.
+S 你 一会儿 说 去，一会儿 说 不去。|Bạn lúc bảo đi lúc bảo không.
+S 爸爸 不 抽烟，也 不 喝酒。|Bố không hút thuốc, cũng không uống rượu.
+S 街上 一会儿 下雨，一会儿 出 太阳。|Ngoài phố lúc mưa lúc nắng.
+G 他一会儿站着，一___儿坐着。|Lúc đứng lúc ngồi.|会|样 点 些
+G 这个菜又酸___甜。|Món này vừa chua vừa ngọt.|又|再 很 和
+G 我不会唱歌，___不会跳舞。|Không biết hát, cũng không biết nhảy.|也|被 把 太
+G 她一会___高兴，一会儿难过。|Lúc vui lúc buồn.|儿|个 子 的
+G 哥哥是医生，姐姐___是医生。|Anh là bác sĩ, chị cũng vậy.|也|被 把 太
+G 外面又刮风___下雨。|Ngoài vừa gió vừa mưa.|又|很 再 和
+G 他一会儿要茶，一会儿___水。|Lúc đòi trà lúc đòi nước.|要|很 是 的
+G 价格不贵，质量___不错。|Giá rẻ, chất lượng cũng ổn.|也|被 把 太
+X 他又很高又很瘦。|他又高又瘦。|Sau 又 không dùng 很.
+X 一会儿他哭，笑一会儿。|他一会儿哭，一会儿笑。|一会儿 đứng trước mỗi động từ.
+X 我喜欢茶，喜欢也咖啡。|我喜欢茶，也喜欢咖啡。|也 đứng trước động từ.
+## 8
+S 他 不是 在 图书馆，就是 在 教室。|Anh ấy không ở thư viện thì ở lớp.
+S 周末 我 不是 看书，就是 睡觉。|Cuối tuần tôi không đọc sách thì ngủ.|我 周末 不是 看书，就是 睡觉。
+S 不是 今天，就是 明天。|Không hôm nay thì ngày mai.
+S 这里 的 天气 不是 刮风，就是 下雨。|Trời ở đây không gió thì mưa.
+S 他 不是 迟到，就是 忘带 书。|Nó không đến muộn thì quên sách.
+S 晚饭 不是 面条，就是 饺子。|Bữa tối không mì thì sủi cảo.
+S 不是 你 错，就是 我 错。|Không bạn sai thì tôi sai.
+S 她 不是 唱歌，就是 跳舞。|Cô ấy không hát thì nhảy.
+S 爸爸 晚上 不是 看电视，就是 看 报纸。|Tối bố không xem tivi thì đọc báo.
+S 来的 人 不是 小王，就是 小李。|Người đến không Tiểu Vương thì Tiểu Lý.
+S 他 每天 不是 上课，就是 工作。|Ngày nào anh ấy không học thì làm.
+S 不是 太 大，就是 太 小。|Không to quá thì nhỏ quá.
+G 他不是老师，___是学生。|Không là thầy thì là trò.|就|被 把 太
+G 她___是在家，就是在公司。|Không ở nhà thì ở công ty.|不|要 还 或
+G 天气不是太热，就___太冷。|Không nóng quá thì lạnh quá.|是|有 要 会
+G 周末我们不是爬山，就是___泳。|Không leo núi thì bơi.|游|跑 打 看
+G 不是他去，___是我去。|Không anh ấy đi thì tôi đi.|就|被 把 太
+G 他房间里不是书，就是___。|Phòng không sách thì báo.|报纸|看书 喝水 走路
+G 不___下雨，就是下雪。|Không mưa thì tuyết.|是|要 过 了
+G 这个时间他不是睡觉，就是在吃___。|Giờ này không ngủ thì đang ăn.|饭|水 书 茶杯
+X 他不是在家，就在是公司。|他不是在家，就是在公司。|Cặp đúng là 不是…就是….
+X 不是今天，还是明天。|不是今天，就是明天。|Cặp đúng là 不是…就是….
+X 他看书不是，睡觉就是。|他不是看书，就是睡觉。|不是 và 就是 đứng trước mỗi vế.
+## 9
+S 学生们 一个一个 地 进来。|Học sinh lần lượt từng người vào.
+S 请 一步一步 地 做。|Xin làm từng bước.
+S 树 一排一排 的 很 整齐。|Cây từng hàng rất ngay ngắn.
+S 他 一本一本 地 看。|Anh ấy xem từng quyển.
+S 日子 一天一天 地 过去。|Ngày tháng trôi từng ngày.
+S 她 一口一口 地 喝。|Cô ấy uống từng ngụm.
+S 汉字 要 一个一个 地 写。|Chữ Hán phải viết từng chữ.
+S 天气 一天一天 地 暖和 起来。|Trời ấm lên từng ngày.
+S 客人 一个一个 地 走 了。|Khách lần lượt về.
+S 房子 一座一座 的。|Nhà từng toà từng toà.
+S 他们 两个两个 地 走。|Họ đi từng đôi.
+S 桌子 上 放着 一堆一堆 的 书。|Trên bàn chất từng đống sách.
+G 问题要一___一个地解决。|Giải quyết từng cái một.|个|是 了 的
+G 他的汉语一天一___地进步。|Tiến bộ từng ngày.|天|个 次 本
+G 请大家一个一个___说。|Xin nói từng người.|地|吗 了 过
+G 她一件一___地洗衣服。|Giặt từng cái áo.|件|本 条头 口
+G 菜要一口一___地吃。|Ăn từng miếng.|口|本 页 场
+G 书架上的书一排一___的。|Sách từng hàng.|排|次 回 趟
+G 学生一队一___地走进操场。|Từng đội vào sân.|队|页 本 口
+G 工作要一步一步___来。|Việc làm từng bước.|地|吗 了 过
+X 他们一个地一个进来。|他们一个一个地进来。|地 đứng sau cả cụm lặp.
+X 请一步步一地做。|请一步一步地做。|Mẫu: 一X一X.
+X 进来地一个一个他们。|他们一个一个地进来。|Cụm lặp đứng trước động từ.
+## 10
+S 哈哈，太 好 了！|Haha, tuyệt quá!
+S 你 明天 走？|Mai bạn đi à?|明天 你 走？
+S 贵 就 贵 点儿 吧。|Đắt thì đắt chút cũng được.
+S 哭 什么！|Khóc gì mà khóc!
+S 去 就 去 吧。|Đi thì đi.
+S 你 不 知道？|Bạn không biết à?
+S 晚 就 晚 点儿 吧。|Muộn thì muộn chút vậy.
+S 看 什么 啊！|Nhìn gì thế!
+S 哈哈，你 说 得 对！|Haha, bạn nói đúng!
+S 这 是 你 做 的？|Đây là bạn làm à?
+S 小 就 小 点儿 吧。|Nhỏ thì nhỏ chút cũng được.
+S 急 什么，还 早 呢。|Vội gì, còn sớm mà.
+G 远就远___儿吧。|Xa thì xa chút cũng được.|点|样 会 些个
+G 笑___么！有什么好笑的？|Cười gì mà cười!|什|怎 这 那
+G 吃就吃___。|Ăn thì ăn.|吧|吗 呢 的
+G ___哈，真有意思！|Haha, thú vị thật!|哈|喂 啊吗 吧
+G 他已经走___？（ngữ điệu）|Anh ấy đi rồi á?|了|过的 得 地
+G 多就多点儿___，没关系。|Nhiều thì nhiều chút, không sao.|吧|吗 呢 过
+G 忙什么___，坐一会儿吧。|Bận gì, ngồi chút đi.|啊|吗 的 过
+G 难___难点儿吧，可以学。|Khó thì khó chút.|就|才 却 但
+X 贵就贵吗点儿。|贵就贵点儿吧。|Mẫu: X就X点儿吧.
+X 什么哭！|哭什么！|Mẫu: động từ + 什么.
+X 就去去吧。|去就去吧。|Mẫu: X就X吧.
+## 11
+S 他 一边 走 一边 打 电话。|Anh ấy vừa đi vừa gọi điện.
+S 天气 越来越 凉快 了。|Trời ngày càng mát.
+S 她 是 骑车 来 的。|Cô ấy đạp xe đến.
+S 请 你 过来。|Mời bạn lại đây.
+S 这个 西瓜 又 大 又 甜。|Quả dưa này vừa to vừa ngọt.
+S 他 走进 房间。|Anh ấy đi vào phòng.
+S 我 是 在 网上 认识 他 的。|Tôi quen anh ấy trên mạng.
+S 物价 越来越 高。|Giá cả ngày càng cao.
+S 妈妈 一边 做饭 一边 听 广播。|Mẹ vừa nấu vừa nghe đài.
+S 太阳 出来 了。|Mặt trời ló ra.
+S 他 又 聪明 又 努力。|Anh ấy vừa thông minh vừa chăm.
+S 这 是 我 昨天 买 的。|Đây là tôi mua hôm qua.
+G 她一边唱歌___边跳舞。|Vừa hát vừa nhảy.|一|另 那 这
+G 学汉语的人越___越多。|Người học ngày càng đông.|来|去 上 过
+G 你是什么时候到___？|Bạn đến lúc nào?|的|了吗 过 着
+G 快下___，饭好了！（người nói ở dưới）|Xuống nhanh, cơm xong!|来|去 着 过的
+G 这本书又便宜___有意思。|Vừa rẻ vừa hay.|又|再 很 和
+G 我们是坐火车去___。|Đi bằng tàu.|的|了 过 着
+G 他跑上楼___了。（rời người nói）|Chạy lên lầu.|去|着 过 得
+G 他一___看电视一边吃饭。|Vừa xem vừa ăn.|边|面积 起 样
+X 他一边走，打电话一边的。|他一边走一边打电话。|一边 đứng trước mỗi động từ.
+X 天气越来越很凉快。|天气越来越凉快。|Không thêm 很 sau 越来越.
+X 她是骑车来了的吗了。|她是骑车来的。|Mẫu 是…的 không thêm 了.

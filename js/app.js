@@ -8,21 +8,26 @@ import { questionsOf } from './cham.js';
 import { startQuiz, stopQuiz } from './lam.js';
 import { parseVocab, makeDict, isCJK } from './tudien.js';
 import { fromSection, fromVocab } from './nghe.js';
+import { buildRound, wordStates, statusOf } from './tuvung.js';
+import { speak, voiceFor, noVoice, chiChu } from './doc.js';
+import { all as dbAll } from './kho.js';
 import { startWriting, writable } from './viet.js';
 import { initLookup, setLookupVisible } from './tra.js';
 import { treeScene } from './cay.js';
 import { harborScene, lightScene } from './ben.js';
 import { live } from './canh.js';
 import { buildExam, startExam, stopExam, examRunning, askLeave } from './thi.js';
-import { bookScreen, vocabStore, coinScreen, statsScreen } from './man.js';
+import { bookScreen, vocabStore, coinScreen, statsScreen, dataCard, bindData } from './man.js';
 import { loungeScreen } from './sanh.js';
 import { sky } from './troi.js';
 import { loadSaved, saveButton } from './so.js';
 import { reward } from './xu.js';
+import * as np from './nguphap.js';
 import { THI } from './cauhinh.js';
 import { splitLong, buildPath, isTopicOpen, seenSet, markSeen } from './lotrinh.js';
 import { NEED, topicProgress, rootProgress, pickExam } from './tiendo.js';
 import { answeredRight, onRecord } from './kho.js';
+import { startSync } from './dongbo.js';
 import { icon, plane, glyph } from './icons.js';
 
 const main = document.getElementById('man');
@@ -124,7 +129,7 @@ function library(mucId, nhomRaw) {
   const muc = mine.find((m) => m.id === mucId);
   if (!muc) {
     return `<header class="top"><a class="key" href="#/" aria-label="Quay lại">${glyph('lui')}</a><h1 class="sach" aria-label="Vào học" title="Vào học">${icon('tu')}</h1>${langMenu()}<a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>
-    <div class="scene"><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div><div class="plane">${plane()}</div><p class="logo">${APP_NAME}</p></div>
+    <div class="scene"><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div><div class="plane">${plane()}</div><p class="logo"><span class="hieu">${APP_NAME}</span></p></div>
     <div class="list decks">${mine.map((m, i) => pick(m.id, `#/hoc/${m.id}`, i, m.ten, '', true)).join('') || '<p class="card">Sắp có.</p>'}</div>`;
   }
   const groups = groupsOf(muc.id);
@@ -225,9 +230,18 @@ async function pathOf(deck) {
   return { data, vocab, ok, topicOpen, nodes, sections };
 }
 
-const NODE = { tu: ['▤', 'Từ vựng'], lythuyet: ['📜', 'Lý thuyết'], kiemtra: ['★', 'Kiểm tra chủ đề'] };
+const NODE = { nguphap: ['✎', 'Ngữ pháp'], tu: ['▤', 'Từ vựng'], lythuyet: ['📜', 'Lý thuyết'], kiemtra: ['★', 'Kiểm tra chủ đề'] };
 // đường đi lượn: giữa, trái, giữa, phải
 const LANE = [50, 24, 50, 76];
+
+// Các điểm ngữ pháp của một chủ đề, kèm tiến độ; trống nếu chủ đề không có bài tập ngữ pháp.
+async function nguPhap(deck) {
+  const doc = deck.files.find((f) => f.laTaiLieu && np.baiPath(f.name));
+  if (!doc) return { points: [], bai: new Map() };
+  const bai = np.parseBai(await text(np.baiPath(doc.name)).catch(() => ''));
+  const points = np.tienDo(np.parseLyThuyet(await text(doc.path)), deck.id, seenSet());
+  return { points: bai.size ? points : [], bai };
+}
 
 function pathHtml(nodes, url, vocabCount) {
   const count = {}; const at = {};
@@ -238,10 +252,11 @@ function pathHtml(nodes, url, vocabCount) {
     const name = `${label}${count[n.type] > 1 ? ` ${at[n.type]}` : ''}`;
     const s = n.section;
     const note = n.type === 'tu' ? `${vocabCount} từ`
+      : n.type === 'nguphap' ? `${n.npDone}/${n.npTotal} điểm`
       : n.type === 'kiemtra' ? `30 câu, đúng ${NEED * 100}% là qua`
         : s ? `${s.items.length ? `${s.items.length} câu` : 'chỉ xem'}${n.right ? ` · đúng ${n.right}/${n.total}` : ''}${n.optional ? ' · không bắt buộc' : ''}` : 'đọc trước khi làm';
     const x = LANE[i % 4]; const to = LANE[(i + 1) % 4];
-    const state = [n.done ? 'done' : '', n.current ? 'current' : '', n.open ? '' : 'locked', n.optional ? 'side' : '', n.type === 'kiemtra' ? 'goal' : '', x > 50 ? 'flip' : ''].filter(Boolean).join(' ');
+    const state = [n.done ? 'done' : '', n.current ? 'current' : '', n.open ? '' : 'locked', n.optional && n.type !== 'nguphap' ? 'side' : '', n.type === 'kiemtra' ? 'goal' : '', x > 50 ? 'flip' : ''].filter(Boolean).join(' ');
     const tag = n.open ? `a href="${url}/${n.key}"` : 'span aria-disabled="true"';
     return `<li class="${state}" style="--x:${x}%">
       ${i < nodes.length - 1 ? `<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M${x} 0 C${x} 55 ${to} 45 ${to} 100"/></svg>` : ''}
@@ -255,6 +270,12 @@ async function deckScreen(deck) {
   const back = groupUrl(deck.muc, deck.nhom);
   if (!topicOpen) return `${head(deckName(deck), back)}<p class="card">Chủ đề này còn khóa. Qua bài kiểm tra ${esc(deckName(prevTopic(deck)))} để mở.</p><a class="big" href="#/bo/${encodeURIComponent(prevTopic(deck).id)}">Tới ${esc(deckName(prevTopic(deck)))}</a>`;
   const total = data.sections.reduce((n, s) => n + s.items.length, 0);
+  const { points } = await nguPhap(deck);
+  if (points.length) {
+    const done = points.filter((p) => p.xong).length;
+    // ô ngữ pháp đứng ngay sau từ vựng, không chặn các bài phía sau
+    nodes.splice(nodes.findIndex((n) => n.type === 'tu') + 1, 0, { key: 'np', type: 'nguphap', optional: true, open: true, done: done === points.length, npDone: done, npTotal: points.length });
+  }
   const doable = sections.flatMap((s) => s.qs).some((x) => x.q.kind !== 'mau');
   const percent = Math.round(topicProgress(data, ok) * 100);
   // bộ chỉ có tài liệu (không phải chủ đề) thì không có lộ trình
@@ -292,13 +313,31 @@ async function writeScreen(deck) {
     <p class="hint center">${list.length} từ</p>`;
 }
 
+const MA = { Trung: 'zh', Anh: 'en', Hàn: 'ko', Nhật: 'ja', Pháp: 'fr' };
+const MUC_THUOC = { moi: 'Mới', dang: 'Đang học', thuoc: 'Đã thuộc' };
+
 async function vocabScreen(deck) {
   const list = await deckVocab(deck);
   await loadSaved();
+  const states = wordStates(await dbAll('luot'));
   const url = `#/bo/${encodeURIComponent(deck.id)}`;
   const docs = deck.files.map((f, i) => ({ ...f, i })).filter((f) => f.laTaiLieu);
-  return `${head('Từ vựng', url)}${docs.map((f) => `<a class="card doc" href="${url}/tl/${f.i}">${f.name.startsWith('TheTu_') ? '▤ Thẻ từ của bài' : '📜 Đọc tài liệu đầy đủ (có ngữ pháp)'}</a>`).join('')}
-    <div class="list vocab">${list.map((e) => `<article class="card"><p><b class="word">${esc(e.word)}</b> <span class="sound">${esc(e.pinyin)}</span></p><p>${esc(e.meaning)}</p>${saveButton('kho', `tu-${e.word}`)}</article>`).join('')}</div>`;
+  const known = list.filter((e) => statusOf(states.get(e.word)) === 'thuoc').length;
+  const sizes = [...new Set([20, 30].map((n) => Math.min(n, list.length)))].filter(Boolean);
+  return `${head('Từ vựng', url)}
+    <div class="luyen">${sizes.map((n) => `<a class="big" href="${url}/luyentu/${n}">▶ Luyện ${n} từ</a>`).join('')}</div>
+    <p class="hint center">Đã thuộc ${known}/${list.length} từ</p>
+    ${docs.map((f) => `<a class="card doc" href="${url}/tl/${f.i}">${f.name.startsWith('TheTu_') ? '▤ Thẻ từ của bài' : '📜 Đọc tài liệu đầy đủ (có ngữ pháp)'}</a>`).join('')}
+    <p class="need say-note" aria-live="polite"></p>
+    <div class="list vocab">${list.map((e) => { const st = statusOf(states.get(e.word)); return `<article class="card"><p><b class="word">${esc(e.word)}</b> <span class="sound">${esc(e.pinyin)}</span></p><p>${esc(e.meaning)}</p><div class="tools"><button class="chip ico-btn" data-doc="${esc(e.word)}" aria-label="Nghe" title="Nghe">${glyph('loa')}</button>${saveButton('kho', `tu-${e.word}`)}<span class="muc ${st}">${MUC_THUOC[st]}</span></div></article>`; }).join('')}</div>`;
+}
+
+// Một lượt luyện từ.
+async function wordRound(deck, size) {
+  const vocab = await deckVocab(deck);
+  const ng = get('tieng');
+  const lang = MA[ng];
+  return buildRound({ vocab, rows: await dbAll('luot'), size: Number(size) || 20, ng, lang, hear: Boolean(await voiceFor(lang)) });
 }
 
 async function sectionScreen(deck, key) {
@@ -319,13 +358,59 @@ async function sectionScreen(deck, key) {
 
 async function docScreen(deck, i) {
   const f = deck.files[+i];
-  return `${head('Từ vựng và ngữ pháp', `#/bo/${encodeURIComponent(deck.id)}`)}<article class="card md">${markdown(await text(f.path))}</article>`;
+  const url = `#/bo/${encodeURIComponent(deck.id)}`;
+  const hoc = np.baiPath(f.name) && (await nguPhap(deck)).points.length;
+  const md = await text(f.path);
+  return `${head(hoc ? 'Từ vựng' : 'Từ vựng và ngữ pháp', url)}${hoc ? `<a class="big" href="${url}/np">✎ Học ngữ pháp từng điểm</a>` : ''}<article class="card md">${markdown(hoc ? np.boNguPhap(md) : md)}</article>`;
+}
+
+// Bố cục màn Cài đặt: mỗi mục một dòng. Mục mới chưa xếp vào đâu thì tự rơi vào nhóm cuối.
+const NHOM_CD = [
+  ['Học', ['tieng', 'socau', 'cham', 'dongho', 'tron']],
+  ['Giao diện', ['phongcach', 'sang', 'size', 'font']],
+  ['Âm thanh và chữ viết', ['tocdo', 'sound', 'motion', 'netmo', 'sonet']],
+];
+const NHAN_GON = { cham: { ngay: 'Từng câu', nop: 'Cuối bài' }, dongho: { 5: '5′', 10: '10′', 20: '20′' }, sang: { sang: glyph('sang'), toi: glyph('toi'), may: 'Tự' }, size: { nho: 'A', vua: 'A', lon: 'A' }, font: { auto: 'Tự động' } };
+const XO = ['tieng', 'dongho', 'font'];
+const MAU_TONG = { e1: '#f6c39a', e2: '#a483a8', e3: '#f2cf86', e4: '#76a6a4', e5: '#d08aa6', e6: '#4a74b0' };
+
+const dong = (ten, control) => `<div class="cd-dong"><span>${ten}</span>${control}</div>`;
+const xo = (id, label, options, now) => `<select class="cd-xo" data-chon="${id}" aria-label="${label}">${options.map(([v, l]) => `<option value="${v}" ${v === now ? 'selected' : ''}>${l}</option>`).join('')}</select>`;
+
+function control(s) {
+  const now = get(s.id);
+  const label = (v, l) => NHAN_GON[s.id]?.[v] || l;
+  if (s.chon.map(([v]) => v).join() === 'bat,tat') return `<button type="button" class="cd-gat" role="switch" aria-checked="${now === 'bat'}" aria-label="${s.ten}" data-set="${s.id}" data-value="${now === 'bat' ? 'tat' : 'bat'}"></button>`;
+  if (XO.includes(s.id)) return xo(s.id, s.ten, s.chon.map(([v, l]) => [v, label(v, l)]), now);
+  return `<div class="cd-seg ${s.id}" role="group" aria-label="${s.ten}">${s.chon.map(([v, l]) => `<button type="button" aria-pressed="${now === v}" aria-label="${l}" title="${l}" data-set="${s.id}" data-value="${v}">${label(v, l)}</button>`).join('')}</div>`;
+}
+
+// Phong cách của tiếng đang học: sáu chấm màu, các kiểu cũ gom vào một ô xổ.
+function phongCach() {
+  const id = `theme_${get('tieng').toLowerCase()}`;
+  const { chon } = SETTINGS.find((s) => s.id === id);
+  const now = get(id);
+  const cham = chon.filter(([v]) => MAU_TONG[v]).map(([v, l]) => `<button type="button" class="cd-cham" style="--mau:${MAU_TONG[v]}" aria-pressed="${now === v}" aria-label="${l}" title="${l}" data-set="${id}" data-value="${v}"></button>`).join('');
+  return dong(`Màu tiếng ${get('tieng')}`, `<div class="cd-mau">${cham}</div>`)
+    + dong('Kiểu khác', xo(id, 'Kiểu khác', [['e1', 'Không'], ...chon.filter(([v]) => !MAU_TONG[v])], MAU_TONG[now] ? 'e1' : now));
 }
 
 function settingsScreen() {
-  const groups = [...new Set(SETTINGS.map((s) => s.nhom))];
-  return `${head('Cài đặt', '#/')}${groups.map((g) => `<section class="card"><h2>${g}</h2>${SETTINGS.filter((s) => s.nhom === g).map((s) => `
-    <div class="setting"><h3>${s.ten}</h3><div class="chips" role="group" aria-label="${s.ten}">${s.chon.map(([v, label]) => `<button class="chip ${get(s.id) === v ? 'on' : ''}" aria-pressed="${get(s.id) === v}" data-set="${s.id}" data-value="${v}">${label}</button>`).join('')}</div></div>`).join('')}</section>`).join('')}`;
+  const placed = new Set(NHOM_CD.flatMap(([, ids]) => ids));
+  const rest = SETTINGS.filter((s) => !placed.has(s.id) && !s.id.startsWith('theme_')).map((s) => s.id);
+  const row = (id) => {
+    if (id === 'phongcach') return phongCach();
+    const s = SETTINGS.find((x) => x.id === id);
+    return s ? dong(s.ten, control(s)) : '';
+  };
+  const cards = NHOM_CD.map(([ten, ids], i) => `<section class="card"><h2>${ten}</h2>${[...ids, ...(i === NHOM_CD.length - 1 ? rest : [])].map(row).join('')}</section>`).join('');
+  return {
+    html: `${head('Cài đặt', '#/')}<div class="cd">${cards}${dataCard()}</div>`,
+    bind(box) {
+      box.querySelectorAll('[data-chon]').forEach((el) => el.addEventListener('change', () => { set(el.dataset.chon, el.value); render(true); }));
+      bindData(box, context);
+    },
+  };
 }
 
 // Gom câu của cả nhóm chủ đề để ra đề.
@@ -364,7 +449,12 @@ const context = {
     // trùng chữ giữa hai tiếng thì lấy nghĩa của tiếng đang học trước
     if (id === 'kho') return { data: { sections: [] }, vocab: [...await allWords()].sort((a, b) => (b.ng === get('tieng')) - (a.ng === get('tieng'))) };
     const deck = decks.find((d) => d.id === id);
-    return deck && { data: await deckData(deck), vocab: await deckVocab(deck) };
+    if (!deck) return deck;
+    const np_ = async () => {
+      const { points, bai } = await nguPhap(deck);
+      return points.filter((p) => bai.has(p.so)).flatMap((p) => np.makeQuiz(p, bai.get(p.so)));
+    };
+    return { data: await deckData(deck), vocab: await deckVocab(deck), np: np_ };
   },
   // mọi số liệu, bài và từ đều lọc theo tiếng đang học
   inLang(deck, qid) {
@@ -429,7 +519,7 @@ async function render(keepScroll) {
   if (mine !== turn) return;
   let html;
   try {
-    if (page === 'caidat') html = settingsScreen();
+    if (page === 'caidat') ({ html, bind } = settingsScreen());
     else if (!page || ['on', 'so', 'kho', 'xu', 'thongke'].includes(page)) {
       // địa chỉ trống là sảnh; '#/on' cũ cũng về sảnh
       const screen = await ({ so: bookScreen, kho: vocabStore, xu: coinScreen, thongke: statsScreen }[page] || loungeScreen)(context);
@@ -457,7 +547,41 @@ async function render(keepScroll) {
       }
       html = `${head('Chưa có câu để làm', back)}`;
     }
+    else if (sub === 'np') {
+      const { points, bai } = await nguPhap(deck);
+      if (mine !== turn) return;
+      const home = `#/bo/${encodeURIComponent(deck.id)}`;
+      const url = `${home}/np`;
+      const point = points.find((p) => p.so === extra);
+      const k = Number(location.hash.split('/')[5]);
+      if (!point) html = `${head('Ngữ pháp', home)}${points.length ? np.danhSach(points, url) : '<p class="card">Chủ đề này chưa có bài ngữ pháp.</p>'}`;
+      else if (!point.mo) html = `${head('Còn khóa', url)}<p class="card">Làm xong điểm trước thì điểm này mở.</p>`;
+      else if (k >= 1 && k <= np.LUOT && bai.has(point.so) && (k === 1 || point.luot[k - 2])) {
+        const list = np.lanLuot(np.makeQuiz(point, bai.get(point.so)), k);
+        setLookupVisible(false);
+        sky(false);
+        main.className = 'enter';
+        startQuiz(main, { deck: deck.id, list, back: `${url}/${point.so}`, full: true, retry: true, onDone: () => markSeen(`${deck.id}|np-${point.so}-${k}`) });
+        return;
+      } else {
+        html = `${head(point.ten, url).replace('<h1>', '<h1 class="dai">')}${np.baiHoc(point, url, bai.has(point.so))}`;
+        bind = np.bindBaiHoc;
+      }
+    }
     else if (sub === 'tu') html = await vocabScreen(deck);
+    else if (sub === 'luyentu') {
+      const list = await wordRound(deck, extra);
+      if (mine !== turn) return;
+      const back = `#/bo/${encodeURIComponent(deck.id)}/tu`;
+      if (list.length) {
+        setLookupVisible(false);
+        sky(false);
+        main.className = 'enter';
+        startQuiz(main, { deck: deck.id, list, back, full: true, retry: true });
+        return;
+      }
+      html = `${head('Chưa có từ để luyện', back)}`;
+    }
     else if (sub === 'viet' && !extra) html = await writeScreen(deck);
     else if (sub === 'viet') {
       const list = (await deckVocab(deck)).filter((e) => writable(e.word).length);
@@ -521,7 +645,12 @@ document.addEventListener('click', (e) => {
   beep();
   // link trỏ về đúng địa chỉ đang đứng (thoát bài ôn) thì không có hashchange: tự vẽ lại
   if (el.tagName === 'A' && el.getAttribute('href') === location.hash) render(false);
-  const { set: id, value } = el.dataset;
+  const { set: id, value, doc } = el.dataset;
+  // nút loa trên thẻ từ: chỉ đọc khi bấm
+  if (doc) {
+    const lang = MA[get('tieng')];
+    speak(chiChu(doc), lang, Number(get('tocdo'))).then((ok) => { const note = main.querySelector('.say-note'); if (!ok && note) note.textContent = noVoice(lang); });
+  }
   if (id) { set(id, value); beep([523, 784]); render(true); }
 
 });
@@ -536,6 +665,7 @@ async function start() {
     await Promise.all(CO_THE.map((ng) => cardsOf(ng).catch(() => [])));
   } catch {
     main.innerHTML = '<p class="card">Không tải được danh sách bài.</p>';
+    window.daTai?.();
     return;
   }
   // được xu thì hiện đồng xu bay lên
@@ -561,6 +691,13 @@ async function start() {
     askLeave(() => { location.hash = to; });
   });
   await render(false);
+  window.daTai?.();
+  // có dữ liệu mới từ máy khác thì vẽ lại các màn thống kê, không đụng bài đang làm
+  startSync(() => { if (['', '#/', '#/kho', '#/so', '#/xu', '#/thongke'].includes(location.hash)) render(true); });
+  // rảnh tay thì đọc sẵn từ vựng của tiếng đang học để Kho từ, tra từ, luyện từ mở ngay
+  (globalThis.requestIdleCallback || ((fn) => setTimeout(fn, 500)))(() => {
+    for (const d of decks.filter((x) => langOfMuc(x.muc) === get('tieng'))) deckVocab(d).catch(() => {});
+  });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 }
 start();

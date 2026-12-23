@@ -1,0 +1,312 @@
+## 1
+S 明天 可能 下雨。|Ngày mai có thể mưa.
+S 我 可以 进来 吗？|Tôi vào được không?
+S 他 可能 回家 了。|Có lẽ anh ấy về nhà rồi.
+S 这里 不 可以 抽烟。|Ở đây không được hút thuốc.
+S 你 可以 用 我 的 手机。|Bạn có thể dùng điện thoại của tôi.
+S 她 不 可能 不 知道。|Cô ấy không thể không biết.
+S 你们 可以 走 了。|Các bạn đi được rồi.
+S 今天 他 可能 不 来。|Hôm nay có lẽ anh ấy không đến.|他今天可能不来
+S 我 可以 问 一 个 问题 吗？|Tôi hỏi một câu được không?
+S 这个 菜 可能 很 辣。|Món này có lẽ rất cay.
+S 作业 可以 明天 交。|Bài tập có thể nộp ngày mai.
+S 他 可能 在 睡觉。|Có lẽ anh ấy đang ngủ.
+G 天很黑，___要下雨了。|Trời tối, có lẽ sắp mưa.|可能|可以 愿意 故意
+G 请问，我___坐这儿吗？|Xin hỏi, tôi ngồi đây được không?|可以|可能 愿意 故意
+G 上课的时候不___以玩手机。|Trong giờ học không được chơi điện thoại.|可|所 以 难
+G 他现在___能在路上。|Giờ có lẽ anh ấy đang trên đường.|可|所 只 才
+G 你___以先试试，不好再换。|Bạn có thể thử trước, không được thì đổi.|可|所 难 只
+G 这么晚了，他不可___还在办公室。|Muộn thế rồi, không thể còn ở văn phòng.|能|以 是 爱
+G 我可以帮你吗？——可___。|Được chứ.|以|能是 会 爱
+G 明天___能很冷，多穿点儿。|Mai có thể lạnh, mặc ấm vào.|可|难 所 只
+X 明天下雨可能的吗很。|明天可能下雨。|可能 đứng trước động từ.
+X 我进来可以吗很？|我可以进来吗？|可以 đứng trước động từ.
+X 这里不能以抽烟。|这里不可以抽烟。|Nói 不可以 hoặc 不能.
+## 2
+S 你 应该 早 点儿 睡。|Bạn nên ngủ sớm chút.
+S 我们 该 走 了。|Chúng ta phải đi rồi.
+S 该 吃 药 了。|Đến giờ uống thuốc rồi.
+S 学生 应该 好好 学习。|Học sinh nên học hành chăm chỉ.
+S 你 不 应该 迟到。|Bạn không nên đến muộn.
+S 该 你 了。|Đến lượt bạn rồi.
+S 天气 冷，你 应该 多 穿 衣服。|Trời lạnh, bạn nên mặc thêm áo.
+S 现在 该 起床 了。|Giờ phải dậy rồi.
+S 这 件 事 应该 告诉 他。|Việc này nên nói cho anh ấy.
+S 我 该 怎么 办？|Tôi nên làm thế nào?
+S 你 应该 多 喝 水。|Bạn nên uống nhiều nước.
+S 她 应该 到 家 了。|Chắc cô ấy về đến nhà rồi.
+G 十二点了，___睡觉了。|12 giờ rồi, phải đi ngủ thôi.|该|很 能 愿
+G 你病了，应___去医院。|Bạn ốm rồi, nên đi bệnh viện.|该|会 能 要是
+G 上课时不应___说话。|Trong giờ học không nên nói chuyện.|该|可 能 要是
+G 该你回答___。|Đến lượt bạn trả lời rồi.|了|吗过 得 地
+G 快八点了，我们___走了。|Sắp 8 giờ, chúng ta phải đi.|该|愿 敢过 可的
+G 你___该早点儿告诉我。|Bạn nên nói với tôi sớm hơn.|应|难 可 只
+G 这个问题我应该怎么回___？|Câu này tôi nên trả lời sao?|答|到 头 去了
+G 他走了两个小时，应该到___。|Anh ấy đi 2 tiếng rồi, chắc đến nơi.|了|得 地 呢
+X 你睡觉应该早点儿了的。|你应该早点儿睡觉。|应该 đứng trước động từ.
+X 我们走该了。|我们该走了。|该 đứng trước động từ, 了 cuối câu.
+X 你没应该迟到。|你不应该迟到。|Phủ định của 应该 là 不应该.
+## 3
+S 我 愿意 帮 你。|Tôi sẵn lòng giúp bạn.
+S 你 愿意 跟 我 去 吗？|Bạn có muốn đi với tôi không?
+S 他 不 愿意 说。|Anh ấy không chịu nói.
+S 她 很 愿意 当 老师。|Cô ấy rất muốn làm giáo viên.
+S 我 愿意 等 你。|Tôi sẵn lòng đợi bạn.
+S 弟弟 不 愿意 起床。|Em trai không chịu dậy.
+S 大家 都 愿意 参加。|Mọi người đều sẵn lòng tham gia.
+S 你 愿不愿意 试试？|Bạn có muốn thử không?
+S 爸爸 不 愿意 坐 飞机。|Bố không thích đi máy bay.
+S 我们 愿意 学 汉语。|Chúng tôi muốn học tiếng Hán.
+S 没 人 愿意 做 这个 工作。|Không ai muốn làm việc này.
+S 如果 你 愿意，我们 一起 去。|Nếu bạn muốn, mình cùng đi.
+G 我很___意帮助大家。|Tôi rất sẵn lòng giúp mọi người.|愿|注 故 生
+G 他___愿意告诉我。|Anh ấy không chịu nói với tôi.|不|没是 别 很是
+G 你愿意跟我结婚___？|Em có muốn lấy anh không?|吗|呢 过 得
+G 你愿不___意一起来？|Bạn có muốn cùng đến không?|愿|很 会 能
+G 她___意一个人住。|Cô ấy thích ở một mình.|愿|故 注 满
+G 孩子不愿意___药。|Đứa bé không chịu uống thuốc.|吃|看 写 穿
+G 我愿___在这儿工作。|Tôi sẵn lòng làm ở đây.|意|以 能 思
+G 他___愿意学习了。|Cậu ấy chịu học rồi.|很|是 把 得
+X 我帮你愿意。|我愿意帮你。|愿意 đứng trước động từ.
+X 他没愿意说吗很。|他不愿意说。|Phủ định: 不愿意.
+X 你愿意不愿意去吗？|你愿意不愿意去？|Câu chính phản không thêm 吗.
+## 4
+S 你 看看 这 本 书。|Bạn xem thử quyển sách này.
+S 我 想 试一试。|Tôi muốn thử một chút.
+S 他 笑了笑。|Anh ấy cười nhẹ.
+S 周末 我们 休息休息。|Cuối tuần chúng ta nghỉ ngơi chút.|我们 周末 休息休息。
+S 请 你 尝尝 我 做 的 菜。|Mời bạn nếm thử món tôi nấu.
+S 你 等一等。|Bạn đợi một chút.
+S 我 问了问 老师。|Tôi đã hỏi thử thầy giáo.
+S 咱们 商量商量 吧。|Mình bàn bạc chút nhé.
+S 晚上 我 常常 看看 电视。|Buổi tối tôi hay xem tivi chút.|我 晚上 常常 看看 电视。
+S 你 听一听 这个。|Bạn nghe thử cái này.
+S 我们 出去 走走 吧。|Mình ra ngoài đi dạo chút nhé.
+S 他 想了想，没 说话。|Anh ấy nghĩ một lát, không nói gì.
+G 你尝___这个蛋糕。|Bạn nếm thử bánh này.|尝|很 太 过来的
+G 让我想一___。|Để tôi nghĩ một chút.|想|看 个 遍
+G 他点了___头。|Anh ấy gật gật đầu.|点|下的 很 个
+G 周末应该休___休息。|Cuối tuần nên nghỉ ngơi chút.|息|假 学 作
+G 我们商量___量吧。|Mình bàn chút nhé.|商|思 打 考
+G 你试___试这件衣服。|Bạn mặc thử cái áo này.|一|个 很 了过
+G 他看___看表，走了。|Anh ấy xem đồng hồ một cái rồi đi.|了|得 地 过的
+G 你给我们介绍介___吧。|Bạn giới thiệu chút cho chúng tôi đi.|绍|介 一 下的
+X 我们休休息息吧。|我们休息休息吧。|Động từ hai âm tiết lặp theo ABAB.
+X 你看看了一下这本书。|你看看这本书。|Đã lặp động từ thì không thêm 一下.
+X 我们正在看看电视呢。|我们正在看电视呢。|Đang tiến hành thì không lặp động từ.
+## 5
+S 请 再 说 一 遍。|Xin nói lại một lượt.
+S 我 去 过 两 次。|Tôi đi hai lần rồi.
+S 我 看 了 一 场 电影。|Tôi xem một buổi phim.
+S 这 本 书 我 看 了 三 遍。|Quyển sách này tôi đọc ba lần.
+S 他 敲 了 两 下 门。|Anh ấy gõ cửa hai tiếng.
+S 我们 见 过 一 次 面。|Chúng tôi từng gặp nhau một lần.
+S 你 等 我 一下。|Đợi tôi một chút.
+S 这 回 你 别 忘 了。|Lần này đừng quên nhé.
+S 昨天 下 了 一 场 雨。|Hôm qua có một trận mưa.
+S 课文 要 读 五 遍。|Bài khoá phải đọc năm lượt.
+S 我 找 了 他 好几 次。|Tôi tìm anh ấy mấy lần.
+S 请 你 念 一下 这个 词。|Mời bạn đọc từ này một chút.
+G 课文很长，我读了两___。|Bài dài, tôi đọc hai lượt từ đầu đến cuối.|遍|场 个 本
+G 晚上我们去看一___比赛。|Tối đi xem một trận đấu.|场|遍 下 本
+G 我去北京去过一___。|Tôi đến Bắc Kinh một lần.|次|个 本 页
+G 请等一___。|Xin đợi một chút.|下|本 场 页
+G 这件事我问了三___。|Việc này tôi hỏi ba lần.|次|本 个 页
+G 昨天下了一___大雪。|Hôm qua có trận tuyết lớn.|场|遍 下 本
+G 老师让我们把生词写三___。|Thầy bảo viết từ mới ba lượt.|遍|场 本 页
+G 这___我一定不迟到。|Lần này tôi nhất định không muộn.|回|本 页 间
+X 请说一遍再。|请再说一遍。|再 đứng trước động từ.
+X 我两次去过北京了的。|我去过两次北京。|Số lần đứng sau động từ.
+X 请等我一本。|请等我一下。|"Một chút" dùng 一下.
+## 6
+S 你 听懂 了 吗？|Bạn nghe hiểu chưa?
+S 我 写错 了 一个 字。|Tôi viết sai một chữ.
+S 衣服 洗干净 了。|Quần áo giặt sạch rồi.
+S 作业 做完 了。|Bài tập làm xong rồi.
+S 我 没 听清楚。|Tôi nghe không rõ.
+S 你 学会 开车 了 吗？|Bạn học lái xe được chưa?
+S 饭 做好 了。|Cơm nấu xong rồi.
+S 我 看懂 了 这 本 书。|Tôi đọc hiểu quyển sách này.
+S 他 说错 了。|Anh ấy nói sai rồi.
+S 我 还 没 吃完。|Tôi vẫn chưa ăn xong.
+S 请 把手 洗干净。|Xin rửa tay sạch.
+S 你 看清楚 了 没有？|Bạn nhìn rõ chưa?
+G 老师说的话，我都听___了。|Lời thầy nói tôi nghe hiểu hết.|懂|错 干净 完成了
+G 对不起，我打___电话了。|Xin lỗi, tôi gọi nhầm số.|错|懂 会 清楚
+G 晚饭做___了，快来吃。|Cơm tối xong rồi, ra ăn.|好|懂 错 会
+G 房间打扫___了。|Phòng quét sạch rồi.|干净|懂 会 错
+G 这本书你看___了吗？（hết）|Bạn đọc hết quyển này chưa?|完|错 干净 会
+G 我学___游泳了。|Tôi học bơi được rồi.|会|干净 错 清楚
+G 字太小，我看不___楚。|Chữ nhỏ quá, tôi nhìn không rõ.|清|懂 完 好
+G 我___做完作业。|Tôi chưa làm xong bài.|没|不 别 很
+X 我听没懂。|我没听懂。|Phủ định: 没 + động từ + bổ ngữ kết quả.
+X 作业完做了。|作业做完了。|Bổ ngữ đứng sau động từ.
+X 我没写错了字。|我没写错字。|Đã dùng 没 thì không thêm 了.
+## 7
+S 我 刚 到 家。|Tôi vừa về đến nhà.
+S 他 一直 在 看 电视。|Anh ấy cứ xem tivi suốt.
+S 我 已经 吃 过 饭 了。|Tôi ăn cơm rồi.
+S 忽然 下雨 了。|Bỗng nhiên mưa.
+S 他 还 没 起床。|Anh ấy vẫn chưa dậy.
+S 她 刚刚 走。|Cô ấy vừa mới đi.
+S 火车 已经 开 了。|Tàu đã chạy rồi.
+S 雨 一直 下。|Mưa rơi suốt.
+S 灯 忽然 灭 了。|Đèn bỗng tắt.
+S 我们 还 在 上课。|Chúng tôi vẫn đang học.
+S 你 一直 往 前 走。|Bạn cứ đi thẳng.
+S 我 刚 学 汉语。|Tôi mới học tiếng Hán.
+G 他___走，你现在去还能看到他。|Anh ấy vừa đi, giờ ra còn thấy.|刚刚|已经很 一直 忽然就
+G 都十二点了，他___没回来。|12 giờ rồi mà anh ấy vẫn chưa về.|还|刚 忽然 已
+G 电影___开始了，快进去。|Phim bắt đầu rồi, vào nhanh.|已经|一直 刚要是 还没
+G 从早上到现在，我___在工作。|Từ sáng đến giờ tôi làm suốt.|一直|刚刚 忽然 已经过
+G 天气很好，___下起雨来了。|Trời đang đẹp, bỗng đổ mưa.|忽然|一直 已经 刚刚才
+G 我___来，什么都不知道。|Tôi mới đến, chẳng biết gì.|刚|一直 已 忽然
+G 我___经知道了。|Tôi biết rồi.|已|刚 曾过 未
+G 你一___往东走就到了。|Bạn cứ đi về đông là tới.|直|起 样 定要
+X 他走刚刚。|他刚刚走。|刚刚 đứng trước động từ.
+X 我没还吃饭。|我还没吃饭。|"Vẫn chưa" là 还没.
+X 下雨忽然了。|忽然下雨了。|忽然 đứng trước động từ.
+## 8
+S 请 你 重新 写。|Xin bạn viết lại.
+S 我 经常 去 那儿。|Tôi thường đến đó.
+S 他 又 迟到 了。|Anh ấy lại đến muộn.
+S 你 别 老 看 手机。|Đừng cứ xem điện thoại mãi.
+S 她 老是 忘记 带 书。|Cô ấy cứ quên mang sách.
+S 今天 又 下雨 了。|Hôm nay lại mưa.
+S 我们 重新 开始 吧。|Chúng ta bắt đầu lại nhé.
+S 爸爸 经常 很 晚 回家。|Bố thường về rất muộn.
+S 这 本 书 我 又 看 了 一 遍。|Quyển này tôi lại đọc một lượt.|我又看了一遍这本书
+S 他 老 是 笑。|Anh ấy cứ cười hoài.
+S 我 不 经常 运动。|Tôi không hay vận động.
+S 你 重新 说 一 遍。|Bạn nói lại một lượt.
+G 他昨天来了，今天___来了。|Hôm qua đến, hôm nay lại đến.|又|再 还要是 重
+G 写错了，请___新写。|Viết sai rồi, viết lại đi.|重|又 再 从
+G 你怎么___是这么忙？|Sao bạn lúc nào cũng bận?|老|又再 重 很
+G 我经___在这家饭店吃饭。|Tôi hay ăn ở quán này.|常|过 是 历
+G 别___迟到了。（đừng cứ）|Đừng cứ đến muộn.|老|很 重 经过
+G 下雨了，___下雨了！（lại nữa）|Lại mưa rồi!|又|再 重新 经常
+G 明天请你___来。（lần sau）|Mai mời bạn lại đến.|再|又 老 重
+G 这个办法不行，我们___新想一个。|Cách này không ổn, nghĩ lại.|重|又 再 更
+X 昨天他再迟到了。|昨天他又迟到了。|Việc lặp lại đã xảy ra dùng 又.
+X 请你写重新。|请你重新写。|重新 đứng trước động từ.
+X 他经常很去图书馆。|他经常去图书馆。|经常 không đi với 很 ở đây.
+## 9
+S 明天 你 必须 来。|Ngày mai bạn bắt buộc phải đến.|你 明天 必须 来。
+S 我 差不多 写完 了。|Tôi gần viết xong rồi.
+S 他 好像 病 了。|Hình như anh ấy ốm.
+S 我 一定 努力 学习。|Tôi nhất định cố gắng học.
+S 也许 她 不 知道。|Có lẽ cô ấy không biết.|她 也许 不 知道。
+S 现在 差不多 十 点 了。|Bây giờ gần 10 giờ rồi.
+S 外面 好像 下雨 了。|Hình như ngoài trời mưa.
+S 这 件 事 必须 告诉 他。|Việc này phải nói cho anh ấy.
+S 你 一定 要 小心。|Bạn nhất định phải cẩn thận.
+S 他 也许 明天 回来。|Có lẽ mai anh ấy về.|也许 他 明天 回来。
+S 我们 好像 见 过 面。|Hình như chúng ta từng gặp.
+S 他们 俩 差不多 高。|Hai người họ cao gần bằng nhau.
+G 考试的时候___须用笔写。|Thi thì bắt buộc viết bằng bút.|必|一 也 好
+G 他___像不太高兴。|Hình như anh ấy không vui.|好|也 必 一
+G 你放心，我___定来。|Yên tâm, tôi nhất định đến.|一|也 必是 好
+G ___许他已经走了。|Có lẽ anh ấy đi rồi.|也|一 好 必
+G 我们___不多一样大。|Chúng tôi gần bằng tuổi.|差|好 必 也
+G 学生___须按时到校。|Học sinh phải đến đúng giờ.|必|一 好 也
+G 这个字我___像学过。|Chữ này hình như tôi học rồi.|好|必 一 也
+G 明天很重要，你一___要来。|Mai quan trọng, bạn nhất định đến.|定|直 起 样
+X 你不必须来。|你不用来。|"Không cần" nói 不用, không nói 不必须.
+X 他病了好像。|他好像病了。|好像 đứng trước động từ.
+X 我写完差不多了的。|我差不多写完了。|差不多 đứng trước động từ.
+## 10
+S 老师 对 我 很 好。|Thầy đối với tôi rất tốt.
+S 我 给 妈妈 打 电话。|Tôi gọi điện cho mẹ.
+S 大家 都 为 他 高兴。|Mọi người đều mừng cho anh ấy.
+S 运动 对 身体 好。|Vận động tốt cho sức khoẻ.
+S 请 给 我 介绍 一下。|Xin giới thiệu cho tôi một chút.
+S 他 对 音乐 很 有 兴趣。|Anh ấy rất hứng thú với âm nhạc.
+S 爸爸 给 我 买 了 一 本 书。|Bố mua cho tôi một quyển sách.
+S 不要 为 我 担心。|Đừng lo cho tôi.
+S 她 对 客人 很 热情。|Cô ấy rất nhiệt tình với khách.
+S 医生 给 病人 看病。|Bác sĩ khám cho bệnh nhân.
+S 妈妈 为 我们 做 早饭。|Mẹ làm bữa sáng cho chúng tôi.
+S 抽烟 对 身体 不 好。|Hút thuốc không tốt cho sức khoẻ.
+G 喝牛奶___身体好。|Uống sữa tốt cho sức khoẻ.|对|给 从 离
+G 我___朋友写信。|Tôi viết thư cho bạn.|给|对 从 离
+G 我们都___你高兴。|Chúng tôi mừng cho bạn.|为|从 离 往
+G 他___汉语很有兴趣。|Anh ấy hứng thú với tiếng Hán.|对|给 从 离
+G 请___我一杯水。|Xin cho tôi cốc nước.|给|对 从 为了
+G ___了学习汉语，他来到中国。|Để học tiếng Hán, anh ấy đến Trung Quốc.|为|对 给 从
+G 妈妈___我做了很多好吃的。|Mẹ làm cho tôi nhiều món ngon.|给|对 从 离
+G 老师___学生很关心。|Thầy rất quan tâm học sinh.|对|给 从 离
+X 我打电话给妈妈了吗对。|我给妈妈打电话。|给 + người đứng trước động từ.
+X 运动给身体很好。|运动对身体很好。|"Tốt cho" dùng 对.
+X 他很对我好。|他对我很好。|对 + người đứng trước 很 + tính từ.
+## 11
+S 他 给 我 一 本 书。|Anh ấy cho tôi một quyển sách.
+S 老师 教 我们 汉语。|Thầy dạy chúng tôi tiếng Hán.
+S 我 问 你 一 个 问题。|Tôi hỏi bạn một câu.
+S 妈妈 送 我 一 个 书包。|Mẹ tặng tôi một chiếc cặp.
+S 他 告诉 我 一 件 事。|Anh ấy kể tôi một việc.
+S 请 给 我 一 杯 水。|Xin cho tôi một cốc nước.
+S 王 老师 教 他 中文。|Thầy Vương dạy anh ấy tiếng Trung.
+S 我 还 你 钱。|Tôi trả bạn tiền.
+S 她 问 老师 两 个 问题。|Cô ấy hỏi thầy hai câu.
+S 朋友 送 他 一 张 票。|Bạn tặng anh ấy một tấm vé.
+S 爸爸 给 弟弟 十 块 钱。|Bố cho em 10 tệ.
+S 他 告诉 大家 这个 消息。|Anh ấy báo cho mọi người tin này.
+G 老师___我们数学。|Thầy dạy chúng tôi toán.|教|吃 看 去
+G 我想___你一个问题。|Tôi muốn hỏi bạn một câu.|问|看 去 吃
+G 生日那天，哥哥___我一个手机。|Sinh nhật, anh tặng tôi điện thoại.|送|问 教 去
+G 请___诉我你的名字。|Hãy cho tôi biết tên bạn.|告|上 申 投
+G 他给了___一本词典。|Anh ấy cho tôi quyển từ điển.|我|很 吗 的
+G 这本书是他___给我的。|Sách này anh ấy tặng tôi.|送|问 教 告
+G 我明天___你钱。|Mai tôi trả bạn tiền.|还|问 教 告
+G 服务员给了我们两___菜单。|Phục vụ đưa chúng tôi hai tờ thực đơn.|张|口 页子 场
+X 他给一本书我。|他给我一本书。|Người nhận đứng trước vật.
+X 老师教汉语我们。|老师教我们汉语。|Thứ tự: động từ + người + vật.
+X 我问一个问题你。|我问你一个问题。|Thứ tự: 问 + người + câu hỏi.
+## 12
+S 这 是 第一 课。|Đây là bài một.
+S 我 住 在 三 楼。|Tôi ở tầng ba.
+S 他 是 第二 个 来 的。|Anh ấy là người đến thứ hai.
+S 今天 是 我 第一 次 坐 飞机。|Hôm nay là lần đầu tôi đi máy bay.
+S 请 看 第五 页。|Xin xem trang 5.
+S 我 家 在 二 零 三 号。|Nhà tôi ở số 203.
+S 她 得 了 第三 名。|Cô ấy đạt hạng ba.
+S 他 是 我 的 第一 个 朋友。|Anh ấy là người bạn đầu tiên của tôi.
+S 我们 在 第二 教室 上课。|Chúng tôi học ở phòng số hai.
+S 这 是 第几 课？|Đây là bài mấy?
+S 坐 五 路 车 去。|Đi xe số 5.
+S 她 是 二年级 的 学生。|Cô ấy là học sinh lớp hai.
+G 这是我___一次来北京。|Đây là lần đầu tôi đến Bắc Kinh.|第|头个 很 是
+G 请看第___页。（trang 2）|Xem trang 2.|二|两 俩 几个
+G 他是第___个到的？——第三个。|Anh ấy đến thứ mấy?|几|多少很 两 什么样
+G 我住___楼。（tầng 2）|Tôi ở tầng 2.|二|两 俩 第两
+G 这次考试我得了___一名。|Lần thi này tôi hạng nhất.|第|头 初个 首个
+G 我们坐三___车。|Đi xe số 3.|路|条个 本 页
+G 她是大学一年___的学生。|Cô ấy sinh viên năm nhất.|级|岁 天 次
+G 今天学第八___。|Hôm nay học bài 8.|课|次个 场个 间
+X 这是第两课。|这是第二课。|Số thứ tự dùng 二.
+X 我住在两楼。|我住在二楼。|Tầng nhà dùng 二.
+X 他是二第个来的。|他是第二个来的。|第 đứng trước số.
+## 13
+S 我 喜欢 红色 的 衣服。|Tôi thích quần áo màu đỏ.
+S 学习 汉语 很 有意思。|Học tiếng Hán rất thú vị.
+S 他 买 了 一 件 新 衣服。|Anh ấy mua một cái áo mới.
+S 爸爸 和 妈妈 在 家。|Bố và mẹ ở nhà.|妈妈和爸爸在家
+S 桌子 上 的 书 是 我 的。|Sách trên bàn là của tôi.
+S 我 想 喝 一 杯 热 茶。|Tôi muốn uống một cốc trà nóng.
+S 看 电视 是 他 的 爱好。|Xem tivi là sở thích của anh ấy.
+S 她 高兴 地 唱歌。|Cô ấy vui vẻ hát.
+S 天气 很 好。|Thời tiết rất đẹp.
+S 我们 都 喜欢 打 球。|Chúng tôi đều thích chơi bóng.
+S 妈妈 做 的 菜 很 香。|Món mẹ nấu rất thơm.
+S 在 图书馆 看 书 很 舒服。|Đọc sách ở thư viện rất dễ chịu.
+G 爸爸___妈妈都很忙。|Bố và mẹ đều bận.|和|很 的 地
+G 她买了一本新___书。|Cô ấy mua quyển sách mới.|的|地 得 过
+G 他认真___学习。|Anh ấy chăm chú học.|地|吗 过 呢
+G 学游泳___难。|Học bơi không khó.|不|没 别 是不
+G 书包___的书很多。|Sách trong cặp rất nhiều.|里|过 得 了
+G 我喜欢看中国___电影。|Tôi thích xem phim Trung Quốc.|的|地 得 了
+G 喝水对身体很___。|Uống nước rất tốt cho sức khoẻ.|好|喝 去 看
+G 他做饭做___很好。|Anh ấy nấu ăn giỏi.|得|地 的 了
+X 书是我的桌子上。|桌子上的书是我的。|Định ngữ đứng trước danh từ.
+X 我想喝热一杯茶。|我想喝一杯热茶。|Số + lượng từ đứng trước tính từ.
+X 她唱歌高兴地。|她高兴地唱歌。|Trạng ngữ 地 đứng trước động từ.

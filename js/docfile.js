@@ -1,4 +1,5 @@
 // Đọc file Markdown: tách đề, lời giải và ghép theo số bài, số câu.
+import { cells as split } from './md.js';
 
 export function fnv1a(text) {
   let h = 0x811c9dc5;
@@ -104,7 +105,7 @@ export function readItems(section) {
     if (fence) { passage.push(text); continue; }
     if (!text.trim()) { open = false; if (passage.length) passage.push(''); continue; }
     if (text.startsWith('|')) {
-      const cells = text.split('|').slice(1, -1).map(clean);
+      const cells = split(text).map(clean);
       if (cells[1] === 'Câu sai' && cells[2] === 'Câu đúng') fixing = true;
       if (fixing) {
         if (/^\d+$/.test(cells[0])) add(+cells[0], cells[3] ? `${cells[2]} — ${cells[3]}` : cells[2], no);

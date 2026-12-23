@@ -2,10 +2,10 @@
 import { glyph } from './icons.js';
 import { THI } from './cauhinh.js';
 import { grade, rightAnswer } from './cham.js';
-import { markdown, esc } from './md.js';
+import { markdown, esc, inline } from './md.js';
 import { record } from './kho.js';
 import { beep } from './am.js';
-import { speak, hush } from './doc.js';
+import { speak, hush, chiChu } from './doc.js';
 import { burst } from './fx.js';
 import { pickExam } from './tiendo.js';
 import { saveButton } from './so.js';
@@ -120,7 +120,7 @@ export function startExam(box, { key, title, parts, back }) {
         const built = el.querySelector('.built');
         (b.parentElement === built ? el.querySelector('.tiles') : built).append(b);
       }));
-      el.querySelector('.play')?.addEventListener('click', () => speak(e.q.listen.text, e.q.listen.lang, 0.85));
+      el.querySelector('.play')?.addEventListener('click', () => speak(e.q.listen.type === 'tu' ? chiChu(e.q.listen.text) : e.q.listen.text, e.q.listen.lang, 0.85));
     });
     let warned = false;
     const submit = (timeUp) => {
@@ -166,7 +166,7 @@ export function startExam(box, { key, title, parts, back }) {
       <section class="card">${scores.map((s) => `<p class="row"><span>${esc(s.ten)}${s.timeUp ? ' (hết giờ)' : ''}</span><b>${s.got}/${s.max}</b></p>`).join('')}</section>
       <a class="big" href="${back}">Xong</a>
       ${wrong.length ? `<h2 class="sub">Xem lại ${wrong.length} câu sai</h2>` : ''}
-      ${wrong.map((w) => `<article class="card q"><p>${esc(w.text)}</p>${w.entry.q.listen ? `<p class="transcript">🎧 ${esc(w.entry.q.listen.text)}</p>` : ''}<p class="bad">Bạn trả lời: ${esc(w.given || '(bỏ trống)')}</p><p class="good">Đáp án: ${esc(w.answer)}</p>${w.explain ? `<p class="explain">${esc(w.explain)}</p>` : ''}${saveButton(w.entry.deck, w.id)}</article>`).join('')}`;
+      ${wrong.map((w) => `<article class="card q"><p>${esc(w.text)}</p>${w.entry.q.listen ? `<p class="transcript">🎧 ${esc(w.entry.q.listen.text)}</p>` : ''}<p class="bad">Bạn trả lời: ${esc(w.given || '(bỏ trống)')}</p><p class="good">Đáp án: ${esc(w.answer)}</p>${w.explain ? `<p class="explain">${inline(w.explain)}</p>` : ''}${saveButton(w.entry.deck, w.id)}</article>`).join('')}`;
     if (passed) burst(box.querySelector('.score'), 50);
     beep(passed ? [523, 659, 784, 1047, 1319] : [330, 262]);
     scrollTo(0, 0);

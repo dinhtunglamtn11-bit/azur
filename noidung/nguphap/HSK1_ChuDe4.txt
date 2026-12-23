@@ -1,0 +1,216 @@
+## 01
+S 书 在 桌子 上。|Sách ở trên bàn.
+S 书店 在 学校 的 后边。|Hiệu sách ở phía sau trường.
+S 前边 的 人 是 我 哥哥。|Người phía trước là anh tôi.
+S 猫 在 椅子 下。|Con mèo ở dưới ghế.
+S 手机 在 书包 里。|Điện thoại ở trong cặp.
+S 银行 在 医院 的 左边。|Ngân hàng ở bên trái bệnh viện.
+S 我 家 在 北边。|Nhà tôi ở phía bắc.
+S 老师 在 我们 的 前边。|Thầy giáo ở phía trước chúng tôi.
+S 学生们 在 教室 外。|Học sinh ở ngoài lớp.
+S 商店 在 饭店 旁边。|Cửa hàng ở cạnh quán ăn.
+S 右边 的 房间 是 我 的。|Phòng bên phải là của tôi.
+S 车站 在 东边。|Bến xe ở phía đông.
+G 杯子在桌子___。|Cốc ở trên bàn.|上|下 里 外
+G 鞋在床___。|Giày ở dưới gầm giường.|下|上 外 前
+G 钱在书包___。|Tiền ở trong cặp.|里|上 下 外
+G 书店在学校的后___。|Hiệu sách ở phía sau trường.|边|个 里 在
+G 医院在银行___右边。|Bệnh viện ở bên phải ngân hàng.|的|了 吗 很
+G 左边___人是谁？|Người bên trái là ai?|的|了 吗 在
+G 他___房间里。|Anh ấy ở trong phòng.|在|是 有 很
+G 商店在学校旁___。|Cửa hàng ở cạnh trường.|边|上 里 下
+X 书上桌子在。|书在桌子上。|Vật + 在 + nơi chốn + phương vị.
+X 书店在后边学校的。|书店在学校的后边。|Địa điểm + 的 + phương vị.
+X 前边人的是我哥哥。|前边的人是我哥哥。|Phương vị + 的 + danh từ.
+## 04
+S 谁 是 你 的 同学？|Ai là bạn học của bạn?
+S 你 是 哪 国 人？|Bạn là người nước nào?
+S 你 今年 多 大？|Năm nay bạn bao nhiêu tuổi?
+S 这 个 字 怎么 读？|Chữ này đọc thế nào?
+S 你 要 什么？|Bạn muốn gì?
+S 你 去 哪儿？|Bạn đi đâu?
+S 你 有 多少 钱？|Bạn có bao nhiêu tiền?
+S 你 想 买 哪 本 书？|Bạn muốn mua quyển sách nào?
+S 现在 几 点？|Bây giờ mấy giờ?
+S 你 叫 什么 名字？|Bạn tên là gì?
+S 学校 在 哪里？|Trường ở đâu?
+S 你 喜欢 哪些 水果？|Bạn thích những loại quả nào?
+G ___是你的老师？|Ai là thầy giáo của bạn?|谁|哪儿 多少 怎么
+G 你是___国人？|Bạn là người nước nào?|哪|谁 多少 怎么
+G 你去___？|Bạn đi đâu?|哪儿|谁 多少 怎么
+G 这个汉字___写？|Chữ Hán này viết thế nào?|怎么|谁 多少 哪儿
+G 你们班有___学生？|Lớp bạn có bao nhiêu học sinh?|多少|什么时候 哪儿 怎么
+G 这是___？——这是手机。|Đây là gì?|什么|谁 哪儿 多少
+G 你今年___大？|Bạn bao nhiêu tuổi?|多|很 太 几个
+G 你有___个弟弟？——一个。|Bạn có mấy em trai?|几|哪儿 怎么 谁
+X 是谁你的同学吗？|谁是你的同学？|Câu có từ để hỏi không thêm 吗.
+X 你哪儿去？|你去哪儿？|哪儿 đứng sau 去.
+X 你叫名字什么？|你叫什么名字？|什么 đứng trước danh từ.
+## 06
+S 这 是 我 的 手机。|Đây là điện thoại của tôi.
+S 我 在 这儿，你 在 那儿。|Tôi ở đây, bạn ở kia.
+S 这些 是 我 的 书。|Những cái này là sách của tôi.
+S 那 是 王 老师。|Kia là thầy Vương.
+S 那些 学生 是 谁？|Những học sinh kia là ai?
+S 这 个 房间 很 大。|Căn phòng này rất to.
+S 有 的 人 喝 茶，有 的 人 喝 水。|Có người uống trà, có người uống nước.
+S 请 坐 那儿。|Mời ngồi đằng kia.
+S 那 本 书 是 谁 的？|Quyển sách kia của ai?
+S 别 的 东西 我 不 要。|Đồ khác tôi không lấy.
+S 这里 有 很 多 人。|Ở đây có rất đông người.
+S 那个 商店 在 哪儿？|Cửa hàng kia ở đâu?
+G ___是我妈妈。（gần người nói）|Đây là mẹ tôi.|这|那 这儿 哪
+G ___是我的学校。（xa người nói）|Kia là trường tôi.|那|这 哪 那儿
+G ___些书是新的。（gần）|Những quyển sách này mới.|这|那 哪 很
+G 我在___，你过来吧。|Tôi ở đây, bạn qua đây đi.|这儿|那儿 哪儿 那些
+G ___的人喜欢茶，有的人喜欢咖啡。|Có người thích trà, có người thích cà phê.|有|这 那 别
+G 这个不好看，我看看___的。|Cái này không đẹp, tôi xem cái khác.|别|这 有 哪
+G 那___人是医生。|Người kia là bác sĩ.|个|本 间 页
+G ___些人是我的同学。（xa）|Những người kia là bạn học tôi.|那|这 哪 别
+X 这些是书我的。|这些是我的书。|Định ngữ đứng trước danh từ.
+X 那本个书是我的。|那本书是我的。|Chỉ dùng một lượng từ.
+X 我这儿在。|我在这儿。|在 + nơi chốn.
+## 10
+S 我们 都 是 学生。|Chúng tôi đều là học sinh.
+S 我 和 妹妹 一起 去 学校。|Tôi và em gái cùng đi học.|妹妹和我一起去学校
+S 他们 都 不 是 学生。|Họ đều không phải học sinh.
+S 我们 一起 吃饭 吧。|Chúng ta cùng ăn cơm nhé.
+S 大家 都 很 高兴。|Mọi người đều rất vui.
+S 我 跟 他 一起 工作。|Tôi làm việc cùng anh ấy.
+S 这些 书 都 很 好。|Những quyển sách này đều hay.
+S 爸爸 妈妈 都 喜欢 茶。|Bố mẹ đều thích trà.|妈妈爸爸都喜欢茶
+S 我们 不 都 是 中国人。|Chúng tôi không phải đều là người Trung Quốc.
+S 你 和 我 一块儿 走 吧。|Bạn đi cùng tôi nhé.
+S 学生们 都 在 教室。|Học sinh đều ở trong lớp.
+S 他们 都 没 来。|Họ đều không đến.
+G 我们___是越南人。|Chúng tôi đều là người Việt Nam.|都|很 太 个
+G 我跟朋友___去看电影。|Tôi cùng bạn đi xem phim.|一起|一下 一点 一共
+G 他们都___喝咖啡。|Họ đều không uống cà phê.|不|别了 很 太
+G 爸爸妈妈___很忙。|Bố mẹ đều rất bận.|都|一起是 个 是
+G 我___妹妹一起学习。|Tôi học cùng em gái.|和|都 很 的
+G 咱们一___儿吃吧。|Chúng ta ăn cùng nhau đi.|块|个 本 页
+G 同学们都___来。|Các bạn đều không đến.|没|很 太 吗
+G 这三个菜___很好吃。|Ba món này đều ngon.|都|一起 个 是
+X 都我们是学生。|我们都是学生。|都 đứng sau chủ ngữ.
+X 我一起和妹妹去学校。|我和妹妹一起去学校。|和 + người + 一起 + động từ.
+X 他们是都老师。|他们都是老师。|都 đứng trước động từ 是.
+## 15
+S 他 从 北京 来。|Anh ấy từ Bắc Kinh đến.
+S 从 我 家 到 学校 不 远。|Từ nhà tôi đến trường không xa.
+S 我 从 八 点 到 十二 点 上课。|Tôi học từ 8 giờ đến 12 giờ.
+S 你 从 哪里 来？|Bạn từ đâu đến?
+S 妈妈 从 商店 回家。|Mẹ từ cửa hàng về nhà.
+S 从 这儿 到 车站 很 近。|Từ đây đến bến xe rất gần.
+S 我们 从 明天 开始 学习。|Chúng tôi bắt đầu học từ ngày mai.
+S 她 从 学校 去 医院。|Cô ấy từ trường đến bệnh viện.
+S 爸爸 从 中国 回来 了。|Bố từ Trung Quốc về rồi.
+S 从 一 号 到 五 号 放假。|Nghỉ từ mùng 1 đến mùng 5.
+S 老师 从 外面 进来。|Thầy giáo từ ngoài vào.
+S 从 星期一 到 星期五 我 很 忙。|Từ thứ Hai đến thứ Sáu tôi rất bận.
+G 我___越南来。|Tôi từ Việt Nam đến.|从|在 到 跟
+G 从学校___我家很近。|Từ trường đến nhà tôi rất gần.|到|从 在 跟
+G 她从九点___十点看书。|Cô ấy đọc sách từ 9 đến 10 giờ.|到|从 在 跟
+G ___哪儿来？|Từ đâu đến?|从|到 在 跟
+G 爸爸从公司___来了。|Bố từ công ty về rồi.|回|去 从 到
+G 从现在开___，我不喝酒。|Từ bây giờ tôi không uống rượu.|始|到 在 了
+G 从北京到上海很___。|Từ Bắc Kinh đến Thượng Hải rất xa.|远|高 忙 饿
+G 他___医院走到车站。|Anh ấy đi bộ từ bệnh viện đến bến xe.|从|跟 和 很
+X 他来从北京。|他从北京来。|从 + nơi chốn đứng trước động từ.
+X 到我家从学校不远。|从我家到学校不远。|从 A 到 B.
+X 我上课从八点到十二点了吗的。|我从八点到十二点上课。|Cụm 从…到… đứng trước động từ.
+## 16
+S 我 在 学校 学习 汉语。|Tôi học tiếng Hán ở trường.
+S 他 不 在 医院 工作。|Anh ấy không làm việc ở bệnh viện.
+S 我 想 在 家 看 电视。|Tôi muốn xem tivi ở nhà.
+S 妈妈 在 房间 里 睡觉。|Mẹ ngủ trong phòng.
+S 我们 在 饭店 吃饭。|Chúng tôi ăn cơm ở quán.
+S 你 在 哪儿 工作？|Bạn làm việc ở đâu?
+S 她 没 在 图书馆 看 书。|Cô ấy không đọc sách ở thư viện.
+S 学生 在 教室 里 写 汉字。|Học sinh viết chữ Hán trong lớp.
+S 爸爸 在 商店 买 东西。|Bố mua đồ ở cửa hàng.
+S 我 要 在 这儿 等 他。|Tôi muốn đợi anh ấy ở đây.
+S 弟弟 在 外面 玩儿。|Em trai chơi ở ngoài.
+S 你 能 在 那儿 打 电话。|Bạn có thể gọi điện ở đằng kia.
+G 他___医院工作。|Anh ấy làm việc ở bệnh viện.|在|从 是 跟
+G 我在家___书。|Tôi đọc sách ở nhà.|看|是 很 喝
+G 她___在学校吃饭。|Cô ấy không ăn ở trường.|不|别了 很 太
+G 你在___学习汉语？|Bạn học tiếng Hán ở đâu?|哪儿|吗 很 什么时
+G 我想___家睡觉。|Tôi muốn ngủ ở nhà.|在|是 从 跟
+G 妈妈在房间___看电视。|Mẹ xem tivi trong phòng.|里|从 到 很
+G 昨天我___在家吃饭。|Hôm qua tôi không ăn ở nhà.|没|别 很 太
+G 我们在饭店___饭。|Chúng tôi ăn cơm ở quán.|吃|喝 看 写
+X 我学习汉语在学校。|我在学校学习汉语。|在 + nơi chốn đứng trước động từ.
+X 他在不医院工作。|他不在医院工作。|不 đứng trước 在.
+X 我在家想看电视了在。|我想在家看电视。|想 + 在 + nơi chốn + động từ.
+## 17
+S 我 跟 朋友 去 看 电影。|Tôi đi xem phim với bạn.
+S 我 和 同学 一起 去 图书馆。|Tôi cùng bạn học đến thư viện.|同学和我一起去图书馆
+S 我 不 跟 他 玩儿。|Tôi không chơi với anh ấy.
+S 她 跟 老师 说 汉语。|Cô ấy nói tiếng Hán với thầy giáo.
+S 我 想 跟 你 一起 去。|Tôi muốn đi cùng bạn.
+S 弟弟 要 和 爸爸 去 商店。|Em trai muốn đi cửa hàng với bố.
+S 你 会 跟 我 喝 茶 吗？|Bạn sẽ uống trà với tôi chứ?
+S 妈妈 和 阿姨 打 电话。|Mẹ gọi điện với cô.
+S 我 跟 哥哥 学习 中文。|Tôi học tiếng Trung cùng anh trai.
+S 他 不想 和 我 说话。|Anh ấy không muốn nói chuyện với tôi.
+S 请 跟 我 来。|Mời đi theo tôi.
+S 我 和 她 一起 做 饭。|Tôi cùng cô ấy nấu cơm.
+G 我___朋友一起吃饭。|Tôi ăn cơm cùng bạn.|跟|从 在 到
+G 她___我说话。|Cô ấy nói chuyện với tôi.|和|从 到 很
+G 我跟他一___去。|Tôi đi cùng anh ấy.|起|个 下 共
+G 我___跟他玩儿。|Tôi không chơi với anh ấy.|不|别了 很 太
+G 我想___你去。|Tôi muốn đi với bạn.|跟|从 在 到
+G 请跟我___。|Mời đi theo tôi.|来|很 是 了吗
+G 你跟___一起住？——跟爸爸妈妈。|Bạn ở cùng ai?|谁|吗 很 哪儿
+G 他跟老师___汉语。|Anh ấy học tiếng Hán với thầy.|学|喝 吃 买
+X 我去看电影跟朋友。|我跟朋友去看电影。|跟 + người đứng trước động từ.
+X 我跟他不玩儿了跟。|我不跟他玩儿。|不 đứng trước 跟.
+X 我一起同学和去图书馆。|我和同学一起去图书馆。|和 + người + 一起.
+## 34
+S 请 进！|Mời vào!
+S 别 走！|Đừng đi!
+S 我们 走 吧。|Chúng ta đi thôi.
+S 请 你 坐。|Mời bạn ngồi.
+S 不要 说话！|Đừng nói chuyện!
+S 快 吃！|Ăn nhanh lên!
+S 请 喝 茶。|Mời uống trà.
+S 别 看 电视 了。|Đừng xem tivi nữa.
+S 快 起床 吧！|Mau dậy đi!
+S 请 再 说 一 次。|Xin nói lại lần nữa.
+S 上课 了，不要 睡觉。|Vào học rồi, đừng ngủ.
+S 你 先 吃 吧。|Bạn ăn trước đi.
+G ___进！|Mời vào!|请|别吗 很 是
+G ___走，再坐一下。|Đừng đi, ngồi thêm chút.|别|请 很 快
+G 我们走___。|Chúng ta đi thôi.|吧|吗 的 个
+G ___说话，老师来了。|Đừng nói chuyện, thầy đến rồi.|不要|请 快 很
+G ___点儿，要下雨了！|Nhanh lên, sắp mưa rồi!|快|别 请 很
+G ___喝水。|Mời uống nước.|请|别 快吗 很
+G 别哭___。|Đừng khóc nữa.|了|吗 呢 个
+G 太晚了，你回家___。|Muộn quá rồi, bạn về nhà đi.|吧|吗过 的 个
+X 进请！|请进！|请 đứng trước động từ.
+X 走别！|别走！|别 đứng trước động từ.
+X 我们吧走。|我们走吧。|吧 đứng cuối câu.
+## 46
+S 请问，洗手间 在 哪儿？|Xin hỏi, nhà vệ sinh ở đâu?
+S 去 机场 怎么 走？|Đến sân bay đi thế nào?
+S 从 这儿 到 火车站 有 多 远？|Từ đây đến ga bao xa?
+S 你 去 哪儿？|Bạn đi đâu?
+S 你 怎么 去 学校？|Bạn đến trường bằng gì?
+S 医院 在 哪里？|Bệnh viện ở đâu?
+S 去 超市 坐 几 路 车？|Đến siêu thị đi xe số mấy?
+S 到 北京站 有 几 站？|Đến ga Bắc Kinh mấy trạm?
+S 我们 几 点 走？|Chúng ta đi lúc mấy giờ?
+S 你 家 在 什么 地方？|Nhà bạn ở chỗ nào?
+S 去 银行 怎么 去？|Đến ngân hàng đi thế nào?
+S 你 什么时候 回来？|Khi nào bạn về?
+G 书店在___？——在那边。|Hiệu sách ở đâu?|哪儿|谁 多少 什么
+G 去车站___走？|Đến bến xe đi thế nào?|怎么|什么 谁 多少
+G 从这儿到学校有___远？|Từ đây đến trường bao xa?|多|很 几个 太
+G 坐___路车？——坐三路。|Đi xe số mấy?|几|多 哪儿 谁
+G 你___时候去？|Khi nào bạn đi?|什么|怎么样 多少 哪儿
+G 你去___？——我去超市。|Bạn đi đâu?|哪里|谁 多少 怎么
+G 你___去北京？——坐飞机。|Bạn đến Bắc Kinh bằng gì?|怎么|什么 谁 多少
+G ___问，银行在哪儿？|Xin hỏi, ngân hàng ở đâu?|请|很 是 别
+X 洗手间哪儿在？|洗手间在哪儿？|在 + 哪儿.
+X 去机场走怎么？|去机场怎么走？|怎么 đứng trước động từ.
+X 你去哪儿吗？|你去哪儿？|Câu có từ để hỏi không thêm 吗.

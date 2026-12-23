@@ -1,14 +1,14 @@
 // Tập viết chữ Hán, chữ Nhật: vẽ tay rồi so hình với chữ mẫu.
-// Chữ Hán chấm từng nét theo thứ tự (netchu.js); chữ chưa có dữ liệu thì so hình dáng.
+// Chữ Hán: viết xong cả chữ mới chấm theo thứ tự nét (netchu.js); chữ chưa có dữ liệu thì so hình dáng.
 import { glyph as hinh } from './icons.js';
 import { beep } from './am.js';
 import { record } from './kho.js';
 import { burst } from './fx.js';
 import { esc } from './md.js';
-import { speak } from './doc.js';
+import { speak, chiChu } from './doc.js';
 import { get, set } from './caidat.js';
 import { langOf } from './tudien.js';
-import { loadStrokes, medians, writer } from './netchu.js';
+import { loadStrokes, medians, gradeStrokes } from './netchu.js';
 
 const N = 64;
 const FONT = '"KaiTi","STKaiti","Kaiti SC","Yu Mincho","Microsoft YaHei","Noto Sans CJK SC",serif';
@@ -164,7 +164,8 @@ function grid(g) {
   g.setLineDash([]);
 }
 
-// Đã hiện kết quả rồi, người học bấm ✓ hoặc ✗ để chốt.
+// Đã hiện kết quả rồi, người học bấm ✓ hoặc ✗ để chốt; chốt xong tự sang chữ tiếp.
+const CHO = 250; // đủ để thấy mình vừa chọn gì
 function judge(note, canvas, info, onPick) {
   note.innerHTML = `<p>${info}</p><div class="judge"><button class="mark yes" aria-label="Đúng">✓</button><button class="mark no" aria-label="Sai">✗</button></div>`;
   const buttons = [...note.querySelectorAll('.mark')];
@@ -180,12 +181,13 @@ function judge(note, canvas, info, onPick) {
 const faintLabel = (on) => `Nét mờ: ${on ? 'bật' : 'tắt'}`;
 const numberLabel = (on) => `Số nét: ${on ? 'bật' : 'tắt'}`;
 
-// Bảng viết có chấm thứ tự nét. guide: chế độ đồ theo (nét mờ tắt, bật được).
-// blind: đang trả lời bài, không gợi ý, không số nét, sai 3 lần thì dừng.
+// Bảng viết chữ có dữ liệu nét: viết hết rồi bấm chấm, ra phần trăm. guide: chế độ đồ theo (nét mờ tắt, bật được).
+// blind: đang trả lời bài, không gợi ý, không số nét.
 function strokePad(box, data, { guide, blind, onPass }) {
   box.innerHTML = `<p class="stroke-count"></p><div class="padwrap"><canvas class="pad" width="${SIDE}" height="${SIDE}" aria-label="Bảng viết chữ"></canvas></div>
     <div class="pad-note" aria-live="polite"></div>
-    <div class="chips pad-tools">${blind ? '<button class="chip" data-do="give">Bỏ chữ này</button>' : '<button class="chip" data-do="faint"></button><button class="chip" data-do="number"></button><button class="chip" data-do="watch">▶ Xem thứ tự nét</button><button class="chip" data-do="hint">✦ Gợi ý nét</button><button class="chip" data-do="clear">↺ Viết lại</button>'}</div>`;
+    <div class="chips pad-tools">${blind ? '' : '<button class="chip" data-do="faint"></button><button class="chip" data-do="number"></button><button class="chip" data-do="watch">▶ Xem thứ tự nét</button><button class="chip" data-do="hint">✦ Gợi ý nét</button>'}<button class="chip" data-do="undo">↶ Xóa nét</button><button class="chip" data-do="clear">⌫ Viết lại</button></div>
+    <button class="big" data-do="check">Chấm chữ</button>`;
   let show = !blind && guide && get('netmo') === 'bat';
   let over = false;
   const faint = box.querySelector('[data-do="faint"]');
@@ -193,14 +195,14 @@ function strokePad(box, data, { guide, blind, onPass }) {
   let numbers = !blind && get('sonet') === 'bat';
   const number = box.querySelector('[data-do="number"]');
   if (number) number.textContent = numberLabel(numbers);
-  let kept = []; let bad = [];
+  let drawn = []; let result = null;
   const canvas = box.querySelector('canvas');
   const g = canvas.getContext('2d');
   const note = box.querySelector('.pad-note');
   const lines = medians(data);
   const shapes = data.strokes.map((d) => new Path2D(d));
-  let state; let misses; let tries; let helped; let live; let anim = 0; let flash = -1;
-  const reset = () => { cancelAnimationFrame(anim); anim = 0; over = false; kept = []; bad = []; state = writer(lines); misses = 0; tries = 0; helped = false; live = null; flash = -1; note.textContent = ''; paint(); };
+  let helped; let live; let anim = 0; let flash = -1;
+  const reset = () => { cancelAnimationFrame(anim); anim = 0; over = false; drawn = []; result = null; helped = false; live = null; flash = -1; note.textContent = ''; box.querySelector('.pad-tools').hidden = false; box.querySelector('[data-do="check"]').hidden = false; paint(); };
   // vẽ hình nét theo dữ liệu chữ
   const shape = (i, color) => {
     g.save();
@@ -223,22 +225,20 @@ function strokePad(box, data, { guide, blind, onPass }) {
   function paint() {
     grid(g);
     if (show || over) shapes.forEach((_, i) => shape(i, 'rgba(140,100,60,.22)'));
-    // khi đã xong: chữ chuẩn mờ bên dưới, nét tay của người học đè lên để so
-    if (over) {
-      kept.forEach((s) => line(s, 10, '#3b2416'));
-      bad.forEach((s) => line(s, 6, 'rgba(194,59,46,.75)'));
-    } else for (let i = 0; i < state.next; i++) shape(i, '#3b2416');
+    // khi đã chấm: chữ chuẩn mờ bên dưới, nét tay đè lên; nét sai tô đỏ
+    drawn.forEach((s, i) => line(s, 10, result && result.marks[i] !== 'ok' ? '#c23b2e' : '#3b2416'));
     if (!over && flash >= 0 && flash < shapes.length) shape(flash, 'rgba(232,87,63,.75)');
-    if (numbers && !over && !state.done && (show || flash >= 0)) {
-      const [x, y] = px(lines[state.next])[0];
+    // số của nét kế tiếp, chỉ khi bật số nét và đang thấy nét mờ hoặc gợi ý
+    if (numbers && !over && drawn.length < shapes.length && (show || flash >= 0)) {
+      const [x, y] = px(lines[drawn.length])[0];
       g.fillStyle = '#c23b2e';
       g.beginPath(); g.arc(x, y, 11, 0, 7); g.fill();
       g.fillStyle = '#fff';
       g.font = '14px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
-      g.fillText(state.next + 1, x, y + 1);
+      g.fillText(drawn.length + 1, x, y + 1);
     }
     if (live) line(live, 10, '#8a4a22');
-    box.querySelector('.stroke-count').textContent = !numbers ? '' : state.done ? `Đủ ${shapes.length} nét` : `Nét ${state.next + 1}/${shapes.length}`;
+    box.querySelector('.stroke-count').textContent = numbers && !over ? `Đã viết ${drawn.length}/${shapes.length} nét` : '';
   }
   // diễn lại cả chữ, từng nét một theo đúng chiều
   function watch() {
@@ -254,7 +254,7 @@ function strokePad(box, data, { guide, blind, onPass }) {
       grid(g);
       shapes.forEach((_, i) => shape(i, 'rgba(140,100,60,.22)'));
       for (let i = 0; i < Math.min(at, shapes.length); i++) shape(i, '#3b2416');
-      if (at >= shapes.length) { anim = 0; note.textContent = 'Giờ đến lượt bạn viết.'; setTimeout(() => { if (canvas.isConnected && !anim && !state.next) paint(); }, 700); return; }
+      if (at >= shapes.length) { anim = 0; note.textContent = 'Giờ đến lượt bạn viết.'; setTimeout(() => { if (canvas.isConnected && !anim && !drawn.length) paint(); }, 700); return; }
       const pts = px(lines[at]);
       const total = pts.slice(1).reduce((n, p, i) => n + Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1]), 0);
       g.save();
@@ -267,13 +267,22 @@ function strokePad(box, data, { guide, blind, onPass }) {
     };
     anim = requestAnimationFrame(frame);
   }
-  function finish(gaveUp) {
-    if (over) return;
+  // chấm một lần cho cả chữ
+  function finish() {
+    if (over || anim) return;
+    if (!drawn.length) { note.textContent = 'Bạn chưa viết gì.'; return; }
+    result = gradeStrokes(drawn.map((s) => s.map(([x, y]) => [(x * 100) / SIDE, (y * 100) / SIDE])), lines);
     over = true;
+    flash = -1;
     paint();
-    if (blind) box.querySelector('.pad-tools').hidden = true;
-    const why = gaveUp ? 'Bạn đã bỏ chữ này' : misses ? `Sai ${misses} lần` : 'Không sai lần nào';
-    judge(note, canvas, helped ? `${why} · có xem gợi ý` : why, onPass);
+    box.querySelector('.pad-tools').hidden = true;
+    box.querySelector('[data-do="check"]').hidden = true;
+    const count = (kind) => result.marks.filter((m) => m === kind).length;
+    const why = [`${result.right}/${result.total} nét đúng`,
+      count('thutu') && `${count('thutu')} nét sai thứ tự`, count('nguoc') && `${count('nguoc')} nét ngược chiều`, count('sai') && `${count('sai')} nét sai hình`,
+      drawn.length < result.total && `thiếu ${result.total - drawn.length} nét`, drawn.length > result.total && `thừa ${drawn.length - result.total} nét`,
+      helped && 'có xem gợi ý'].filter(Boolean).join(' · ');
+    judge(note, canvas, `<b>Đúng ${result.pct}%</b><br>${why}`, onPass);
   }
   const point = (e) => {
     const r = canvas.getBoundingClientRect();
@@ -281,7 +290,8 @@ function strokePad(box, data, { guide, blind, onPass }) {
   };
   canvas.addEventListener('pointerdown', (e) => {
     e.preventDefault();
-    if (anim || over || state.done) return;
+    if (anim || over) return;
+    note.textContent = '';
     canvas.setPointerCapture(e.pointerId);
     live = [point(e)];
     paint();
@@ -290,29 +300,15 @@ function strokePad(box, data, { guide, blind, onPass }) {
   canvas.addEventListener('pointercancel', () => { live = null; paint(); });
   canvas.addEventListener('pointerup', () => {
     if (!live) return;
-    const stroke = live.map(([x, y]) => [(x * 100) / SIDE, (y * 100) / SIDE]);
+    drawn.push(live);
     live = null;
-    const got = state.add(stroke);
-    if (got === 'ok') {
-      kept.push(px(stroke));
-      tries = 0; flash = -1; note.textContent = '';
-      beep([660, 990]);
-      paint();
-      if (state.done) finish();
-      return;
-    }
-    bad.push(px(stroke));
-    misses += 1; tries += 1;
-    beep([196, 147]);
-    note.textContent = got === 'nguoc' ? 'Đúng nét nhưng ngược chiều.' : got.sau ? (numbers ? `Đó là nét thứ ${got.sau}, chưa tới lượt.` : 'Nét này chưa tới lượt.') : 'Chưa đúng nét này.';
-    if (!blind && tries >= 3) { flash = state.next; helped = true; }
-    if (blind && misses > 2) { paint(); finish(); return; }
-    canvas.classList.remove('miss'); void canvas.offsetWidth; canvas.classList.add('miss');
+    flash = -1;
     paint();
   });
   box.querySelectorAll('[data-do]').forEach((b) => b.addEventListener('click', () => {
     if (b.dataset.do === 'clear') reset();
-    if (b.dataset.do === 'give') finish(true);
+    if (b.dataset.do === 'undo' && !over) { drawn.pop(); paint(); }
+    if (b.dataset.do === 'check') finish();
     if (b.dataset.do === 'number') { numbers = !numbers; b.textContent = numberLabel(numbers); set('sonet', numbers ? 'bat' : 'tat'); if (!anim) paint(); }
     if (b.dataset.do === 'faint') {
       show = !show;
@@ -322,7 +318,7 @@ function strokePad(box, data, { guide, blind, onPass }) {
       if (!anim) paint();
     }
     if (b.dataset.do === 'watch') watch();
-    if (b.dataset.do === 'hint' && !over && !state.done && !anim) { flash = state.next; helped = true; paint(); }
+    if (b.dataset.do === 'hint' && !over && !anim && drawn.length < shapes.length) { flash = drawn.length; helped = true; paint(); }
   }));
   reset();
 }
@@ -417,26 +413,23 @@ export function answerPad(chars, got, onDone) {
   pop.id = 'viet-pop';
   pop.setAttribute('role', 'dialog');
   pop.setAttribute('aria-label', 'Viết tay để trả lời');
-  pop.innerHTML = `<div class="card sheet"><button class="key close" aria-label="Đóng">${hinh('dong')}</button><p class="word"></p><div class="slot"></div><button class="big next" hidden></button></div>`;
+  pop.innerHTML = `<div class="card sheet"><button class="key close" aria-label="Đóng">${hinh('dong')}</button><p class="word"></p><div class="slot"></div></div>`;
   document.body.append(pop);
   const slot = pop.querySelector('.slot');
-  const next = pop.querySelector('.next');
   const title = () => { pop.querySelector('.word').textContent = chars.map((c, i) => (got[i] === undefined ? '□' : got[i] ? c : '✗')).join(' '); };
   const open = () => {
-    next.hidden = true;
     title();
     pad(slot, chars[got.length], {
       blind: true,
       onPass: (ok) => {
         got.push(ok);
         title();
-        next.textContent = got.length < chars.length ? 'Chữ tiếp ▶' : 'Xong ▶';
-        next.hidden = false;
-        if (got.length === chars.length) onDone();
+        const last = got.length === chars.length;
+        if (last) onDone();
+        setTimeout(() => { if (!pop.isConnected) return; if (last) closePad(); else open(); }, CHO);
       },
     });
   };
-  next.addEventListener('click', () => (got.length < chars.length ? open() : closePad()));
   pop.addEventListener('click', (e) => { if (e.target === pop || e.target.closest('.close')) closePad(); });
   open();
 }
@@ -457,7 +450,14 @@ export function openPad(word, entry) {
   const slot = pop.querySelector('.slot');
   const open = (i) => {
     pop.querySelectorAll('.which button').forEach((b) => b.classList.toggle('on', +b.dataset.i === i));
-    pad(slot, chars[i], { guide: true });
+    pad(slot, chars[i], {
+      guide: true,
+      onPass: () => setTimeout(() => {
+        // đóng rồi hoặc đã bấm sang chữ khác thì thôi
+        if (!pop.isConnected || pop.querySelector('.which .on')?.dataset.i !== String(i)) return;
+        if (i + 1 < chars.length) open(i + 1); else closePad();
+      }, CHO),
+    });
   };
   pop.addEventListener('click', (e) => {
     if (e.target === pop || e.target.closest('.close')) closePad();
@@ -486,7 +486,6 @@ export function startWriting(box, { deck, words, back, guide }) {
     if (!box.isConnected) return;
     const w = word();
     const chars = writable(w.word);
-    let passed = false;
     box.innerHTML = `<header class="top"><a class="key" href="${back}" aria-label="Thoát">${hinh('dong')}</a>
       <div class="prog"><b style="width:${(at / words.length) * 100}%"></b></div><span class="count">${at + 1}/${words.length}</span></header>
       <section class="card ask writing">
@@ -497,16 +496,17 @@ export function startWriting(box, { deck, words, back, guide }) {
         <div class="slot"></div>
         <button class="big plain skip">Bỏ qua chữ này</button>
       </section>`;
-    box.querySelector('.say').addEventListener('click', () => speak(w.word, langOf(w.word), 0.85));
+    box.querySelector('.say').addEventListener('click', () => speak(chiChu(w.word), langOf(w.word), 0.85));
     const skip = box.querySelector('.skip');
-    skip.addEventListener('click', () => { if (!passed) missed = true; next(); });
-    pad(box.querySelector('.slot'), chars[char], {
+    skip.addEventListener('click', () => { missed = true; next(); });
+    const slot = box.querySelector('.slot');
+    pad(slot, chars[char], {
       guide,
       onPass: (ok) => {
-        if (!ok && !passed) missed = true;
-        passed = true;
-        skip.textContent = at + 1 === words.length && char + 1 === chars.length ? 'Xem kết quả ▶' : 'Tiếp ▶';
-        skip.classList.remove('plain');
+        if (!ok) missed = true;
+        skip.disabled = true;
+        // đã thoát màn viết thì không nhảy tiếp
+        setTimeout(() => { if (slot.isConnected) next(); }, CHO);
       },
     });
     scrollTo(0, 0);

@@ -480,7 +480,7 @@ function draw(t) {
   const s = { W, H, rect, disc, t, lang: get('tieng') };
   const look = theme();
   const rest = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
-  SCENES[look](s, Math.round(H * 0.37), night, rest);
+  SCENES[look]?.(s, Math.round(H * 0.37), night, rest);
   const mono = look === 'may' ? LOOK.may[night ? 'toi' : 'sang'].shade[2] : '';
   weather(s, mono);
 }

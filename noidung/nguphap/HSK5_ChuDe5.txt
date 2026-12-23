@@ -1,0 +1,336 @@
+## 1
+S 你 不要 过于 紧张。|Bạn đừng quá căng thẳng.
+S 他 过于 自信 了。|Anh ấy tự tin thái quá.
+S 父母 对 孩子 过于 严格。|Cha mẹ quá nghiêm với con.
+S 这个 问题 不必 过于 担心。|Vấn đề này không cần lo quá.
+S 她 过于 相信 别人。|Cô ấy quá tin người.
+S 过于 劳累 对 身体 不好。|Lao lực quá không tốt.
+S 价格 过于 高，很难 卖出去。|Giá cao quá khó bán.
+S 他 说话 过于 直接。|Anh ấy nói thẳng quá.
+S 房间 过于 安静，让人 害怕。|Phòng im quá gây sợ.
+S 不要 过于 依赖 手机。|Đừng quá phụ thuộc điện thoại.
+S 这样 做 过于 冒险。|Làm thế quá mạo hiểm.
+S 天气 过于 干燥。|Trời khô quá.
+G 你别___于着急。|Bạn đừng vội quá.|过|果 国 锅
+G 他过___谨慎，错过了机会。|Cẩn trọng quá nên lỡ cơ hội.|于|与 鱼 雨
+G 对孩子不能过于宠___。|Không được quá chiều con.|爱|哎 唉 癌
+G 这件衣服颜色过于鲜___。|Áo màu quá chói.|艳|眼 严 言
+G 过于节___有时也不好。|Tiết kiệm quá đôi khi không tốt.|省|声 胜 生
+G 问题过于复___，一时说不清。|Phức tạp quá, nói không rõ ngay.|杂|咱 砸 扎
+G 他过于乐___，没有做准备。|Lạc quan quá, không chuẩn bị.|观|关 官 馆
+G 过于追___完美会很累。|Cầu toàn quá sẽ mệt.|求|球 秋 丘
+X 你别紧张过于。|你别过于紧张。|过于 đứng trước tính từ/động từ.
+X 他过于很自信。|他过于自信。|Không dùng 很 sau 过于.
+X 他于过自信。|他过于自信。|Từ đúng là 过于.
+## 2
+S 雨后 的 空气 格外 新鲜。|Không khí sau mưa trong lành lạ thường.
+S 今天 天气 格外 好。|Hôm nay trời đẹp khác thường.
+S 节日里 街上 格外 热闹。|Ngày lễ đường phố náo nhiệt hẳn.
+S 她 今天 显得 格外 漂亮。|Hôm nay cô ấy xinh hẳn ra.|今天 她 显得 格外 漂亮。
+S 离家 久了，格外 想 妈妈。|Xa nhà lâu, nhớ mẹ da diết.
+S 晚上 的 校园 格外 安静。|Buổi tối sân trường yên tĩnh lạ.
+S 见到 老朋友，他 格外 高兴。|Gặp bạn cũ anh ấy vui đặc biệt.
+S 过马路 要 格外 小心。|Qua đường phải đặc biệt cẩn thận.
+S 这次 的 月亮 格外 圆。|Trăng lần này tròn lạ.
+S 冬天 的 阳光 格外 温暖。|Nắng đông ấm áp lạ.
+S 老师 对 他 格外 关心。|Thầy quan tâm nó đặc biệt.
+S 这个 孩子 格外 懂事。|Đứa bé này đặc biệt hiểu chuyện.
+G 雪后的世界___外安静。|Sau tuyết thế giới yên lạ.|格|各 个 隔
+G 春天的花开得格___美丽。|Hoa xuân đẹp lạ thường.|外|内 上 中
+G 路滑，开车要格外小___。|Đường trơn, lái phải hết sức cẩn thận.|心|新 信 欣
+G 今晚的星星格外明___。|Sao tối nay sáng lạ.|亮|两 辆 量
+G 收到礼物，她格外开___。|Nhận quà cô ấy vui lắm.|心|新 信 欣
+G 爬到山顶，风景格外壮___。|Lên đỉnh, cảnh hùng vĩ lạ.|观|关 官 馆
+G 生病时，格外需要家人的照___。|Lúc ốm càng cần người nhà chăm.|顾|故 固 古
+G 考试前他格外用___。|Trước thi anh ấy đặc biệt chăm.|功|工 公 攻
+X 空气新鲜格外。|空气格外新鲜。|格外 đứng trước tính từ.
+X 天气很格外好。|天气格外好。|Không dùng 很 với 格外.
+X 外格高兴。|格外高兴。|Từ đúng là 格外.
+## 3
+S 中秋节 的 月亮 分外 明亮。|Trăng Trung thu sáng đặc biệt.
+S 雨后 的 树叶 分外 绿。|Lá sau mưa xanh lạ.
+S 仇人 见面，分外 眼红。|Kẻ thù gặp nhau, mắt càng đỏ.
+S 久别 重逢，分外 亲热。|Xa lâu gặp lại, càng thân thiết.
+S 雪中 的 红花 分外 好看。|Hoa đỏ trong tuyết đẹp lạ.
+S 今年 春节 分外 热闹。|Tết năm nay náo nhiệt đặc biệt.
+S 听到 家乡话，觉得 分外 亲切。|Nghe tiếng quê thấy thân thương lạ.
+S 秋天 的 天空 分外 高。|Trời thu cao vời.
+S 夜 深了，四周 分外 安静。|Đêm khuya xung quanh im lạ.
+S 她 穿上 新衣服，分外 精神。|Mặc áo mới trông tươi tắn hẳn.
+S 胜利 的 消息 让人 分外 激动。|Tin thắng khiến người xúc động đặc biệt.
+S 冬夜 里 的 灯光 分外 温暖。|Ánh đèn đêm đông ấm lạ.
+G 阳光下，湖水___外清。|Dưới nắng hồ trong lạ.|分|份 粉 纷
+G 节日的夜晚分___美丽。|Đêm lễ đẹp lạ.|外|内 上 中
+G 多年不见，他们分外亲___。|Lâu không gặp, càng thân.|热|饿 渴 高
+G 雪后的早晨分外寒___。|Sáng sau tuyết lạnh lạ.|冷|愣 棱 另
+G 远离家乡的人，过节时分外想___。|Người xa quê ngày lễ càng nhớ nhà.|家|加 佳 夹
+G 枫叶到了秋天分外红___。|Lá phong mùa thu đỏ rực.|艳|眼 严 言
+G 能再见到恩师，我分外感___。|Gặp lại thầy tôi vô cùng cảm động.|动|懂 冬 东
+G 清晨的鸟叫声分外清___。|Tiếng chim sáng trong trẻo lạ.|脆|催 翠 崔
+X 月亮明亮分外。|月亮分外明亮。|分外 đứng trước tính từ.
+X 分外很热闹。|分外热闹。|Không dùng 很 với 分外.
+X 外分安静。|分外安静。|Từ đúng là 分外.
+## 4
+S 他 不时 看 手表。|Anh ấy chốc chốc nhìn đồng hồ.
+S 窗外 不时 传来 鸟叫声。|Ngoài cửa sổ thỉnh thoảng vọng tiếng chim.
+S 她 不时 抬头 看看 我。|Cô ấy chốc chốc ngẩng nhìn tôi.
+S 天上 不时 有 飞机 飞过。|Trời lúc lúc có máy bay qua.
+S 观众 不时 发出 笑声。|Khán giả chốc chốc cười.
+S 老人 不时 咳嗽 几声。|Ông cụ lâu lâu ho vài tiếng.
+S 他 一边 走，一边 不时 回头。|Vừa đi vừa chốc chốc ngoái lại.
+S 电话 不时 响起来。|Điện thoại lúc lúc lại reo.
+S 路上 不时 能 看到 小动物。|Trên đường thỉnh thoảng thấy thú nhỏ.
+S 她 不时 停下来 拍照。|Cô ấy chốc chốc dừng chụp ảnh.
+S 会议中 不时 有人 提问。|Trong họp thỉnh thoảng có người hỏi.
+S 孩子 不时 跑过来 找 妈妈。|Đứa bé chốc chốc chạy lại tìm mẹ.
+G 他开会时不___看手机。|Họp mà chốc chốc xem máy.|时|是 事 市
+G 远处___时传来歌声。|Xa xa thỉnh thoảng vọng tiếng hát.|不|别 很 没
+G 她看书时不时做笔___。|Đọc sách lâu lâu ghi chép.|记|几 级 己
+G 天气不稳定，不时下点儿小___。|Trời thất thường, lúc lúc mưa nhỏ.|雨|风景 太阳 课
+G 他不时点点___，表示同意。|Chốc chốc gật đầu đồng ý.|头|投 透 偷
+G 老师不时停下来问大家懂不___。|Thầy chốc chốc hỏi mọi người hiểu chưa.|懂|动 冬 东
+G 湖面上不时吹来凉___。|Mặt hồ thỉnh thoảng thổi gió mát.|风|封 丰 峰
+G 爷爷不时讲起过去的故___。|Ông lâu lâu kể chuyện xưa.|事|是 市 试
+X 他看不时手表。|他不时看手表。|不时 đứng trước động từ.
+X 他很不时看手表。|他不时看手表。|Không dùng 很 với 不时.
+X 时不他看手表。|他不时看手表。|Từ đúng là 不时.
+## 5
+S 我们 要 时刻 注意 安全。|Phải luôn luôn chú ý an toàn.
+S 她 时刻 想着 孩子。|Cô ấy lúc nào cũng nghĩ đến con.
+S 消防员 时刻 准备着。|Lính cứu hoả luôn sẵn sàng.
+S 他 时刻 提醒 自己 要 努力。|Anh ấy luôn nhắc mình cố gắng.
+S 医生 时刻 关心 病人。|Bác sĩ luôn quan tâm người bệnh.
+S 这是 最 重要 的 时刻。|Đây là thời khắc quan trọng nhất.
+S 我 永远 忘不了 那个 时刻。|Tôi không bao giờ quên khoảnh khắc đó.
+S 开车时 要 时刻 看着 前方。|Lái xe phải luôn nhìn phía trước.
+S 父母 时刻 担心 孩子。|Cha mẹ lúc nào cũng lo cho con.
+S 学生 要 时刻 记住 老师的话。|Học sinh phải luôn nhớ lời thầy.
+S 关键 时刻，他 帮了 我。|Lúc then chốt anh ấy giúp tôi.
+S 手机 时刻 开着。|Điện thoại lúc nào cũng mở.
+G 过马路要时___小心。|Qua đường luôn phải cẩn thận.|刻|课 客 可
+G 他___刻关注比赛结果。|Anh ấy luôn theo dõi kết quả.|时|是 事 市
+G 那是我人生中难忘的时___。|Đó là thời khắc khó quên đời tôi.|刻|课 客 可
+G 在困难时刻，朋友最重___。|Lúc khó khăn bạn bè quan trọng nhất.|要|药 耀 腰
+G 护士时刻照___着病人。|Y tá luôn chăm người bệnh.|顾|故 固 古
+G 我们要时刻保持冷___。|Phải luôn giữ bình tĩnh.|静|净 敬 境
+G 激动人心的时刻终于到___。|Thời khắc xúc động đã đến.|了|过 着 得
+G 她时刻带着家人的照___。|Cô ấy lúc nào cũng mang ảnh gia đình.|片|篇 偏 骗
+X 要注意时刻安全。|要时刻注意安全。|时刻 (luôn luôn) đứng trước động từ.
+X 他很时刻想你。|他时刻想你。|Không dùng 很 với 时刻.
+X 刻时注意安全。|时刻注意安全。|Từ đúng là 时刻.
+## 6
+S 他 在 学习 上 很 认真。|Trong học tập anh ấy nghiêm túc.
+S 我们 在 工作 上 互相 帮助。|Trong công việc chúng tôi giúp nhau.
+S 她 在 生活 上 很 节约。|Trong sinh hoạt cô ấy tiết kiệm.
+S 老师 在 态度 上 很 严格。|Thầy nghiêm về thái độ.
+S 这 在 理论 上 是 可能 的。|Về lý thuyết là có thể.
+S 在 身体 上，他 没有 问题。|Về thể chất anh ấy không sao.
+S 两个人 在 性格 上 不同。|Hai người khác về tính cách.
+S 在 价格 上 我们 可以 商量。|Về giá chúng ta bàn được.
+S 他 在 经济 上 支持 弟弟。|Anh ấy hỗ trợ em về tiền bạc.
+S 这个 计划 在 时间 上 不合适。|Kế hoạch này không hợp về thời gian.
+S 在 这个 问题 上，我 同意 你。|Về vấn đề này tôi đồng ý.
+S 我 在 发音 上 有 困难。|Tôi khó khăn về phát âm.
+G 他在数学___很有天赋。|Anh ấy có năng khiếu toán.|上|下 里 外
+G ___管理上，我们还要改进。|Về quản lý cần cải tiến.|在|从 对 把
+G 在饮食上要特别注___。|Về ăn uống phải chú ý.|意|义 以 已
+G 在外表上，姐妹俩很___。|Về ngoại hình hai chị em giống nhau.|像|向 想 项
+G 在法律上，这是不允许___。|Về pháp luật việc này không được phép.|的|得 地 了过
+G 他在事业上很成___。|Anh ấy thành công trong sự nghiệp.|功|工 公 攻
+G 在感情上，我很难接___。|Về tình cảm tôi khó chấp nhận.|受|手 首 守
+G 在原则问题上不能让___。|Vấn đề nguyên tắc không nhượng bộ.|步|不 部 布
+X 他在学习里很认真。|他在学习上很认真。|Chỉ phương diện dùng 在…上.
+X 他认真很在学习上。|他在学习上很认真。|在…上 đứng trước vị ngữ.
+X 在问题这个上，我同意。|在这个问题上，我同意。|Thứ tự: 在 + 这个问题 + 上.
+## 7
+S 他 在 工作 中 学到了 很多。|Trong công việc anh ấy học được nhiều.
+S 在 生活 中 会 遇到 困难。|Trong cuộc sống sẽ gặp khó.
+S 在 学习 中 要 多 思考。|Trong học tập phải suy nghĩ nhiều.
+S 在 比赛 中 他 受伤 了。|Trong trận đấu anh ấy bị thương.
+S 在 会议 中 请 不要 说话。|Trong họp xin đừng nói chuyện.
+S 在 谈话 中 我 发现 他 很 幽默。|Qua trò chuyện thấy anh ấy hài hước.
+S 在 实践 中 积累 经验。|Tích luỹ kinh nghiệm qua thực tiễn.
+S 在 旅行 中 认识了 很多 朋友。|Trong chuyến đi quen nhiều bạn.
+S 在 我 心中，她 很 重要。|Trong lòng tôi cô ấy rất quan trọng.
+S 在 调查 中 发现了 问题。|Trong điều tra phát hiện vấn đề.
+S 在 游戏 中 孩子 学会 合作。|Qua trò chơi trẻ học hợp tác.
+S 在 考试 中 不能 作弊。|Trong thi không được gian lận.
+G 在发展___出现了新问题。|Trong phát triển nảy vấn đề mới.|中|上 外 旁
+G ___阅读中提高语言能力。|Nâng ngôn ngữ qua đọc.|在|从 对 把
+G 在相处中，我们成了好朋___。|Qua sống chung thành bạn thân.|友|有 又 右
+G 在劳动中体会到父母的辛___。|Qua lao động hiểu nỗi vất vả cha mẹ.|苦|哭 库 裤
+G 在他的帮助___，我进步很快。|Nhờ anh ấy giúp tôi tiến nhanh.|下|中 里 上
+G 在众多产品中，这一种最受欢___。|Trong nhiều sản phẩm, loại này được chuộng nhất.|迎|营 赢 影
+G 在训练中要注意安___。|Trong tập luyện chú ý an toàn.|全|权 泉 拳
+G 在讨论中大家提出了很多意___。|Trong thảo luận mọi người nêu nhiều ý.|见|建 件 间
+X 在工作中了学到很多。|在工作中学到了很多。|了 đặt sau động từ.
+X 他学到很多在工作中。|他在工作中学到了很多。|在…中 đứng trước động từ.
+X 在中工作学到很多。|在工作中学到了很多。|Thứ tự: 在 + 工作 + 中.
+## 8
+S 科技 给 生活 带来 方便。|Công nghệ mang tiện lợi cho đời sống.
+S 孩子 给 家庭 带来 快乐。|Con trẻ mang niềm vui cho gia đình.
+S 污染 给 健康 带来 危害。|Ô nhiễm gây hại sức khoẻ.
+S 这场 雨 给 农民 带来 希望。|Cơn mưa mang hy vọng cho nông dân.
+S 他 的 来信 给 我 带来 安慰。|Thư anh ấy an ủi tôi.
+S 旅游业 给 这里 带来 收入。|Du lịch mang thu nhập cho nơi này.
+S 堵车 给 大家 带来 麻烦。|Tắc đường gây phiền cho mọi người.
+S 网络 给 学习 带来 很大 帮助。|Mạng giúp việc học rất nhiều.
+S 这次 事故 给 他 带来 痛苦。|Tai nạn gây đau khổ cho anh ấy.
+S 新 政策 给 企业 带来 机会。|Chính sách mới đem cơ hội cho doanh nghiệp.
+S 音乐 给 人们 带来 放松。|Âm nhạc giúp người thư giãn.
+S 对不起，给 您 带来 不便。|Xin lỗi đã gây bất tiện cho ông.
+G 高铁给出行带___很大方便。|Tàu cao tốc tiện cho đi lại.|来|上 过 起
+G 手机___人们带来很多变化。|Điện thoại đem nhiều đổi thay.|给|把 被 从
+G 台风给城市带来巨大损___。|Bão gây thiệt hại lớn.|失|师 诗 十
+G 他的笑容给大家带来温___。|Nụ cười đem ấm áp.|暖|南 男 难
+G 这本书给我带来很多启___。|Sách này gợi mở nhiều.|发|法 罚 乏
+G 长期加班给身体带来压___。|Làm thêm lâu gây áp lực cơ thể.|力|利 历 立
+G 修路给居民带来不___。|Sửa đường gây bất tiện.|便|变 遍 边
+G 这个好消息给全家带来喜___。|Tin vui làm cả nhà mừng.|悦|月 越 约
+X 科技给带来生活方便。|科技给生活带来方便。|Mẫu: 给 + đối tượng + 带来.
+X 科技带来给生活方便。|科技给生活带来方便。|给… đứng trước 带来.
+X 污染带来健康给危害。|污染给健康带来危害。|Đối tượng đứng ngay sau 给.
+## 9
+S 他 为 考试 而 努力。|Anh ấy cố gắng vì kỳ thi.
+S 父母 为 孩子 而 工作。|Cha mẹ làm việc vì con.
+S 我们 为 理想 而 奋斗。|Chúng ta phấn đấu vì lý tưởng.
+S 她 为 这件事 而 担心。|Cô ấy lo vì việc này.
+S 大家 为 胜利 而 欢呼。|Mọi người reo mừng chiến thắng.
+S 他 为 生活 而 忙碌。|Anh ấy bận rộn vì mưu sinh.
+S 不要 为 小事 而 生气。|Đừng giận vì chuyện nhỏ.
+S 她 为 失败 而 难过。|Cô ấy buồn vì thất bại.
+S 科学家 为 研究 而 忘记 休息。|Nhà khoa học vì nghiên cứu quên nghỉ.
+S 运动员 为 国家 而 比赛。|Vận động viên thi đấu vì nước.
+S 我 为 你 而 来。|Tôi đến vì bạn.
+S 他们 为 房子 而 吵架。|Họ cãi nhau vì căn nhà.
+G 他为工作___放弃了休息。|Vì công việc mà bỏ nghỉ ngơi.|而|儿 尔 耳
+G 妈妈___我的健康而担心。|Mẹ lo vì sức khoẻ tôi.|为|位 未 胃
+G 别为过去的事而后___。|Đừng hối vì chuyện cũ.|悔|回 会 汇
+G 全班为他的成功而高___。|Cả lớp mừng cho thành công của bạn.|兴|姓 性 幸
+G 他为未来而认真学___。|Vì tương lai mà chăm học.|习|席 喜 西
+G 她为找不到工作而发___。|Cô ấy buồn rầu vì không tìm được việc.|愁|仇 抽 绸
+G 我们为环保而少用塑料___。|Vì môi trường mà bớt dùng túi nhựa.|袋|带 代 待
+G 他为自己的行为而道___。|Anh ấy xin lỗi về hành vi của mình.|歉|欠 钱 浅
+X 他而考试为努力。|他为考试而努力。|Mẫu: 为 + lý do/mục đích + 而 + động từ.
+X 他努力为而考试。|他为考试而努力。|为…而 đứng trước động từ.
+X 他为考试努力而了。|他为考试而努力。|而 đứng ngay trước động từ.
+## 10
+S 比赛 因 下雨 而 取消。|Trận đấu huỷ vì mưa.
+S 他 因 生病 而 请假。|Anh ấy xin nghỉ vì ốm.
+S 航班 因 大雾 而 延误。|Chuyến bay trễ vì sương mù.
+S 她 因 紧张 而 忘词。|Cô ấy quên lời vì căng.
+S 公司 因 管理 不好 而 倒闭。|Công ty phá sản vì quản lý kém.
+S 他 因 迟到 而 被 批评。|Anh ấy bị phê vì muộn.
+S 房价 因 需求 增加 而 上涨。|Giá nhà tăng vì cầu tăng.
+S 这个 城市 因 美食 而 出名。|Thành phố nổi tiếng vì ẩm thực.
+S 她 因 帮助 别人 而 快乐。|Cô ấy vui vì giúp người.
+S 道路 因 施工 而 关闭。|Đường đóng vì thi công.
+S 他 因 粗心 而 做错 题。|Anh ấy làm sai vì cẩu thả.
+S 很多 动物 因 污染 而 减少。|Nhiều loài giảm vì ô nhiễm.
+G 学校___大雪而停课。|Trường nghỉ học vì tuyết.|因|音 阴 银
+G 他因劳累___病倒了。|Anh ấy đổ bệnh vì lao lực.|而|儿 尔 耳
+G 会议因停电而推___。|Họp hoãn vì mất điện.|迟|持 池 吃
+G 她因成绩优秀而得到奖学___。|Được học bổng vì giỏi.|金|今 斤 进
+G 商店因装修而暂时关___。|Tiệm tạm đóng vì sửa.|门|闷 们 扪
+G 他因一句话而改变了决___。|Vì một câu mà đổi quyết định.|定|订 顶 丁
+G 不要因失败而失去信___。|Đừng mất tự tin vì thất bại.|心|新 欣 辛
+G 这里因风景美丽而吸引游___。|Cảnh đẹp nên hút khách.|客|课 刻 可
+X 比赛而下雨因取消。|比赛因下雨而取消。|Mẫu: 因 + nguyên nhân + 而 + kết quả.
+X 比赛取消因而下雨。|比赛因下雨而取消。|因…而 đứng trước động từ kết quả.
+X 因下雨而比赛取消了的吗而。|比赛因下雨而取消。|Chủ ngữ đứng trước 因.
+## 11
+S 我们 要 以 学习 为 主。|Chúng ta phải lấy việc học làm chính.
+S 这家 公司 以 服务 为 本。|Công ty này lấy dịch vụ làm gốc.
+S 他 以 帮助 别人 为 快乐。|Anh ấy lấy giúp người làm vui.
+S 我 以 你 为 骄傲。|Tôi tự hào về bạn.
+S 大家 以 他 为 榜样。|Mọi người lấy anh ấy làm gương.
+S 这部 电影 以 爱情 为 主题。|Phim lấy tình yêu làm chủ đề.
+S 南方人 以 大米 为 主食。|Người miền Nam ăn cơm là chính.
+S 比赛 以 三天 为 限。|Cuộc thi giới hạn ba ngày.
+S 学校 以 安全 为 第一。|Trường đặt an toàn lên đầu.
+S 他 以 工作 为 中心。|Anh ấy lấy công việc làm trung tâm.
+S 我们 以 诚信 为 原则。|Chúng tôi lấy thành tín làm nguyên tắc.
+S 这道 菜 以 鱼 为 原料。|Món này dùng cá làm nguyên liệu.
+G 父母___孩子为荣。|Cha mẹ tự hào về con.|以|已 易 义
+G 这个城市以旅游业___主。|Thành phố lấy du lịch làm chính.|为|位 未 胃
+G 我们应该以健康为重___。|Nên coi trọng sức khoẻ.|点|电 店 典
+G 他以老师为学习的目___。|Anh ấy lấy thầy làm mục tiêu.|标|表 彪 膘
+G 本次活动以环保为主___。|Hoạt động lấy môi trường làm chủ đề.|题|提 体 替
+G 价格以市场为标___。|Giá theo chuẩn thị trường.|准|难 谁 最
+G 这本小说以农村生活为背___。|Tiểu thuyết lấy nông thôn làm bối cảnh.|景|井 警 静
+G 做事要以大局为___。|Làm việc phải coi trọng đại cục.|重|种 众 中
+X 我们为学习以主。|我们以学习为主。|Mẫu: 以 A 为 B.
+X 我们以学习主为。|我们以学习为主。|为 đứng trước B.
+X 我以为你骄傲很。|我以你为骄傲。|以…为 tách 以 và 为 bằng tân ngữ.
+## 12
+S 我 想 了解 关于 中国 的 历史。|Tôi muốn tìm hiểu về lịch sử Trung Quốc.
+S 关于 这个 问题，我们 明天 再 讨论。|Về vấn đề này mai bàn.
+S 这是 一本 关于 动物 的 书。|Đây là sách về động vật.
+S 关于 他 的 事，我 不清楚。|Về chuyện của anh ấy tôi không rõ.
+S 关于 时间，请 看 通知。|Về thời gian xin xem thông báo.
+S 他 对于 音乐 很 有 研究。|Anh ấy nghiên cứu sâu về nhạc.
+S 对于 新手，这个 很难。|Với người mới cái này khó.
+S 对于 这个 结果，大家 很 满意。|Với kết quả này mọi người hài lòng.
+S 我们 对于 环境 问题 很 关心。|Chúng tôi quan tâm vấn đề môi trường.
+S 对于 老人 来说，健康 最 重要。|Với người già sức khoẻ là nhất.
+S 网上 有 很多 关于 旅游 的 信息。|Trên mạng nhiều thông tin du lịch.
+S 对于 你的 建议，我们 会 考虑。|Với đề nghị của bạn chúng tôi sẽ cân nhắc.
+G ___于明天的考试，老师有话要说。|Về kỳ thi mai thầy có lời.|关|观 官 馆
+G 这是一部关___战争的电影。|Phim về chiến tranh.|于|与 鱼 雨
+G 对___学生来说，时间很宝贵。|Với học sinh thời gian rất quý.|于|与 鱼 雨
+G ___于这件事，我没有意见。|Với việc này tôi không ý kiến.|对|队 堆 兑
+G 关于价钱，我们还可以商___。|Về giá còn bàn được.|量|亮 两 辆
+G 他写了一篇关于环保的文___。|Viết bài về bảo vệ môi trường.|章|张 长 掌
+G 对于错误，要勇敢地承___。|Với lỗi lầm phải dũng cảm nhận.|认|任 人 忍
+G 对于这样的机会，应该好好把___。|Với cơ hội này nên nắm chắc.|握|我 卧 窝
+X 一本书关于动物。|一本关于动物的书。|关于…的 đứng trước danh từ.
+X 他很对于音乐研究。|他对于音乐很有研究。|很 đứng trước vị ngữ, không trước 对于.
+X 问题这个关于，明天讨论。|关于这个问题，明天讨论。|关于 đứng trước đối tượng.
+## 13
+S 运动 对 健康 有 影响。|Vận động ảnh hưởng tới sức khoẻ.
+S 天气 对 心情 有 很大 影响。|Thời tiết ảnh hưởng lớn tới tâm trạng.
+S 父母 对 孩子 有 很深 的 影响。|Cha mẹ ảnh hưởng sâu tới con.
+S 抽烟 对 身体 有 不好的 影响。|Hút thuốc ảnh hưởng xấu tới cơ thể.
+S 网络 对 生活 有 影响。|Mạng ảnh hưởng tới đời sống.
+S 这件事 对 我 有 很大 影响。|Việc này ảnh hưởng lớn tới tôi.
+S 睡眠 对 记忆 有 影响。|Giấc ngủ ảnh hưởng tới trí nhớ.
+S 污染 对 动物 有 影响。|Ô nhiễm ảnh hưởng tới động vật.
+S 价格 对 销量 有 影响。|Giá ảnh hưởng tới doanh số.
+S 环境 对 性格 有 影响。|Môi trường ảnh hưởng tới tính cách.
+S 这个 决定 对 公司 有 影响。|Quyết định này ảnh hưởng công ty.
+S 读书 对 人 有 好的 影响。|Đọc sách ảnh hưởng tốt tới người.
+G 噪音___睡眠有影响。|Tiếng ồn ảnh hưởng giấc ngủ.|对|队 堆 兑
+G 饮食对身体有重要影___。|Ăn uống ảnh hưởng quan trọng.|响|想 向 相
+G 老师对我___很大影响。|Thầy ảnh hưởng lớn tới tôi.|有|是 在 把
+G 气候变化对农业有严___影响。|Khí hậu ảnh hưởng nghiêm trọng nông nghiệp.|重|种 众 中
+G 手机对学习有消___影响。|Điện thoại ảnh hưởng tiêu cực.|极|级 急 集
+G 运动对减肥有积___影响。|Vận động tác động tích cực.|极|级 急 集
+G 这次经验对我以后的工作有影___。|Kinh nghiệm này ảnh hưởng việc sau này.|响|想 向 相
+G 他的话对大家有很大的___响。|Lời anh ấy ảnh hưởng lớn.|影|营 赢 迎
+X 运动有对健康影响。|运动对健康有影响。|Mẫu: A 对 B 有影响.
+X 运动对健康影响有。|运动对健康有影响。|有 đứng trước 影响.
+X 运动健康对有影响。|运动对健康有影响。|对 đứng trước đối tượng.
+## 14
+S 天气 暖和 起来 了。|Trời bắt đầu ấm lên.
+S 她 高兴得 跳 起来。|Cô ấy vui nhảy cẫng lên.
+S 大家 笑 了 起来。|Mọi người bật cười.
+S 外面 下起 雨 来 了。|Ngoài trời bắt đầu mưa.
+S 这个菜 看起来 很 好吃。|Món này trông ngon.
+S 说起来 容易，做起来 难。|Nói thì dễ, làm thì khó.
+S 请 你 坚持 下去。|Bạn hãy kiên trì tiếp.
+S 我们 不能 再 这样 下去 了。|Ta không thể tiếp tục thế này.
+S 请 继续 说 下去。|Mời nói tiếp.
+S 他 决定 在 这里 住 下去。|Anh ấy quyết định ở lại lâu dài.
+S 这个 传统 会 传 下去。|Truyền thống này sẽ được truyền tiếp.
+S 孩子 忽然 哭 起来。|Đứa bé bỗng oà khóc.
+G 他听了故事，大笑___来。|Nghe chuyện anh ấy cười phá lên.|起|出 上 过
+G 天气渐渐冷起___了。|Trời dần lạnh.|来|去 上 过
+G 不管多难，我都要学下___。|Khó mấy tôi cũng học tiếp.|去|来 上 过
+G 你的故事很有意思，请讲下___。|Chuyện hay, kể tiếp đi.|去|来 上 过
+G 音乐响起来，大家跳起___来了。|Nhạc nổi lên, mọi người nhảy.|舞|五 午 物
+G 这件衣服摸___来很舒服。|Áo sờ rất dễ chịu.|起|出 上 过
+G 再这样胖下___，衣服都穿不上了。|Béo thế này tiếp thì hết mặc vừa.|去|来 上 过
+G 一提起家乡，他就激动___来。|Nhắc quê là xúc động.|起|出 上 过
+X 天气暖和起了来。|天气暖和起来了。|起来 đi liền, 了 đặt sau.
+X 请坚持起下去。|请坚持下去。|Chỉ sự tiếp tục dùng 下去.
+X 下起来雨了。|下起雨来了。|Tân ngữ chen giữa 起 và 来.

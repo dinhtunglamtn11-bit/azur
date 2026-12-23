@@ -1,4 +1,4 @@
-// Chấm từng nét: đúng nét, đúng thứ tự, đúng chiều.
+// Chấm cả chữ sau khi viết xong: đúng nét, đúng thứ tự, đúng chiều, ra phần trăm.
 // Dữ liệu: data/netchu (hanzi-writer-data, giấy phép Arphic). Khung gốc 1024, trục y hướng lên.
 
 let loading;
@@ -57,39 +57,36 @@ export function fits(user, target, shift = [0, 0]) {
   return true;
 }
 
-// Trạng thái viết một chữ: mỗi lần nhấc bút gọi add().
-export function writer(target) {
-  let next = 0;
-  const offsets = [];
-  const shiftFor = (user, median) => {
-    if (offsets.length) return [0, 1].map((k) => clamp(offsets.reduce((n, o) => n + o[k], 0) / offsets.length, 14));
-    const c = centre(resample(user));
-    const t = centre(resample(median));
-    return [clamp(t[0] - c[0], 10), clamp(t[1] - c[1], 10)];
-  };
-  return {
-    get next() { return next; },
-    get done() { return next >= target.length; },
-    // 'ok' | 'nguoc' (ngược chiều) | { sau: n } (nét thứ n, chưa tới lượt) | 'sai'
-    add(user) {
-      if (next >= target.length) return 'sai';
-      const want = target[next];
-      const shift = shiftFor(user, want);
-      // nét vẽ nằm hẳn về phía một nét sau thì không nhận, dù hai nét trông giống nhau
-      const base = offsets.length ? shift : [0, 0];
-      const here = away(user, want, base);
-      const other = target.findIndex((m, i) => i > next && fits(user, m, base) && away(user, m, base) + 3 < here);
-      if (other > 0) return { sau: other + 1 };
-      if (fits(user, want, shift)) {
-        const c = centre(resample(user));
-        const t = centre(resample(want));
-        offsets.push([t[0] - c[0], t[1] - c[1]]);
-        next += 1;
-        return 'ok';
-      }
-      if (fits([...user].reverse(), want, shift)) return 'nguoc';
-      const later = target.findIndex((m, i) => i > next && (fits(user, m, shift) || fits(user, m, [0, 0])));
-      return later > 0 ? { sau: later + 1 } : 'sai';
-    },
-  };
+// Ghép nét đã viết với nét mẫu theo đúng thứ tự (chuỗi khớp dài nhất), thiếu hay thừa nét không làm hỏng các nét còn lại.
+function inOrder(strokes, target, shift) {
+  const hit = strokes.map((s) => target.map((t) => fits(s, t, shift)));
+  const best = Array.from({ length: strokes.length + 1 }, () => Array(target.length + 1).fill(0));
+  for (let i = strokes.length - 1; i >= 0; i--) {
+    for (let j = target.length - 1; j >= 0; j--) best[i][j] = Math.max(best[i + 1][j], best[i][j + 1], hit[i][j] ? best[i + 1][j + 1] + 1 : 0);
+  }
+  const pairs = new Map(); // nét đã viết → nét mẫu
+  for (let i = 0, j = 0; i < strokes.length && j < target.length;) {
+    if (hit[i][j] && best[i][j] === best[i + 1][j + 1] + 1) { pairs.set(i, j); i++; j++; } else if (best[i + 1][j] >= best[i][j + 1]) i++; else j++;
+  }
+  return pairs;
+}
+
+// marks: mỗi nét đã viết là 'ok' | 'thutu' (sai thứ tự) | 'nguoc' (ngược chiều) | 'sai'. pct tính trên số nét nhiều hơn.
+export function gradeStrokes(strokes, target) {
+  if (!strokes.length) return { pct: 0, right: 0, total: target.length, marks: [] };
+  // cả chữ viết lệch khung một chút vẫn được
+  const middle = (list) => centre(list.flatMap((s) => resample(s)));
+  const a = middle(strokes); const b = middle(target);
+  const moved = [clamp(b[0] - a[0], 10), clamp(b[1] - a[1], 10)];
+  const [shift, pairs] = [[0, 0], moved].map((s) => [s, inOrder(strokes, target, s)]).sort((p, q) => q[1].size - p[1].size)[0];
+  const used = new Set(pairs.values());
+  const free = (test) => target.findIndex((t, j) => !used.has(j) && test(t));
+  const marks = strokes.map((s, i) => {
+    if (pairs.has(i)) return 'ok';
+    const j = free((t) => fits(s, t, shift));
+    if (j >= 0) { used.add(j); return 'thutu'; }
+    return free((t) => fits([...s].reverse(), t, shift)) >= 0 ? 'nguoc' : 'sai';
+  });
+  const total = Math.max(strokes.length, target.length);
+  return { pct: Math.round((pairs.size / total) * 100), right: pairs.size, total: target.length, marks };
 }

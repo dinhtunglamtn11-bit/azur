@@ -1,0 +1,312 @@
+## 1
+S 我 把 书 放 在 桌子 上 了。|Tôi để sách lên bàn rồi.
+S 请 把 门 关上。|Xin đóng cửa lại.
+S 他 把 作业 做完 了。|Anh ấy làm xong bài tập rồi.
+S 别 把 手机 忘 在 车 上。|Đừng quên điện thoại trên xe.
+S 你 把 衣服 洗 一下。|Bạn giặt quần áo đi.
+S 我 把 钱 给 他 了。|Tôi đưa tiền cho anh ấy rồi.
+S 妈妈 把 房间 打扫 干净 了。|Mẹ dọn phòng sạch rồi.
+S 请 把 名字 写 在 这儿。|Xin viết tên vào đây.
+S 他 把 我 的 自行车 骑走 了。|Anh ấy đạp xe của tôi đi mất.
+S 我 没 把 这 件 事 告诉 她。|Tôi không nói chuyện này cho cô ấy.
+S 把 灯 打开 吧。|Bật đèn lên đi.
+S 弟弟 把 杯子 打破 了。|Em trai làm vỡ cốc.
+G 请___窗户打开。|Xin mở cửa sổ.|把|被 对 从
+G 我把药吃___。|Tôi uống thuốc rồi.|了|吗过 得 地
+G 他把书借___我了。|Anh ấy cho tôi mượn sách.|给|到了的 从 对
+G 别把垃圾扔___地上。|Đừng vứt rác xuống đất.|在|从 对 把
+G 我___把作业带来。|Tôi không mang bài đến.|没|不了 别是 很
+G 请你把这个句子翻译___中文。|Dịch câu này sang tiếng Trung.|成|到了 从 给过
+G 把行李放___车里吧。|Để hành lý vào xe.|到|从 对 把
+G 他把蛋糕___完了。|Anh ấy ăn hết bánh.|吃|看 写 穿
+X 我把书看。|我把书看完了。|Câu 把 cần thành phần sau động từ.
+X 我把没作业做完。|我没把作业做完。|没 đứng trước 把.
+X 我放书把桌子上了。|我把书放在桌子上了。|把 + vật đứng trước động từ.
+## 2
+S 我 的 手机 被 他 拿走 了。|Điện thoại tôi bị anh ấy lấy đi.
+S 蛋糕 被 弟弟 吃 了。|Bánh bị em trai ăn mất.
+S 他 被 老师 批评 了。|Anh ấy bị thầy phê bình.
+S 窗户 被 风 吹开 了。|Cửa sổ bị gió thổi mở.
+S 自行车 让 人 偷走 了。|Xe đạp bị người ta trộm.
+S 我 的 书 叫 他 借走 了。|Sách tôi bị anh ấy mượn mất.
+S 杯子 被 我 打破 了。|Cốc bị tôi làm vỡ.
+S 衣服 被 雨 淋湿 了。|Quần áo bị mưa làm ướt.
+S 那个 问题 被 解决 了。|Vấn đề đó được giải quyết rồi.
+S 他 没 被 人 发现。|Anh ấy không bị ai phát hiện.
+S 房间 叫 妈妈 打扫 干净 了。|Phòng được mẹ dọn sạch.
+S 我 让 他 吓 了 一跳。|Tôi bị anh ấy làm giật mình.
+G 钱包___小偷偷走了。|Ví bị trộm lấy.|被|把 对 从
+G 他___公司选为经理。|Anh ấy được công ty chọn làm giám đốc.|被|把 对 从
+G 我的词典被同学借___了。|Từ điển bị bạn mượn đi.|走|睡 看 听
+G 树被大风刮___了。|Cây bị gió quật đổ.|倒|到了的 过来 得
+G 我的话___被他听见。|Lời tôi không bị anh ấy nghe thấy.|没|不了 别 很
+G 牛奶___猫喝了。|Sữa bị mèo uống mất.|让|把 对 从
+G 他被人骗___。|Anh ấy bị lừa.|了|吗过 得 地
+G 照相机叫我弄___了。|Máy ảnh bị tôi làm hỏng.|坏|好吃 见 懂
+X 蛋糕吃被弟弟了。|蛋糕被弟弟吃了。|被 + người đứng trước động từ.
+X 我没手机被拿走。|我的手机没被拿走。|没 đứng trước 被.
+X 他被没老师批评。|他没被老师批评。|Phủ định: 没被 + người + động từ.
+## 3
+S 除了 汉语，他 还 会 日语。|Ngoài tiếng Hán, anh ấy còn biết tiếng Nhật.
+S 除了 他 以外，大家 都 来 了。|Trừ anh ấy, mọi người đều đến.
+S 除了 唱歌，她 也 喜欢 跳舞。|Ngoài hát, cô ấy cũng thích nhảy.
+S 除了 星期天，我 每天 上班。|Trừ Chủ nhật, ngày nào tôi cũng đi làm.
+S 除了 北京，我 还 去 过 上海。|Ngoài Bắc Kinh, tôi còn đến Thượng Hải.
+S 除了 米饭 以外，什么 都 可以。|Ngoài cơm ra, gì cũng được.
+S 除了 运动，他 没有 别的 爱好。|Ngoài thể thao, anh ấy không có sở thích khác.
+S 除了 你，没 人 知道。|Ngoài bạn ra không ai biết.
+S 除了 贵 一点儿，别的 都 好。|Ngoài hơi đắt, còn lại đều ổn.
+S 除了 学习，我们 也 要 休息。|Ngoài học, ta cũng phải nghỉ.
+S 除了 小王，还 有 谁 没 来？|Ngoài Tiểu Vương còn ai chưa đến?
+S 除了 下雨 天，他 都 骑车。|Trừ ngày mưa, anh ấy đều đạp xe.
+G ___了周末，我每天都很忙。|Trừ cuối tuần, ngày nào cũng bận.|除|为 因 从
+G 除了英语，她___会法语。|Ngoài tiếng Anh, cô ấy còn biết tiếng Pháp.|还|被 把 太
+G 除了他以外，我们___去过。|Trừ anh ấy, chúng tôi đều đã đi.|都|被 把 太
+G 除___看书，我也喜欢画画儿。|Ngoài đọc sách tôi cũng thích vẽ.|了|过 的 着
+G 除了牛奶以___，我什么都喝。|Trừ sữa, gì tôi cũng uống.|外|内 上 后
+G 除了爸爸，妈妈___是医生。|Ngoài bố, mẹ cũng là bác sĩ.|也|被 把 太
+G 除了你，我___想见别人。|Ngoài bạn tôi không muốn gặp ai.|不|被 把 比
+G 这个房间除了小一点儿，___的都很好。|Ngoài hơi nhỏ, còn lại tốt.|别|另 其 各
+X 除了他以外，都大家来了。|除了他以外，大家都来了。|都 đứng sau chủ ngữ.
+X 除了汉语，他会还日语。|除了汉语，他还会日语。|还 đứng trước 会.
+X 他除了以外，大家都来了。|除了他以外，大家都来了。|Đối tượng đứng giữa 除了 và 以外.
+## 4
+S 我 找到 钥匙 了。|Tôi tìm thấy chìa khoá rồi.
+S 请 记住 这个 号码。|Xin nhớ số này.
+S 他 把 书 拿走 了。|Anh ấy cầm sách đi rồi.
+S 我 买到 票 了。|Tôi mua được vé rồi.
+S 你 站住！|Bạn đứng lại!
+S 我 没 听到 电话。|Tôi không nghe thấy điện thoại.
+S 弟弟 接住 了 球。|Em trai bắt được bóng.
+S 小偷 跑走 了。|Tên trộm chạy mất.
+S 昨天 我 看到 他 了。|Hôm qua tôi thấy anh ấy.|我 昨天 看到 他 了。
+S 我 记不住 这么 多 生词。|Tôi không nhớ nổi nhiều từ thế.
+S 她 学到 很 晚。|Cô ấy học đến khuya.
+S 请 留住 这个 美好 的 回忆。|Xin giữ lại kỷ niệm đẹp này.
+G 我终于买___那本书了。|Cuối cùng tôi mua được sách đó.|到|住 走过的 得
+G 请拿___扶手，车要开了。|Nắm chắc tay vịn.|住|到过 走 完了
+G 有人把我的伞拿___了。|Có người cầm ô tôi đi.|走|住 懂 干净
+G 这些词你记___了吗？|Bạn nhớ được chưa?|住|走 干净 错过
+G 他工作___晚上十点。|Anh ấy làm đến 10 giờ tối.|到|住 走 懂
+G 你听___他说话了吗？|Bạn nghe thấy anh ấy chưa?|到|住 走 干净
+G 快抓___他！|Mau tóm lấy nó!|住|走 到过 懂
+G 我没找___洗手间。|Tôi không tìm thấy nhà vệ sinh.|到|住 走 好
+X 我找钥匙到了。|我找到钥匙了。|到 đứng ngay sau động từ.
+X 我没看他到。|我没看到他。|到 đứng ngay sau động từ.
+X 请记这个号码住。|请记住这个号码。|住 đứng ngay sau động từ.
+## 5
+S 这个 字 我 看得懂。|Chữ này tôi đọc hiểu được.
+S 声音 太 小，我 听不见。|Tiếng nhỏ quá, tôi không nghe thấy.
+S 作业 今天 做得完 吗？|Bài tập hôm nay làm xong được không?
+S 东西 太 多，我 吃不了。|Đồ nhiều quá, tôi ăn không hết.
+S 山 很 高，我 爬不上去。|Núi cao, tôi leo không lên.
+S 你 看得清楚 黑板 吗？|Bạn nhìn rõ bảng không?
+S 这么 贵，我 买不起。|Đắt thế, tôi mua không nổi.
+S 明天 你 来得了 吗？|Mai bạn đến được không?|你 明天 来得了 吗？
+S 箱子 太 重，我 拿不动。|Vali nặng, tôi xách không nổi.
+S 我 想不起来 他 的 名字。|Tôi không nhớ ra tên anh ấy.
+S 门 打不开。|Cửa mở không ra.
+S 现在 去 还 来得及。|Giờ đi còn kịp.
+G 老师说得很快，我听不___。|Thầy nói nhanh, tôi nghe không hiểu.|懂|走 上 开
+G 房间太黑，我看不___。|Phòng tối, tôi không nhìn thấy.|见|起 动 了的
+G 这么多菜，两个人吃___完。|Nhiều món, hai người ăn không hết.|不|没 别 很
+G 车票买得___吗？|Vé mua được không?|到|起来 下去 出来的
+G 我走___动了，休息一下吧。|Tôi đi không nổi nữa.|不|没 别 很
+G 这件事我忘不___。|Chuyện này tôi không quên được.|了|起 懂 见
+G 那么高，你跳得过___吗？|Cao thế bạn nhảy qua được không?|去|了 着 过
+G 快走，不然来不___了。|Đi nhanh kẻo không kịp.|及|到过 了的 得
+X 我不看得懂。|我看不懂。|Phủ định: V + 不 + bổ ngữ.
+X 这么贵，我不买得起。|这么贵，我买不起。|不 đứng giữa 买 và 起.
+X 你看清楚得吗？|你看得清楚吗？|得 đứng ngay sau động từ.
+## 6
+S 他 比 我 跑 得 快。|Anh ấy chạy nhanh hơn tôi.
+S 今天 比 昨天 冷 得 多。|Hôm nay lạnh hơn hôm qua nhiều.
+S 她 唱歌 唱 得 比 我 好。|Cô ấy hát hay hơn tôi.
+S 这个 比 那个 贵 一点儿。|Cái này đắt hơn cái kia chút.
+S 他 说 汉语 说 得 很 好。|Anh ấy nói tiếng Hán giỏi.
+S 我 哥哥 比 我 大 三 岁。|Anh tôi hơn tôi ba tuổi.
+S 弟弟 写字 写 得 比 以前 漂亮。|Em viết chữ đẹp hơn trước.
+S 坐 飞机 比 坐 火车 快 得 多。|Đi máy bay nhanh hơn tàu nhiều.
+S 他 起床 起 得 比 谁 都 早。|Anh ấy dậy sớm hơn bất cứ ai.
+S 这 次 考试 比 上 次 难 多 了。|Lần thi này khó hơn lần trước nhiều.
+S 爸爸 做饭 做 得 比 妈妈 好吃。|Bố nấu ngon hơn mẹ.
+S 一天 比 一天 热。|Ngày một nóng hơn.
+G 他打球打___比我好。|Anh ấy chơi bóng giỏi hơn tôi.|得|的 地 了
+G 她游泳___得很快。|Cô ấy bơi nhanh.|游|泳 水 去
+G 这个房间比那个大得___。|Phòng này to hơn nhiều.|多|很 太 更
+G 我比你早___了十分钟。|Tôi đến sớm hơn bạn 10 phút.|到|得 地 的
+G 北京的冬天比这儿冷___了。|Mùa đông Bắc Kinh lạnh hơn nhiều.|多|很 太 最
+G 他跳舞跳得比我___。|Anh ấy nhảy đẹp hơn tôi.|好看|很好看 太好看 非常好看
+G 生活一年___一年好。|Đời sống mỗi năm một tốt.|比|跟 从 对
+G 我写汉字写___不如他快。|Tôi viết không nhanh bằng anh ấy.|得|的 地 了
+X 他说汉语得很好。|他说汉语说得很好。|Có tân ngữ thì lặp động từ.
+X 今天比昨天很冷得多。|今天比昨天冷得多。|Câu 比 không dùng 很.
+X 她唱歌比我唱好得。|她唱歌唱得比我好。|Mẫu: V + O + V + 得 + 比 + B + tính từ.
+## 7
+S 我 有 一把 伞。|Tôi có một cái ô.
+S 天 上 飞着 一架 飞机。|Trên trời có một chiếc máy bay.
+S 她 买 了 一束 花。|Cô ấy mua một bó hoa.
+S 他 有 两台 电脑。|Anh ấy có hai máy tính.
+S 请 给 我 一张 纸。|Cho tôi một tờ giấy.
+S 这 是 一双 新 鞋。|Đây là đôi giày mới.
+S 桌子 上 有 三支 笔。|Trên bàn có ba cây bút.
+S 我 喜欢 这 种 茶。|Tôi thích loại trà này.
+S 路 上 走着 一群 学生。|Trên đường có một nhóm học sinh.
+S 我 们 吃 了 一顿 饭。|Chúng tôi ăn một bữa cơm.
+S 他 喝 了 一口 水。|Anh ấy uống một ngụm nước.
+S 那 只 小 鸟 真 可爱。|Con chim kia đáng yêu.
+G 一___椅子|một cái ghế|把|张 支 束
+G 一___鞋|một đôi giày|双|把 台 架
+G 一___地图|một tấm bản đồ|张|支 架 顿
+G 一___电视|một cái tivi|台|束 群 顿
+G 一___铅笔|một cây bút chì|支|台 群 顿
+G 一___羊|một đàn cừu|群|台 张 顿
+G 一___花|một bó hoa|束|台 架 顿
+G 我每天吃三___饭。|Mỗi ngày ăn ba bữa.|顿|张 台 支
+X 一把鞋。|一双鞋。|Giày theo đôi dùng 双.
+X 一张电脑。|一台电脑。|Máy tính dùng 台.
+X 一支飞机。|一架飞机。|Máy bay dùng 架.
+## 8
+S 天天 都 很 忙。|Ngày nào cũng bận.
+S 个个 都 很 高。|Ai nấy đều cao.
+S 家家 都 有 电视。|Nhà nào cũng có tivi.
+S 他 年年 回 老家。|Năm nào anh ấy cũng về quê.
+S 她 次次 考 第一。|Lần nào cô ấy cũng đứng đầu.
+S 同学们 人人 喜欢 他。|Bạn học ai cũng thích anh ấy.
+S 这里 件件 衣服 都 很 漂亮。|Ở đây áo nào cũng đẹp.
+S 我们 班 个个 都 努力。|Lớp tôi ai cũng chăm.
+S 爸爸 天天 早上 跑步。|Sáng nào bố cũng chạy.
+S 孩子们 个个 都 很 开心。|Đứa trẻ nào cũng vui.
+S 他 说 的 句句 是 真话。|Lời anh ấy câu nào cũng thật.
+S 条条 大路 通 北京。|Đường nào cũng đến Bắc Kinh.
+G 他___天喝牛奶。（ngày nào cũng）|Ngày nào anh ấy cũng uống sữa.|天|一 个 次
+G ___个孩子都很可爱。|Đứa bé nào cũng đáng yêu.|个|天 年 次
+G ___家都过春节。|Nhà nào cũng ăn Tết.|家|天 次 条
+G 这些书本___都很有意思。|Sách này quyển nào cũng hay.|本|天 家 次
+G 学生个个___很认真。|Học sinh ai cũng chăm.|都|被 把 太
+G 他年___来中国。|Năm nào cũng đến.|年|一 个 次
+G 她说话句___有道理。|Câu nào cũng có lý.|句|条 次 本
+G 爷爷___天早上打太极拳。（mỗi）|Sáng nào ông cũng tập.|每|各 全 整
+X 每天天他都很忙。|他天天都很忙。|Không dùng 每 cùng lượng từ lặp.
+X 个个们都很高。|个个都很高。|Lượng từ lặp không thêm 们.
+X 都个个很高。|个个都很高。|都 đứng sau cụm lặp.
+## 9
+S 他 光 说 不 做。|Anh ấy chỉ nói không làm.
+S 我 仅 有 十 块 钱。|Tôi chỉ có 10 tệ.
+S 这 不 仅仅 是 我 的 事。|Đây không chỉ là việc của tôi.
+S 至少 要 一个 小时。|Ít nhất cần một tiếng.
+S 就 我 一个 人 知道。|Chỉ mình tôi biết.
+S 别 光 看 手机。|Đừng chỉ xem điện thoại.
+S 这 本 书 至少 五十 块。|Sách này ít nhất 50 tệ.
+S 他 仅 用 三天 就 学会 了。|Chỉ ba ngày anh ấy đã học được.
+S 我们 班 就 他 会 开车。|Lớp chỉ anh ấy biết lái xe.
+S 光 喝 水 不 行。|Chỉ uống nước không được.
+S 你 每天 至少 要 睡 七个 小时。|Mỗi ngày ít nhất ngủ 7 tiếng.
+S 仅仅 一年，他 长高 了 很 多。|Chỉ một năm, cậu ấy cao lên nhiều.
+G 别___吃肉，也吃点儿菜。|Đừng chỉ ăn thịt.|光|至少 亮 才能
+G 从这儿走到学校___少要二十分钟。|Ít nhất 20 phút.|至|之 最 多
+G 他___仅会唱歌，还会跳舞。|Không chỉ biết hát.|不|没 别 很
+G 全班___有两个人迟到。|Cả lớp chỉ hai người muộn.|仅|至少 越 更
+G 我___睡了三个小时。|Tôi chỉ ngủ ba tiếng.|就|很 太 更
+G 你至___应该打个电话。|Ít ra bạn nên gọi.|少|多 好 快
+G 他仅___用了一天就做完了。|Chỉ một ngày đã xong.|仅|很 太 更
+G ___说不练是学不好的。|Chỉ nói không luyện thì không giỏi.|光|至 越 更
+X 我有只十块钱。|我只有十块钱。|只 đứng trước 有.
+X 他说光不做。|他光说不做。|光 đứng trước động từ.
+X 要至少一个小时吗很。|至少要一个小时。|至少 đứng đầu câu hoặc trước động từ.
+## 10
+S 我 通常 七点 起床。|Tôi thường dậy lúc 7 giờ.
+S 周末 他 往往 睡到 很 晚。|Cuối tuần anh ấy thường ngủ đến muộn.|他 周末 往往 睡到 很 晚。
+S 她 总是 很 高兴。|Cô ấy lúc nào cũng vui.
+S 你 为什么 总 迟到？|Sao bạn cứ đến muộn?
+S 冬天 这里 往往 下雪。|Mùa đông ở đây thường có tuyết.
+S 通常 我 坐 地铁 上班。|Thường tôi đi tàu điện đi làm.
+S 他 总是 忘 带 钥匙。|Anh ấy luôn quên chìa khoá.
+S 晚上 我 通常 在 家。|Tối tôi thường ở nhà.|我 晚上 通常 在 家。
+S 孩子 生病 往往 不想 吃饭。|Trẻ ốm thường không muốn ăn.
+S 妈妈 总是 为 我 担心。|Mẹ lúc nào cũng lo cho tôi.
+S 会议 通常 在 星期一 开。|Họp thường vào thứ Hai.
+S 人 忙 的时候 往往 忘记 休息。|Người bận thường quên nghỉ.
+G 他___是笑着说话。|Anh ấy lúc nào cũng cười nói.|总|往 通 一
+G 我通___不喝咖啡。|Tôi thường không uống cà phê.|常|过 往 是
+G 夏天这里往___很热。|Mùa hè ở đây thường nóng.|往|常 来 过
+G 别___是说“没时间”。|Đừng cứ nói "không rảnh".|总|往 通 经
+G 周末他___常去爬山。|Cuối tuần anh ấy thường leo núi.|通|总 往 非
+G 天气一变，他往往就感___。|Trời đổi là thường cảm.|冒|动 到 觉
+G 她总___忘记吃早饭。|Cô ấy cứ quên ăn sáng.|是|很 过 了
+G 年轻人___往喜欢新东西。|Người trẻ thường thích cái mới.|往|通 总 常
+X 我起床通常七点。|我通常七点起床。|通常 đứng trước thời gian/động từ.
+X 明天他往往会来。|明天他可能会来。|往往 chỉ quy luật đã xảy ra, không dùng cho tương lai cụ thể.
+X 她很总是高兴。|她总是很高兴。|总是 đứng trước 很.
+## 11
+S 这 件 衣服 不 大 不 小。|Áo này không to không nhỏ.
+S 天气 不 冷 不 热。|Trời không lạnh không nóng.
+S 好看 的 地方 有的是。|Chỗ đẹp thiếu gì.
+S 你 别 急，时间 有的是。|Đừng vội, thời gian thừa.
+S 喜欢 是 喜欢，就是 太 贵。|Thích thì thích, chỉ là đắt quá.
+S 好 是 好，不过 有点儿 远。|Tốt thì tốt, nhưng hơi xa.
+S 他 个子 不 高 不 矮。|Anh ấy cao vừa phải.
+S 机会 有的是，别 担心。|Cơ hội còn nhiều, đừng lo.
+S 去 是 去，不过 要 晚 一点儿。|Đi thì đi, nhưng muộn một chút.
+S 价钱 不 贵 不 便宜。|Giá không đắt không rẻ.
+S 这 菜 香 是 香，就是 太 辣。|Món này thơm thì thơm, chỉ là cay.
+S 这样 的 书 图书馆 里 有的是。|Sách thế này thư viện đầy.
+G 房间不大___小，正合适。|Phòng không to không nhỏ.|不|没 很 太
+G 别担心，钱___的是。|Đừng lo, tiền thiếu gì.|有|是 很 太
+G 漂亮是漂亮，___是太贵。|Đẹp thì đẹp, chỉ là đắt.|就|才 所 要
+G 累是累，不___很开心。|Mệt thì mệt nhưng vui.|过|但 是 了
+G 水不冷不___，可以游泳。|Nước vừa phải, bơi được.|热|多 高 长
+G 好吃是好吃，不过有点儿___。|Ngon thì ngon nhưng hơi ngọt.|甜|看 去 是
+G 这种东西商店里有的___。|Thứ này tiệm đầy.|是|很 了 过
+G 远是远，可___我想去。|Xa thì xa, nhưng tôi muốn đi.|是|过 了 得
+X 这件衣服大不小不。|这件衣服不大不小。|Mẫu: 不 + A + 不 + B.
+X 喜欢喜欢是，就是太贵。|喜欢是喜欢，就是太贵。|Mẫu: X是X, 就是….
+X 机会是的有。|机会有的是。|Cụm cố định là 有的是.
+## 12
+S 要是 下雨，我 就 不 去 了。|Nếu mưa tôi không đi nữa.
+S 要是 你 忙，就 算了。|Nếu bận thì thôi.
+S 吃 了 饭 就 走。|Ăn xong là đi.
+S 下 了 课 我 就 给 你 打 电话。|Tan học tôi gọi bạn ngay.
+S 要是 有 钱，我 就 买 房子。|Nếu có tiền tôi mua nhà.
+S 到 了 北京 就 告诉 我。|Đến Bắc Kinh thì báo tôi.
+S 要是 不 喜欢，就 换 一件。|Không thích thì đổi cái khác.
+S 他 看 了 书 就 睡觉。|Anh ấy đọc sách xong là ngủ.
+S 要是 他 问，你 就 说 不 知道。|Nếu anh ấy hỏi thì bảo không biết.
+S 洗 了 手 就 可以 吃 了。|Rửa tay xong là ăn được.
+S 要是 天气 好，我们 就 去 公园。|Trời đẹp thì đi công viên.
+S 放 了 假 我 就 回国。|Nghỉ là tôi về nước.
+G 要___明天有空，我就去找你。|Nếu mai rảnh tôi tìm bạn.|是|有 过 了
+G 下___班我就回家。|Tan làm là tôi về.|了|过 着 得
+G 要是累了，___早点儿睡。|Mệt thì ngủ sớm.|就|才 却 但
+G 买了票___进去。|Mua vé xong là vào.|就|才能是 却 但
+G 要是我是你，我___不这么做。|Nếu là bạn tôi không làm thế.|就|被 把 太
+G 吃___药就好了。|Uống thuốc là khỏi.|了|过 着 得
+G ___是你同意，我们现在就走。|Nếu bạn đồng ý thì đi ngay.|要|只有 虽然 因为
+G 到了家___给我发短信。|Về đến nhà thì nhắn.|就|却 但 才
+X 要是下雨，所以我不去。|要是下雨，我就不去。|要是 đi với 就.
+X 吃饭了就走以后。|吃了饭就走。|Mẫu: V1 + 了 + O + 就 + V2.
+X 就要是你忙，算了。|要是你忙就算了。|就 đứng ở vế sau.
+## 13
+S 他 又 高 又 瘦。|Anh ấy vừa cao vừa gầy.
+S 如果 有 问题，就 来 找 我。|Có vấn đề thì đến tìm tôi.
+S 我 看见 一只 黑 猫。|Tôi thấy một con mèo đen.
+S 房间 打扫 好 了。|Phòng dọn xong rồi.
+S 她 买 了 两件 衬衫。|Cô ấy mua hai áo sơ mi.
+S 这个 菜 又 便宜 又 好吃。|Món này vừa rẻ vừa ngon.
+S 如果 你 愿意，我们 就 开始。|Nếu bạn muốn thì bắt đầu.
+S 他 听错 了 时间。|Anh ấy nghe nhầm giờ.
+S 我 喝 了 三 瓶 水。|Tôi uống ba chai nước.
+S 如果 太 累，就 别 去 了。|Mệt quá thì đừng đi.
+S 衣服 又 脏 又 旧。|Quần áo vừa bẩn vừa cũ.
+S 我 学会 做 中国 菜 了。|Tôi học được món Trung rồi.
+G 一___裙子|một cái váy|条|本 位 台
+G 一___照片|một tấm ảnh|张|条 位 台
+G 今天又热___闷。|Hôm nay vừa nóng vừa bức.|又|再 很 和
+G ___果你不舒服，就去医院。|Nếu khó chịu thì đi viện.|如|虽 因 只
+G 如果喜欢，___送给你。|Thích thì tặng bạn.|就|才能是 却 但
+G 对不起，我写___了。|Xin lỗi tôi viết sai.|错|懂 见 干净
+G 这本书我看___了。（hết）|Sách này tôi đọc hết.|完|错 见 会
+G 一___老人|một cụ già|位|条 张 台
+X 他又很高又很瘦。|他又高又瘦。|Sau 又 không dùng 很.
+X 如果有问题，但是来找我。|如果有问题，就来找我。|如果 đi với 就.
+X 我喝了三水瓶。|我喝了三瓶水。|Số + lượng từ + danh từ.

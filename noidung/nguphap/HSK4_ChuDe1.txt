@@ -1,0 +1,384 @@
+## 1
+S 你 敢 一个人 去 吗？|Bạn dám đi một mình không?
+S 他 不 敢 一个人 去 医院。|Anh ấy không dám đi bệnh viện một mình.
+S 我 不 敢 在 大家 面前 唱歌。|Tôi không dám hát trước mọi người.
+S 你 敢不敢 试 一试？|Bạn có dám thử không?
+S 她 敢 批评 经理。|Cô ấy dám phê bình giám đốc.
+S 弟弟 不 敢 看 恐怖 电影。|Em trai không dám xem phim kinh dị.
+S 我 敢 保证 他 会 来。|Tôi dám đảm bảo anh ấy sẽ đến.
+S 没 人 敢 反对 他。|Không ai dám phản đối anh ấy.
+S 孩子 不 敢 说 实话。|Đứa bé không dám nói thật.
+S 他 竟然 敢 迟到。|Anh ta vậy mà dám đến muộn.
+S 晚上 我 不 敢 喝 咖啡。|Buổi tối tôi không dám uống cà phê.|我 晚上 不 敢 喝 咖啡。
+S 你 敢 跟 他 比赛 吗？|Bạn dám thi đấu với anh ấy không?
+G 这么冷的天，我可不___去游泳。|Trời lạnh thế, tôi chẳng dám đi bơi.|敢|应 可能 愿意的
+G 你敢___敢一个人睡？|Bạn dám ngủ một mình không?|不|没 别 很
+G 她很勇___，敢说真话。|Cô ấy dũng cảm, dám nói thật.|敢|看 感 干
+G 我不敢___信自己的眼睛。|Tôi không dám tin vào mắt mình.|相|想 看 认
+G 他胆子小，不敢___马路。|Anh ấy nhát, không dám qua đường.|过|吃 睡 穿
+G 考试没复习好，我不敢___成绩。|Ôn chưa kỹ, tôi không dám xem điểm.|看|喝 睡 走
+G 你敢去问老板___？|Bạn dám đi hỏi sếp không?|吗|呢 的 地
+G 东西太贵，我不敢随___买。|Đồ đắt, tôi không dám mua bừa.|便|意外 后 和
+X 你敢不敢一个人去吗？|你敢不敢一个人去？|敢不敢 đã là câu hỏi, không thêm 吗.
+X 他敢不一个人去医院。|他不敢一个人去医院。|不 đứng trước 敢.
+X 我不敢很唱歌。|我不敢唱歌。|Không chen 很 sau 敢.
+## 2
+S 他 故意 把 声音 放低 了。|Anh ấy cố ý hạ thấp giọng.
+S 他 故意 不 回答 我 的 问题。|Anh ấy cố ý không trả lời câu hỏi của tôi.
+S 我 不 是 故意 的。|Tôi không cố ý đâu.
+S 她 故意 装作 没 看见。|Cô ấy cố ý giả vờ không thấy.
+S 弟弟 故意 把 我 的 书 藏起来。|Em trai cố ý giấu sách của tôi.
+S 你 是不是 故意 迟到 的？|Bạn cố ý đến muộn phải không?
+S 他 故意 走 得 很 慢。|Anh ấy cố ý đi rất chậm.
+S 妈妈 故意 没 告诉 爸爸。|Mẹ cố ý không nói cho bố.
+S 老师 故意 问 了 一个 很 难 的 问题。|Thầy cố ý hỏi một câu rất khó.
+S 她 故意 穿 得 很 漂亮。|Cô ấy cố ý ăn mặc thật đẹp.
+S 对不起，我 不 是 故意 打扰 你 的。|Xin lỗi, tôi không cố ý làm phiền bạn.
+S 他们 故意 大声 说话。|Họ cố ý nói to.
+G 真对不起，我不是___的。|Thật xin lỗi, tôi không cố ý.|故意|竟然 恐怕 到底
+G 他___不接我的电话，因为还在生气。|Anh ấy cố ý không nghe máy vì còn giận.|故意|差点儿 千万 难道
+G 她这样做是故意___。|Cô ấy cố ý làm thế.|的|了过 地 得
+G 你为什么___意气他？|Sao bạn cố ý chọc anh ấy giận?|故|特 同 注
+G 孩子故意把水洒___地上。|Đứa bé cố ý đổ nước xuống đất.|在|从 对 把
+G 他故意装作不认___我。|Anh ấy cố ý giả vờ không quen tôi.|识|知 道 得
+G 我___是故意忘记的。|Tôi không phải cố ý quên.|不|没 别 很
+G 她故意把门关___很响。|Cô ấy cố ý đóng cửa thật mạnh.|得|的 地 了过
+X 他不回答故意我的问题。|他故意不回答我的问题。|故意 đứng trước cụm động từ.
+X 我故意不是的。|我不是故意的。|Thứ tự: 不是故意的.
+X 他很故意地把声音很放低。|他故意把声音放低了。|故意 không đi với 很.
+## 3
+S 我们 应该 互相 帮助。|Chúng ta nên giúp đỡ lẫn nhau.
+S 朋友 之间 要 互相 关心。|Bạn bè phải quan tâm nhau.
+S 他们 互相 看了看，都 笑 了。|Họ nhìn nhau rồi cùng cười.
+S 同学们 互相 学习。|Các bạn học hỏi lẫn nhau.
+S 夫妻 应该 互相 理解。|Vợ chồng nên thấu hiểu nhau.
+S 我们 互相 介绍 一下 吧。|Chúng ta giới thiệu làm quen đi.
+S 大家 要 互相 尊重。|Mọi người phải tôn trọng nhau.
+S 邻居们 常常 互相 照顾。|Hàng xóm thường chăm lo cho nhau.
+S 两个 公司 互相 合作。|Hai công ty hợp tác với nhau.
+S 他们俩 互相 不 了解。|Hai người họ không hiểu nhau.
+S 考试 的 时候 不能 互相 看。|Khi thi không được nhìn bài nhau.
+S 请 你们 互相 留 个 电话。|Các bạn hãy cho nhau số điện thoại.
+G 同事之间应该___相支持。|Đồng nghiệp nên ủng hộ nhau.|互|亲 相似 尽
+G 我和她互相写___。|Tôi và cô ấy viết thư cho nhau.|信|书 话 字典
+G 我们___相了解以后成了好朋友。|Hiểu nhau rồi chúng tôi thành bạn thân.|互|忽 胡 户口
+G 他们常常互相开玩___。|Họ hay đùa nhau.|笑|哭 看 说
+G 两个人互___不说话。|Hai người không nói chuyện với nhau.|相|帮 为 不
+G 朋友应该互相信___。|Bạn bè nên tin nhau.|任|认 人 忍
+G 大家互相___忙，很快就做完了。|Mọi người giúp nhau nên xong nhanh.|帮|吃 看 穿
+G 他们互相送___礼物。|Họ tặng quà cho nhau.|了|吗 呢 得
+X 我们应该帮助互相。|我们应该互相帮助。|互相 đứng trước động từ.
+X 我互相帮助他了。|我帮助他了。|互相 cần chủ ngữ từ hai phía trở lên.
+X 朋友们要很互相。|朋友们要互相帮助。|Sau 互相 phải có động từ.
+## 4
+S 我们 要 相互 支持。|Chúng ta phải ủng hộ lẫn nhau.
+S 两国 人民 相互 了解。|Nhân dân hai nước hiểu nhau.
+S 同事 之间 要 相互 信任。|Đồng nghiệp phải tin nhau.
+S 学习 和 工作 相互 影响。|Học tập và công việc ảnh hưởng qua lại.
+S 他们 相互 尊重。|Họ tôn trọng lẫn nhau.
+S 夫妻 之间 应该 相互 理解。|Giữa vợ chồng nên thấu hiểu.
+S 这 两个 问题 相互 有关系。|Hai vấn đề này liên quan với nhau.
+S 大家 相互 交流 了 经验。|Mọi người trao đổi kinh nghiệm với nhau.
+S 我们 相互 认识 一下。|Chúng ta làm quen nhau nhé.
+S 老师 让 学生 相互 检查 作业。|Thầy bảo học sinh kiểm tra bài cho nhau.
+S 他们 在 工作 上 相互 帮助。|Họ giúp nhau trong công việc.
+S 健康 和 心情 是 相互 影响 的。|Sức khoẻ và tâm trạng tác động lẫn nhau.
+G 经济和教育___互影响。|Kinh tế và giáo dục ảnh hưởng lẫn nhau.|相|象 想 向往
+G 我们经常相互交___学习方法。|Chúng tôi hay trao đổi cách học.|流|留 六 刘
+G 朋友之间相___帮忙是应该的。|Bạn bè giúp nhau là phải.|互|户 护 湖
+G 两个人相互不___任。|Hai người không tin nhau.|信|兴 新 心
+G 这两件事相互有___系。|Hai việc liên quan nhau.|关|开 官 观
+G 大家应该相互___重。|Mọi người nên tôn trọng nhau.|尊|遵 准 总
+G 他们相互看了一___。|Họ nhìn nhau một cái.|眼|本 页 条
+G 语言和文化是相互联系___。|Ngôn ngữ và văn hoá gắn liền nhau.|的|了过 地 得
+X 我们要支持相互。|我们要相互支持。|相互 đứng trước động từ.
+X 他相互很高兴。|他们都很高兴。|相互 chỉ dùng cho hành động hai chiều.
+X 两国相互很了解吗很。|两国相互了解。|Không thêm 很 sau 相互.
+## 5
+S 天气 很 好，他 却 不 想 出去。|Trời đẹp vậy mà anh ấy lại không muốn ra ngoài.
+S 我 请 他 吃饭，他 却 走 了。|Tôi mời ăn, anh ấy lại bỏ đi.
+S 他 年纪 很 小，知道 的 事情 却 很 多。|Cậu ấy còn nhỏ mà biết nhiều.
+S 房子 虽然 小，却 很 舒服。|Nhà tuy nhỏ nhưng lại thoải mái.
+S 大家 都 笑 了，她 却 哭 了。|Mọi người cười, cô ấy lại khóc.
+S 他 有 很 多 钱，却 不 快乐。|Anh ấy nhiều tiền mà lại không vui.
+S 我 想 睡觉，却 睡不着。|Tôi muốn ngủ mà lại không ngủ được.
+S 这个 菜 看起来 一般，吃起来 却 很 香。|Món này nhìn thường mà ăn lại rất thơm.
+S 说 起来 容易，做起来 却 很 难。|Nói thì dễ, làm lại khó.
+S 他 学 了 很 久，却 说 得 不好。|Anh ấy học lâu mà nói vẫn kém.
+S 夏天 到 了，这里 却 很 凉快。|Đến hè rồi mà ở đây lại mát.
+S 她 嘴 上 不 说，心里 却 很 明白。|Miệng cô ấy không nói nhưng trong lòng hiểu rõ.
+G 我等了他一个小时，他___没来。|Tôi đợi một tiếng, anh ấy lại không đến.|却|就要 再 更加
+G 价钱很便宜，质量___很好。|Giá rẻ mà chất lượng lại tốt.|却|再 就要 所以
+G 外面很热，房间里___很凉。|Ngoài nóng, trong phòng lại mát.|却|因此 于是 所以
+G 他虽然很忙，___每天都锻炼。|Anh ấy tuy bận nhưng lại ngày nào cũng tập.|却|才能 所以 因为
+G 我们是邻居，___从来没说过话。|Là hàng xóm mà lại chưa từng nói chuyện.|却|所以 因此 如果
+G 妈妈很累，却还在___饭。|Mẹ mệt mà vẫn đang nấu cơm.|做|看 写 穿
+G 天阴了半天，却没___雨。|Trời âm u mãi mà không mưa.|下|上 来 有
+G 他嘴上说不饿，却吃了三___饭。|Miệng bảo không đói mà ăn ba bát.|碗|本 页 条
+X 却他不想出去。|他却不想出去。|却 đứng sau chủ ngữ.
+X 房子很小，很舒服却。|房子很小，却很舒服。|却 đứng trước vị ngữ.
+X 他有钱，却是但不快乐吗。|他有钱，却不快乐。|Dùng 却 là đủ, không chồng thêm từ nối.
+## 6
+S 他 也许 已经 回家 了。|Có lẽ anh ấy đã về nhà.|也许 他 已经 回家 了。
+S 也许 明天 会 下雨。|Có lẽ mai sẽ mưa.
+S 也许 你 说 得 对。|Có lẽ bạn nói đúng.|你 也许 说 得 对。
+S 她 也许 不 知道 这件事。|Có lẽ cô ấy không biết việc này.|也许 她 不 知道 这件事。
+S 我们 也许 能 再 见面。|Có lẽ chúng ta còn gặp lại.|也许 我们 能 再 见面。
+S 也许 他 太 忙 了。|Có lẽ anh ấy bận quá.|他 也许 太 忙 了。
+S 这个 办法 也许 有用。|Cách này có lẽ có ích.
+S 你 也许 认识 我 哥哥。|Có lẽ bạn quen anh trai tôi.|也许 你 认识 我 哥哥。
+S 也许 我 记错 了。|Có lẽ tôi nhớ nhầm.|我 也许 记错 了。
+S 他 下个月 也许 去 上海。|Tháng sau có lẽ anh ấy đi Thượng Hải.
+S 也许 会 有 更好 的 机会。|Có lẽ sẽ có cơ hội tốt hơn.
+S 现在 去 也许 还 来得及。|Giờ đi có lẽ còn kịp.
+G 他没接电话，___许在开会。|Anh ấy không nghe máy, có lẽ đang họp.|也|或是 还 可是
+G 多试几次，也___能成功。|Thử vài lần, có lẽ được.|许|是 有 要
+G 也许她___经走了。|Có lẽ cô ấy đi rồi.|已|未 曾经过 正在
+G 天这么黑，也许要下___了。|Trời tối, có lẽ sắp mưa.|雨|风景 太阳 课
+G 也许我不___该这么说。|Có lẽ tôi không nên nói thế.|应|可 能 会议
+G 这个问题也许没有答___。|Câu hỏi này có lẽ không có đáp án.|案|按 安 暗
+G 你问问老师，他也许知___。|Hỏi thầy xem, có lẽ thầy biết.|道|到 倒 导
+G 也许过几天天气就暖和___。|Có lẽ vài hôm nữa trời ấm.|了|过 的 着
+X 他回家了也许已经。|他也许已经回家了。|也许 đứng trước vị ngữ hoặc đầu câu.
+X 也许他一定肯定不来。|他也许不来。|也许 không đi với 一定.
+X 明天会也许下雨。|明天也许会下雨。|也许 đứng trước 会.
+## 7
+S 恐怕 要 下雨 了。|E là sắp mưa.
+S 现在 去 恐怕 来不及 了。|Giờ đi e không kịp.
+S 恐怕 他 不会 同意。|E là anh ấy không đồng ý.|他 恐怕 不会 同意。
+S 这件事 恐怕 很 难 办。|Việc này e khó làm.
+S 他 病 得 很 重，恐怕 不能 来 了。|Anh ấy ốm nặng, e không đến được.
+S 恐怕 我 帮不了 你。|E là tôi không giúp được bạn.|我 恐怕 帮不了 你。
+S 票 恐怕 已经 卖完 了。|Vé e là đã bán hết.
+S 这么 多 作业，今天 恐怕 做不完。|Nhiều bài thế, hôm nay e làm không xong.
+S 你 这样 说，恐怕 她 会 生气。|Bạn nói thế e cô ấy giận.
+S 恐怕 我们 迷路 了。|E là chúng ta lạc đường.|我们 恐怕 迷路 了。
+S 他 这次 考试 恐怕 又 不 及格。|Lần thi này e nó lại trượt.
+S 雪 这么 大，飞机 恐怕 要 晚点。|Tuyết to thế, e máy bay trễ.
+G 路上堵车，我___怕要迟到了。|Tắc đường, e tôi muộn.|恐|害 可 哪
+G 钱太少，恐___不够。|Tiền ít quá, e không đủ.|怕|惧 心 惊
+G 这么晚了，商店恐怕关___了。|Muộn thế, e tiệm đóng cửa.|门|窗户 灯光 电
+G 他不接电话，恐怕出___了。|Không nghe máy, e có chuyện.|事|师 试 市
+G 天气不好，运动会恐怕开不___了。|Trời xấu, e không tổ chức được hội thao.|成|见 懂 清
+G 这件衣服恐怕不___适你。|Áo này e không hợp bạn.|合|和 何 河
+G 你恐怕记___了，不是今天。|E là bạn nhớ nhầm.|错|懂 干净 完
+G 恐怕他还___知道呢。|E là anh ấy còn chưa biết.|不|很 太 最
+X 要下雨恐怕了。|恐怕要下雨了。|恐怕 đứng trước vị ngữ.
+X 恐怕太好了，我考上了。|太好了，我考上了。|恐怕 chỉ dùng cho điều đáng lo.
+X 他恐怕很一定不来。|他恐怕不来。|恐怕 là suy đoán, không đi với 一定.
+## 8
+S 事情 并 不 像 你 想 的 那么 简单。|Sự việc không hề đơn giản như bạn nghĩ.
+S 我 并 没有 生气。|Tôi đâu có giận.
+S 他 并 不 喜欢 这个 工作。|Anh ấy không hề thích công việc này.
+S 汉语 并 不 难。|Tiếng Hán không hề khó.
+S 她 并 不 知道 这件事。|Cô ấy hoàn toàn không biết việc này.
+S 我 并 没 说 过 这样 的 话。|Tôi đâu có nói lời như thế.
+S 贵 的 东西 并 不 一定 好。|Đồ đắt chưa chắc đã tốt.
+S 他 并 没有 离开 北京。|Anh ấy đâu có rời Bắc Kinh.
+S 这次 考试 并 不 容易。|Lần thi này không hề dễ.
+S 天气 并 没有 变 好。|Thời tiết chẳng khá lên.
+S 我们 并 不 认识 他。|Chúng tôi đâu quen anh ấy.
+S 有钱 并 不 等于 幸福。|Có tiền không đồng nghĩa hạnh phúc.
+G 你错了，他___不是老师。|Bạn nhầm, anh ấy đâu phải giáo viên.|并|被 把 太
+G 我并___有忘记你的生日。|Tôi đâu có quên sinh nhật bạn.|没|不 别 很
+G 这件衣服并___贵。|Áo này không hề đắt.|不|没 别 很
+G 大家都说他懒，其实他___不懒。|Ai cũng bảo anh ấy lười, thật ra không hề.|并|被 把 太
+G 他并没___答应我。|Anh ấy đâu có hứa.|有|是 要 会
+G 运动多并不___味着身体好。|Tập nhiều chưa hẳn là khoẻ.|意|以 已 义务
+G 我并不反___你的看法。|Tôi không hề phản đối ý bạn.|对|应 正 映
+G 问题并没有解___。|Vấn đề chưa hề được giải quyết.|决|结 节 接
+X 事情不并简单。|事情并不简单。|Thứ tự: 并 + 不.
+X 我并生气。|我并没有生气。|并 (nhấn mạnh phủ định) phải đi với 不/没.
+X 我没并说过。|我并没说过。|并 đứng trước 没.
+## 9
+S 他 竟然 忘 了 自己 的 生日。|Anh ấy vậy mà quên sinh nhật mình.
+S 这么 简单 的 题，你 竟然 不会。|Câu dễ thế mà bạn lại không biết.
+S 三岁 的 孩子 竟然 认识 这么 多 字。|Bé ba tuổi mà biết nhiều chữ thế.
+S 她 竟然 一个人 去 了 西藏。|Cô ấy vậy mà đi Tây Tạng một mình.
+S 四月 竟然 下雪 了。|Tháng Tư mà lại có tuyết.
+S 我们 竟然 在 这里 见面 了。|Không ngờ chúng ta gặp nhau ở đây.
+S 他 竟然 一口气 喝了 三瓶 水。|Anh ấy vậy mà uống một hơi ba chai nước.
+S 你 竟然 不 认识 我 了。|Bạn vậy mà không nhận ra tôi.
+S 他 学了 一个月，竟然 能 说 很多话。|Học một tháng mà đã nói được nhiều.
+S 这个 小 商店 竟然 这么 贵。|Tiệm nhỏ này mà đắt thế.
+S 爸爸 竟然 会 做 蛋糕。|Không ngờ bố biết làm bánh.
+S 他 竟然 没有 来 参加 婚礼。|Anh ấy vậy mà không đến dự cưới.
+G 大家都以为他会输，他___然赢了。|Ai cũng tưởng anh ấy thua, vậy mà thắng.|竟|当 必 仍
+G 这么重要的事，你竟___忘了！|Việc quan trọng thế mà quên!|然|后 而 且
+G 才半年没见，他竟然长这么___了。|Mới nửa năm mà cậu ấy cao thế.|高|远 快 早
+G 我没想到，她竟然是我的___居。|Không ngờ cô ấy là hàng xóm tôi.|邻|林 临 零
+G 这道题老师竟然也不___。|Câu này đến thầy cũng không biết.|会|是 在 有过
+G 冬天这里竟然不___。|Mùa đông mà ở đây không lạnh.|冷|喝 吃 看
+G 他竟然一个字___没写。|Anh ta vậy mà không viết chữ nào.|也|被 把 太
+G 十二点了，他竟然___没起床。|12 giờ rồi mà vẫn chưa dậy.|还|就 才 再
+X 竟然他忘了生日。|他竟然忘了生日。|竟然 đứng sau chủ ngữ.
+X 他学了三天就会说了竟然。|他学了三天竟然就会说了。|竟然 đứng trước vị ngữ, không đứng cuối câu.
+X 她去了竟然一个人西藏。|她竟然一个人去了西藏。|竟然 đứng trước cụm vị ngữ.
+## 10
+S 你 究竟 想 要 什么？|Rốt cuộc bạn muốn gì?|究竟 你 想 要 什么？
+S 这 究竟 是 怎么 回事？|Rốt cuộc chuyện này là sao?
+S 他 究竟 是 什么 人？|Rốt cuộc anh ta là ai?|究竟 他 是 什么 人？
+S 你 究竟 去不去？|Rốt cuộc bạn có đi không?|究竟 你 去不去？
+S 问题 究竟 出在 哪里？|Rốt cuộc vấn đề ở đâu?
+S 我们 究竟 应该 怎么 办？|Rốt cuộc chúng ta nên làm sao?|究竟 我们 应该 怎么 办？
+S 他 究竟 为什么 生气？|Rốt cuộc sao anh ấy giận?|究竟 他 为什么 生气？
+S 这两个 词 究竟 有 什么 区别？|Rốt cuộc hai từ này khác gì?
+S 究竟 谁 说 得 对？|Rốt cuộc ai nói đúng?
+S 你 究竟 有没有 钱？|Rốt cuộc bạn có tiền không?|究竟 你 有没有 钱？
+S 她 究竟 多大 年纪？|Rốt cuộc cô ấy bao nhiêu tuổi?|究竟 她 多大 年纪？
+S 这个 东西 究竟 有 什么 用？|Rốt cuộc thứ này dùng làm gì?
+G 天气___竟会不会变好？|Rốt cuộc trời có đẹp lên không?|究|必 毕 终于
+G 你究___喜欢谁？|Rốt cuộc bạn thích ai?|竟|然 后 且
+G 究竟发生了什___？|Rốt cuộc đã xảy ra chuyện gì?|么|吗 呢 的
+G 他究竟来不___？|Rốt cuộc anh ấy đến không?|来|去过 了 的
+G 你究竟是同意___是反对？|Rốt cuộc bạn đồng ý hay phản đối?|还|或 就 也
+G 钥匙究竟放在哪___了？|Rốt cuộc chìa khoá để đâu?|儿|个 些 样
+G 这件事究竟是___做的？|Rốt cuộc việc này ai làm?|谁|几 吗 多
+G 究竟怎么___能学好汉语？|Rốt cuộc làm sao học giỏi tiếng Hán?|才|就 又 再
+X 你究竟去吗？|你究竟去不去？|究竟 không dùng với câu hỏi 吗.
+X 你想要究竟什么？|你究竟想要什么？|究竟 đứng trước động từ.
+X 究竟他是老师。|他究竟是不是老师？|究竟 dùng trong câu hỏi.
+## 11
+S 你 到底 同意 还是 不 同意？|Rốt cuộc bạn đồng ý hay không?|到底 你 同意 还是 不 同意？
+S 他 到底 什么时候 回来？|Rốt cuộc bao giờ anh ấy về?|到底 他 什么时候 回来？
+S 你们 到底 在 说 什么？|Rốt cuộc các bạn đang nói gì?|到底 你们 在 说 什么？
+S 到底 谁 是 经理？|Rốt cuộc ai là giám đốc?
+S 我 到底 哪里 错 了？|Rốt cuộc tôi sai ở đâu?|到底 我 哪里 错 了？
+S 你 到底 喜欢 不 喜欢 她？|Rốt cuộc bạn có thích cô ấy không?|到底 你 喜欢 不 喜欢 她？
+S 这个 字 到底 怎么 读？|Rốt cuộc chữ này đọc sao?
+S 经过 努力，他 到底 成功 了。|Nhờ cố gắng, cuối cùng anh ấy đã thành công.
+S 我们 到底 坐 火车 还是 坐 飞机？|Rốt cuộc đi tàu hay máy bay?|到底 我们 坐 火车 还是 坐 飞机？
+S 你 到底 买不买？|Rốt cuộc bạn mua không?|到底 你 买不买？
+S 她 到底 为什么 哭？|Rốt cuộc sao cô ấy khóc?|到底 她 为什么 哭？
+S 这件 衣服 到底 多少 钱？|Rốt cuộc cái áo này bao nhiêu tiền?
+G 你___底想说什么？|Rốt cuộc bạn muốn nói gì?|到|根 彻 从
+G 你到___去过没有？|Rốt cuộc bạn đi chưa?|底|到 头 然
+G 到底是他错___是我错？|Rốt cuộc anh ta sai hay tôi sai?|还|或 就 也
+G 明天到底下不下___？|Rốt cuộc mai có mưa không?|雨|风景 太阳 课
+G 你到底有___有时间？|Rốt cuộc bạn có rảnh không?|没|不 很 也
+G 他到底是哪___人？|Rốt cuộc anh ấy người nước nào?|国|个 位 些
+G 到底选哪一___好呢？|Rốt cuộc chọn cái nào?|个|天 年 次
+G 这事到底要不要告___他？|Rốt cuộc có nên nói cho anh ấy không?|诉|上 投 辞
+X 你到底去吗？|你到底去不去？|到底 không đi với câu hỏi 吗.
+X 到底你同意吗不同意吗？|你到底同意不同意？|Câu chính phản không thêm 吗.
+X 他什么时候回来到底？|他到底什么时候回来？|到底 đứng trước từ để hỏi.
+## 12
+S 难道 你 忘 了 吗？|Lẽ nào bạn quên rồi?|你 难道 忘 了 吗？
+S 难道 这 不 是 你 的 书 吗？|Chẳng lẽ đây không phải sách của bạn?
+S 你 难道 不 知道 吗？|Lẽ nào bạn không biết?|难道 你 不 知道 吗？
+S 难道 我 说错 了 吗？|Chẳng lẽ tôi nói sai?|我 难道 说错 了 吗？
+S 难道 他 不 想 回家 吗？|Lẽ nào anh ấy không muốn về nhà?|他 难道 不 想 回家 吗？
+S 你 难道 没 看见 我 吗？|Lẽ nào bạn không thấy tôi?|难道 你 没 看见 我 吗？
+S 难道 只有 这 一个 办法 吗？|Chẳng lẽ chỉ có mỗi cách này?
+S 难道 你 还 不 相信 我 吗？|Lẽ nào bạn vẫn không tin tôi?|你 难道 还 不 相信 我 吗？
+S 难道 今天 不 上班 吗？|Chẳng lẽ hôm nay không đi làm?
+S 你们 难道 一点儿 都 不 担心 吗？|Lẽ nào các bạn không lo chút nào?|难道 你们 一点儿 都 不 担心 吗？
+S 难道 她 生病 了 吗？|Lẽ nào cô ấy ốm rồi?|她 难道 生病 了 吗？
+S 难道 我们 就 这样 放弃 吗？|Chẳng lẽ ta bỏ cuộc thế này?|我们 难道 就 这样 放弃 吗？
+G ___道你不饿吗？|Lẽ nào bạn không đói?|难|怪 知 到
+G 难___他已经走了吗？|Lẽ nào anh ấy đi rồi?|道|怪 过 得
+G 难道你不喜欢这个礼物___？|Lẽ nào bạn không thích món quà?|吗|吧 呢 的
+G 这么简单，难道你___不会？|Dễ thế, lẽ nào bạn cũng không biết?|也|太 很 更
+G 难道你没听___过他吗？|Lẽ nào bạn chưa nghe về anh ấy?|说|看 讲 话
+G 难道天气热就不___运动了吗？|Chẳng lẽ trời nóng thì khỏi tập?|用|要是 能够 会议
+G 难道他是故___的吗？|Lẽ nào anh ta cố ý?|意|义 以 已
+G 你难道想一辈___住在这儿吗？|Chẳng lẽ bạn muốn ở đây cả đời?|子|人 年 天
+X 难道你忘了呢？|难道你忘了吗？|难道 đi với 吗.
+X 难道你什么时候来吗？|你什么时候来？|难道 không dùng với câu có từ để hỏi.
+X 你忘难道了吗？|你难道忘了吗？|难道 đứng trước động từ.
+## 13
+S 路上 很 滑，你 千万 要 小心。|Đường trơn, bạn nhất định phải cẩn thận.
+S 你 千万 别 忘 了。|Bạn tuyệt đối đừng quên.
+S 千万 不要 告诉 别人。|Tuyệt đối đừng nói cho ai.
+S 明天 的 考试 千万 别 迟到。|Kỳ thi mai tuyệt đối đừng muộn.
+S 开车 的 时候 千万 别 喝酒。|Lái xe tuyệt đối đừng uống rượu.
+S 天气 冷，千万 要 多 穿点儿。|Trời lạnh, nhớ phải mặc ấm.
+S 护照 千万 别 丢 了。|Hộ chiếu tuyệt đối đừng làm mất.
+S 你 千万 要 按时 吃药。|Bạn nhớ phải uống thuốc đúng giờ.
+S 孩子 小，千万 不要 让 他 一个人 出去。|Con còn nhỏ, đừng để nó ra ngoài một mình.
+S 这件事 你 千万 要 记住。|Việc này bạn nhất định phải nhớ.
+S 你 千万 别 生气。|Bạn tuyệt đối đừng giận.
+S 到了 北京，千万 要 给 我 打 电话。|Đến Bắc Kinh nhớ gọi cho tôi.
+G 过马路___万要小心。|Qua đường nhất định cẩn thận.|千|百 亿 一
+G 你千___别相信他。|Bạn tuyệt đối đừng tin hắn.|万|亿 百 个
+G 千万___把钱借给陌生人。|Tuyệt đối đừng cho người lạ vay.|别|没 就 才
+G 路上千万要注___安全。|Đi đường nhớ chú ý an toàn.|意|义 以 已
+G 考试的时候千万别紧___。|Khi thi đừng căng thẳng.|张|章 长 掌
+G 药千万不___吃多了。|Thuốc đừng uống quá liều.|要|没 是 很
+G 这么重要的文件，千万别弄___了。|Tài liệu quan trọng, đừng làm mất.|丢|懂 见 清
+G 天黑了，千万别一个人___山。|Trời tối, đừng leo núi một mình.|爬|喝 写 睡
+X 千万我很忘了。|我完全忘了。|千万 chỉ dùng để dặn dò.
+X 你别千万忘了。|你千万别忘了。|千万 đứng trước 别.
+X 千万要小心吗？|千万要小心！|Câu dặn dò không thêm 吗.
+## 14
+S 他 确实 很 努力。|Anh ấy quả thật rất cố gắng.
+S 这个 问题 确实 不 容易。|Vấn đề này đúng là không dễ.
+S 这里 的 风景 确实 很 美。|Cảnh ở đây quả thật đẹp.
+S 我 确实 没 看到 你。|Tôi thật sự không thấy bạn.
+S 她 确实 是 我们 的 老师。|Cô ấy đúng là giáo viên của chúng tôi.
+S 天气 确实 变 冷 了。|Trời quả thật lạnh đi.
+S 这次 是 我 确实 错 了。|Lần này đúng là tôi sai.
+S 他 说 的 确实 有 道理。|Lời anh ấy quả có lý.
+S 价格 确实 太 高 了。|Giá đúng là cao quá.
+S 我 确实 听说 过 这件事。|Tôi quả có nghe chuyện này.
+S 运动 确实 对 身体 好。|Vận động đúng là tốt cho sức khoẻ.
+S 这部 电影 确实 值得 看。|Phim này đúng là đáng xem.
+G 你说得对，这里的菜___实好吃。|Bạn nói đúng, món ở đây quả ngon.|确|其 果 现
+G 他确___病了，我看见他去医院。|Anh ấy quả bị ốm.|实|是 时 识
+G 学汉语确实需___时间。|Học tiếng Hán quả cần thời gian.|要|有 是 过
+G 这件事确实是我的___任。|Việc này đúng là trách nhiệm của tôi.|责|则 择 泽
+G 她唱歌确实唱___很好。|Cô ấy hát quả hay.|得|的 地 了
+G 我昨天确实给你打___电话。|Hôm qua tôi thật sự có gọi bạn.|过|得 地 着
+G 这个办法确实有___。|Cách này quả có hiệu quả.|效|校 笑 消
+G 现在的房子确实比以前___多了。|Nhà bây giờ quả đắt hơn nhiều.|贵|喝 看 去
+X 他很努力确实。|他确实很努力。|确实 đứng trước vị ngữ.
+X 这个问题不确实容易。|这个问题确实不容易。|确实 đứng trước 不.
+X 他确实很很努力吗很。|他确实很努力。|Không lặp 很.
+## 15
+S 雨 太大 了，我们 只好 在 家。|Mưa to quá, chúng tôi đành ở nhà.
+S 没有 公共汽车 了，只好 打车。|Hết xe buýt, đành gọi taxi.
+S 电梯 坏 了，我 只好 走上去。|Thang máy hỏng, tôi đành đi bộ lên.
+S 他 不 在，我 只好 明天 再 来。|Anh ấy vắng, tôi đành mai lại.
+S 钱 不够，只好 不 买 了。|Không đủ tiền, đành thôi không mua.
+S 商店 关门 了，我们 只好 回去。|Tiệm đóng cửa, đành quay về.
+S 没 人 帮我，只好 自己 做。|Không ai giúp, đành tự làm.
+S 票 卖完 了，只好 下次 再 看。|Hết vé, đành để lần sau xem.
+S 手机 没电 了，只好 用 别人 的。|Điện thoại hết pin, đành dùng của người khác.
+S 他 一定 要 走，我 只好 同意。|Anh ấy nhất định đi, tôi đành đồng ý.
+S 天 黑 了，只好 住在 这里。|Trời tối, đành ở lại đây.
+S 感冒 很 重，只好 请假。|Cảm nặng, đành xin nghỉ.
+G 车坏了，我们只___走路回家。|Xe hỏng, đành đi bộ về.|好|要 是 有
+G 孩子一直哭，妈妈___好带他回去。|Con khóc mãi, mẹ đành đưa về.|只|很 最 正
+G 没带钥匙，只好在门口___他。|Quên chìa khoá, đành đợi anh ấy ở cửa.|等|吃 穿 写
+G 他不会做饭，只好天天在外面___。|Không biết nấu, đành ngày nào cũng ăn ngoài.|吃|看 写 穿
+G 时间不够了，我们只好放___。|Không đủ giờ, đành bỏ.|弃|气 器 汽
+G 飞机取消了，只好改坐火___。|Huỷ chuyến bay, đành đi tàu hoả.|车|船 机 路
+G 书店没有这本书，只好上网___。|Hiệu sách không có, đành mua mạng.|买|卖出 穿 睡
+G 大家都不同意，他只好算___。|Mọi người không đồng ý, anh ấy đành thôi.|了|过 的 着
+X 我们只好在家，雨太大了因为所以。|雨太大了，我们只好在家。|Nêu hoàn cảnh trước, 只好 ở vế sau.
+X 只好我打车。|我只好打车。|只好 đứng sau chủ ngữ.
+X 他只好很高兴。|他很高兴。|只好 chỉ việc bất đắc dĩ.
+## 16
+S 我 差点儿 忘 了。|Tôi suýt quên.
+S 他 差点儿 迟到。|Anh ấy suýt đến muộn.
+S 路 很 滑，我 差点儿 摔倒。|Đường trơn, tôi suýt ngã.
+S 她 差点儿 哭 了。|Cô ấy suýt khóc.
+S 我 差点儿 没 认出 你。|Tôi suýt không nhận ra bạn.
+S 昨天 我 差点儿 丢了 钱包。|Hôm qua tôi suýt mất ví.|我 昨天 差点儿 丢了 钱包。
+S 汽车 差点儿 撞到 他。|Ô tô suýt đâm vào anh ấy.
+S 我们 差点儿 坐错 车。|Chúng tôi suýt đi nhầm xe.
+S 他 差点儿 就 成功 了。|Anh ấy suýt nữa thì thành công.
+S 我 差点儿 睡着 了。|Tôi suýt ngủ quên.
+S 孩子 差点儿 从 椅子 上 掉下来。|Đứa bé suýt ngã khỏi ghế.
+S 妈妈 差点儿 把 糖 当成 盐。|Mẹ suýt nhầm đường là muối.
+G 今天起晚了，___点儿没赶上火车。|Dậy muộn, suýt không kịp tàu.|差|少 快要是 好
+G 我差点___把手机忘在出租车上。|Tôi suýt quên điện thoại trên taxi.|儿|个 子 头
+G 天太热了，她差点儿晕___了。|Nóng quá, cô ấy suýt ngất.|倒|到了的 过来 得
+G 他笑得差点儿把茶喷出___。|Cười suýt phun trà.|来|去 上 过
+G 我差点儿叫___了他的名字。|Tôi suýt gọi nhầm tên.|错|懂 好 完
+G 这次考试我差点儿不及___。|Lần thi này tôi suýt trượt.|格|个 各 隔
+G 要不是你提醒，我差点儿就忘___。|Không có bạn nhắc, suýt quên mất.|了|过 得 着
+G 他走路看手机，差点儿撞___树上。|Vừa đi vừa xem máy, suýt đâm vào cây.|到|出 起 开
+X 我忘差点儿了。|我差点儿忘了。|差点儿 đứng trước động từ.
+X 他差点儿很迟到。|他差点儿迟到。|Không thêm 很.
+X 差点儿我明天迟到。|我明天可能迟到。|差点儿 chỉ việc đã suýt xảy ra.

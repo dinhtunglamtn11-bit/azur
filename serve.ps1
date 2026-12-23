@@ -4,7 +4,7 @@ $types = @{ '.html'='text/html'; '.js'='text/javascript'; '.css'='text/css'; '.j
 $listener = New-Object Net.HttpListener
 $listener.Prefixes.Add('http://localhost:8123/')
 $listener.Start()
-"AZUR: http://localhost:8123  (dong cua so de tat)"
+"OCASO: http://localhost:8123  (dong cua so de tat)"
 while ($listener.IsListening) {
   $ctx = $listener.GetContext()
   try {

@@ -1,0 +1,336 @@
+## 1
+S 不可否认的是，网络 改变了 生活。|Không thể phủ nhận, mạng đã đổi cuộc sống.
+S 不可否认的是，他 很 有 才能。|Không thể phủ nhận anh ấy có tài.
+S 不可否认的是，污染 越来越 严重。|Không thể phủ nhận ô nhiễm ngày càng nặng.
+S 不可否认的是，钱 很 重要。|Không thể phủ nhận tiền quan trọng.
+S 不可否认的是，我们 也 有 错。|Không thể phủ nhận chúng ta cũng có lỗi.
+S 不可否认的是，科技 带来了 方便。|Không thể phủ nhận công nghệ mang lại tiện lợi.
+S 不可否认的是，她 进步 很快。|Không thể phủ nhận cô ấy tiến nhanh.
+S 不可否认的是，竞争 带来 压力。|Không thể phủ nhận cạnh tranh gây áp lực.
+S 不可否认的是，父母 影响 孩子。|Không thể phủ nhận cha mẹ ảnh hưởng con.
+S 不可否认的是，这次 失败了。|Không thể phủ nhận lần này đã thất bại.
+S 不可否认的是，房价 太高了。|Không thể phủ nhận giá nhà quá cao.
+S 不可否认的是，运动 对人 有好处。|Không thể phủ nhận vận động có lợi.
+G 不可否___的是，问题还存在。|Không thể phủ nhận vấn đề còn đó.|认|任 人 忍
+G 不___否认的是，他帮了我们。|Không thể phủ nhận anh ấy đã giúp.|可|渴 课 刻
+G 不可___认的是，手机很方便。|Không thể phủ nhận điện thoại tiện.|否|不 没 非
+G 不可否认___是，经济发展很快。|Không thể phủ nhận kinh tế phát triển nhanh.|的|得 地 了
+G 不可否认的___，我们需要改进。|Không thể phủ nhận ta cần cải tiến.|是|有 在 把
+G 不可否认的是，这个方法有缺___。|Không thể phủ nhận cách này có khuyết điểm.|点|电 店 典
+G 不可否认的是，老师起了重要作___。|Không thể phủ nhận thầy giữ vai trò quan trọng.|用|永 勇 泳
+G 不可否认的是，环境影响健___。|Không thể phủ nhận môi trường ảnh hưởng sức khoẻ.|康|抗 扛 炕
+X 不可认否的是，钱重要。|不可否认的是，钱很重要。|Từ đúng là 否认.
+X 钱重要不可否认的是。|不可否认的是，钱很重要。|Cụm đứng đầu, sau đó là sự thật.
+X 不可以不否认的是，钱重要。|不可否认的是，钱很重要。|Cụm cố định: 不可否认.
+## 2
+S 值得注意的是，天气 变化 很大。|Đáng chú ý là thời tiết đổi nhiều.
+S 值得注意的是，他 没有 出席。|Đáng chú ý là anh ấy không dự.
+S 值得注意的是，价格 上涨 了。|Đáng chú ý là giá đã tăng.
+S 值得注意的是，年轻人 也 会 生 这病。|Đáng chú ý là người trẻ cũng mắc bệnh này.
+S 值得注意的是，人数 增加 了 一倍。|Đáng chú ý là số người tăng gấp đôi.
+S 值得注意的是，药 不能 多吃。|Đáng chú ý là thuốc không được uống nhiều.
+S 值得注意的是，报名 时间 改了。|Đáng chú ý là giờ đăng ký đã đổi.
+S 值得注意的是，事故 多 发生在 晚上。|Đáng chú ý là tai nạn hay xảy ra ban đêm.
+S 值得注意的是，这里 禁止 拍照。|Đáng chú ý là ở đây cấm chụp ảnh.
+S 值得注意的是，他 的 态度 变了。|Đáng chú ý là thái độ anh ấy đổi.
+S 值得注意的是，大部分 学生 视力 下降。|Đáng chú ý là đa số học sinh giảm thị lực.
+S 值得注意的是，网上 信息 不 一定 真。|Đáng chú ý là tin trên mạng chưa chắc thật.
+G 值___注意的是，气温下降了。|Đáng chú ý là nhiệt độ giảm.|得|的 地 了
+G ___得注意的是，合同有时间限制。|Đáng chú ý là hợp đồng có thời hạn.|值|直 只 职
+G 值得注___的是，他很少说话。|Đáng chú ý là anh ấy ít nói.|意|义 以 已
+G 值得注意的___，参加人数减少了。|Đáng chú ý là số người giảm.|是|有 在 把
+G 值得注意的是，这种水果不能空___吃。|Đáng chú ý là quả này không ăn lúc đói.|腹|复 付 富
+G 值得注意的是，儿童用药要特别小___。|Đáng chú ý là trẻ dùng thuốc phải cẩn thận.|心|新 信 欣
+G 值得注意的是，开车时不能看手___。|Đáng chú ý là lái xe không xem máy.|机|鸡 级 几
+G 值得注意的是，问题还没解___。|Đáng chú ý là vấn đề chưa giải quyết.|决|结 节 接
+X 值注意得的是，价格涨了。|值得注意的是，价格上涨了。|Thứ tự: 值得注意.
+X 价格涨了的是值得注意。|值得注意的是，价格上涨了。|Cụm đứng đầu câu.
+X 值得的注意是，价格涨了。|值得注意的是，价格上涨了。|的 đặt sau 注意.
+## 3
+S 必须指出的是，这样 做 很 危险。|Phải chỉ ra rằng làm thế rất nguy hiểm.
+S 必须指出的是，问题 还 没 解决。|Phải nói rõ vấn đề chưa được giải quyết.
+S 必须指出的是，他的 看法 不 全面。|Phải chỉ ra quan điểm anh ấy chưa toàn diện.
+S 必须指出的是，这 不是 个别 现象。|Phải chỉ ra đây không phải cá biệt.
+S 必须指出的是，我们 的 工作 有 缺点。|Phải nói rằng công việc còn khuyết điểm.
+S 必须指出的是，经验 不能 代替 学习。|Phải chỉ ra kinh nghiệm không thay được học.
+S 必须指出的是，数据 有 错误。|Phải chỉ ra số liệu có sai.
+S 必须指出的是，酒后 开车 是 违法 的。|Phải chỉ rõ lái xe sau rượu là phạm luật.
+S 必须指出的是，保护 环境 刻不容缓。|Phải chỉ rõ bảo vệ môi trường rất cấp bách.
+S 必须指出的是，发展 不能 只看 速度。|Phải chỉ ra phát triển không chỉ nhìn tốc độ.
+S 必须指出的是，时间 已经 不多 了。|Phải nói rõ thời gian không còn nhiều.
+S 必须指出的是，这项 规定 不合理。|Phải chỉ ra quy định này bất hợp lý.
+G 必须指___的是，安全措施不够。|Phải chỉ ra biện pháp an toàn chưa đủ.|出|初 除 处
+G 必___指出的是，责任在我们。|Phải nói trách nhiệm ở chúng ta.|须|需 虚 许
+G 必须___出的是，价格并不合理。|Phải chỉ ra giá không hợp lý.|指|只 直 纸
+G 必须指出的___，这只是开始。|Phải nói đây mới là bắt đầu.|是|有 在 把
+G 必须指出的是，个别商店卖假___。|Phải chỉ ra vài tiệm bán hàng giả.|货|活 火 获
+G 必须指出的是，计划缺少资___。|Phải nói kế hoạch thiếu vốn.|金|今 斤 进
+G 必须指出的是，一些人还不够重___。|Phải chỉ ra một số người chưa coi trọng.|视|是 市 事
+G 必须指出的是，方法不___，效果就差。|Phải chỉ ra cách sai thì hiệu quả kém.|对|队 堆 兑
+X 必须出指的是，很危险。|必须指出的是，这样做很危险。|Từ đúng là 指出.
+X 很危险必须指出的是。|必须指出的是，这样做很危险。|Cụm đứng đầu câu.
+X 必须的指出是，很危险。|必须指出的是，这样做很危险。|的 đặt sau 指出.
+## 4
+S 从 他的 表情 可以看出，他 很 满意。|Qua nét mặt có thể thấy anh ấy hài lòng.
+S 从 这件 事 可以看出，她 很 诚实。|Qua việc này thấy cô ấy trung thực.
+S 从 数字 上 可以看出，人口 在 增加。|Qua con số thấy dân số tăng.
+S 从 房间 可以看出，他 很 爱 干净。|Qua căn phòng thấy anh ấy sạch sẽ.
+S 从 他的 话 可以看出，他 不 同意。|Qua lời anh ấy thấy không đồng ý.
+S 从 成绩 可以看出，他 很 努力。|Qua điểm thấy anh ấy cố gắng.
+S 从 照片 可以看出，那时 很 热闹。|Qua ảnh thấy lúc đó náo nhiệt.
+S 从 这本 书 可以看出 作者 的 性格。|Qua sách thấy tính tác giả.
+S 从 她的 声音 可以听出，她 很 累。|Qua giọng nghe ra cô ấy mệt.
+S 从 调查 可以看出，大家 很 关心 健康。|Qua khảo sát thấy mọi người quan tâm sức khoẻ.
+S 从 天气 可以看出，春天 快 来 了。|Qua thời tiết thấy xuân sắp đến.
+S 从 销量 可以看出，产品 很 受 欢迎。|Qua doanh số thấy sản phẩm được ưa chuộng.
+G ___他的行动可以看出，他很认真。|Qua hành động thấy anh ấy nghiêm túc.|从|自动 离 往
+G 从礼物可以看___，她很用心。|Qua món quà thấy cô ấy để tâm.|出|初 除 处
+G 从这一点可___看出，问题很严重。|Qua điểm này thấy vấn đề nghiêm trọng.|以|已 易 义
+G 从他的脸色可以___出，他生病了。|Qua sắc mặt thấy anh ấy ốm.|看|砍 刊 堪
+G 从图___可以看出，收入提高了。|Qua biểu đồ thấy thu nhập tăng.|表|标 彪 婊
+G 从排队的人数可以看出，这家店很有___。|Qua hàng người thấy tiệm nổi tiếng.|名|明 鸣 命
+G 从日记中可以看出他当时的心___。|Qua nhật ký thấy tâm trạng lúc đó.|情|请 清 晴
+G 从字迹可以看出，这是小孩子___的。|Qua nét chữ thấy là trẻ viết.|写|喝 看 吃
+X 从他的表情看可以出，他满意。|从他的表情可以看出，他很满意。|Cụm: 可以看出.
+X 他的表情从可以看出他满意。|从他的表情可以看出，他很满意。|从 đứng đầu cụm làm căn cứ.
+X 从他的表情可以看出来了吗满意。|从他的表情可以看出他很满意。|Sau 看出 là mệnh đề kết luận.
+## 5
+S 由此可以推断，他 早就 走了。|Từ đó có thể suy ra anh ấy đi lâu rồi.
+S 地 是 湿的，由此可以推断 下过 雨。|Đất ướt, suy ra đã mưa.
+S 灯 还 亮着，由此可以推断 有人 在。|Đèn còn sáng, suy ra có người.
+S 茶 还是 热的，由此可以推断 他 刚走。|Trà còn nóng, suy ra anh ấy mới đi.
+S 门 锁着，由此可以推断 没人 在家。|Cửa khoá, suy ra không ai ở nhà.
+S 他 没带 行李，由此可以推断 他 会 回来。|Không mang hành lý, suy ra sẽ quay lại.
+S 叶子 都 黄了，由此可以推断 秋天 到了。|Lá vàng, suy ra thu đến.
+S 她 眼睛 红了，由此可以推断 她 哭过。|Mắt đỏ, suy ra đã khóc.
+S 订单 增加了，由此可以推断 生意 变好。|Đơn tăng, suy ra làm ăn khá lên.
+S 字写得 很像，由此可以推断 是 同一人。|Chữ rất giống, suy ra cùng một người.
+S 饭菜 没动，由此可以推断 他 没吃。|Cơm chưa động, suy ra chưa ăn.
+S 路上 有 脚印，由此可以推断 有人 来过。|Đường có dấu chân, suy ra có người đến.
+G 车不见了，由___可以推断他出去了。|Xe không còn, suy ra anh ấy đi rồi.|此|次 词 刺
+G 由此可以推___，问题出在电源。|Suy ra vấn đề ở nguồn điện.|断|段 短 端
+G ___此可以推断，他说了假话。|Suy ra anh ta nói dối.|由|油 游 邮
+G 由此可以___断，天气会变冷。|Suy ra trời sẽ lạnh.|推|退 腿 颓
+G 他连早饭都没吃，由此可以推断走得很___。|Suy ra đi vội.|急|级 集 极
+G 书上都是灰，由此可以推断很久没人看___。|Sách bụi, suy ra lâu không ai đọc.|过|着 得 地
+G 她换了新手机，由此可以推断最近有___。|Suy ra gần đây có tiền.|钱|前 钳 潜
+G 邻居家很安静，由此可以推断他们都睡___了。|Suy ra họ ngủ rồi.|着|过 得 地
+X 由此推可以断，他走了。|由此可以推断，他走了。|Cụm: 由此可以推断.
+X 由此可以推断地是湿的，所以他。|地是湿的，由此可以推断下过雨。|Bằng chứng trước, kết luận sau.
+X 由可以此推断他走了。|由此可以推断，他走了。|由此 đi liền nhau.
+## 6
+S 尽管 很累，他 还是 坚持 工作。|Tuy mệt anh ấy vẫn làm.
+S 尽管 下雨，我们 还是 去了。|Tuy mưa chúng tôi vẫn đi.
+S 尽管 他 很忙，还是 帮了 我。|Tuy bận anh ấy vẫn giúp tôi.
+S 尽管 价格 很贵，她 还是 买了。|Tuy đắt cô ấy vẫn mua.
+S 尽管 学了 很久，我 还是 说不好。|Học lâu mà tôi vẫn nói kém.
+S 尽管 身体 不好，爷爷 还是 天天 散步。|Sức yếu ông vẫn đi dạo mỗi ngày.
+S 尽管 大家 反对，他 还是 要 去。|Mọi người phản đối anh ta vẫn đi.
+S 尽管 天气 很冷，公园里 还是 很多人。|Trời lạnh công viên vẫn đông.
+S 尽管 准备了 很久，考试 时 还是 紧张。|Chuẩn bị lâu, thi vẫn căng.
+S 尽管 失败过，她 还是 没有 放弃。|Từng thất bại cô ấy vẫn không bỏ.
+S 尽管 路 很远，他 还是 走着 回家。|Đường xa anh ấy vẫn đi bộ về.
+S 尽管 不太 喜欢，我 还是 吃完 了。|Không thích lắm tôi vẫn ăn hết.
+G ___管很困，她还是看完了书。|Tuy buồn ngủ vẫn đọc hết.|尽|仅 紧急 进
+G 尽___道歉了，他还是很生气。|Xin lỗi rồi vẫn giận.|管|关 观 馆
+G 尽管时间很紧，我们___是完成了。|Gấp mà vẫn xong.|还|被 把 太
+G 尽管没睡好，他还是很有精___。|Ngủ không ngon vẫn tỉnh táo.|神|身 深 什
+G 尽管工资不高，她还是喜欢这份工___。|Lương thấp vẫn thích.|作|做 坐 座
+G 尽管有地图，我们还是迷___了。|Có bản đồ vẫn lạc.|路|录 绿 旅
+G 尽管他说了很多次，我还是没记___。|Nói nhiều lần tôi vẫn không nhớ.|住|注 主 祝
+G 尽管天黑了，工人们还是在干___。|Trời tối công nhân vẫn làm.|活|火 货 获
+X 尽管很累，他所以工作。|尽管很累，他还是工作。|尽管 đi với 还是, không đi với 所以.
+X 管尽下雨，还是去。|尽管下雨，我们还是去了。|Từ đúng là 尽管.
+X 他还是坚持，尽管就很累才。|尽管很累，他还是坚持。|Vế sau dùng 还是.
+## 7
+S 我 宁可 走路，也 不 坐 他的 车。|Tôi thà đi bộ chứ không đi xe anh ta.
+S 他 宁可 饿着，也 不 吃 剩饭。|Thà nhịn đói chứ không ăn cơm thừa.
+S 她 宁可 不睡觉，也 要 做完。|Thà thức cũng làm cho xong.
+S 我 宁可 多花钱，也 要 买 好的。|Thà tốn thêm cũng mua đồ tốt.
+S 宁可 自己 吃亏，也 不 骗 别人。|Thà mình thiệt chứ không lừa người.
+S 他 宁可 一个人，也 不 跟 她 结婚。|Thà một mình chứ không cưới cô ấy.
+S 我 宁可 早起，也 不 愿 迟到。|Thà dậy sớm chứ không muốn muộn.
+S 爸爸 宁可 自己 累，也 不让 我 辛苦。|Bố thà mình mệt chứ không để con khổ.
+S 我们 宁可 失败，也 不 作弊。|Thà thất bại chứ không gian lận.
+S 她 宁可 在家 看书，也 不 去 逛街。|Thà ở nhà đọc sách chứ không đi phố.
+S 宁可 慢 一点，也 要 安全。|Thà chậm chút cũng phải an toàn.
+S 他 宁可 丢掉 工作，也 不 说 假话。|Thà mất việc chứ không nói dối.
+G 我___可不买，也不借钱。|Thà không mua chứ không vay.|宁|拧 凝 柠
+G 宁___等下一班，也别挤上去。|Thà đợi chuyến sau chứ đừng chen.|可|渴 课 刻
+G 她宁可冷一点，___不穿那件衣服。|Thà lạnh chứ không mặc áo đó.|也|被 把 太
+G 宁可多走几步，也不要乱过马___。|Thà đi thêm chứ đừng qua đường bừa.|路|录 绿 旅
+G 我宁可自己做，___不求他。|Thà tự làm chứ không nhờ hắn.|也|被 把 太
+G 他宁可加班，也要按时交报___。|Thà làm thêm cũng nộp báo cáo đúng hạn.|告|高 搞 稿
+G 宁可花时间检查，也不要出___。|Thà mất công kiểm tra chứ đừng sai.|错|措 搓 挫
+G 她宁可喝白开水，也不喝饮___。|Thà uống nước lọc chứ không uống nước ngọt.|料|了 聊 辽
+X 我宁可走路，就不坐车。|我宁可走路，也不坐车。|宁可 đi với 也不/也要.
+X 可宁饿着，也不吃。|宁可饿着，也不吃。|Từ đúng là 宁可.
+X 我也不走路，宁可坐车了的吗。|我宁可走路，也不坐车。|宁可 ở vế trước, 也不 ở vế sau.
+## 8
+S 我 不是 不想 去，而是 没 时间。|Không phải tôi không muốn đi mà là không có giờ.
+S 他 不是 医生，而是 老师。|Anh ấy không phải bác sĩ mà là giáo viên.
+S 问题 不是 钱，而是 态度。|Vấn đề không phải tiền mà là thái độ.
+S 她 哭 不是 因为 难过，而是 因为 高兴。|Cô ấy khóc không vì buồn mà vì vui.
+S 这 不是 结束，而是 开始。|Đây không phải kết thúc mà là bắt đầu.
+S 他 不是 不会，而是 不肯 做。|Không phải không biết mà không chịu làm.
+S 我 要 的 不是 道歉，而是 解释。|Tôi cần không phải xin lỗi mà là giải thích.
+S 失败 不是 坏事，而是 经验。|Thất bại không phải chuyện xấu mà là kinh nghiệm.
+S 他 迟到 不是 故意的，而是 堵车了。|Muộn không phải cố ý mà do tắc.
+S 成功 靠的 不是 运气，而是 努力。|Thành công nhờ không phải may mắn mà là nỗ lực.
+S 我们 不是 敌人，而是 朋友。|Chúng ta không phải thù mà là bạn.
+S 不是 他 错了，而是 你 误会了。|Không phải anh ấy sai mà bạn hiểu lầm.
+G 他不是中国人，___是日本人。|Không phải người Trung mà là người Nhật.|而|儿 尔 耳
+G 这不___他的书，而是我的。|Không phải sách anh ấy mà của tôi.|是|有 在 把
+G 我不是生气，而是担___你。|Không giận mà lo cho bạn.|心|新 信 欣
+G 重要的不是结果，而是过___。|Quan trọng không phải kết quả mà là quá trình.|程|成 城 诚
+G 她不是忘了，而___不想说。|Không phải quên mà không muốn nói.|是|有 在 把
+G 我们缺的不是钱，而是人___。|Thiếu không phải tiền mà là nhân tài.|才|材 财 裁
+G 他不是在休息，而是在思___。|Không phải nghỉ mà đang suy nghĩ.|考|靠 烤 拷
+G 孩子需要的不是玩具，而是陪___。|Trẻ cần không phải đồ chơi mà là bầu bạn.|伴|半 办 拌
+X 他不是医生，但是是老师而。|他不是医生，而是老师。|Mẫu: 不是 A，而是 B.
+X 他不是医生，是而老师。|他不是医生，而是老师。|Từ đúng là 而是.
+X 他而是老师，不是医生吗而。|他不是医生，而是老师。|不是 đứng trước, 而是 đứng sau.
+## 9
+S 由于 天气 原因，因此 航班 取消。|Do thời tiết, chuyến bay bị huỷ.
+S 由于 堵车，因此 我 迟到 了。|Do tắc đường nên tôi muộn.
+S 由于 价格 上涨，因此 买的人 少了。|Do giá tăng nên ít người mua.
+S 由于 工作 忙，因此 很少 运动。|Do bận nên ít tập.
+S 由于 下大雪，因此 学校 放假。|Do tuyết to nên trường nghỉ.
+S 由于 他 很 努力，因此 进步 很快。|Do cố gắng nên tiến nhanh.
+S 由于 缺少 经验，因此 出了 错。|Do thiếu kinh nghiệm nên sai.
+S 由于 时间 有限，因此 只能 简单 介绍。|Do giờ có hạn nên chỉ giới thiệu sơ.
+S 由于 身体 原因，因此 他 辞职了。|Do sức khoẻ anh ấy nghỉ việc.
+S 由于 停电，因此 电梯 不能用。|Do mất điện nên thang máy không dùng được.
+S 由于 网络 问题，因此 会议 推迟。|Do mạng lỗi nên họp hoãn.
+S 由于 报名 人多，因此 增加了 一个班。|Do đông đăng ký nên thêm lớp.
+G 由___天气不好，比赛改期了。|Do trời xấu trận đấu đổi ngày.|于|与 鱼 雨
+G 由于修路，因___公交车改线了。|Do sửa đường xe buýt đổi tuyến.|此|次 词 刺
+G ___于生病，她没能参加。|Do ốm cô ấy không dự được.|由|油 游 邮
+G 由于准备充分，因此考试很顺___。|Do chuẩn bị kỹ nên thi suôn sẻ.|利|力 历 立
+G 由于人手不够，___此进度很慢。|Do thiếu người nên chậm.|因|音 阴 银
+G 由于质量问题，因此商品被退___了。|Do lỗi nên bị trả lại.|回|会 汇 灰
+G 由于长期熬夜，因此身体变___了。|Thức khuya lâu nên sức yếu đi.|差|插 叉 查
+G 由于服务周到，因此顾客很满___。|Phục vụ chu đáo nên khách hài lòng.|意|义 以 已
+X 因此堵车，由于我迟到了。|由于堵车，因此我迟到了。|由于 nêu nguyên nhân, 因此 nêu kết quả.
+X 于由堵车，因此迟到。|由于堵车，因此迟到了。|Từ đúng là 由于.
+X 由于堵车，但是我迟到了。|由于堵车，因此我迟到了。|Kết quả thuận dùng 因此, không dùng 但是.
+## 10
+S 周末 我们 要么 看电影，要么 去爬山。|Cuối tuần hoặc xem phim hoặc leo núi.|我们 周末 要么 看电影，要么 去爬山。
+S 你 要么 现在去，要么 别去。|Hoặc đi ngay, hoặc đừng đi.
+S 他 要么 在 图书馆，要么 在 宿舍。|Anh ấy không ở thư viện thì ở ký túc.
+S 要么 你 来，要么 我 去。|Hoặc bạn đến, hoặc tôi đi.
+S 晚饭 要么 吃面，要么 吃饺子。|Tối ăn mì hoặc sủi cảo.
+S 她 要么 不说，要么 说个 不停。|Cô ấy hoặc im, hoặc nói không ngừng.
+S 我们 要么 赢，要么 输。|Chúng ta hoặc thắng hoặc thua.
+S 你 要么 道歉，要么 离开。|Hoặc xin lỗi, hoặc đi đi.
+S 假期 我 要么 旅行，要么 打工。|Nghỉ tôi hoặc du lịch hoặc làm thêm.
+S 要么 坐地铁，要么 打车，你 选。|Đi tàu điện hay taxi, bạn chọn.
+S 他 要么 迟到，要么 不来。|Anh ta không đến muộn thì cũng vắng.
+S 这事 要么 不做，要么 做好。|Việc này hoặc không làm, hoặc làm cho tốt.
+G 要___喝茶，要么喝水。|Hoặc trà hoặc nước.|么|吗 呢 的
+G 我们要么今天走，___么明天走。|Hoặc đi nay hoặc mai.|要|药 耀 腰
+G 他要么忘了，要么故___不来。|Không quên thì cố ý không đến.|意|义 以 已
+G 要么打电话，要么发短___。|Gọi điện hoặc nhắn tin.|信|新 心 欣
+G 你要么认真学，要么就别___。|Học nghiêm túc hoặc thôi.|学|雪 穴 血
+G 价钱太高，要么降价，要么我不___了。|Hoặc giảm giá, hoặc tôi không mua.|买|卖出 埋 麦
+G 晚上他要么看书，___么听音乐。|Tối đọc sách hoặc nghe nhạc.|要|药 耀 腰
+G 要么全部通过，要么全部失___。|Hoặc đỗ hết, hoặc trượt hết.|败|拜 摆 百
+X 要么你来，还是我去。|要么你来，要么我去。|Mẫu: 要么…要么….
+X 么要喝茶，么要喝水。|要么喝茶，要么喝水。|Từ đúng là 要么.
+X 要么喝茶要么吗？|你喝茶还是喝水？|要么 không dùng để hỏi lựa chọn.
+## 11
+S 周末 他 或是 看书，或是 打球。|Cuối tuần anh ấy đọc sách hoặc chơi bóng.|他 周末 或是 看书，或是 打球。
+S 或是 今天，或是 明天，都 可以。|Hôm nay hoặc mai đều được.
+S 你 或是 打电话，或是 发邮件，都 行。|Bạn gọi hoặc gửi thư đều được.
+S 她 早饭 或是 喝牛奶，或是 喝豆浆。|Bữa sáng cô ấy uống sữa hoặc sữa đậu.
+S 或是 坐车，或是 走路，半小时 能到。|Đi xe hoặc đi bộ, nửa tiếng tới.
+S 假期里，或是 回家，或是 旅游。|Kỳ nghỉ hoặc về nhà hoặc du lịch.
+S 晚上 我 或是 看电视，或是 上网。|Tối tôi xem tivi hoặc lên mạng.|我 晚上 或是 看电视，或是 上网。
+S 有 问题 或是 问老师，或是 问同学。|Có câu hỏi thì hỏi thầy hoặc bạn.
+S 这事 或是 你办，或是 他办。|Việc này bạn làm hoặc anh ấy làm.
+S 天气 好时，老人 或是 散步，或是 下棋。|Trời đẹp các cụ đi dạo hoặc đánh cờ.
+S 报名 或是 在网上，或是 去学校。|Đăng ký trên mạng hoặc đến trường.
+S 他们 或是 明年，或是 后年 结婚。|Họ cưới năm sau hoặc năm sau nữa.
+G 或___用笔写，或是用电脑打。|Viết tay hoặc đánh máy.|是|有 在 把
+G 或是红色，___是蓝色，我都喜欢。|Đỏ hay xanh tôi đều thích.|或|货 获 活
+G 学生或是住校，或是住在家___。|Học sinh ở trường hoặc ở nhà.|里|理 礼 李
+G 付款或是用现金，或是用手___。|Trả tiền mặt hoặc điện thoại.|机|鸡 级 几
+G 中午我或是吃食堂，或是叫外___。|Trưa ăn căng-tin hoặc gọi đồ.|卖|买进 埋 麦
+G 或是今天下午，或是明天上午，你___时间来吗？|Chiều nay hoặc sáng mai bạn rảnh không?|有|是 在 把
+G 联系方式或是电话，或是邮___。|Liên lạc bằng điện thoại hoặc thư.|件|见 建 间
+G 或是同意，或是反对，请说出理___。|Đồng ý hay phản đối, hãy nêu lý do.|由|油 游 邮
+X 是或今天，是或明天，都行。|或是今天，或是明天，都行。|Từ đúng là 或是.
+X 你或是喝茶或是吗？|你喝茶还是喝水？|Câu hỏi lựa chọn dùng 还是.
+X 他或是看书，而且不或打球。|他或是看书，或是打球。|Mẫu: 或是…或是….
+## 12
+S 他 努力 工作，为的是 让 家人 过好。|Anh ấy làm chăm là để gia đình sống tốt.
+S 我 早起，为的是 锻炼 身体。|Tôi dậy sớm là để tập.
+S 她 存钱，为的是 买 房子。|Cô ấy để dành là để mua nhà.
+S 他 学 汉语，为的是 去 中国 工作。|Anh ấy học tiếng Hán để sang Trung làm.
+S 妈妈 这么 辛苦，为的是 你。|Mẹ vất vả thế là vì con.
+S 我们 开会，为的是 解决 问题。|Chúng ta họp là để giải quyết.
+S 他 天天 练习，为的是 参加 比赛。|Anh ấy tập hằng ngày để dự thi.
+S 政府 修路，为的是 方便 大家。|Chính phủ làm đường để mọi người tiện.
+S 她 减肥，为的是 健康。|Cô ấy giảm cân vì sức khoẻ.
+S 我 打电话，为的是 告诉 你 一个 消息。|Tôi gọi là để báo bạn một tin.
+S 他 提前 出发，为的是 不迟到。|Anh ấy đi sớm để khỏi muộn.
+S 老师 重复 一遍，为的是 让 大家 听清。|Thầy nhắc lại để mọi người nghe rõ.
+G 他打两份工，为___是交学费。|Làm hai việc để đóng học.|的|得 地 了
+G 我写日记，为的___记住今天。|Viết nhật ký để nhớ hôm nay.|是|有 在 把
+G 她每天看新闻，___的是了解世界。|Xem tin để hiểu thế giới.|为|位 未 胃
+G 爸爸戒烟，为的是家人的健___。|Bố bỏ thuốc vì sức khoẻ gia đình.|康|抗 扛 炕
+G 他装修房子，为的是结___。|Sửa nhà để cưới.|婚|昏 混 魂
+G 商店打折，为的是吸引顾___。|Giảm giá để hút khách.|客|课 刻 可
+G 我们节约用水，为的是保___环境。|Tiết kiệm nước để bảo vệ môi trường.|护|户 互 湖
+G 他背单词，为的是通过考___。|Học từ để đỗ.|试|是 市 事
+X 他工作，的为是家人。|他工作，为的是家人。|Cụm: 为的是.
+X 为的是让家人过好，他工作努力吗为。|他努力工作，为的是让家人过好。|Hành động trước, 为的是 nêu mục đích sau.
+X 他存钱为是的买房子。|他存钱，为的是买房子。|Thứ tự: 为的是.
+## 13
+S 请 留下 电话，以便 联系。|Xin để lại số để tiện liên lạc.
+S 他 提前 到达，以便 做好 准备。|Đến sớm để tiện chuẩn bị.
+S 请 写清 地址，以便 寄送。|Ghi rõ địa chỉ để tiện gửi.
+S 我们 早点 出发，以便 看 日出。|Đi sớm để kịp ngắm bình minh.
+S 请 保留 发票，以便 退换。|Giữ hoá đơn để tiện đổi trả.
+S 他 做了 笔记，以便 复习。|Ghi chép để tiện ôn.
+S 请 说 慢一点，以便 大家 听懂。|Nói chậm để mọi người hiểu.
+S 公司 收集 意见，以便 改进 服务。|Thu ý kiến để cải thiện dịch vụ.
+S 请 关上 手机，以便 会议 顺利 进行。|Tắt máy để họp suôn sẻ.
+S 她 把 钥匙 放在 门口，以便 拿取。|Để chìa ở cửa cho tiện lấy.
+S 请 提前 报名，以便 安排 座位。|Đăng ký trước để xếp chỗ.
+S 我 记下 时间，以便 提醒 他。|Ghi giờ để nhắc anh ấy.
+G 请填好表格，以___办理手续。|Điền đơn để tiện làm thủ tục.|便|变 遍 边
+G 他学会了开车，___便上下班。|Học lái để tiện đi làm.|以|已 易 义
+G 请告诉我航班号，以便去接___。|Cho tôi số chuyến để đi đón.|你|它 谁 几
+G 我们把资料分类，以便查___。|Phân loại tài liệu để tiện tra.|找|照 赵 招
+G 请提前通知，以便我们做好安___。|Báo trước để tiện sắp xếp.|排|牌 拍 派
+G 她在书上画线，以便记___重点。|Gạch chân để nhớ ý chính.|住|注 主 祝
+G 请把窗户打开，以便空气流___。|Mở cửa cho thoáng.|通|同 童 痛
+G 大家交换了名片，以便今后合___。|Trao danh thiếp để sau hợp tác.|作|做 坐 座
+X 请留电话，便以联系。|请留下电话，以便联系。|Từ đúng là 以便.
+X 以便请留下电话联系。|请留下电话，以便联系。|以便 đứng ở vế mục đích, sau.
+X 他迟到了，以便被批评。|他迟到了，所以被批评了。|以便 nói mục đích mong muốn, không nói hậu quả xấu.
+## 14
+S 再 忙 也 要 吃饭。|Bận mấy cũng phải ăn.
+S 再 贵 我 也 要 买。|Đắt mấy tôi cũng mua.
+S 天气 再 冷，他 也 去 游泳。|Trời lạnh mấy anh ấy cũng đi bơi.
+S 工作 再 累，她 也 不 抱怨。|Mệt mấy cô ấy cũng không than.
+S 路 再 远 也 要 回家。|Xa mấy cũng về nhà.
+S 你 再 说 也 没用。|Bạn nói thêm cũng vô ích.
+S 再 难 的 问题 也 能 解决。|Vấn đề khó mấy cũng giải quyết được.
+S 时间 再 紧，也 不能 马虎。|Gấp mấy cũng không được cẩu thả.
+S 他 钱 再多，也 不 快乐。|Tiền nhiều mấy anh ta cũng không vui.
+S 雨 再 大，我 也 要 去。|Mưa to mấy tôi cũng đi.
+S 再 好 的 朋友 也 会 吵架。|Bạn thân mấy cũng có lúc cãi.
+S 现在 再 后悔 也 晚了。|Giờ hối cũng muộn.
+G ___累也要做完。|Mệt mấy cũng làm xong.|再|在 载 灾
+G 再便宜我___不买。|Rẻ mấy tôi cũng không mua.|也|被 把 太
+G 事情再小，___要认真。|Việc nhỏ mấy cũng nghiêm túc.|也|被 把 太
+G 再聪明的人也有不懂的地___。|Người giỏi mấy cũng có chỗ không biết.|方|房 放 访
+G 天再黑我也不___怕。|Tối mấy tôi cũng không sợ.|害|还 海 孩
+G 考试再难，只要认真复习就不用担___。|Thi khó mấy ôn kỹ thì khỏi lo.|心|新 信 欣
+G 再大的困难也能克___。|Khó mấy cũng vượt được.|服|福 扶 浮
+G 你再不走，就要迟___了。|Bạn còn không đi là muộn.|到|道 倒 导
+X 再很忙也要吃饭。|再忙也要吃饭。|再 + tính từ, không thêm 很.
+X 再忙就但是吃饭。|再忙也要吃饭。|Vế sau dùng 也.
+X 忙再也要吃饭。|再忙也要吃饭。|再 đứng trước tính từ.

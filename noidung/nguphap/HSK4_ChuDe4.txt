@@ -1,0 +1,264 @@
+## 1
+S 各国 的 文化 不一样。|Văn hoá các nước không giống nhau.
+S 各个 学校 都 放假 了。|Các trường đều nghỉ rồi.
+S 世界 各地 的 人 都 喜欢 这里。|Người khắp nơi trên thế giới đều thích nơi này.
+S 各 有 各 的 想法。|Mỗi người một ý.
+S 各位 老师 好。|Chào các thầy cô.
+S 各家 都 在 准备 过年。|Nhà nào cũng đang chuẩn bị Tết.
+S 请 各班 代表 开会。|Mời đại diện các lớp đến họp.
+S 各级 学校 都 重视 教育。|Trường các cấp đều coi trọng giáo dục.
+S 他们 来自 各个 地方。|Họ đến từ nhiều nơi.
+S 各行 各业 都 需要 人才。|Ngành nghề nào cũng cần nhân tài.
+S 各人 做 各人 的 事。|Ai làm việc người nấy.
+S 全国 各地 都 下雨 了。|Khắp nơi trong nước đều mưa.
+G 超市里有来自___国的水果。|Siêu thị có hoa quả các nước.|各|很 这 某些的
+G 各___都有自己的特点。（mỗi nơi）|Mỗi nơi có nét riêng.|地|的 得 了
+G ___位同学请坐。|Mời các bạn ngồi.|各|每些 任何 某些
+G 各个公司___在找人。|Công ty nào cũng đang tìm người.|都|被 把 太
+G 各有各___好处。|Mỗi cái có cái hay riêng.|的|得 地 了
+G 各种各___的花都开了。|Đủ loại hoa đều nở.|样|阳 养 羊
+G 我们班的同学来自___地。|Bạn lớp tôi đến từ nhiều nơi.|各|任 此 稍
+G 各年___的学生都参加了。|Học sinh các khối đều tham gia.|级|极 急 集
+X 各国家们都很美。|各国都很美。|Sau 各 không thêm 们.
+X 国各的文化不一样。|各国的文化不一样。|各 đứng trước danh từ.
+X 各个学校就放假都了。|各个学校都放假了。|都 đứng trước động từ.
+## 2
+S 各位 来宾，大家 好！|Kính chào quý khách!
+S 欢迎 各位 光临。|Hoan nghênh quý vị đến.
+S 请 各位 注意 安全。|Mời quý vị chú ý an toàn.
+S 谢谢 各位 的 帮助。|Cảm ơn sự giúp đỡ của các vị.
+S 各位 旅客，列车 马上 到站。|Quý hành khách, tàu sắp vào ga.
+S 各位 有 什么 问题 吗？|Quý vị có câu hỏi gì không?
+S 各位 同学 请 安静。|Đề nghị các bạn trật tự.
+S 各位 请 坐。|Mời các vị ngồi.
+S 祝 各位 新年 快乐。|Chúc quý vị năm mới vui vẻ.
+S 各位 家长 辛苦 了。|Các vị phụ huynh vất vả rồi.
+S 请 各位 把 手机 关掉。|Xin quý vị tắt điện thoại.
+S 各位 的 意见 很 重要。|Ý kiến của quý vị rất quan trọng.
+G ___位先生、女士，晚上好！|Thưa quý ông quý bà, chào buổi tối!|各|每些 任 这位们
+G 各___观众，欢迎收看。|Thưa quý khán giả.|位|个们 本 条
+G 请各位___时到场。|Mời quý vị đến đúng giờ.|准|难 谁 最
+G 感___各位的支持。|Cảm ơn quý vị đã ủng hộ.|谢|写 些 鞋
+G 各位旅___请注意。|Quý du khách chú ý.|客|课 刻 可
+G 欢___各位来参观。|Hoan nghênh quý vị tham quan.|迎|营 赢 影
+G 耽误各位几分___。|Làm phiền quý vị vài phút.|钟|中 终 种
+G 各位还有什么意___？|Quý vị còn ý kiến gì?|见|建 件 间
+X 各位们好！|各位好！|各位 đã là số nhiều.
+X 位各请坐。|各位请坐。|Cụm là 各位.
+X 各位们的帮助，谢谢。|谢谢各位的帮助。|各位 đã là số nhiều, không thêm 们.
+## 3
+S 商店 里 有 各种 水果。|Trong tiệm có đủ loại hoa quả.
+S 他 喜欢 各种 运动。|Anh ấy thích đủ loại thể thao.
+S 我 试过 各种 办法。|Tôi đã thử đủ mọi cách.
+S 图书馆 有 各种 书。|Thư viện có nhiều loại sách.
+S 生活 中 会 遇到 各种 问题。|Trong cuộc sống sẽ gặp đủ thứ vấn đề.
+S 这家 饭店 有 各种 菜。|Quán này có nhiều món.
+S 她 收到 了 各种 礼物。|Cô ấy nhận đủ loại quà.
+S 各种 颜色 的 花 都 开 了。|Hoa đủ màu đều nở.
+S 公园 里 有 各种 鸟。|Công viên có nhiều loài chim.
+S 我们 要 考虑 各种 可能。|Ta phải tính mọi khả năng.
+S 超市 有 各种 饮料。|Siêu thị có đủ loại đồ uống.
+S 他 参加 过 各种 比赛。|Anh ấy từng dự đủ loại cuộc thi.
+G 这里有___种颜色，你喜欢哪个？|Đây đủ màu, bạn thích màu nào?|各|任何 此 稍
+G 动物园里有各___动物。|Vườn thú có nhiều loài.|种|钟 中 重
+G 她对各种音___都感兴趣。|Cô ấy thích mọi loại âm nhạc.|乐|约 月 越
+G 我们遇到了各种困___。|Chúng tôi gặp đủ khó khăn.|难|南 男 暖
+G 市场上各种东西___有。|Chợ thứ gì cũng có.|都|被 把 太
+G 为了减肥，她用过各种方___。|Để giảm cân cô ấy thử đủ cách.|法|发 罚 乏
+G 各种各样___衣服很好看。|Quần áo đủ kiểu đẹp.|的|得 地 了
+G 网上有各种信___。|Trên mạng đủ loại thông tin.|息|西 习 喜
+X 各种个水果。|各种水果。|各种 đứng ngay trước danh từ.
+X 种各水果。|各种水果。|Cụm là 各种.
+X 有水果各种的商店里。|商店里有各种水果。|Nơi chốn + 有 + 各种 + danh từ.
+## 4
+S 任何 人 都 会 犯 错误。|Ai cũng có thể mắc lỗi.
+S 他 没有 任何 兴趣。|Anh ấy không có chút hứng thú nào.
+S 任何 时候 都 可以 来 找 我。|Lúc nào cũng tìm tôi được.
+S 这里 不能 带 任何 食物。|Ở đây không được mang bất cứ đồ ăn nào.
+S 任何 问题 都 可以 问。|Câu hỏi gì cũng hỏi được.
+S 我 对 他 没有 任何 意见。|Tôi không có ý kiến gì với anh ấy.
+S 任何 困难 也 不能 让 他 放弃。|Khó khăn nào cũng không khiến anh ấy bỏ cuộc.
+S 没有 任何 人 知道。|Không một ai biết.
+S 任何 国家 都 重视 教育。|Nước nào cũng coi trọng giáo dục.
+S 他 走的 时候 没 说 任何 话。|Lúc đi anh ấy không nói lời nào.
+S 任何 事情 都 有 两面。|Việc gì cũng có hai mặt.
+S 我 不 需要 任何 帮助。|Tôi không cần giúp gì cả.
+G ___何人都不能进去。|Không ai được vào.|任|如 几 各
+G 任___东西都可以。|Thứ gì cũng được.|何|什么 么 些
+G 任何时候___要注意安全。|Lúc nào cũng phải an toàn.|都|被 把 太
+G 他没有任何变___。|Anh ấy không thay đổi gì.|化|花 话 画
+G 这件事跟我没有任何关___。|Việc này chẳng liên quan tôi.|系|喜 洗 戏
+G 学习任何语言___需要时间。|Học ngôn ngữ nào cũng cần thời gian.|都|被 把 太
+G 我没收到任何消___。|Tôi không nhận tin gì.|息|西 习 喜
+G 任何工作都不容___。|Việc gì cũng không dễ.|易|意 义 艺
+X 任何人就会犯错误。|任何人都会犯错误。|任何 đi với 都/也.
+X 任何人们都知道。|任何人都知道。|Sau 任何 không dùng 们.
+X 他有任何没兴趣。|他没有任何兴趣。|没有 + 任何 + danh từ.
+## 5
+S 此 地 禁止 停车。|Nơi đây cấm đỗ xe.
+S 此 时 已经 是 深夜。|Lúc này đã khuya.
+S 此 事 与 我 无关。|Việc này không liên quan tôi.
+S 此 书 很 有 价值。|Sách này rất có giá trị.
+S 此 人 不 可 相信。|Người này không đáng tin.
+S 此 路 不通。|Đường này cụt.
+S 从此 他 再也 没 来过。|Từ đó anh ấy không đến nữa.
+S 因此 我们 决定 离开。|Vì thế chúng tôi quyết định rời đi.
+S 此 次 会议 很 成功。|Hội nghị lần này thành công.
+S 我 对 此 没有 意见。|Tôi không có ý kiến về việc này.
+S 如此 下去 不行。|Cứ thế này không ổn.
+S 此 外，还有 一个 问题。|Ngoài ra còn một vấn đề.
+G ___处禁止吸烟。|Chỗ này cấm hút thuốc.|此|各 任 稍
+G 对___，大家有不同看法。|Về việc này mọi người ý khác nhau.|此|各 任 稍
+G 从___以后，他开始锻炼身体。|Từ đó anh ấy bắt đầu tập.|此|各 任 尤
+G 他生病了，因___没来上课。|Ốm nên không đi học.|此|各 任 稍
+G 此___，我还会一点儿法语。|Ngoài ra tôi biết chút tiếng Pháp.|外|内 上 中
+G 到此为___。|Đến đây là hết.|止|只 纸 指
+G 此___天气很好。|Lúc này trời đẹp.|刻|课 客 可
+G 事情就是如___。|Sự việc là thế.|此|各 任 稍
+X 地此禁止停车。|此地禁止停车。|此 đứng trước danh từ.
+X 此个事跟我没关系。|此事跟我没关系。|此 văn viết, đứng thẳng trước danh từ.
+X 从以后此他开始锻炼。|从此以后他开始锻炼。|Cụm cố định 从此.
+## 6
+S 我 十分 感谢 你。|Tôi vô cùng cảm ơn bạn.
+S 这里 的 风景 十分 美丽。|Cảnh ở đây vô cùng đẹp.
+S 他 工作 十分 认真。|Anh ấy làm việc hết sức chăm chú.
+S 天气 十分 寒冷。|Trời rét vô cùng.
+S 她 对 这个 结果 十分 满意。|Cô ấy rất hài lòng với kết quả.
+S 大家 都 十分 高兴。|Mọi người đều vô cùng vui.
+S 这个 问题 十分 重要。|Vấn đề này hết sức quan trọng.
+S 我们 十分 欢迎 您。|Chúng tôi hết lòng hoan nghênh ông.
+S 他 十分 喜欢 中国 文化。|Anh ấy rất thích văn hoá Trung Quốc.
+S 比赛 十分 精彩。|Trận đấu vô cùng đặc sắc.
+S 妈妈 十分 担心 我。|Mẹ vô cùng lo cho tôi.
+S 这条 路 十分 安静。|Con đường này hết sức yên tĩnh.
+G 他的汉语___分流利。|Tiếng Hán anh ấy cực lưu loát.|十|八 百 很
+G 听到这个消息，我十___难过。|Nghe tin, tôi rất buồn.|分|份 粉 纷
+G 学生们十分努___。|Học sinh hết sức cố gắng.|力|利 历 立
+G 这件事十分复___。|Việc này rất phức tạp.|杂|咱 砸 扎
+G 我对历史十分感兴___。|Tôi rất hứng thú lịch sử.|趣|去 区 取
+G 现在上网十分方___。|Giờ lên mạng rất tiện.|便|变 遍 边
+G 她唱得十___好听。|Cô ấy hát rất hay.|分|很 太 最
+G 老师对我们十分关___。|Thầy rất quan tâm chúng tôi.|心|新 信 欣
+X 我感谢你十分。|我十分感谢你。|十分 đứng trước động từ/tính từ.
+X 风景很十分美丽。|风景十分美丽。|Không dùng 很 với 十分.
+X 天气十分冷极了。|天气十分冷。|Không dùng 十分 cùng 极了.
+## 7
+S 他 比 以前 更加 努力 了。|Anh ấy chăm hơn trước.
+S 天气 更加 热 了。|Trời càng nóng.
+S 现在 的 生活 更加 方便。|Cuộc sống giờ càng tiện.
+S 她 变得 更加 漂亮 了。|Cô ấy càng xinh hơn.
+S 这样 做 更加 麻烦。|Làm thế càng phiền.
+S 听了 他的话，我 更加 担心。|Nghe anh ấy nói tôi càng lo.
+S 雨后 的 空气 更加 新鲜。|Sau mưa không khí càng trong lành.
+S 我们 应该 更加 重视 健康。|Ta nên coi trọng sức khoẻ hơn.
+S 认识 以后，我 更加 喜欢 他。|Quen rồi tôi càng quý anh ấy.
+S 这个 城市 更加 干净 了。|Thành phố này sạch hơn nữa.
+S 经过 练习，他 更加 自信。|Qua luyện tập anh ấy tự tin hơn.
+S 晚上 这里 更加 热闹。|Buổi tối ở đây càng náo nhiệt.
+G 春天的公园___加美丽。|Công viên mùa xuân càng đẹp.|更|很 太 最
+G 他比我更___高。|Anh ấy còn cao hơn tôi.|加|家 佳 夹
+G 雪越下越大，路上___加难走。|Tuyết to, đường càng khó đi.|更|很 太 最
+G 有了电脑，工作更加方___。|Có máy tính, việc càng tiện.|便|变 遍 边
+G 我们要更加注___身体。|Phải chú ý sức khoẻ hơn.|意|义 以 已
+G 解释以后，他更加糊___了。|Giải thích xong anh ấy càng rối.|涂|图 土 途
+G 现在的交___更加发达。|Giao thông giờ càng phát triển.|通|同 童 痛
+G 病好了，她更加精___了。|Khỏi bệnh cô ấy càng tươi tỉnh.|神|身 深 什
+X 他比以前很更加努力。|他比以前更加努力。|Không dùng 很 với 更加.
+X 天气热更加了。|天气更加热了。|更加 đứng trước tính từ.
+X 他比我更加很高。|他比我更高。|Câu 比 không dùng 很.
+## 8
+S 请 稍 等 一下。|Xin đợi một chút.
+S 今天 稍 有点儿 冷。|Hôm nay hơi lạnh.
+S 他 比 我 稍 高 一点儿。|Anh ấy cao hơn tôi một chút.
+S 价格 稍 贵 了 些。|Giá hơi đắt.
+S 请 稍 等 片刻。|Xin chờ giây lát.
+S 这件 衣服 稍 大 一些。|Áo này hơi rộng.
+S 会议 时间 稍 有 变化。|Giờ họp có thay đổi chút.
+S 他 稍 休息了 一会儿。|Anh ấy nghỉ một lát.
+S 她 的 病 稍 好 了 一些。|Bệnh cô ấy đỡ chút.
+S 稍 不 注意 就 会 出错。|Lơ là chút là sai.
+S 请 把 声音 稍 放大 一点儿。|Vui lòng vặn to chút.
+S 我 稍 晚 一些 到。|Tôi đến muộn một chút.
+G 您___等，经理马上来。|Ông đợi chút, giám đốc đến ngay.|稍|很 太 最
+G 这个房间稍小一___。|Phòng này hơi nhỏ.|点儿|个 本 次
+G 菜稍咸了一___。|Món hơi mặn.|些|个 本 次
+G 请稍___片刻。|Xin chờ giây lát.|候|后 厚 猴
+G 天气稍暖和了一些，可以出去走___。|Trời ấm chút, đi dạo được.|走|看 吃 睡
+G 他稍想了一___就回答了。|Nghĩ chút rồi trả lời.|下|本 页 条
+G 速度稍快了一点儿，请慢一___。|Hơi nhanh, chậm lại.|些|个 本 次
+G 稍不小___就会摔倒。|Sơ ý chút là ngã.|心|新 信 欣
+X 请等稍一下。|请稍等一下。|稍 đứng trước động từ.
+X 这件衣服稍很大。|这件衣服稍大一些。|稍 không đi với 很.
+X 他比我高稍。|他比我稍高一点儿。|稍 đứng trước tính từ.
+## 9
+S 请 稍微 等 一下。|Xin đợi một chút.
+S 今天 稍微 有点儿 热。|Hôm nay hơi nóng.
+S 你 稍微 快 一点儿。|Bạn nhanh lên chút.
+S 这个 菜 稍微 有点儿 辣。|Món này hơi cay.
+S 他 稍微 看了一下 就 走 了。|Anh ấy nhìn qua rồi đi.
+S 价钱 能不能 稍微 便宜 一点儿？|Giá bớt chút được không?
+S 我 稍微 休息 一下。|Tôi nghỉ một chút.
+S 她 稍微 化了 一点儿 妆。|Cô ấy trang điểm nhẹ.
+S 只要 稍微 注意，就 不会 错。|Chỉ cần để ý chút là không sai.
+S 房间 稍微 收拾 一下 吧。|Dọn phòng sơ qua đi.
+S 你 的 发音 稍微 有点儿 问题。|Phát âm của bạn hơi có vấn đề.
+S 水 稍微 热 一些 更好。|Nước ấm hơn chút thì tốt.
+G 麻烦你___微往左一点儿。|Phiền bạn sang trái chút.|稍|很 太 最
+G 这双鞋稍___小了点儿。|Đôi giày hơi chật.|微|为 位 未
+G 天气稍微有___儿冷。|Trời hơi lạnh.|点|样 会 些个
+G 请稍微解___一下。|Giải thích chút.|释|是 试 市
+G 你稍微尝一___就知道了。|Nếm chút là biết.|尝|看 写 穿
+G 他稍微胖了一___。|Anh ấy béo lên chút.|点儿|个 本 次
+G 说话稍微慢一___，我听不清。|Nói chậm chút.|些|个 本 次
+G 稍微动一___就很疼。|Cử động chút là đau.|下|本 页 条
+X 请等稍微一下。|请稍微等一下。|稍微 đứng trước động từ.
+X 这个菜稍微很辣。|这个菜稍微有点儿辣。|稍微 không đi với 很.
+X 他稍微胖了非常。|他稍微胖了一点儿。|稍微 đi với mức độ nhỏ.
+## 10
+S 我 喜欢 运动，尤其 是 游泳。|Tôi thích thể thao, nhất là bơi.
+S 他 喜欢 读书，尤其 是 历史书。|Anh ấy thích đọc sách, nhất là sách sử.
+S 北京 很 美，尤其 是 秋天。|Bắc Kinh đẹp, nhất là mùa thu.
+S 这些 菜 都 好吃，尤其 是 鱼。|Món nào cũng ngon, nhất là cá.
+S 她 学习 很 好，尤其 是 数学。|Cô ấy học giỏi, nhất là toán.
+S 早上 车 很多，尤其 是 八点。|Sáng xe đông, nhất là lúc 8 giờ.
+S 大家 都 很 高兴，尤其 是 妈妈。|Ai cũng vui, nhất là mẹ.
+S 冬天 这里 很 冷，尤其 是 晚上。|Đông ở đây lạnh, nhất là ban đêm.
+S 我 怕 动物，尤其 怕 狗。|Tôi sợ động vật, nhất là chó.
+S 学 汉语 不 容易，尤其 是 汉字。|Học tiếng Hán không dễ, nhất là chữ.
+S 水果 对 身体 好，尤其 是 苹果。|Hoa quả tốt cho sức khoẻ, nhất là táo.
+S 他 很 忙，尤其 是 月底。|Anh ấy bận, nhất là cuối tháng.
+G 我喜欢音乐，___其是中国音乐。|Tôi thích nhạc, nhất là nhạc Trung.|尤|由 有 又
+G 孩子都爱玩儿，尤___是男孩子。|Trẻ thích chơi, nhất là con trai.|其|气 期 齐
+G 周末商场人很多，尤其___下午。|Cuối tuần đông, nhất là chiều.|是|有 在过 很
+G 他的汉语进步很大，尤其是听___。|Tiến bộ nhiều, nhất là nghe.|力|利 历 立
+G 这个城市很干净，尤其是公___里。|Sạch, nhất là trong công viên.|园|元 原 圆
+G 老人要注意身体，尤其是冬___。|Người già chú ý, nhất là mùa đông.|天|年 月 日
+G 我每天都很累，___其是星期五。|Ngày nào cũng mệt, nhất là thứ Sáu.|尤|由 有 又
+G 她爱吃甜的，尤其___蛋糕。|Cô ấy thích đồ ngọt, nhất là bánh.|爱|不 很 太
+X 尤其是我喜欢运动，游泳。|我喜欢运动，尤其是游泳。|尤其 đứng ở vế sau.
+X 我喜欢运动，其尤游泳。|我喜欢运动，尤其是游泳。|Từ đúng là 尤其.
+X 他喜欢书，是尤其历史书。|他喜欢书，尤其是历史书。|Thứ tự: 尤其是.
+## 11
+S 多么 好 的 天气 啊！|Trời đẹp biết bao!
+S 她 多么 漂亮 啊！|Cô ấy đẹp biết bao!
+S 多么 可爱 的 孩子！|Đứa bé đáng yêu biết bao!
+S 这里 多么 安静 啊！|Ở đây yên tĩnh biết bao!
+S 多么 大 的 进步 啊！|Tiến bộ lớn biết bao!
+S 我 多么 想 回家 啊！|Tôi muốn về nhà biết bao!
+S 他 多么 幸福 啊！|Anh ấy hạnh phúc biết bao!
+S 多么 美丽 的 风景！|Phong cảnh đẹp làm sao!
+S 妈妈 多么 辛苦 啊！|Mẹ vất vả biết bao!
+S 这是 多么 重要 的 事！|Việc này quan trọng biết bao!
+S 不管 多么 忙，他 都 运动。|Dù bận đến đâu anh ấy cũng tập.
+S 时间 过得 多么 快 啊！|Thời gian trôi nhanh biết bao!
+G ___么好的机会啊！|Cơ hội tốt biết bao!|多|太了 很 真么
+G 这朵花儿多么红___！|Bông hoa đỏ biết bao!|啊|吗 呢 吧
+G 多么热闹___街道！|Con phố náo nhiệt làm sao!|的|得 地 了
+G 不管多么难，我___要学会。|Dù khó mấy tôi cũng học.|都|被 把 太
+G 他多么希___见到你啊！|Anh ấy mong gặp bạn biết bao!|望|忘 王 往
+G 多么有意___的故事！|Câu chuyện thú vị biết bao!|思|四 死 私
+G 看到你，我多么高___啊！|Gặp bạn tôi vui biết bao!|兴|姓 性 幸
+G 这孩子多么聪___！|Đứa bé thông minh làm sao!|明|名 鸣 命
+X 多么好的天气吗？|多么好的天气啊！|Câu cảm thán dùng 啊, không dùng 吗.
+X 她很多么漂亮啊！|她多么漂亮啊！|Không dùng 很 với 多么.
+X 漂亮她多么啊！|她多么漂亮啊！|Chủ ngữ + 多么 + tính từ.
