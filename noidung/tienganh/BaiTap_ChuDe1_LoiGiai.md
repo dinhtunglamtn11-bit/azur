@@ -1,451 +1,637 @@
 # Chủ đề 1: Education – Lời giải
 
-> **Viết tắt:** LR (Lexical Resource – nguồn từ vựng); GR (Grammatical Range and Accuracy – độ đa dạng và chính xác ngữ pháp); IELTS (International English Language Testing System). Mỗi câu: số. Đáp án – giải thích ngắn.
+## Bài 1. Chọn theo ngữ cảnh (phần 1)
 
-## Bài 1. Chọn collocation đúng
+1. Đáp án: B – It states a clear boundary. · Trọng tâm: thesis: partial position
 
-1. Đáp án: A – abolish. abolish tuition fees là collocation chuẩn; ba phương án còn lại không đi với fees.
+2. Đáp án: B – raise takes an object (standards); rise does not (results). · Trọng tâm: raise / rise
 
-2. Đáp án: B – tackle. tackle bullying = xử lý nạn bắt nạt; hit/mend/heal không đi với bullying.
+3. Đáp án: C – Something you may drop is optional. · Trọng tâm: compulsory / optional / voluntary
 
-3. Đáp án: A – commit. commit plagiarism là collocation cố định (commit + hành vi sai trái).
+4. Đáp án: C – Two settings are being connected, so bridge fits. widen means the opposite; mind the gap is a safety warning on trains. · Trọng tâm: bridge the gap
 
-4. Đáp án: A – hands-on. hands-on experience = kinh nghiệm thực hành; các dạng còn lại không tồn tại hoặc sai nghĩa.
+5. Đáp án: A – persist: to keep trying despite difficulty. · Trọng tâm: persist / insist
 
-5. Đáp án: D – boost. boost academic performance là collocation chuẩn; rise là nội động từ nên không có tân ngữ.
+6. Đáp án: D – most = the majority. · Trọng tâm: paraphrase with the same strength
 
-6. Đáp án: B – foster. foster + critical thinking/creativity là collocation chuẩn.
+7. Đáp án: A – Explain gives the mechanism; two options only restate the Point and one is an example. · Trọng tâm: explanation and example (PEEL)
 
-7. Đáp án: A – bridge. bridge the gap là cụm cố định; không nói cross/join/connect the gap.
+8. Đáp án: D – Handing over ready-made answers is spoon-feeding. · Trọng tâm: spoon-feed and independent learning
 
-8. Đáp án: B – pursue. pursue a degree = theo đuổi bằng cấp.
+9. Đáp án: D – beyond the means of = unaffordable for. · Trọng tâm: tuition fees and affordability
 
-9. Đáp án: B – horizons. broaden one's horizons là thành ngữ cố định, luôn số nhiều.
+10. Đáp án: D – The person who studied all night must be the subject. · Trọng tâm: dangling participles
 
-10. Đáp án: C – raise. raise + tân ngữ (standards); rise/arise không có tân ngữ; arouse không đi với standards.
+11. Đáp án: D – It is one specific moment. · Trọng tâm: Speaking Part 2: detail
 
-11. Đáp án: D – well-rounded. well-rounded = toàn diện; các dạng còn lại không tồn tại.
+12. Đáp án: C – The change is 10 points; 10/20 = 50%. · Trọng tâm: Task 1: percentage points and per cent
 
-12. Đáp án: A – obtain. obtain qualifications là collocation chuẩn.
+13. Đáp án: A – The root cause is bullying. · Trọng tâm: solutions that match causes
 
-13. Đáp án: B – submit. submit coursework là collocation học thuật chuẩn; deliver/post/convey không tự nhiên.
+14. Đáp án: A – The figure peaks in year two and later stays flat. · Trọng tâm: Task 1: trend verbs
 
-## Bài 2. Điền từ và word formation
+15. Đáp án: C – Two contrasting cases are compared. · Trọng tâm: while / whereas
 
-1. Đáp án: curriculum – curriculum = chương trình giảng dạy quốc gia.
+16. Đáp án: B – It neither widens the claim nor changes who it is about. · Trọng tâm: introductions: paraphrasing
 
-2. Đáp án: scholarship – scholarship = học bổng; ý 'không nợ' khớp với học bổng toàn phần.
+17. Đáp án: C – Enrolling does not guarantee attending. · Trọng tâm: attend / enrol / attain
 
-3. Đáp án: truancy – truancy = trốn học; ví dụ 'skipping lessons' xác định nghĩa.
+18. Đáp án: C – Answer + detail + reason. · Trọng tâm: Speaking Part 1: length
 
-4. Đáp án: dissertation – dissertation = luận văn dài ở năm cuối.
+19. Đáp án: D – Two jobs mean less time. · Trọng tâm: drop out: causes
 
-5. Đáp án: literacy – literacy = biết đọc viết; numeracy là tính toán nên sai ngữ cảnh.
+20. Đáp án: A – Part 3 is about society, not only personal stories. · Trọng tâm: Speaking Part 3: generalising
 
-6. Đáp án: campus – live on campus là cụm cố định.
+## Bài 2. Chọn theo ngữ cảnh (phần 2)
 
-7. Đáp án: educational – Cần tính từ bổ nghĩa cho development: educational.
+1. Đáp án: D – It appears a decade later. · Trọng tâm: short-term and long-term results
 
-8. Đáp án: achievement hoặc achievements – Cần danh từ sau tính từ academic.
+2. Đáp án: D – There is no outside reward. · Trọng tâm: motivation: intrinsic and extrinsic
 
-9. Đáp án: employability – enhance employability là collocation chuẩn (danh từ không đếm được).
+3. Đáp án: A – A full clause follows the gap and the relationship is concession. · Trọng tâm: linkers: concession and contrast
 
-10. Đáp án: qualified – Cần tính từ đứng trước teachers: qualified.
+4. Đáp án: D – The difference is 20 both times. · Trọng tâm: attainment gap
 
-11. Đáp án: assessment – continuous assessment = đánh giá liên tục.
+5. Đáp án: C – Assessment across the year spreads the risk. · Trọng tâm: assessment: fairness
 
-12. Đáp án: motivated – highly motivated + danh từ: tính từ dạng V-ed.
+6. Đáp án: A – a formal qualification = a certificate. experience and knowledge are uncountable, and formal ability is not used. · Trọng tâm: qualification / skill / degree
 
-13. Đáp án: competitive – Sau be + extremely cần tính từ: competitive.
+7. Đáp án: B – boost: to increase something already there. trigger, launch and generate all start something, but scores were already rising. · Trọng tâm: boost
 
-## Bài 3. Chọn từ gần nghĩa đúng ngữ cảnh
+8. Đáp án: D – With nobody watching and no one giving orders, you must control yourself. · Trọng tâm: discipline / self-discipline
 
-1. Đáp án: C – trained. trained as + nghề = được đào tạo nghề; studied/revised không đi với cấu trúc này.
+9. Đáp án: A – Narrow evidence needs may and a limited scope; piling up hedges makes a sentence empty. · Trọng tâm: hedging
 
-2. Đáp án: A – revise. revise for exams = ôn thi (UK).
+10. Đáp án: B – curriculum: the whole programme; syllabus: the outline of one subject; timetable: the class schedule. · Trọng tâm: curriculum / syllabus
 
-3. Đáp án: C – raise. raise cần tân ngữ (the age); rise không có tân ngữ.
+11. Đáp án: A – It is specific, with the right group and the right benefit. · Trọng tâm: examples: specific enough
 
-4. Đáp án: D – impact. have an impact on: cần danh từ; affect là động từ, influent/effective sai dạng.
+12. Đáp án: D – It covers all three points without being too broad. · Trọng tâm: topic sentences
 
-5. Đáp án: D – affect. affect = tác động (động từ); effect (v) nghĩa là 'tạo ra', sai nghĩa.
+13. Đáp án: C – Hardly... when: one thing had only just started when another happened. · Trọng tâm: inversion: choosing by meaning
 
-6. Đáp án: D – influence. influence + choice = ảnh hưởng đến lựa chọn.
+14. Đáp án: D – With no commas, the relative clause is defining. · Trọng tâm: relative clauses: meaning
 
-7. Đáp án: D – instil. instil good manners in sb (UK); install là cài đặt.
+15. Đáp án: D – A present condition with a past result. · Trọng tâm: conditionals in context
 
-8. Đáp án: C – nurture. to + V nguyên mẫu: nurture talent.
+16. Đáp án: B – It keeps the direction of cause; coincide only means happening at the same time. · Trọng tâm: nominalisation
 
-9. Đáp án: A – spoon-feed. spoon-feed = cầm tay chỉ việc; ba phương án còn lại sai nghĩa.
+17. Đáp án: C – numeracy covers basic calculation. · Trọng tâm: literacy / numeracy
 
-10. Đáp án: C – catch up. catch up with = bắt kịp sau khi tụt lại.
+18. Đáp án: D – The rebuttal must push against the concession: scrapping exams has problems of its own. · Trọng tâm: concession and rebuttal
 
-11. Đáp án: A – keep up. keep up with the pace = theo kịp nhịp.
+19. Đáp án: C – rigorous = thorough and demanding, and positive. severe and rigid are negative; stringent describes rules or tests, not the work pupils are given. · Trọng tâm: connotation
 
-12. Đáp án: D – studying. study for a degree là cụm chuẩn.
+20. Đáp án: D – This skill picks up the old idea, then adds new information. · Trọng tâm: information flow (old before new)
 
-13. Đáp án: D – sit. sit an exam = dự thi (UK).
+## Bài 3. Chọn theo ngữ cảnh (phần 3)
 
-## Bài 4. Idiom
+1. Đáp án: B – streaming: ability grouping. · Trọng tâm: streaming by ability
 
-1. Đáp án: A – very successfully. with flying colours = xuất sắc.
+2. Đáp án: B – peer: someone of your own age or level. · Trọng tâm: peer pressure / peer learning
 
-2. Đáp án: A – start studying seriously. hit the books = bắt đầu học nghiêm túc.
+3. Đáp án: C – account for = make up. · Trọng tâm: Task 1: account for
 
-3. Đáp án: C – learning how a job or activity is done. learn the ropes = làm quen với cách làm việc.
+4. Đáp án: D – Links the story to now. · Trọng tâm: Speaking Part 2: ending
 
-4. Đáp án: A – a period when you have to learn a lot very quickly. steep learning curve = phải học nhiều và nhanh, khó.
+5. Đáp án: B – discourage someone from doing. · Trọng tâm: encourage / discourage
 
-5. Đáp án: a head start – a head start = lợi thế ban đầu.
+6. Đáp án: D – Given = if they are given. · Trọng tâm: participle clauses with past participle
 
-6. Đáp án: the school of hard knocks – the school of hard knocks = trường đời.
+7. Đáp án: B – remember to V: a future duty. · Trọng tâm: remember / stop + to V or V-ing
 
-7. Đáp án: teacher's pet – teacher's pet = học trò cưng.
+8. Đáp án: D – Belief is not evidence. · Trọng tâm: appeal to popularity
 
-8. Đáp án: learn by heart – learn by heart = học thuộc lòng; ba idiom còn lại không đi với 'poems'.
+9. Đáp án: A – vocational: preparing for a specific job. · Trọng tâm: vocational / academic
 
-9. Đáp án: b – burn the midnight oil = thức khuya làm việc.
+10. Đáp án: B – After is not because of. · Trọng tâm: false cause
 
-10. Đáp án: c – pass with flying colours = đạt kết quả rất tốt.
+11. Đáp án: D – since + present perfect. · Trọng tâm: present perfect / past simple
 
-11. Đáp án: a – hit the books = bắt đầu học nghiêm túc.
+12. Đáp án: A – owing to + noun phrase. · Trọng tâm: due to / because
 
-12. Đáp án: d – Thành ngữ này nói người lớn tuổi khó thay đổi.
+13. Đáp án: A – States in the past take used to. · Trọng tâm: used to / would
 
-13. Đáp án: B – a steep learning curve. a steep learning curve khớp với ý 'phải học rất nhiều trong thời gian ngắn'.
+14. Đáp án: D – Both views plus opinion. · Trọng tâm: discuss both views
 
-## Bài 5. Paraphrase
+15. Đáp án: D – feedback: information to improve. · Trọng tâm: feedback
 
-1. Đáp án: A – University enrolment among young people has reached an unprecedented level.. Chỉ A giữ ý 'nhiều hơn bao giờ hết'.
+16. Đáp án: A – Answer both questions. · Trọng tâm: two-part question
 
-2. Đáp án: D – Class sizes should be reduced.. smaller = reduced; abolished là bỏ hẳn.
+17. Đáp án: C – Short, natural. · Trọng tâm: Speaking: buying time
 
-3. Đáp án: D – Pupils who play truant frequently fall behind.. skip lessons = play truant; often = frequently.
+18. Đáp án: A – disrupt: interrupt the normal flow. · Trọng tâm: classroom behaviour
 
-4. Đáp án: B – Schools ought to enhance students' employability.. prepare people for work ≈ enhance employability.
+19. Đáp án: A – make progress. · Trọng tâm: make / do collocations
 
-5. Đáp án: C – It is argued that exams place excessive pressure on students.. too much = excessive; some people think = it is argued.
+20. Đáp án: A – Such + plural noun refers back. · Trọng tâm: referencing with such / these
 
-6. Đáp án: Private schools charge high fees, whereas state schools are free. (hoặc State schools are free, whereas private schools charge high fees.) – whereas nối hai vế đối lập, có dấu phẩy.
+21. Đáp án: A – not only ... but also. · Trọng tâm: not only ... but also
 
-7. Đáp án: Despite the demanding curriculum, most pupils enjoy school. (hoặc Despite the fact that the curriculum is demanding, most pupils enjoy school.) – despite + danh từ/cụm danh từ hoặc the fact that + clause.
+## Bài 4. Chọn theo ngữ cảnh (phần 4)
 
-8. Đáp án: Many pupils dropped out as a result of the rise in tuition fees. (hoặc as a result of rising tuition fees) – as a result of + danh từ/cụm danh từ.
+1. Đáp án: C – tertiary = after secondary school. · Trọng tâm: tertiary / compulsory schooling
 
-9. Đáp án: She was not experienced enough to teach the class. (hoặc She wasn't experienced enough to teach the class.) – too + adj → not + adj + enough.
+2. Đáp án: D – capable of + V-ing. · Trọng tâm: be capable of / able to
 
-10. Đáp án: Students use online platforms in order to revise more flexibly. (hoặc so as to revise more flexibly) – so that + clause → in order to + V.
+3. Đáp án: D – Correct briefly and continue. · Trọng tâm: Speaking: self-correction
 
-11. Đáp án: B – Distance learning requires people to leave home to study.. Câu C đảo nghĩa: requires… to leave home trái với 'without leaving home'.
+4. Đáp án: C – grant: money given. · Trọng tâm: scholarship / loan / grant
 
-12. Đáp án: C – Most students can easily pay for overseas study.. Câu B nói ngược nghĩa (đa số dễ chi trả).
+5. Đáp án: C – It weighs the two sides and decides. · Trọng tâm: outweigh thesis
 
-13. Đáp án: C – A strict policy has been introduced, so bullying has increased.. Câu C nói bullying tăng, trái với reduced.
+6. Đáp án: A – such + a + noun. · Trọng tâm: so ... that / such ... that
 
-## Bài 6. Nâng cấp câu
+7. Đáp án: B – sit/take = do the exam; pass = succeed in it. · Trọng tâm: take / sit / pass an exam
 
-1. Đáp án: A – Exam-related stress is widespread among students.. Danh hóa + widespread cho văn phong học thuật.
+8. Đáp án: B – One paragraph, one idea. · Trọng tâm: paragraph unity
 
-2. Đáp án: C – Given the vital role teachers play in society, they merit higher pay.. Given + merit + vital role: từ vựng và cấu trúc cao cấp.
+9. Đáp án: A – A fine punishes; a fee pays for a service. · Trọng tâm: tuition / fee / fine
 
-3. Đáp án: A – Online learning offers considerable flexibility, enabling learners to study from almost anywhere.. offers flexibility + cụm phân từ enabling…
+10. Đáp án: A – encourage someone to do something. · Trọng tâm: single-sex schooling
 
-4. Đáp án: D – A significant number of school-leavers lack the skills that employers demand.. school-leavers + lack + mệnh đề quan hệ.
+11. Đáp án: C – assess: measure the quality of. · Trọng tâm: assess / evaluate / judge
 
-5. Đáp án: B – The prohibitive cost of university prevents many people from enrolling.. prohibitive cost + prevent … from V-ing.
+12. Đáp án: B – memorise: learn by heart, not necessarily understand. · Trọng tâm: revise / memorise / understand
 
-6. Đáp án: A – Academic dishonesty has become a serious concern in many schools.. academic dishonesty + has become a serious concern.
+13. Đáp án: B – undergraduate: not yet graduated. · Trọng tâm: pupil / student / graduate / undergraduate
 
-7. Đáp án: D – A growing number of people contend that children should start school later.. A growing number of … contend that… là cấu trúc học thuật.
+14. Đáp án: C – seminar: discussion group. · Trọng tâm: lecture / seminar / tutorial
 
-8. Đáp án: Online courses are not only cheaper but also more flexible. (hoặc Not only are online courses cheaper, but they are also more flexible.) – not only … but also nối hai tính từ, hoặc đảo ngữ.
+15. Đáp án: C – teach someone; learn something. · Trọng tâm: teach / learn
 
-9. Đáp án: Having completed her coursework early, she had time to revise. – Cụm phân từ hoàn thành, cùng chủ ngữ she.
+16. Đáp án: B – suit someone = be convenient. · Trọng tâm: distance learning
 
-10. Đáp án: The sharp rise in tuition fees has discouraged poorer students. (hoặc The sharp increase in tuition fees…) – Danh hóa rose → rise/increase in.
+17. Đáp án: C – by + future time takes future perfect. · Trọng tâm: future continuous / future perfect
 
-11. Đáp án: Many pupils use tablets in class, which helps them (to) collaborate. – which thay cho cả mệnh đề trước, có dấu phẩy.
+18. Đáp án: B – each + singular noun. · Trọng tâm: each / every / all
 
-12. Đáp án: It is good teachers, not expensive equipment, that improve results. (hoặc It is good teachers rather than expensive equipment that improve results.) – Câu nhấn mạnh It is … that.
+19. Đáp án: A – equipment is uncountable. · Trọng tâm: uncountable academic nouns
 
-13. Đáp án: Rarely do students have the time to take part in extracurricular activities. (hoặc Rarely do students have time to…) – Đảo ngữ sau Rarely: trợ động từ do đứng trước chủ ngữ.
+20. Đáp án: D – acquire: gain gradually. · Trọng tâm: acquire / gain knowledge
 
-## Bài 7. Biến đổi cấu trúc
+## Bài 5. Chọn theo ngữ cảnh (phần 5)
 
-1. Đáp án: Financial literacy should be taught in schools. (hoặc Financial literacy should be taught.) – modal + be + V-ed.
+1. Đáp án: D – eat into: take away part of. · Trọng tâm: homework load
 
-2. Đáp án: Tuition fees have been abolished (by the government). – have + been + V-ed.
+2. Đáp án: A – rather than + V-ing. · Trọng tâm: rather than / instead of
 
-3. Đáp án: The university awards thousands of scholarships every year. – Đưa tác nhân lên làm chủ ngữ.
+3. Đáp án: A – Describe its function. · Trọng tâm: Speaking: paraphrasing an unknown word
 
-4. Đáp án: Seldom do students understand the value of lifelong learning until they leave school. – Seldom + do + S + V.
+4. Đáp án: C – enable + object + to V. · Trọng tâm: enable / allow / let / make
 
-5. Đáp án: No sooner had she graduated than she found a job. (hoặc Hardly had she graduated when she found a job.) – No sooner + had + S + pp + than.
+5. Đáp án: B – work out: discover after thought. · Trọng tâm: gap year
 
-6. Đáp án: Rote learning, which is common, does not develop critical thinking. (hoặc Rote learning, although common, does not develop critical thinking.) – Mệnh đề quan hệ không xác định có dấu phẩy.
+6. Đáp án: A – be said to + V. · Trọng tâm: reporting passive
 
-7. Đáp án: Students enrolled on vocational courses gain practical skills. – who are enrolled → enrolled.
+7. Đáp án: A – The verb agrees with the nearer subject. · Trọng tâm: neither ... nor / either ... or
 
-8. Đáp án: Pupils living in rural areas often lack access to broadband. – who live → living.
+8. Đáp án: B – one of the + superlative + plural. · Trọng tâm: one of the + plural
 
-9. Đáp án: The introduction of compulsory coding lessons improved digital literacy. (hoặc has improved) – introduce → the introduction of.
+9. Đáp án: A – Past vs present. · Trọng tâm: Speaking Part 3: past and present
 
-10. Đáp án: Regular attendance at lessons improves students' performance. (hoặc Regular attendance of lessons improves…) – attend regularly → regular attendance.
+10. Đáp án: B – imitate: copy behaviour. · Trọng tâm: role model
 
-11. Đáp án: If she had studied medicine, she would be a doctor now. – If + had pp, would + V (kết quả hiện tại).
+11. Đáp án: C – essential that + subject + base verb. · Trọng tâm: subjunctive after essential
 
-12. Đáp án: It is poor funding that causes most problems in schools. (hoặc What causes most problems in schools is poor funding.) – It is … that hoặc What … is.
+12. Đáp án: C – extracurricular: outside the normal programme. · Trọng tâm: extracurricular activities
 
-13. Đáp án: Smaller classes tend to improve results. – tend to giảm nhẹ khẳng định.
+13. Đáp án: A – respectively: in the order mentioned. · Trọng tâm: Task 1: respectively
 
-## Bài 8. Sửa lỗi
+14. Đáp án: A – update: bring up to date. · Trọng tâm: lifelong learning
 
-1. Đáp án: graduated from university – Thiếu giới từ: graduate from.
+15. Đáp án: C – A past date takes the past simple. · Trọng tâm: Task 1: tense by date
 
-2. Đáp án: coursework (không có s) – coursework là danh từ không đếm được.
+16. Đáp án: C – 49.6 is slightly less than 50. · Trọng tâm: Task 1: approximation
 
-3. Đáp án: at Oxford University (bỏ the) – Tên trường có tên riêng thường không dùng the.
+17. Đáp án: D – raise awareness is the fixed collocation. · Trọng tâm: raise awareness / raise children
 
-4. Đáp án: interested in studying – interested in.
+18. Đáp án: A – employability: the qualities that get you hired. · Trọng tâm: job-ready / employability
 
-5. Đáp án: are dropping out – A large number of + danh từ số nhiều → động từ số nhiều.
+19. Đáp án: C – economical: saving money. economic: about the economy. · Trọng tâm: economic / economical
 
-6. Đáp án: for five years – for + khoảng thời gian; since + mốc.
+20. Đáp án: B – equity: fairness that accounts for need. · Trọng tâm: equal opportunity / equity
 
-7. Đáp án: a lot of competition (không có s) – competition (cạnh tranh) là danh từ không đếm được.
+## Bài 6. Tìm lỗi (phần 1)
 
-8. Đáp án: convenient – Cần tính từ sau very.
+1. Đáp án: A – The sentence has no content. · Trọng tâm: topic sentences
 
-9. Đáp án: do their homework – Collocation: do homework.
+2. Đáp án: D – The two halves contradict each other. · Trọng tâm: compulsory / optional / voluntary
 
-10. Đáp án: had already decided – By the time + quá khứ đơn → quá khứ hoàn thành.
+3. Đáp án: B – fees is an object, so use raise; fall has no passive here. · Trọng tâm: raise / rise
 
-11. Đáp án: don't want to – wanna là văn nói; dùng want to.
+4. Đáp án: A – This is a slippery slope. · Trọng tâm: short-term and long-term results
 
-12. Đáp án: emphasis on creativity – Giới từ: emphasis on.
+5. Đáp án: D – A peak is the highest point. · Trọng tâm: Task 1: trend verbs
 
-13. Đáp án: progress (không có es) – progress là danh từ không đếm được.
+6. Đáp án: B – An example needs a person, an action or a situation. · Trọng tâm: examples: specific enough
 
-## Bài 9. Phát hiện câu sai/đúng
+7. Đáp án: A – may contribute is weaker than causes. · Trọng tâm: paraphrase with the same strength
 
-1. Đáp án: D – They explained me the new curriculum.. explain không đi trực tiếp với tân ngữ người: explained the curriculum to me.
+8. Đáp án: C – A qualification does not guarantee skills. · Trọng tâm: qualification / skill / degree
 
-2. Đáp án: B – The pupils' academic performance has improved.. Sở hữu cách số nhiều pupils' + performance (số ít) has.
+9. Đáp án: A – boost confidence, performance; heighten anxiety, concern. · Trọng tâm: boost
 
-3. Đáp án: B – The number of mature students have risen sharply.. The number of + danh từ → động từ số ít: has risen.
+10. Đáp án: A – Part 1 needs short answers that fit the question. · Trọng tâm: Speaking Part 1: length
 
-4. Đáp án: C – Each of the pupils has a laptop.. Each of + danh từ số nhiều + động từ số ít.
+11. Đáp án: B – There is only one brother, so the clause is extra information. · Trọng tâm: relative clauses: meaning
 
-5. Đáp án: A – Despite of the high fees, applications rose.. Despite không đi với of; in spite of mới có of.
+12. Đáp án: A – The second It could mean studying, the language or the cost. · Trọng tâm: information flow (old before new)
 
-6. Đáp án: C – Not only was the curriculum reformed, but the exam system was also revised.. Not only đứng đầu → đảo was lên trước chủ ngữ; reformed là V-ed.
+13. Đáp án: C – Stacked nominalisations blur the sentence; use only what is needed. · Trọng tâm: nominalisation
 
-7. Đáp án: A – Rarely students enjoy exams.. Rarely ở đầu câu phải đảo: Rarely do students enjoy exams.
+14. Đáp án: A – One does not automatically turn into the other. · Trọng tâm: discipline / self-discipline
 
-8. Đáp án: A – If she had worked harder at school, she would be at university now.. Điều kiện hỗn hợp: had pp, would + V.
+15. Đáp án: B – It stresses a drawback and then concludes it is good. (however is also redundant.) · Trọng tâm: concession and rebuttal
 
-9. Đáp án: B – It is said that pupils to improve in smaller classes.. It is said that + mệnh đề đầy đủ (pupils improve).
+16. Đáp án: B – persist in + V-ing; insist on means to demand firmly. · Trọng tâm: persist / insist
 
-10. Đáp án: A – The more students practise, the better they perform.. The + so sánh hơn, the + so sánh hơn; better đã là so sánh hơn.
+17. Đáp án: A – revise the curriculum means to change the programme of study. · Trọng tâm: curriculum / syllabus
 
-11. Đáp án: D – Teachers impart pupils with knowledge.. impart knowledge to sb; không dùng impart sb with.
+18. Đáp án: A – The other group must be compared too. · Trọng tâm: attainment gap
 
-12. Đáp án: A – Fewer students sat the exam than last year.. fewer + danh từ đếm được số nhiều.
+19. Đáp án: B – The reason given is the opposite of reality. · Trọng tâm: assessment: fairness
 
-13. Đáp án: D – What the school needs is more qualified teachers.. Cleft: What + S + V + is.
+20. Đáp án: D – The definition is too narrow. · Trọng tâm: literacy / numeracy
 
-## Bài 10. Liên kết
+## Bài 7. Tìm lỗi (phần 2)
 
-1. Đáp án: B – A – C – D – B nêu chủ đề; A dùng This approach quay lại B; C là hệ quả; D là kết luận (therefore).
+1. Đáp án: A – attend and enrol mean different things. · Trọng tâm: attend / enrol / attain
 
-2. Đáp án: B – D – A – C – B giới thiệu; D bổ sung ý; A thêm ý với Moreover; C đối lập với Nevertheless.
+2. Đáp án: B – The inversion belongs in the main clause. · Trọng tâm: inversion: choosing by meaning
 
-3. Đáp án: B – C – A – B nêu mô hình; C mô tả such classrooms; A đối lập bằng In contrast.
+3. Đáp án: D – spoon-feed is critical: doing the learner's work for them. · Trọng tâm: spoon-feed and independent learning
 
-4. Đáp án: B – Despite. Sau chỗ trống là cụm danh từ (the high cost) → Despite.
+4. Đáp án: B – A concession needs a rebuttal. · Trọng tâm: thesis: partial position
 
-5. Đáp án: B – however. Ý đối lập → however.
+5. Đáp án: C – whereas expresses contrast. · Trọng tâm: while / whereas
 
-6. Đáp án: A – Consequently. Quan hệ nguyên nhân – kết quả → Consequently.
+6. Đáp án: C – More length or linkers cannot repair circular reasoning. · Trọng tâm: explanation and example (PEEL)
 
-7. Đáp án: C – In contrast. Hai vế đối lập → In contrast.
+7. Đáp án: C – One person does not represent most people. · Trọng tâm: hedging
 
-8. Đáp án: A – While. While = trong khi/mặc dù (nhượng bộ).
+8. Đáp án: C – The gap between two percentages is measured in percentage points. · Trọng tâm: Task 1: percentage points and per cent
 
-9. Đáp án: A – so that. so that + mệnh đề chỉ mục đích.
+9. Đáp án: D – "Free" ignores living costs and the source of funding. · Trọng tâm: tuition fees and affordability
 
-10. Đáp án: Although fees are high, many students still apply. (bỏ but) – Although và but không dùng cùng nhau.
+10. Đáp án: D – The task asks how the person helped you. · Trọng tâm: Speaking Part 2: detail
 
-11. Đáp án: Thay However bằng Moreover (hoặc In addition/Furthermore) – However dùng để đối lập; ở đây là bổ sung ý.
+11. Đáp án: B – A normal if-clause does not take will. · Trọng tâm: conditionals in context
 
-12. Đáp án: In spite of the high fees, applications rose. (hoặc Although fees were high,… / In spite of the fact that fees were high,…) – In spite of + cụm danh từ; hoặc dùng although + mệnh đề.
+12. Đáp án: B – Choose the linker by the relationship between ideas. · Trọng tâm: linkers: concession and contrast
 
-13. Đáp án: Because pupils were bored, they dropped out. (hoặc Because of boredom, they dropped out.) – Because + mệnh đề; because of + cụm danh từ.
+13. Đáp án: C – Charging for internships shuts out poorer people, so the gap grows. · Trọng tâm: bridge the gap
 
-## Bài 11. Cloze (điền chỗ trống trong đoạn văn)
+14. Đáp án: C – It jumps to a single cause. · Trọng tâm: drop out: causes
 
-1. Đáp án: C – abolish. abolish tuition fees là collocation chuẩn.
+15. Đáp án: B – This is a dangling participle. · Trọng tâm: dangling participles
 
-2. Đáp án: C – widen. widen access to higher education là collocation chuẩn.
+16. Đáp án: A – The difference is positive versus negative connotation. · Trọng tâm: connotation
 
-3. Đáp án: C – On the other hand. Câu sau nêu quan điểm đối lập → On the other hand.
+17. Đáp án: A – The cause is left unsolved. · Trọng tâm: solutions that match causes
 
-4. Đáp án: C – weighed up. Having + V-ed: Having weighed up.
+18. Đáp án: D – The quantifier sets the scope. · Trọng tâm: introductions: paraphrasing
 
-5. Đáp án: A – stimulates. Chủ ngữ số ít (workforce) → stimulates.
+19. Đáp án: D – It attacks the link between cash rewards and enjoyment. · Trọng tâm: motivation: intrinsic and extrinsic
 
-6. Đáp án: D – Although. Sau chỗ trống là mệnh đề → Although.
+20. Đáp án: D – An example must serve a point. · Trọng tâm: Speaking Part 3: generalising
 
-7. Đáp án: C – that. Cleft: It is governments … that should shoulder.
+## Bài 8. Tìm lỗi (phần 3)
 
-8. Đáp án: B – mixed. have mixed feelings là cụm cố định.
+1. Đáp án: D – do homework; make a mistake. · Trọng tâm: make / do collocations
 
-9. Đáp án: C – hit. hit the books là idiom.
+2. Đáp án: C – The teacher teaches; the pupil learns. · Trọng tâm: teach / learn
 
-10. Đáp án: A – burning. was often burning: thì tiếp diễn + the midnight oil.
+3. Đáp án: D – either ... or. · Trọng tâm: neither ... nor / either ... or
 
-11. Đáp án: A – start. a head start = lợi thế ban đầu.
+4. Đáp án: D – able to + V. · Trọng tâm: be capable of / able to
 
-12. Đáp án: A – round. get my head round it = hiểu được (UK).
+5. Đáp án: D – It is an unsupported generalisation. · Trọng tâm: vocational / academic
 
-13. Đáp án: D – in the end. in the end = cuối cùng.
+6. Đáp án: A – take = attempt; pass = succeed. · Trọng tâm: take / sit / pass an exam
 
-## Bài 12. Sắp xếp từ thành câu
+7. Đáp án: B – instead of + V-ing. · Trọng tâm: rather than / instead of
 
-1. Đáp án: Tuition fees should be abolished. – Câu bị động với modal.
+8. Đáp án: B – Unfair collective punishment. · Trọng tâm: classroom behaviour
 
-2. Đáp án: The curriculum is currently being revised. – Bị động tiếp diễn.
+9. Đáp án: A – stop V-ing = give up; stop to V = pause in order to. · Trọng tâm: remember / stop + to V or V-ing
 
-3. Đáp án: More students are enrolling than ever before. – So sánh hơn với than ever before.
+10. Đáp án: B – A finished time takes the past simple. · Trọng tâm: present perfect / past simple
 
-4. Đáp án: Reading not only improves vocabulary but also fosters critical thinking. (hoặc Reading not only fosters critical thinking but also improves vocabulary.) – not only … but also nối hai động từ.
+11. Đáp án: C – Imbalance weakens Task Response. · Trọng tâm: discuss both views
 
-5. Đáp án: Seldom do pupils question what they are taught. – Đảo ngữ sau Seldom.
+12. Đáp án: C – Single anecdote. · Trọng tâm: gap year
 
-6. Đáp án: Rote learning is widely criticised as outdated. – be + trạng từ + V-ed.
+13. Đáp án: C – gain knowledge. · Trọng tâm: acquire / gain knowledge
 
-7. Đáp án: Pupils who fall behind need extra support to catch up. – Mệnh đề quan hệ + mục đích.
+14. Đáp án: D – Use used to for states. · Trọng tâm: used to / would
 
-8. Đáp án: If I had studied harder, I would be a doctor now. – Điều kiện hỗn hợp.
+15. Đáp án: B – let + object + bare infinitive; allow + object + to V. · Trọng tâm: enable / allow / let / make
 
-9. Đáp án: It is teachers that shape a child's future. – Cleft It is … that.
+16. Đáp án: D – A change needs two points in time. · Trọng tâm: Speaking Part 3: past and present
 
-10. Đáp án: Having failed the exam, she decided to resit it. – Cụm phân từ hoàn thành.
+17. Đáp án: C – More of a good thing is not always better. · Trọng tâm: homework load
 
-11. Đáp án: What matters most is not exam results but character. – Cleft What … is.
+18. Đáp án: C – It shows positive pressure from peers. · Trọng tâm: peer pressure / peer learning
 
-12. Đáp án: Students are said to benefit from smaller classes. – S + be said to V.
+19. Đáp án: C – Selection effect. · Trọng tâm: streaming by ability
 
-13. Đáp án: The more pupils read, the wider their vocabulary becomes. – The more …, the wider ….
+20. Đáp án: B – No mechanism links them. · Trọng tâm: false cause
 
-## Bài 13. Ghép nửa câu và ghép từ với định nghĩa
+21. Đáp án: B – A third factor may explain the gap. · Trọng tâm: single-sex schooling
 
-1. Đáp án: e – play truant + because they are being bullied.
+## Bài 9. Tìm lỗi (phần 4)
 
-2. Đáp án: b – designed to equip students with hands-on skills.
+1. Đáp án: B – Popularity is not effectiveness. · Trọng tâm: appeal to popularity
 
-3. Đáp án: c – …whereas others thrive under pressure (đối lập).
+2. Đáp án: A – fee: payment for an exam or service; fare: for travel. · Trọng tâm: tuition / fee / fine
 
-4. Đáp án: d – …unless the curriculum is revised (điều kiện).
+3. Đáp án: D – The conclusion does not follow. · Trọng tâm: distance learning
 
-5. Đáp án: f – …which has widened access to higher education.
+4. Đáp án: D – It pairs lists. · Trọng tâm: Task 1: respectively
 
-6. Đáp án: g – …despite having little free time.
+5. Đáp án: A – encourage someone to do. · Trọng tâm: encourage / discourage
 
-7. Đáp án: h – …owing to the prohibitive fees.
+6. Đáp án: C – so + adjective + that. · Trọng tâm: so ... that / such ... that
 
-8. Đáp án: a – …so that they can study without taking on student debt.
+7. Đáp án: C – The terms contradict. · Trọng tâm: pupil / student / graduate / undergraduate
 
-9. Đáp án: b – truancy = trốn học, vắng mặt không phép.
+8. Đáp án: D – Plural reference needs these. · Trọng tâm: referencing with such / these
 
-10. Đáp án: a – plagiarism = đạo văn.
+9. Đáp án: B – feedback is uncountable. · Trọng tâm: feedback
 
-11. Đáp án: c – curriculum = chương trình giảng dạy.
+10. Đáp án: A – research and homework are uncountable. · Trọng tâm: uncountable academic nouns
 
-12. Đáp án: d – dissertation = luận văn.
+11. Đáp án: A – The conclusion overreaches. · Trọng tâm: extracurricular activities
 
-13. Đáp án: e – literacy = biết đọc viết.
+12. Đáp án: C – Pick one. · Trọng tâm: Task 1: approximation
 
-## Bài 14. Speaking: câu trả lời tự nhiên
+13. Đáp án: B – The two halves contradict each other. · Trọng tâm: tertiary / compulsory schooling
 
-1. Đáp án: C – Yeah, mostly. I loved the sports side of things, though I wasn't a big fan of exams.. Tự nhiên, có mở rộng ý, ngôn ngữ nói.
+14. Đáp án: D – Fluency with a natural bridge. · Trọng tâm: Speaking: buying time
 
-2. Đáp án: C – To be honest, I think it depends. Some homework is useful, but it can get out of hand.. To be honest + it depends = tự nhiên.
+15. Đáp án: B – It shows that knowledge needs renewing. · Trọng tâm: lifelong learning
 
-3. Đáp án: B – Well, if I could change one thing, it'd probably be the heavy focus on exams.. Mở câu tự nhiên, có lý do.
+16. Đáp án: D – Recall is not understanding. · Trọng tâm: revise / memorise / understand
 
-4. Đáp án: B – I guess it depends. For revising, I prefer to hit the books on my own, but group work's great for projects.. Dùng I guess it depends + idiom hit the books.
+17. Đáp án: D – Balance accuracy and flow. · Trọng tâm: Speaking: self-correction
 
-5. Đáp án: B – Hmm, that's a tricky one. For some careers it's essential, but I'd say it's not for everyone.. Nghe tự nhiên, có lập luận cân bằng.
+18. Đáp án: C – access and assess differ. · Trọng tâm: assess / evaluate / judge
 
-6. Đáp án: B – Yes, I do — it's really flexible. For example, I can watch lessons whenever it suits me.. Có lý do + ví dụ, văn nói tự nhiên.
+19. Đáp án: B – Place the pair before parallel items. · Trọng tâm: not only ... but also
 
-7. Đáp án: A – She had a real knack for making difficult ideas easy to follow.. have a knack for + V-ing.
+20. Đáp án: B – The size contradicts the term. · Trọng tâm: lecture / seminar / tutorial
 
-8. Đáp án: A – That's an interesting question — let me think for a second.. Câu đệm lịch sự, tự nhiên.
+## Bài 10. Tìm lỗi (phần 5)
 
-9. Đáp án: B – Take my school, for instance — we had a huge focus on tests.. Take X, for instance là mẫu tự nhiên.
+1. Đáp án: A – subject + is believed + to V. · Trọng tâm: reporting passive
 
-10. Đáp án: Students have to attend lessons regularly. (hoặc Students have to go to lessons regularly.) – are required to → have to.
+2. Đáp án: D – Plural noun, singular verb. · Trọng tâm: one of the + plural
 
-11. Đáp án: I reckon homework should be abolished. – It is my contention that → I reckon.
+3. Đáp án: A – Both parts must be covered. · Trọng tâm: two-part question
 
-12. Đáp án: I couldn't follow the lecture. (hoặc I couldn't follow the lecture at all.) – was unable to comprehend → couldn't follow.
+4. Đáp án: C – Dangling participle. · Trọng tâm: participle clauses with past participle
 
-13. Đáp án: A lot of my friends got nervous before exams. (hoặc A lot of my classmates were nervous before exams.) – Thay từ trang trọng bằng a lot of, nervous, before.
+5. Đáp án: A – A natural wrap-up. · Trọng tâm: Speaking Part 2: ending
 
-## Bài 15. Task 1: số liệu và xu hướng
+6. Đáp án: B – Action in progress at a future moment. · Trọng tâm: future continuous / future perfect
 
-1. Đáp án: C – The proportion in Country X rose steadily from 20% to 50%.. X: 20 → 35 → 50; Y đi từ 30 lên 40, không giảm, không gấp đôi.
+7. Đáp án: D – No information. · Trọng tâm: Speaking: paraphrasing an unknown word
 
-2. Đáp án: A – Country X's figure was lower in 2020 than in 2000.. X tăng từ 20 lên 50, nên câu A sai.
+8. Đáp án: C – A clause needs because. · Trọng tâm: due to / because
 
-3. Đáp án: C – Country Y's proportion remained unchanged between 2000 and 2010, before climbing to 40% in 2020.. Y: 30 → 30 → 40.
+9. Đáp án: A – provide someone with something. · Trọng tâm: subjunctive after essential
 
-4. Đáp án: B – a steady rise. X tăng đều qua ba mốc.
+10. Đáp án: C – The requirement misreads the idea. · Trọng tâm: role model
 
-5. Đáp án: C – By 2020, the figure for Country X had risen by 30 percentage points.. 50 − 20 = 30 điểm phần trăm; 30 per cent sai vì mức tăng tương đối là 150%.
+11. Đáp án: C – Repayment with interest defines a loan. · Trọng tâm: scholarship / loan / grant
 
-6. Đáp án: remained stable – Con số không đổi trong 2015–2017.
+12. Đáp án: D – The judgement is missing. · Trọng tâm: outweigh thesis
 
-7. Đáp án: rose – 80 → 120: tăng.
+13. Đáp án: A – account for. · Trọng tâm: Task 1: account for
 
-8. Đáp án: peaked – peaked at = đạt đỉnh.
+14. Đáp án: C – Forecasts need future or projection language. · Trọng tâm: Task 1: tense by date
 
-9. Đáp án: fell – 120 → 90: giảm.
+15. Đáp án: D – Unity is broken. · Trọng tâm: paragraph unity
 
-10. Đáp án: 10 – 90 − 80 = 10.
+16. Đáp án: A – every + singular. · Trọng tâm: each / every / all
 
-11. Đáp án: D – The graph illustrates the proportion of 18-year-olds who were in higher education in two countries.. shows → illustrates; percentage → proportion.
+17. Đáp án: C – The claim is too narrow. · Trọng tâm: job-ready / employability
 
-12. Đáp án: D – The table provides data on the number of students enrolled on vocational courses.. gives information about → provides data on.
+18. Đáp án: A – Equal input is not equal opportunity. · Trọng tâm: equal opportunity / equity
 
-13. Đáp án: A – Women were considerably more likely than men to take part.. significantly higher proportion ≈ considerably more likely.
+19. Đáp án: B – economic = relating to the economy. · Trọng tâm: economic / economical
 
-## Bài 16. Ôn tập tích lũy
+20. Đáp án: C – No object, so rise. · Trọng tâm: raise awareness / raise children
 
-1. Đáp án: C – dropout rate. dropout rate là collocation chuẩn.
+## Bài 11. Vận dụng chủ đề mới (phần 1)
 
-2. Đáp án: B – grade inflation. grade inflation = lạm phát điểm.
+1. Đáp án: C – An advantage is followed by a disadvantage. · Trọng tâm: linkers: concession and contrast
 
-3. Đáp án: C – league tables. league tables là cụm cố định (UK).
+2. Đáp án: B – The motivation comes from the work itself. · Trọng tâm: motivation: intrinsic and extrinsic
 
-4. Đáp án: C – gifted. gifted children.
+3. Đáp án: C – Second conditional: were + might + verb. · Trọng tâm: conditionals in context
 
-5. Đáp án: C – co-educational. co-educational = nam nữ học chung.
+4. Đáp án: B – It covers both physical and mental health. · Trọng tâm: topic sentences
 
-6. Đáp án: C – mature. mature student (UK).
+5. Đáp án: B – The sea level goes up by itself (rise); people lift a barrier (raise). · Trọng tâm: raise / rise
 
-7. Đáp án: C – pedagogy. pedagogy = sư phạm/phương pháp giảng dạy.
+6. Đáp án: D – It concedes the weak point (cost) and answers with a benefit. · Trọng tâm: concession and rebuttal
 
-8. Đáp án: D – a young person who has recently finished school. school-leaver = người vừa tốt nghiệp phổ thông.
+7. Đáp án: A – Looking back leads into reflection. · Trọng tâm: Speaking Part 2: detail
 
-9. Đáp án: A – a head start. a head start = lợi thế ban đầu.
+8. Đáp án: C – prohibitive: so expensive that people cannot pay. · Trọng tâm: tuition fees and affordability
 
-10. Đáp án: D – had. Hardly had S pp when…
+9. Đáp án: C – A choice question needs you to choose. · Trọng tâm: Speaking Part 1: length
 
-11. Đáp án: D – may. Hedging với may; 'although the evidence is mixed' không hợp với khẳng định tuyệt đối.
+10. Đáp án: C – The other three are advantages or neutral. · Trọng tâm: assessment: fairness
 
-12. Đáp án: B – spoon-feeding. accused of + V-ing.
+11. Đáp án: D – Never + has there been; waste is uncountable. · Trọng tâm: inversion: choosing by meaning
 
-13. Đáp án: A – I reckon it's a good idea.. I reckon là văn nói tự nhiên.
+12. Đáp án: B – Such sorting links straight to the idea just mentioned. · Trọng tâm: information flow (old before new)
+
+13. Đáp án: A – It has a group, a degree of certainty and a clear point. · Trọng tâm: hedging
+
+14. Đáp án: A – It reduces the number of private cars. · Trọng tâm: solutions that match causes
+
+15. Đáp án: A – Two contrasting subjects. · Trọng tâm: while / whereas
+
+16. Đáp án: B – growth + place a strain on. · Trọng tâm: nominalisation
+
+17. Đáp án: B – literacy: the ability to understand and use information. · Trọng tâm: literacy / numeracy
+
+18. Đáp án: C – 8 → 4 means it halved. · Trọng tâm: Task 1: percentage points and per cent
+
+19. Đáp án: A – firm is neutral to positive. · Trọng tâm: connotation
+
+20. Đáp án: A – can do (ability) contrasts with hold (a certificate). · Trọng tâm: qualification / skill / degree
+
+## Bài 12. Vận dụng chủ đề mới (phần 2)
+
+1. Đáp án: B – 25 has not reached 30 again. · Trọng tâm: Task 1: trend verbs
+
+2. Đáp án: C – stay the course: continue to the end. · Trọng tâm: drop out: causes
+
+3. Đáp án: A – The absolute gap widened. · Trọng tâm: attainment gap
+
+4. Đáp án: C – It keeps the direction and strength of the effect. · Trọng tâm: introductions: paraphrasing
+
+5. Đáp án: B – A transitive verb with a fittingly negative result. · Trọng tâm: spoon-feed and independent learning
+
+6. Đáp án: D – The gap is between villages and city services; the pattern is between A and B. · Trọng tâm: bridge the gap
+
+7. Đáp án: C – The logical subject is graduates. · Trọng tâm: dangling participles
+
+8. Đáp án: C – A positive object with no preposition. risk and loneliness are negative things. · Trọng tâm: boost
+
+9. Đáp án: D – persist with + noun. · Trọng tâm: persist / insist
+
+10. Đáp án: D – It is about managing yourself. · Trọng tâm: discipline / self-discipline
+
+11. Đáp án: C – encouraged and permitted do not mean compulsory. · Trọng tâm: compulsory / optional / voluntary
+
+12. Đáp án: A – It is linked to work. · Trọng tâm: examples: specific enough
+
+13. Đáp án: D – enrol on; stop + V-ing. · Trọng tâm: attend / enrol / attain
+
+14. Đáp án: B – built into the curriculum: integrated into the programme. · Trọng tâm: curriculum / syllabus
+
+15. Đáp án: C – Few = very few, not none. · Trọng tâm: paraphrase with the same strength
+
+16. Đáp án: B – A non-defining clause. · Trọng tâm: relative clauses: meaning
+
+17. Đáp án: B – Only the first example is about the mind. · Trọng tâm: explanation and example (PEEL)
+
+18. Đáp án: B – It happens within a month or two. · Trọng tâm: short-term and long-term results
+
+19. Đáp án: A – All three parts are there. · Trọng tâm: Speaking Part 3: generalising
+
+20. Đáp án: B – only where expresses a condition. · Trọng tâm: thesis: partial position
+
+## Bài 13. Vận dụng chủ đề mới (phần 3)
+
+1. Đáp án: C – make up = constitute. · Trọng tâm: Task 1: account for
+
+2. Đáp án: C – grant: given; loan: borrowed. · Trọng tâm: scholarship / loan / grant
+
+3. Đáp án: D – teach + person + thing. · Trọng tâm: teach / learn
+
+4. Đáp án: C – It allows another cause. · Trọng tâm: false cause
+
+5. Đáp án: C – because of + noun phrase. · Trọng tâm: due to / because
+
+6. Đáp án: D – one of the + plural + is. · Trọng tâm: one of the + plural
+
+7. Đáp án: D – recommend that + subject + base verb. · Trọng tâm: subjunctive after essential
+
+8. Đáp án: A – Matches the question. · Trọng tâm: discuss both views
+
+9. Đáp án: B – This + summarising noun. · Trọng tâm: referencing with such / these
+
+10. Đáp án: B – stop + V-ing. · Trọng tâm: remember / stop + to V or V-ing
+
+11. Đáp án: D – information and luggage are uncountable. · Trọng tâm: uncountable academic nouns
+
+12. Đáp án: B – primary = first level. · Trọng tâm: tertiary / compulsory schooling
+
+13. Đáp án: A – People copy those around them. · Trọng tâm: peer pressure / peer learning
+
+14. Đáp án: A – A clear weighting. · Trọng tâm: outweigh thesis
+
+15. Đáp án: A – deter someone from doing. · Trọng tâm: encourage / discourage
+
+16. Đáp án: D – make an effort; do exercise. · Trọng tâm: make / do collocations
+
+17. Đáp án: C – Many pay for the acts of a few. · Trọng tâm: classroom behaviour
+
+18. Đáp án: A – Stays on the point. · Trọng tâm: paragraph unity
+
+19. Đáp án: D – Fronted not only triggers inversion. · Trọng tâm: not only ... but also
+
+20. Đáp án: B – Category plus purpose. · Trọng tâm: Speaking: paraphrasing an unknown word
+
+21. Đáp án: D – rather than. · Trọng tâm: rather than / instead of
+
+## Bài 14. Vận dụng chủ đề mới (phần 4)
+
+1. Đáp án: A – Evidence of a transferable skill. · Trọng tâm: extracurricular activities
+
+2. Đáp án: C – each of + plural + singular verb. · Trọng tâm: each / every / all
+
+3. Đáp án: A – so + adjective + that. · Trọng tâm: so ... that / such ... that
+
+4. Đáp án: C – Shares do not equal truth. · Trọng tâm: appeal to popularity
+
+5. Đáp án: D – One case generalised to all. · Trọng tâm: gap year
+
+6. Đáp án: C – for + present perfect. · Trọng tâm: present perfect / past simple
+
+7. Đáp án: C – once ... now. · Trọng tâm: Speaking Part 3: past and present
+
+8. Đáp án: B – take a test, then pass or fail. · Trọng tâm: take / sit / pass an exam
+
+9. Đáp án: C – capable of + V-ing. · Trọng tâm: be capable of / able to
+
+10. Đáp án: B – will be + V-ing. · Trọng tâm: future continuous / future perfect
+
+11. Đáp án: D – neither ... nor without extra negative. · Trọng tâm: neither ... nor / either ... or
+
+12. Đáp án: C – Specific strength and next step. · Trọng tâm: feedback
+
+13. Đáp án: B – state: used to; repeated action: would. · Trọng tâm: used to / would
+
+14. Đáp án: B – allow + object + to V. · Trọng tâm: enable / allow / let / make
+
+15. Đáp án: A – Buys time and leads into content. · Trọng tâm: Speaking: buying time
+
+16. Đáp án: B – Past participle for a passive meaning, same subject. · Trọng tâm: participle clauses with past participle
+
+17. Đáp án: D – 3.9 is just under 4.2. · Trọng tâm: Task 1: approximation
+
+18. Đáp án: D – since + present perfect. · Trọng tâm: Task 1: tense by date
+
+19. Đáp án: A – A clear position with a reason. · Trọng tâm: vocational / academic
+
+20. Đáp án: A – assess + object. · Trọng tâm: assess / evaluate / judge
+
+## Bài 15. Vận dụng chủ đề mới (phần 5)
+
+1. Đáp án: C – Benefit has a threshold. · Trọng tâm: homework load
+
+2. Đáp án: C – Freedom plus its demand. · Trọng tâm: distance learning
+
+3. Đáp án: B – Small, prepared, discussion-based. · Trọng tâm: lecture / seminar / tutorial
+
+4. Đáp án: B – cause → need. · Trọng tâm: lifelong learning
+
+5. Đáp án: D – Causes then matching solutions. · Trọng tâm: two-part question
+
+6. Đáp án: D – gain experience. · Trọng tâm: acquire / gain knowledge
+
+7. Đáp án: B – Reproducing is not mastering. · Trọng tâm: revise / memorise / understand
+
+8. Đáp án: B – Behaviour teaches by example. · Trọng tâm: role model
+
+9. Đáp án: D – Benefit plus limit. · Trọng tâm: single-sex schooling
+
+10. Đáp án: A – is expected to V. · Trọng tâm: reporting passive
+
+11. Đáp án: B – graduate: has finished; undergraduate: still studying. · Trọng tâm: pupil / student / graduate / undergraduate
+
+12. Đáp án: D – Present relevance. · Trọng tâm: Speaking Part 2: ending
+
+13. Đáp án: D – Fix what matters briefly. · Trọng tâm: Speaking: self-correction
+
+14. Đáp án: B – The club chose people who were already fast. · Trọng tâm: streaming by ability
+
+15. Đáp án: A – fee for service; fine as penalty. · Trọng tâm: tuition / fee / fine
+
+16. Đáp án: B – Two items, two figures. · Trọng tâm: Task 1: respectively
+
+17. Đáp án: D – Resources follow need. · Trọng tâm: equal opportunity / equity
+
+18. Đáp án: D – raise + object; rise without object. · Trọng tâm: raise awareness / raise children
+
+19. Đáp án: A – Acknowledges both aims. · Trọng tâm: job-ready / employability
+
+20. Đáp án: B – economical: thrifty; economic: financial. · Trọng tâm: economic / economical

@@ -19,9 +19,24 @@ const SKY = {
     sang: { bands: ['#14316b', '#1d478c', '#2a62ab', '#3d80c6', '#59a0dc', '#7dbcea', '#a9d6f2', '#d8eef8'], city: '#2c4a78', ground: '#22304a', road: '#31425f', clouds: ['#e8f4ff', '#ffffff'], stars: 0, ...p('#17233d', '#ffb53a', '#ffd45a', '#d4486a', '#c8402c', '#fff3c4', '#cfe4ff') },
     toi: { bands: ['#03081a', '#051028', '#081837', '#0c2146', '#112b56', '#183766', '#204476', '#2b5286'], city: '#081126', ground: '#070d1a', road: '#121c30', clouds: ['#182c54', '#223a68'], stars: 70, ...p('#030710', '#ffb53a', '#ffd45a', '#d4486a', '#c8402c', '#fff3c4', '#ffd45a') },
   },
+  // chiều thu Seoul: tím hồng sang cam
+  Hàn: {
+    sang: { bands: ['#2b2a6b', '#4a3a86', '#73479a', '#a4569c', '#d46a8e', '#f0857a', '#fbaa76', '#ffd29a'], city: '#4a2a5c', ground: '#2a1c3a', road: '#3c2a50', clouds: ['#c86aa0', '#f59a8a'], stars: 14, ...p('#1d1232', '#4fd0c0', '#ffd45a', '#e86a9a', '#d8432c', '#fff3c4', '#a8e0ff') },
+    toi: { bands: ['#080618', '#0e0a24', '#151032', '#1e1642', '#291c52', '#352362', '#432b70', '#53347c'], city: '#0f0a22', ground: '#0a0718', road: '#181130', clouds: ['#241a4a', '#30225c'], stars: 70, ...p('#05030f', '#4fd0c0', '#ffd45a', '#e86a9a', '#c8402c', '#fff3c4', '#ffd45a') },
+  },
+  // sáng mùa hoa anh đào: hồng phấn và xanh nhạt
+  Nhật: {
+    sang: { bands: ['#6f9fd8', '#8db4e2', '#adc8ea', '#cdd6ee', '#e8d8ea', '#f7d3de', '#fcd0d0', '#ffe0cc'], city: '#8a6a92', ground: '#4a3050', road: '#5e4266', clouds: ['#ffe4ee', '#ffffff'], stars: 0, ...p('#3a2648', '#e8503a', '#ffd45a', '#ff9ab8', '#d8382c', '#fff6e8', '#e8f4ff') },
+    toi: { bands: ['#050a1e', '#0a1030', '#111842', '#1a2054', '#262864', '#383070', '#4e3878', '#66427e'], city: '#10102c', ground: '#0a0a1e', road: '#181838', clouds: ['#242458', '#34306a'], stars: 60, ...p('#04040e', '#e8503a', '#ffd45a', '#d86a94', '#c8382c', '#fff3c4', '#ffd45a') },
+  },
+  // hoàng hôn Paris: xanh lam đến vàng mật
+  Pháp: {
+    sang: { bands: ['#1c3f7a', '#2f5a96', '#4f7aae', '#7a9ac0', '#a8b4c4', '#d4c2b0', '#f2cc8e', '#ffdc7a'], city: '#5a4a6a', ground: '#33283c', road: '#463852', clouds: ['#e8b890', '#ffe0b0'], stars: 6, ...p('#2c2036', '#e8b33a', '#ffd45a', '#d4486a', '#c8402c', '#fff3c4', '#cfe4ff') },
+    toi: { bands: ['#040a1c', '#08112c', '#0d193e', '#132250', '#1a2c60', '#24366c', '#324074', '#464a78'], city: '#0b1128', ground: '#070b1a', road: '#121a34', clouds: ['#1a2650', '#263260'], stars: 70, ...p('#04060f', '#e8b33a', '#ffd45a', '#d4486a', '#c8402c', '#fff3c4', '#ffd45a') },
+  },
 };
 
-// Các phong cách còn lại: một bảng màu ban ngày, một ban đêm
+// Các phong cách còn lại
 const LOOK = {
   nongtrai: {
     sang: { bands: ['#4aa8e0', '#62b8e8', '#7cc8ee', '#98d6f2', '#b4e2f4', '#cdecf2'], far: '#8fce6a', mid: '#64b044', near: '#4a9434', soil: '#8a5a32', clouds: ['#ffffff', '#eaf7ff'], stars: 0, ...p('#6b3a1c', '#e8a13a', '#ffd45a', '#f08aa0', '#c8402c', '#fff6df', '#fff6df') },
@@ -102,16 +117,83 @@ const LANDMARKS = {
       rect(c.red, right + 6 + i * 2, ground - 26 + i * 2, 2, 2);
     }
   },
+  // cổng cung Gyeongbok mái cong và tháp Namsan trên đồi
+  Hàn({ W, rect }, ground, c) {
+    const a = Math.round(W * 0.42);
+    rect(c.tower, a - 17, ground - 11, 34, 11);
+    for (const x of [-11, -2, 7]) rect(c.light, a + x, ground - 7, 4, 7);
+    for (const [y, half] of [[ground - 16, 23], [ground - 28, 17]]) {
+      rect(c.tower, a - half, y, half * 2, 3);
+      rect(c.tower, a - half + 4, y - 3, half * 2 - 8, 3);
+      rect(c.tower, a - half - 3, y - 2, 4, 2);
+      rect(c.tower, a + half - 1, y - 2, 4, 2);
+      rect(c.accent, a - half + 2, y + 3, half * 2 - 4, 1);
+      if (y === ground - 16) { rect(c.tower, a - 13, y - 9, 26, 6); for (let x = -10; x < 10; x += 5) rect(c.red, a + x, y - 8, 2, 5); }
+    }
+    const b = Math.round(W * 0.82);
+    for (let i = 0; i < 9; i++) rect(c.tower, b - 22 + i * 2, ground - i * 2, 46 - i * 4, 2);
+    rect(c.tower, b, ground - 48, 2, 30);
+    rect(c.tower, b - 4, ground - 39, 10, 5);
+    rect(c.light, b - 3, ground - 37, 8, 1);
+    rect(c.pink, b, ground - 55, 2, 7);
+  },
+  // núi Phú Sĩ đỉnh tuyết, cổng torii và chùa năm tầng
+  Nhật({ W, rect }, ground, c) {
+    const m = Math.round(W * 0.56);
+    const tall = 38;
+    for (let i = 0; i < tall; i++) {
+      const half = 8 + (tall - 1 - i) * 0.9 + (i < 8 ? (8 - i) * 2 : 0);
+      rect(c.tower, m - half, ground - i - 1, half * 2, 1);
+      if (i > 26) rect(c.face, m - half, ground - i - 1, half * 2, 1);
+    }
+    for (let k = -2; k <= 2; k++) rect(c.face, m + k * 5 - 1, ground - 27, 3, 3 + (k & 1) * 3);
+    const t0 = Math.round(W * 0.3);
+    for (const x of [t0, t0 + 17]) rect(c.red, x, ground - 18, 3, 18);
+    rect(c.red, t0 - 4, ground - 21, 28, 3);
+    rect(c.tower, t0 - 5, ground - 23, 30, 2);
+    rect(c.red, t0 - 1, ground - 15, 22, 2);
+    const g = Math.round(W * 0.88);
+    for (let i = 0; i < 5; i++) {
+      const w = 20 - i * 2;
+      rect(c.tower, g - w / 2 + 3, ground - 7 - i * 7, w - 6, 7);
+      rect(c.red, g - w / 2, ground - 8 - i * 7, w, 2);
+    }
+    rect(c.accent, g - 1, ground - 44, 2, 8);
+  },
+  // tháp Eiffel và Khải Hoàn Môn
+  Pháp({ W, rect, t }, ground, c) {
+    const a = Math.round(W * 0.66);
+    for (let i = 0; i < 46; i++) {
+      const half = i < 14 ? 12 - i * 0.5 : i < 28 ? 5 - (i - 14) * 0.2 : 1.5;
+      const y = ground - i - 1;
+      if (i < 9) { rect(c.tower, a - half, y, 4, 1); rect(c.tower, a + half - 4, y, 4, 1); }
+      else rect(c.tower, a - half, y, half * 2, 1);
+    }
+    rect(c.tower, a - 9, ground - 15, 18, 2);
+    rect(c.tower, a - 6, ground - 29, 12, 2);
+    rect(c.tower, a - 0.5, ground - 54, 1, 8);
+    // đèn nhấp nháy dọc thân tháp
+    for (let i = 0; i < 6; i++) if (Math.sin(t / 250 + i * 2.3) > 0.4) rect(c.light, a - 3 + ((i * 5) % 7), ground - 12 - i * 6, 1, 1);
+    const b = Math.round(W * 0.34);
+    rect(c.tower, b, ground - 22, 26, 22);
+    rect(c.tower, b - 2, ground - 26, 30, 4);
+    rect(c.accent, b, ground - 20, 26, 1);
+    for (let i = 0; i < 12; i++) { const half = i < 9 ? 5 : 5 - (i - 8); rect(c.road, b + 13 - half, ground - i - 1, half * 2, 1); }
+  },
 };
 
-// Hiệu ứng theo tiếng: Trung cánh hoa đào bay, Anh mưa nhẹ
+// Hiệu ứng theo tiếng: Trung cánh hoa đào, Anh mưa nhẹ, Hàn lá phong đỏ, Nhật hoa anh đào, Pháp lá vàng
+const FALL = { Trung: ['#ffb7c9', '#ff8fa8', '#ffd9e2'], Nhật: ['#ffd0e0', '#ff9ec0', '#ffffff'], Hàn: ['#e8402c', '#ff7a30', '#ffb03a'], Pháp: ['#e8a92c', '#c87a20', '#ffd45a'] };
 function weather({ W, H, rect, t, lang }, mono) {
-  if (lang === 'Trung') {
+  const fall = FALL[lang];
+  if (fall) {
+    const leaf = lang === 'Hàn' || lang === 'Pháp';
     for (let i = 0; i < 22; i++) {
       const y = (t / (70 + (i % 5) * 12) + i * 47) % (H + 10) - 5;
       const x = (i * 61 + Math.sin(t / 600 + i) * 8 + t / 240) % W;
-      rect(mono || (i % 3 ? '#ffb7c9' : '#ff8fa8'), x, y, 2, 1);
-      rect(mono || '#ffd9e2', x + 1, y + 1, 1, 1);
+      const flip = leaf && Math.floor(t / 300 + i) % 2;
+      rect(mono || fall[i % 3 ? 0 : 1], x, y, flip ? 3 : 2, leaf && !flip ? 2 : 1);
+      rect(mono || fall[2], x + 1, y + 1, 1, leaf ? 2 : 1);
     }
     return;
   }
@@ -410,11 +492,33 @@ function loop(now, last = 0) {
   frame = requestAnimationFrame((t) => loop(t, due ? now : last));
 }
 
+// Hoàng hôn trên biển: trời, mặt trời, biển vẽ bằng CSS; ở sảnh thêm mây và một vật chuyển động riêng cho từng tông.
+const hinh = (c, box, d) => `<svg class="${c}" viewBox="${box}">${d}</svg>`;
+const MAY = '<path d="M0 12q0-6 8-6q2-6 12-5q9 0 10 6q10-1 10 5z"/>';
+const CANH = 'M1 6q4-6 7 0q3-6 7 0';
+const VAT = {
+  e1: () => hinh('thuyen', '0 0 22 22', '<path class="buom" d="M10 0v15H2zM12 4l7 11h-7z"/><path class="than" d="M0 16h22l-4 5H4z"/>'),
+  e2: () => hinh('dan-chim', '0 0 74 40', [[29, 0], [15, 9], [44, 10], [1, 20], [58, 21]].map(([x, y]) => `<path transform="translate(${x} ${y})" d="${CANH}"/>`).join('')),
+  e3: () => hinh('khi-cau', '0 0 30 44', '<path class="vo" d="M15 0C6 0 1 7 1 14c0 8 9 14 11 19h6c2-5 11-11 11-19C29 7 24 0 15 0z"/><path class="soc" d="M15 0c-5 4-6 10-6 14c0 8 3 14 4 19h4c1-5 4-11 4-19c0-4-1-10-6-14z"/><path class="day" d="M12 33l1 5M18 33l-1 5"/><path class="gio" d="M11 37h8v6h-8z"/>'),
+  e4: () => hinh('ca-heo', '0 0 40 24', '<path d="M1 22C5 9 17 2 28 7l4-6 1 9c3 2 4 4 6 6l-7 0c-5-4-11-5-17-1-5 3-8 5-8 9l-2-4z"/>'),
+  e5: () => [8, 24, 41, 57, 73, 88].map((x, i) => `<i class="canh-hoa" style="left:${x}%;--tre:${-i * 2.3}s;--lau:${11 + (i % 3) * 3}s"></i>`).join(''),
+  e6: () => '<i class="sao-bang"></i><i class="sao-bang hai"></i>',
+};
+
 export function sky(on) {
   cancelAnimationFrame(frame);
   shown = on;
   document.documentElement.classList.toggle('co-canh', shown);
-  if (!shown) { canvas?.remove(); canvas = null; return; }
+  document.querySelector('.trang-tri')?.remove();
+  const d2 = /^e\d$/.test(theme());
+  if (shown && d2) {
+    const el = document.createElement('div');
+    el.className = 'trang-tri';
+    el.setAttribute('aria-hidden', 'true');
+    el.innerHTML = hinh('may m1', '0 0 40 12', MAY) + hinh('may m2', '0 0 40 12', MAY) + VAT[theme()]();
+    document.body.prepend(el);
+  }
+  if (!shown || d2) { canvas?.remove(); canvas = null; return; }
   if (!canvas) {
     canvas = document.createElement('canvas');
     canvas.className = 'troi';
@@ -425,4 +529,4 @@ export function sky(on) {
   if (!still()) frame = requestAnimationFrame((t) => loop(t));
 }
 
-globalThis.addEventListener?.('resize', () => { if (shown) draw(performance.now() + 4000); });
+globalThis.addEventListener?.('resize', () => { if (shown && canvas) draw(performance.now() + 4000); });

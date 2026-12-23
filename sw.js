@@ -1,7 +1,7 @@
 // Đổi bất kỳ file nào (kể cả bài học) thì tăng số phiên bản.
-const VERSION = 'azur-v28';
+const VERSION = 'azur-v50';
 const SHELL = ['./', 'index.html', 'style.css', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png',
-  'js/app.js', 'js/am.js', 'js/caidat.js', 'js/cauhinh.js', 'js/docfile.js', 'js/cham.js', 'js/luyen.js', 'js/tughep.js', 'js/kho.js', 'js/lam.js', 'js/md.js', 'js/thuvien.js', 'js/tudien.js', 'js/doc.js', 'js/tra.js', 'js/nghe.js', 'js/viet.js', 'js/fx.js', 'js/cay.js', 'js/tiendo.js', 'js/icons.js', 'js/netchu.js', 'js/canh.js', 'js/ben.js', 'js/thi.js', 'js/onlai.js', 'js/xu.js', 'js/thongke.js', 'js/man.js', 'js/lich.js', 'js/so.js', 'js/sanh.js', 'js/troi.js', 'noidung/tungay.md', 'data/netchu/netchu.json', 'data/netchu/ARPHICPL.TXT',
+  'js/app.js', 'js/am.js', 'js/caidat.js', 'js/cauhinh.js', 'js/docfile.js', 'js/cham.js', 'js/luyen.js', 'js/tughep.js', 'js/kho.js', 'js/lam.js', 'js/md.js', 'js/thuvien.js', 'js/tudien.js', 'js/doc.js', 'js/tra.js', 'js/nghe.js', 'js/viet.js', 'js/fx.js', 'js/cay.js', 'js/tiendo.js', 'js/lotrinh.js', 'js/icons.js', 'js/netchu.js', 'js/canh.js', 'js/ben.js', 'js/thi.js', 'js/onlai.js', 'js/xu.js', 'js/thongke.js', 'js/man.js', 'js/lich.js', 'js/so.js', 'js/sanh.js', 'js/troi.js', 'noidung/tungay.md', 'data/netchu/netchu.json', 'data/netchu/ARPHICPL.TXT',
   'noidung/muc.json', 'noidung/danhsach.json'];
 
 self.addEventListener('install', (e) => {

@@ -2,6 +2,7 @@
 import { all, put, del } from './kho.js';
 import { keyOf } from './lich.js';
 import { esc } from './md.js';
+import { glyph } from './icons.js';
 
 const saved = new Set();
 export async function loadSaved() {
@@ -12,11 +13,12 @@ export async function loadSaved() {
   return rows.sort((a, b) => b.at - a.at);
 }
 
-const label = (on) => (on ? '★ Đã lưu' : '☆ Lưu');
+const label = (on) => glyph(on ? 'daluu' : 'luu');
+const hint = (on) => (on ? 'Đã lưu, bấm để bỏ' : 'Lưu');
 export function saveButton(deck, qid) {
   const key = keyOf(deck, qid);
   const on = saved.has(key);
-  return `<button type="button" class="chip save" data-luu="${esc(key)}" aria-pressed="${on}">${label(on)}</button>`;
+  return `<button type="button" class="chip save" data-luu="${esc(key)}" aria-pressed="${on}" aria-label="${hint(on)}" title="${hint(on)}">${label(on)}</button>`;
 }
 
 globalThis.document?.addEventListener('click', async (e) => {
@@ -33,6 +35,8 @@ globalThis.document?.addEventListener('click', async (e) => {
   for (const b of document.querySelectorAll('[data-luu]')) {
     if (b.dataset.luu !== key) continue;
     b.setAttribute('aria-pressed', String(on));
-    b.textContent = label(on);
+    b.innerHTML = label(on);
+    b.title = hint(on);
+    b.setAttribute('aria-label', hint(on));
   }
 });

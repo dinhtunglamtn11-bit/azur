@@ -1,5 +1,6 @@
 // Tập viết chữ Hán, chữ Nhật: vẽ tay rồi so hình với chữ mẫu.
 // Chữ Hán chấm từng nét theo thứ tự (netchu.js); chữ chưa có dữ liệu thì so hình dáng.
+import { glyph as hinh } from './icons.js';
 import { beep } from './am.js';
 import { record } from './kho.js';
 import { burst } from './fx.js';
@@ -13,7 +14,8 @@ const N = 64;
 const FONT = '"KaiTi","STKaiti","Kaiti SC","Yu Mincho","Microsoft YaHei","Noto Sans CJK SC",serif';
 export const PASS = 0.72;
 
-export const writable = (word) => [...word].filter((c) => /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]/u.test(c));
+// chỉ có dữ liệu nét chữ Trung, nên tiếng khác chưa mời viết tay
+export const writable = (word) => (get('tieng') !== 'Trung' ? [] : [...word]).filter((c) => /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]/u.test(c));
 
 // Đưa hình về cùng khung để viết to nhỏ, lệch chỗ vẫn so được.
 export function normalize(mask) {
@@ -415,7 +417,7 @@ export function answerPad(chars, got, onDone) {
   pop.id = 'viet-pop';
   pop.setAttribute('role', 'dialog');
   pop.setAttribute('aria-label', 'Viết tay để trả lời');
-  pop.innerHTML = `<div class="card sheet"><button class="key close" aria-label="Đóng">✕</button><p class="word"></p><div class="slot"></div><button class="big next" hidden></button></div>`;
+  pop.innerHTML = `<div class="card sheet"><button class="key close" aria-label="Đóng">${hinh('dong')}</button><p class="word"></p><div class="slot"></div><button class="big next" hidden></button></div>`;
   document.body.append(pop);
   const slot = pop.querySelector('.slot');
   const next = pop.querySelector('.next');
@@ -448,7 +450,7 @@ export function openPad(word, entry) {
   pop.id = 'viet-pop';
   pop.setAttribute('role', 'dialog');
   pop.setAttribute('aria-label', 'Tập viết');
-  pop.innerHTML = `<div class="card sheet"><button class="key close" aria-label="Đóng">✕</button>
+  pop.innerHTML = `<div class="card sheet"><button class="key close" aria-label="Đóng">${hinh('dong')}</button>
     <p class="word">${esc(word)} <span class="sound">${esc(entry?.pinyin || '')}</span></p>
     <div class="chips which">${chars.map((c, i) => `<button class="chip ${i ? '' : 'on'}" data-i="${i}">${esc(c)}</button>`).join('')}</div><div class="slot"></div></div>`;
   document.body.append(pop);
@@ -485,13 +487,13 @@ export function startWriting(box, { deck, words, back, guide }) {
     const w = word();
     const chars = writable(w.word);
     let passed = false;
-    box.innerHTML = `<header class="top"><a class="key" href="${back}" aria-label="Thoát">✕</a>
+    box.innerHTML = `<header class="top"><a class="key" href="${back}" aria-label="Thoát">${hinh('dong')}</a>
       <div class="prog"><b style="width:${(at / words.length) * 100}%"></b></div><span class="count">${at + 1}/${words.length}</span></header>
       <section class="card ask writing">
         <p class="word">${guide ? esc(w.word) : chars.map((c, i) => (i < char ? esc(c) : '□')).join('')} <span class="sound">${esc(w.pinyin)}</span></p>
         <p>${esc(w.meaning)}</p>
         <p class="hint">${guide ? 'Đồ theo chữ mờ' : 'Nhớ và viết'}${chars.length > 1 ? ` · chữ thứ ${char + 1}/${chars.length}` : ''}</p>
-        <button class="chip say">🔊 Nghe</button>
+        <button class="chip say ico-btn" aria-label="Nghe" title="Nghe">${hinh('loa')}</button>
         <div class="slot"></div>
         <button class="big plain skip">Bỏ qua chữ này</button>
       </section>`;
@@ -510,7 +512,7 @@ export function startWriting(box, { deck, words, back, guide }) {
     scrollTo(0, 0);
   };
   const done = () => {
-    box.innerHTML = `<header class="top"><a class="key" href="${back}" aria-label="Thoát">✕</a><h1>Kết quả</h1><span class="key ghost"></span></header>
+    box.innerHTML = `<header class="top"><a class="key" href="${back}" aria-label="Thoát">${hinh('dong')}</a><h1>Kết quả</h1><span class="key ghost"></span></header>
       <section class="card score"><b>${good}/${words.length}</b>từ viết đạt ngay</section><a class="big" href="${back}">Xong</a>`;
     burst(box.querySelector('.score'), 40);
     beep([523, 659, 784, 1047, 1319]);

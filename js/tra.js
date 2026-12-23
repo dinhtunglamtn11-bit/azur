@@ -1,10 +1,11 @@
 // Tra từ khi làm bài: ấn giữ vào chữ, hoặc bật nút 📖 rồi chạm vào chữ.
 import { lookupAt, langOf, isCJK } from './tudien.js';
+import { get } from './caidat.js';
 import { speak, noVoice } from './doc.js';
 import { openPad } from './viet.js';
 import { esc } from './md.js';
 import { beep } from './am.js';
-import { icon } from './icons.js';
+import { icon, glyph } from './icons.js';
 import { saveButton } from './so.js';
 
 const AREA = '.stem, .passage, .answers, .md, .q, .transcript, .feedback, .vocab';
@@ -95,9 +96,9 @@ async function show(x, y, target) {
   sheet.setAttribute('role', 'dialog');
   sheet.setAttribute('aria-label', 'Tra từ');
   const row = (e) => `<div class="entry"><p><b class="word">${esc(e.word)}</b> <span class="sound">${esc(e.pinyin)}</span> <small>${esc(e.pos)}</small></p><p>${esc(e.meaning)}</p>
-    <div class="chips"><button class="chip" data-say="${esc(e.word)}">🔊 Nghe</button>${isCJK(e.word) ? `<button class="chip" data-write="${esc(e.word)}">✍ Tập viết</button>` : ''}${saveButton('kho', `tu-${e.word}`)}</div></div>`;
-  sheet.innerHTML = `<div class="card sheet"><button class="key close" aria-label="Đóng">✕</button>${hits.length ? hits.map(row).join('')
-    : `<div class="entry"><p><b class="word">${esc(term)}</b></p><p>Từ này chưa có trong bảng từ vựng của bạn.</p><div class="chips"><button class="chip" data-say="${esc(term)}">🔊 Nghe</button></div></div>`}<p class="say-note hint"></p></div>`;
+    <div class="chips"><button class="chip ico-btn" data-say="${esc(e.word)}" aria-label="Nghe" title="Nghe">${glyph('loa')}</button>${isCJK(e.word) && get('tieng') === 'Trung' ? `<button class="chip" data-write="${esc(e.word)}">✍ Tập viết</button>` : ''}${saveButton('kho', `tu-${e.word}`)}</div></div>`;
+  sheet.innerHTML = `<div class="card sheet"><button class="key close" aria-label="Đóng">${glyph('dong')}</button>${hits.length ? hits.map(row).join('')
+    : `<div class="entry"><p><b class="word">${esc(term)}</b></p><p>Từ này chưa có trong bảng từ vựng của bạn.</p><div class="chips"><button class="chip ico-btn" data-say="${esc(term)}" aria-label="Nghe" title="Nghe">${glyph('loa')}</button></div></div>`}<p class="say-note hint"></p></div>`;
   sheet.addEventListener('click', (e) => {
     const b = e.target.closest('button');
     if (e.target === sheet || b?.classList.contains('close')) { closeSheet(); return; }

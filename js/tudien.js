@@ -1,4 +1,5 @@
 // Từ điển lấy đúng từ các bảng từ vựng trong file. Không tự thêm nghĩa.
+import { get } from './caidat.js';
 
 const cells = (line) => line.replace(/\\\|/g, '\u0001').split('|').slice(1, -1)
   .map((c) => c.replace(/\u0001/g, '|').replace(/\*/g, '').trim());
@@ -13,7 +14,7 @@ export function parseVocab(text) {
     if (!prevTable) {
       prevTable = true;
       const find = (re) => row.findIndex((c) => re.test(c));
-      const word = find(/^(từ|mục từ|chữ hán|thuật ngữ|từ vựng|idiom|thành ngữ|cụm từ)$/i);
+      const word = find(/^(từ|mục từ|chữ hán|thuật ngữ|từ vựng|idiom|thành ngữ|cụm từ|word \/ phrase|phrase)$/i);
       const meaning = find(/^nghĩa/i);
       cols = word >= 0 && meaning >= 0 ? { word, meaning, pinyin: find(/^(pinyin|phiên âm|cách đọc|kana)/i), pos: find(/^từ loại/i) } : null;
       continue;
@@ -32,8 +33,11 @@ export function parseVocab(text) {
 }
 
 export const isCJK = (s) => /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(s);
+// chữ Hán trơn và chữ La-tinh không tự nói được là tiếng nào: theo tiếng đang học
 export const langOf = (s) => (/[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(s) ? 'ja'
-  : /\p{Script=Hangul}/u.test(s) ? 'ko' : /\p{Script=Han}/u.test(s) ? 'zh' : 'en');
+  : /\p{Script=Hangul}/u.test(s) ? 'ko'
+    : /\p{Script=Han}/u.test(s) ? (get('tieng') === 'Nhật' ? 'ja' : 'zh')
+      : get('tieng') === 'Pháp' ? 'fr' : 'en');
 
 export function makeDict(entries) {
   const map = new Map();

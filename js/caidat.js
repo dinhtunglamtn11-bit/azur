@@ -1,6 +1,11 @@
 // Mọi tùy chỉnh khai báo ở đây. Thêm 1 mục vào mảng là màn Cài đặt tự hiện.
+export const TIENG = ['Trung', 'Anh', 'Hàn', 'Nhật', 'Pháp'];
+
+// Sáu tông của giao diện Hoàng hôn trên biển (data-theme=d2, data-tone=e1…e6)
+export const TONG = [['e1', 'Đào'], ['e2', 'Oải hương'], ['e3', 'Hổ phách'], ['e4', 'Biển ngọc'], ['e5', 'Anh đào'], ['e6', 'Đêm xanh']];
+
 export const SETTINGS = [
-  { id: 'tieng', nhom: 'Việc học', ten: 'Tiếng đang học', macDinh: 'Trung', chon: [['Trung', 'Trung'], ['Anh', 'Anh']] },
+  { id: 'tieng', nhom: 'Việc học', ten: 'Tiếng đang học', macDinh: 'Trung', chon: TIENG.map((t) => [t, t]) },
   { id: 'socau', nhom: 'Việc học', ten: 'Số câu mỗi lượt', macDinh: '20', chon: [['10', '10'], ['20', '20'], ['50', '50'], ['0', 'Tất cả']] },
   { id: 'tron', nhom: 'Việc học', ten: 'Trộn câu hỏi', macDinh: 'tat', chon: [['bat', 'Bật'], ['tat', 'Tắt']] },
   { id: 'cham', nhom: 'Việc học', ten: 'Hiện đáp án', macDinh: 'ngay', chon: [['ngay', 'Sau mỗi câu'], ['nop', 'Khi làm xong']] },
@@ -8,14 +13,13 @@ export const SETTINGS = [
   { id: 'sonet', nhom: 'Việc học', ten: 'Số thứ tự nét', macDinh: 'tat', chon: [['bat', 'Bật'], ['tat', 'Tắt']] },
   { id: 'dongho', nhom: 'Việc học', ten: 'Đồng hồ khi làm bài', macDinh: '0', chon: [['0', 'Tắt'], ['5', '5 phút'], ['10', '10 phút'], ['20', '20 phút']] },
   { id: 'tocdo', nhom: 'Bài nghe', ten: 'Tốc độ đọc', macDinh: '0.85', chon: [['0.6', 'Chậm'], ['0.85', 'Vừa'], ['1.1', 'Nhanh']] },
-  { id: 'tudoc', nhom: 'Bài nghe', ten: 'Tự đọc khi sang câu', macDinh: 'bat', chon: [['bat', 'Bật'], ['tat', 'Tắt']] },
   { id: 'sang', nhom: 'Giao diện', ten: 'Sáng tối', macDinh: 'may', chon: [['sang', 'Sáng'], ['toi', 'Tối'], ['may', 'Theo máy']] },
-  ...['Trung', 'Anh'].map((tieng) => ({ id: `theme_${tieng.toLowerCase()}`, nhom: 'Giao diện', ten: `Phong cách tiếng ${tieng}`, macDinh: 'hoanghon',
-    chon: [['hoanghon', 'Hoàng hôn'], ['nongtrai', 'Nông trại'], ['sotay', 'Sổ tay'], ['bay', 'Bảng giờ bay'], ['troi', 'Trời xanh'], ['may', 'Máy cầm tay']] })),
+  ...TIENG.map((tieng) => ({ id: `theme_${tieng.toLowerCase()}`, nhom: 'Giao diện', ten: `Phong cách tiếng ${tieng}`, macDinh: 'e1',
+    chon: [...TONG, ['hoanghon', 'Sân bay'], ['nongtrai', 'Nông trại'], ['sotay', 'Sổ tay'], ['bay', 'Bảng giờ bay'], ['troi', 'Trời xanh'], ['may', 'Máy cầm tay']] })),
   { id: 'size', nhom: 'Giao diện', ten: 'Cỡ chữ', macDinh: 'vua',
     chon: [['nho', 'Nhỏ'], ['vua', 'Vừa'], ['lon', 'Lớn']] },
-  { id: 'font', nhom: 'Giao diện', ten: 'Phông chữ', macDinh: 'pixel',
-    chon: [['pixel', 'Pixel'], ['thuong', 'Thường']] },
+  { id: 'font', nhom: 'Giao diện', ten: 'Phông chữ', macDinh: 'auto',
+    chon: [['auto', 'Theo phong cách'], ['pixel', 'Pixel'], ['thuong', 'Thường']] },
   { id: 'motion', nhom: 'App', ten: 'Chuyển động', macDinh: 'bat', chon: [['bat', 'Bật'], ['tat', 'Tắt']] },
   { id: 'sound', nhom: 'App', ten: 'Âm thanh', macDinh: 'bat', chon: [['bat', 'Bật'], ['tat', 'Tắt']] },
 ];
@@ -25,6 +29,16 @@ const KEY = 'azur.caidat';
 function load() {
   try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; }
 }
+
+// Đổi sang giao diện mới một lần: phong cách lưu từ trước được bỏ, muốn dùng lại thì chọn trong Cài đặt.
+(function sangD2() {
+  try {
+    const old = load();
+    if (old.d2) return;
+    for (const k of Object.keys(old)) if (k === 'theme' || k.startsWith('theme_')) delete old[k];
+    localStorage.setItem(KEY, JSON.stringify({ ...old, d2: 1 }));
+  } catch { /* không lưu được thì dùng mặc định */ }
+})();
 
 export function get(id) {
   const s = SETTINGS.find((x) => x.id === id);
@@ -60,7 +74,10 @@ export const theme = () => get(`theme_${get('tieng').toLowerCase()}`);
 export function apply() {
   document.documentElement.dataset.mode = dangToi() ? 'toi' : 'sang';
   for (const s of SETTINGS) document.documentElement.dataset[s.id] = get(s.id);
-  document.documentElement.dataset.theme = theme();
+  const look = theme();
+  const d2 = TONG.some(([k]) => k === look);
+  document.documentElement.dataset.theme = d2 ? 'd2' : look;
+  document.documentElement.dataset.tone = d2 ? look : '';
   const bg = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
   document.querySelector('meta[name="theme-color"]').content = bg || '#bfe3ff';
 }

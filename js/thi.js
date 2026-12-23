@@ -1,4 +1,5 @@
 // Đề thi thử: chia phần, mỗi phần có giờ riêng. Không hiện đáp án cho tới khi nộp hết.
+import { glyph } from './icons.js';
 import { THI } from './cauhinh.js';
 import { grade, rightAnswer } from './cham.js';
 import { markdown, esc } from './md.js';
@@ -87,7 +88,7 @@ function card(e, n, lastPassage) {
     body = q.left.map((l) => `<label class="pair"><span>${esc(l.text)}</span><select class="blank"><option value="">Chọn…</option>${right.map((r) => `<option value="${esc(r.key)}">${esc(r.text)}</option>`).join('')}</select></label>`).join('');
   }
   return `${passage}<section class="card ask exq" data-n="${n}"><p class="stem"><b class="no">${n + 1}</b> ${esc(q.text).replace(/\*\*(.+?)\*\*/g, '<u>$1</u>').replace(/\n/g, '<br>')}</p>
-    ${q.listen ? '<button class="play"><b>▶ Nghe</b></button>' : ''}<div class="answers">${body}</div></section>`;
+    ${q.listen ? `<button class="play" aria-label="Nghe"><b>${glyph('phat')}</b></button>` : ''}<div class="answers">${body}</div></section>`;
 }
 
 function read(el, q) {
@@ -100,7 +101,7 @@ function read(el, q) {
 export function startExam(box, { key, title, parts, back }) {
   const results = [];
   let at = 0;
-  const top = (name) => `<header class="top sticky"><button class="key quit" aria-label="Thoát">✕</button><h1>${esc(name)}</h1><span class="key time" role="timer"></span></header>`;
+  const top = (name) => `<header class="top sticky"><button class="key quit" aria-label="Thoát">${glyph('dong')}</button><h1>${esc(name)}</h1><span class="key time" role="timer"></span></header>`;
   document.documentElement.classList.add('dangthi');
   const part = () => {
     const p = parts[at];
@@ -160,7 +161,7 @@ export function startExam(box, { key, title, parts, back }) {
     const passed = got >= max * THI.dat;
     record({ qid: `thi:${key}`, deck: key, sec: 'thi', kind: 'thi', given: `${got}/${max}`, ok: passed });
     const wrong = results.flatMap((r) => r.rows.filter((x) => !x.ok));
-    box.innerHTML = `<header class="top"><a class="key" href="${back}" aria-label="Thoát">✕</a><h1>${esc(title)}</h1><span class="key ghost"></span></header>
+    box.innerHTML = `<header class="top"><a class="key" href="${back}" aria-label="Thoát">${glyph('dong')}</a><h1>${esc(title)}</h1><span class="key ghost"></span></header>
       <section class="card score"><b>${got}/${max}</b>điểm · <span class="${passed ? 'good' : 'bad'}">${passed ? 'Đạt' : `Chưa đạt (cần ${Math.ceil(max * THI.dat)})`}</span></section>
       <section class="card">${scores.map((s) => `<p class="row"><span>${esc(s.ten)}${s.timeUp ? ' (hết giờ)' : ''}</span><b>${s.got}/${s.max}</b></p>`).join('')}</section>
       <a class="big" href="${back}">Xong</a>

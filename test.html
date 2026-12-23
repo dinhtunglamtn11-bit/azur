@@ -6,6 +6,7 @@
 <h1>Kiểm tra bộ đọc file</h1>
 <div id="out"></div>
 <script type="module">
+import { theme, SETTINGS } from './js/caidat.js';
 import { parseDeck, fnv1a, readItems } from './js/docfile.js';
 import { buildDecks, titleFromText } from './js/thuvien.js';
 import { classify, grade, norm, questionsOf, toneMarks } from './js/cham.js';
@@ -15,8 +16,9 @@ import { score, targetMask, writable, PASS } from './js/viet.js';
 import { sectionProgress, topicProgress, rootProgress, pickExam } from './js/tiendo.js';
 import { stageName, stageIndex } from './js/cay.js';
 import { buildExam, gradeEntry } from './js/thi.js';
+import { buildPath, isTopicOpen, splitLong } from './js/lotrinh.js';
 import { schedule, resolve } from './js/onlai.js';
-import { planDay, studyDays, position, wordsOfDay } from './js/lich.js';
+import { planDay, studyDays, levelsOn, wordsOfDay, dayPower } from './js/lich.js';
 import { makeCode, readCode, newNonce, rewardFor, balance } from './js/xu.js';
 import { stats, backup, readBackup } from './js/thongke.js';
 import { XU, BAI } from './js/cauhinh.js';
@@ -126,8 +128,42 @@ check('dòng "Nghe:" không lẫn vào câu', r.sections[0].items[0].listen, '�
 check('đoạn đọc to bỏ phần tiếng Việt', spokenPassage('### Bài đọc 1 (về gia đình)\n> 我的奶奶今年八十岁了。\n**Đúng/Sai** (Đ/S)\n我们都很担心她，想让她跟我们一起住。'), '我的奶奶今年八十岁了。 我们都很担心她，想让她跟我们一起住。');
 const hv = fromVocab(vocab);
 check('nghe từ chọn nghĩa', [hv.length, hv[0].q.options.length, hv[0].q.options.find((o) => o.key === hv[0].q.keys[0]).text], [5, 4, 'bố']);
-check('tập viết: đúng chữ đạt, chữ khác không', [score(targetMask('我'), targetMask('我')) >= PASS, score(targetMask('我'), targetMask('人')) >= PASS, writable('A的の')], [true, false, ['的', 'の']]);
+// lộ trình từng ô
+const o = (id, kind = 'fill') => ({ item: { id }, q: { kind } });
+const bai = { sections: [{ key: 'B1', type: 'dien', qs: [o('a'), o('b')] }, { key: 'B2', type: 'mau', qs: [o('m', 'mau')] }, { key: 'B3', type: 'dien', qs: [o('c')] }] };
+const di = (ok, seen = [], topicOpen = true) => buildPath({ deck: 'd', data: bai, vocab: 3, docs: [{ i: 1 }], ok: new Set(ok), seen: new Set(seen), topicOpen }).map((n) => (n.done ? 'x' : n.open ? 'o' : '-')).join('');
+check('lộ trình: khóa tuần tự, ô kiểm tra luôn vào được', [di([]), di([], ['d|tu', 'd|tl/1']), di(['a', 'b'], ['d|tu', 'd|tl/1'])], ['o----o', 'xxo--o', 'xxxooo']);
+check('lộ trình: qua kiểm tra thì mở hết, học dở từ trước vẫn mở, chủ đề khóa thì khóa hết', [di(['kt:d']), di(['c']), di([], [], false)], ['ooooox', 'o---xo', '------']);
+const mo = (ok, prev = 'p') => isTopicOpen({ deck: 'd', prev, data: bai, ok: new Set(ok), seen: new Set() });
+check('lộ trình: chủ đề sau mở khi qua kiểm tra chủ đề trước', [mo([]), mo(['kt:p']), mo(['c']), mo([], null)], [false, true, true, true]);
 
+const nhieu = (n) => ({ key: 'B9', kind: 'Bài', num: 9, type: 'dien', raw: 'x', items: Array.from({ length: n }, (_, i) => ({ id: `c${i}` })), qs: Array.from({ length: n }, (_, i) => o(`c${i}`)) });
+const chia = splitLong([nhieu(227)]);
+check('lộ trình: bài 227 câu chia 12 ô khoảng 20 câu, không mất câu nào', [chia.length, chia[0].key, Math.max(...chia.map((s) => s.qs.length)), new Set(chia.flatMap((s) => s.items.map((i) => i.id))).size, chia[1].qs[0].section.key], [12, 'B9-1', 19, 227, 'B9-2']);
+const bang = splitLong([{ key: 'B8', items: [], qs: [{ item: { id: 'b' }, q: { kind: 'match', left: Array.from({ length: 64 }, (_, i) => ({ id: `n${i}`, key: `k${i}` })), right: Array.from({ length: 64 }, (_, i) => ({ key: `k${i}`, text: `t${i}` })) } }] }]);
+check('lộ trình: bài ngắn để nguyên, bảng nối dài tách nhỏ', [splitLong([nhieu(25)]).length, bang.length, bang.every((s) => s.qs.every((x) => x.q.left.every((l) => x.q.right.some((r) => r.key === l.key))))], [1, 4, true]);
+
+// kiểm tra viết và giọng đọc theo tiếng Trung, xong trả lại cài đặt cũ
+// (chạy trước khi đổi thì mất lựa chọn của người dùng)
+const caiDat = localStorage.getItem('azur.caidat');
+localStorage.setItem('azur.caidat', '{}');
+check('tập viết: đúng chữ đạt, chữ khác không', [score(targetMask('我'), targetMask('我')) >= PASS, score(targetMask('我'), targetMask('人')) >= PASS, writable('A的の')], [true, false, ['的', 'の']]);
+const doc = (file, text) => parseDeck([{ name: file, text }]);
+const goi = doc('BaiTap_S0_L01.json', JSON.stringify({ sections: [{ key: 'B1', kind: 'Bài', num: 1, title: 't', type: 'dien', raw: '', whole: '', items: [{ id: 'x', num: 1, text: 'q', options: [], group: 0, passage: '', answer: 'a', q: { kind: 'fill', text: 'q', blanks: [['école']] } }] }] }));
+check('gói Hàn Nhật Pháp: đọc thẳng câu từ file json, dấu tiếng Pháp được tính', [goi.sections[0].qs[0].item.id, goi.sections[0].items.length, grade(goi.sections[0].qs[0].q, ['École']), grade(goi.sections[0].qs[0].q, ['ecole'])], ['x', 1, true, false]);
+check('chỉ tiếng Trung mới mời viết tay', [writable('的').length, (localStorage.setItem('azur.caidat', '{"tieng":"Nhật"}'), writable('的').length)], [1, 0]);
+if (caiDat === null) localStorage.removeItem('azur.caidat'); else localStorage.setItem('azur.caidat', caiDat);
+
+// giao diện: sáu tông hoàng hôn là mặc định, phong cách cũ vẫn chọn được
+const luu = localStorage.getItem('azur.caidat');
+localStorage.setItem('azur.caidat', '{"d2":1}');
+const macDinh = [theme(), SETTINGS.find((s) => s.id === 'theme_trung').chon.length];
+localStorage.setItem('azur.caidat', '{"d2":1,"theme_trung":"nongtrai"}');
+check('giao diện: mặc định tông Đào, có 6 tông mới và 6 phong cách cũ', [...macDinh, theme()], ['e1', 12, 'nongtrai']);
+if (luu === null) localStorage.removeItem('azur.caidat'); else localStorage.setItem('azur.caidat', luu);
+
+const hocNgay = (n, dung) => dayPower(Array.from({ length: n }, (_, i) => ({ ok: i < dung })));
+check('lịch: mức nước theo số câu, chấm vàng khi đúng từ 90%', [hocNgay(0, 0).muc, hocNgay(19, 19).muc, hocNgay(20, 0).muc, hocNgay(50, 45).muc, hocNgay(100, 89).muc, hocNgay(50, 45).vang, hocNgay(100, 89).vang, hocNgay(5, 5).vang], [0, 1, 2, 3, 4, true, false, false]);
 const sec = { qs: questionsOf({ type: 'tracnghiem', title: '', items: [1, 2, 3, 4, 5].map((n) => ({ id: `c${n}`, text: 'x', options: [{ key: 'A', text: 'a' }, { key: 'B', text: 'b' }], answer: 'A' })) }) };
 check('bài đạt khi đúng 80% số câu', [sectionProgress(sec, new Set(['c1', 'c2', 'c3'])).passed, sectionProgress(sec, new Set(['c1', 'c2', 'c3', 'c4'])).passed], [false, true]);
 check('tiến độ chủ đề và rễ', [topicProgress({ sections: [sec, sec] }, new Set(['c1', 'c2'])), rootProgress([{ word: '我' }, { word: '你' }], new Set(['viet-我']))], [0.5, 0.5]);
@@ -171,7 +207,10 @@ const ngay = (i) => `202601${String(i).padStart(2, '0')}`;
 const history = (soNgay) => Array.from({ length: soNgay }, (_, i) => Array.from({ length: 40 }, (_, k) => ({ deck: 'd', qid: `n${i + 1}-${k}`, ok: k >= 10, at: at(i + 1), kind: 'mc' }))).flat();
 const plan = (soNgay, more = {}) => planDay({ rows: history(soNgay), today: ngay(soNgay + 1), ...more });
 check('lịch: ngày đầu không có bài, ngày 2 chỉ có ★', [plan(0).tests.length, plan(1).tests.map((t) => t.id)], [0, ['1']]);
-check('lịch: ngày học tính theo ngày có làm bài', [studyDays(history(3), ngay(20)).length, position(1), position(31), position(32)], [3, 1, 31, 2]);
+check('lịch: ngày học là ngày có làm bài', studyDays(history(3), ngay(20)).length, 3);
+const ids = (d, last) => levelsOn(d, last).map((b) => b.id).join(' ');
+check('lịch: bài theo ngày trong tháng, bài cả tháng vào ngày cuối', [ids(1, 31), ids(22, 31), ids(31, 31), ids(28, 28), ids(30, 31)], ['1', '1 2 3 5', '1 2 5t', '1 2 5t', '1']);
+check('lịch: nghỉ vài ngày thì vẫn đủ câu', planDay({ rows: history(2), today: ngay(20) }).tests[0].items.length, 30);
 check('lịch: mỗi mốc có đúng bài', [plan(3), plan(7), plan(14), plan(21)].map((p) => p.tests.map((t) => t.id).join(' ')), ['1 2', '1 3', '1 3 4', '1 2 3 5']);
 check('lịch: số câu theo bảng', BAI.map((b) => b.cau), [30, 50, 120, 150, 180, 320]);
 const p4 = plan(3);

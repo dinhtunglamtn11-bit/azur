@@ -1,7 +1,7 @@
 // Đọc to bằng giọng có sẵn trên máy. Không có giọng đúng ngôn ngữ thì báo, không đọc bằng giọng khác.
 
-const CODES = { zh: 'zh-CN', ja: 'ja-JP', ko: 'ko-KR', en: 'en-US' };
-const NAMES = { zh: 'tiếng Trung', ja: 'tiếng Nhật', ko: 'tiếng Hàn', en: 'tiếng Anh' };
+const CODES = { zh: 'zh-CN', ja: 'ja-JP', ko: 'ko-KR', en: 'en-US', fr: 'fr-FR' };
+const NAMES = { zh: 'tiếng Trung', ja: 'tiếng Nhật', ko: 'tiếng Hàn', en: 'tiếng Anh', fr: 'tiếng Pháp' };
 const synth = globalThis.speechSynthesis;
 
 function voices() {

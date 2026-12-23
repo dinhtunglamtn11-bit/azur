@@ -1,978 +1,1849 @@
 # Chủ đề 1: Education – Đề bài
 
-> **Viết tắt:** LR (Lexical Resource – nguồn từ vựng); GR (Grammatical Range and Accuracy – độ đa dạng và chính xác ngữ pháp); A/B/C = mức độ (A: 6.5→7.0, B: 7.0→7.5, C: 7.5→8.5); IELTS (International English Language Testing System). Tiếng Anh Anh. Lời giải nằm ở file riêng (BaiTap_ChuDe1_LoiGiai.md).
-
-## Bài 1. Chọn collocation đúng
-
-*Hướng dẫn:* Chọn phương án A/B/C/D tạo collocation đúng nhất.
-
-1. [LR · A] The government plans to ___ tuition fees for all undergraduates.  
-A. abolish  
-B. cancel off  
-C. erase  
-D. dismiss  
-
-2. [LR · A] Many schools struggle to ___ bullying.  
-A. heal  
-B. tackle  
-C. mend  
-D. hit  
-
-3. [LR · A] Students who ___ plagiarism risk failing the course.  
-A. commit  
-B. perform  
-C. make  
-D. do  
-
-4. [LR · A] Employers increasingly value ___ experience gained through internships.  
-A. hands-on  
-B. hand-made  
-C. hand-in  
-D. hands-up  
-
-5. [LR · B] Reducing class sizes can ___ academic performance.  
-A. heighten  
-B. rise  
-C. lift up  
-D. boost  
-
-6. [LR · B] Teachers should ___ critical thinking skills in young learners.  
-A. stick  
-B. foster  
-C. plant  
-D. put  
-
-7. [LR · B] Universities should help to ___ the skills gap between graduates and employers.  
-A. bridge  
-B. cross  
-C. join  
-D. connect  
-
-8. [LR · B] She decided to ___ a degree in marine biology.  
-A. trace  
-B. pursue  
-C. reach  
-D. hunt  
-
-9. [LR · C] Parents should encourage children to broaden their ___.  
-A. landscapes  
-B. horizons  
-C. sights  
-D. skylines  
-
-10. [LR · C] Governments must ___ standards in state schools.  
-A. rise  
-B. arise  
-C. raise  
-D. arouse  
-
-11. [LR · C] A ___ education develops both academic and social skills.  
-A. full-shaped  
-B. round-up  
-C. well-circled  
-D. well-rounded  
-
-12. [LR · C] The college offers evening courses to help adults ___ new qualifications.  
-A. obtain  
-B. hold on  
-C. take away  
-D. catch  
-
-13. [LR · C] Students must ___ their coursework before the deadline.  
-A. deliver  
-B. submit  
-C. convey  
-D. post  
-
-## Bài 2. Điền từ và word formation
-
-*Hướng dẫn:* Câu 1–6: điền một từ thích hợp từ khung (có 2 từ thừa). Câu 7–13: chia dạng đúng của từ trong ngoặc.
-
-**Khung từ (câu 1–6):** curriculum / scholarship / truancy / dissertation / literacy / campus / numeracy / plagiarism
-
-1. [LR · A] The national ___ now includes compulsory coding lessons.
-
-2. [LR · A] She won a full ___ to study engineering, so she graduated without any debt.
-
-3. [LR · A] Persistent ___, such as skipping lessons without permission, usually leads to a meeting with parents.
-
-4. [LR · A] His final-year ___, a 10,000-word study of urban planning, took six months to write.
-
-5. [LR · B] The charity runs adult ___ classes for people who never learned to read.
-
-6. [LR · B] Many first-year students live on ___ in halls of residence.
-
-7. [LR · B] (EDUCATE) Parents play a vital role in their children's ___ development.
-
-8. [LR · B] (ACHIEVE) Her academic ___ earned her a place at a top university.
-
-9. [LR · C] (EMPLOY) A degree in engineering can greatly enhance a graduate's ___.
-
-10. [LR · C] (QUALIFY) Only ___ teachers may work in state schools.
-
-11. [LR · C] (ASSESS) Continuous ___ is considered fairer than a single final exam.
-
-12. [LR · C] (MOTIVATE) Highly ___ students are more likely to persist with difficult tasks.
-
-13. [LR · C] (COMPETE) Admission to top universities is extremely ___.
-
-## Bài 3. Chọn từ gần nghĩa đúng ngữ cảnh
-
-*Hướng dẫn:* Chọn từ đúng nhất cho chỗ trống.
-
-1. [LR · A] She was ___ as a nurse at a teaching hospital.  
-A. studied  
-B. educated  
-C. trained  
-D. revised  
-
-2. [LR · A] In the UK, students ___ for exams by going over material they have already learned.  
-A. revise  
-B. teach  
-C. train  
-D. instruct  
-
-3. [LR · A] The government will ___ the minimum school-leaving age to 18.  
-A. rise  
-B. arise  
-C. raise  
-D. aroused  
-
-4. [LR · A] Technology has had a profound ___ on how students learn.  
-A. affect  
-B. influent  
-C. effective  
-D. impact  
-
-5. [LR · B] Poor housing can adversely ___ children's academic performance.  
-A. effect  
-B. affection  
-C. effective  
-D. affect  
-
-6. [LR · B] A single inspiring teacher can ___ a pupil's choice of career.  
-A. affection  
-B. infect  
-C. effect  
-D. influence  
-
-7. [LR · B] Parents try to ___ good manners in their children.  
-A. instruct  
-B. insist  
-C. install  
-D. instil  
-
-8. [LR · B] The programme is designed to ___ young talent.  
-A. nutrient  
-B. nursery  
-C. nurture  
-D. nurturing  
-
-9. [LR · C] Teachers should not ___ students; they should encourage independent thinking.  
-A. spoon-feed  
-B. resit  
-C. graduate  
-D. enrol  
-
-10. [LR · C] He missed a whole term, so he must now work hard to ___ with the class.  
-A. take up  
-B. break up  
-C. catch up  
-D. give up  
-
-11. [LR · C] Lessons move so quickly that some pupils cannot ___ with the pace.  
-A. keep up  
-B. fill up  
-C. put up  
-D. take up  
-
-12. [LR · C] He is ___ for a master's degree in economics.  
-A. learning  
-B. educating  
-C. revising  
-D. studying  
-
-13. [LR · C] In Britain, candidates usually ___ their final exams in June.  
-A. site  
-B. seat  
-C. set  
-D. sit  
-
-## Bài 4. Idiom
-
-*Hướng dẫn:* Câu 1–4: chọn nghĩa đúng. Câu 5–8: điền idiom từ khung (có 2 idiom thừa). Câu 9–12: nối idiom với nghĩa (a–f). Câu 13: chọn idiom hợp ngữ cảnh.
-
-**Khung idiom (câu 5–8):** hit the books / learn by heart / burn the midnight oil / the school of hard knocks / teacher's pet / a head start
-
-**Nghĩa (câu 9–12):** a. to start studying hard; b. to work late into the night; c. to succeed very well; d. older people find it hard to change habits; e. to memorise exactly; f. a pupil the teacher favours
-
-1. [LR · A] 'He passed the entrance exam with flying colours.' What does 'with flying colours' mean?  
-A. very successfully  
-B. only just  
-C. by cheating  
-D. after several attempts  
-
-2. [LR · A] 'It's time to hit the books.' means…  
-A. start studying seriously  
-B. go out socialising  
-C. burn old textbooks  
-D. start fighting with classmates  
-
-3. [LR · A] 'She's still learning the ropes.' means…  
-A. learning something by heart  
-B. teaching others  
-C. learning how a job or activity is done  
-D. learning to tie knots  
-
-4. [LR · A] 'The first year of teaching was a steep learning curve.' means…  
-A. a period when you have to learn a lot very quickly  
-B. a period of very little learning  
-C. a boring routine  
-D. a time of relaxation  
-
-5. [LR · B] Children who attend nursery often get ___ when they start primary school.
-
-6. [LR · B] He never went to university; he says he was educated at ___.
-
-7. [LR · B] The others resent her because she is the ___.
-
-8. [LR · B] In the old days, pupils had to ___ long poems.
-
-9. [LR · C] burn the midnight oil
-
-10. [LR · C] pass with flying colours
-
-11. [LR · C] hit the books
-
-12. [LR · C] you can't teach an old dog new tricks
-
-13. [LR · C] Learning to code from scratch was ___ for her: she had to master three programming languages in a month.  
-A. a teacher's pet  
-B. a steep learning curve  
-C. the midnight oil  
-D. a head start  
-
-## Bài 5. Paraphrase
-
-*Hướng dẫn:* Câu 1–5: chọn câu giữ nguyên nghĩa. Câu 6–10: viết lại câu theo từ/cấu trúc cho sẵn. Câu 11–13: chọn câu paraphrase SAI.
-
-1. [LR · A] Câu gốc: "More young people are going to university than ever before."  
-A. University enrolment among young people has reached an unprecedented level.  
-B. University attendance is now compulsory.  
-C. University enrolment has remained stable for years.  
-D. Fewer young people attend university today.  
-
-2. [LR · A] Câu gốc: "Class sizes should be smaller."  
-A. Classrooms should be bigger.  
-B. Teachers should be fewer.  
-C. Class sizes should be abolished.  
-D. Class sizes should be reduced.  
-
-3. [LR · A] Câu gốc: "Pupils who skip lessons often fall behind."  
-A. Teachers often skip lessons.  
-B. Pupils who fall behind always play truant.  
-C. Truancy improves pupils' performance.  
-D. Pupils who play truant frequently fall behind.  
-
-4. [LR · A] Câu gốc: "Education should prepare people for work."  
-A. Schools should avoid teaching practical skills.  
-B. Schools ought to enhance students' employability.  
-C. Work should replace school.  
-D. Employers should educate children.  
-
-5. [LR · B] Câu gốc: "Some people think exams put too much pressure on students."  
-A. Few exams exist.  
-B. Exams relieve all pressure on students.  
-C. It is argued that exams place excessive pressure on students.  
-D. Students put pressure on examiners.  
-
-6. [GR 1.1 · B] Dùng whereas: Private schools charge high fees. State schools are free.
-
-7. [GR 1.1 · B] Dùng despite: Although the curriculum is demanding, most pupils enjoy school.
-
-8. [GR 1.7 · B] Dùng as a result of: Many pupils dropped out because tuition fees rose.
-
-9. [GR 1.1 · C] Dùng enough: She was too inexperienced to teach the class.
-
-10. [GR 1.1 · C] Dùng in order to: Students use online platforms so that they can revise more flexibly.
-
-11. [LR · C] Chọn câu paraphrase SAI so với: "Distance learning enables people to study without leaving home."  
-A. Studying remotely is made possible by distance learning.  
-B. Distance learning requires people to leave home to study.  
-C. People can study at home thanks to distance learning.  
-D. Distance learning allows people to study from home.  
-
-12. [LR · C] Chọn câu paraphrase SAI so với: "Few students can afford to study abroad."  
-A. Only a small number of students can pay for study abroad.  
-B. Not many students have the means to study abroad.  
-C. Most students can easily pay for overseas study.  
-D. Studying abroad is beyond the means of most students.  
-
-13. [LR · C] Chọn câu paraphrase SAI so với: "The school has reduced bullying by introducing a strict policy."  
-A. Bullying has declined at the school owing to a strict policy.  
-B. The school introduced a strict policy, and bullying has fallen as a result.  
-C. A strict policy has been introduced, so bullying has increased.  
-D. Introducing a strict policy has helped cut bullying at the school.  
-
-## Bài 6. Nâng cấp câu
-
-*Hướng dẫn:* Câu 1–7: chọn câu band 8 đúng nhất. Câu 8–13: viết lại bằng cấu trúc cho sẵn.
-
-1. [LR · A] Band 6: "Many students are stressed because of exams." Chọn câu nâng cấp tốt nhất.  
-A. Exam-related stress is widespread among students.  
-B. Stress is a problem that exams make students have.  
-C. Exams give many students stress.  
-D. Many students have bad stress from exams.  
-
-2. [LR · A] Band 6: "Teachers should be paid more because they do an important job." Chọn câu nâng cấp tốt nhất.  
-A. Teachers must to be paid higher.  
-B. Teachers' job is important so pay is going up.  
-C. Given the vital role teachers play in society, they merit higher pay.  
-D. Teachers should get more money since their job is very important.  
-
-3. [LR · A] Band 6: "Online learning is good because you can study anywhere." Chọn câu nâng cấp tốt nhất.  
-A. Online learning offers considerable flexibility, enabling learners to study from almost anywhere.  
-B. The good about online learning is studying in anywhere.  
-C. Online learning has good thing: study anywhere.  
-D. Online learning is good as it is anywhere.  
-
-4. [LR · A] Band 6: "A lot of students leave school with no skills." Chọn câu nâng cấp tốt nhất.  
-A. Lots of students leaves school without skill.  
-B. Many school-leavers have not any skills.  
-C. Students leaving school are having no skill.  
-D. A significant number of school-leavers lack the skills that employers demand.  
-
-5. [LR · B] Band 6: "University is very expensive so many people can't go." Chọn câu nâng cấp tốt nhất.  
-A. It costs a lot so people don't go.  
-B. The prohibitive cost of university prevents many people from enrolling.  
-C. Many people can't go university because expensive.  
-D. University is too much expensive for to go.  
-
-6. [LR · B] Band 6: "Cheating is a big problem in schools." Chọn câu nâng cấp tốt nhất.  
-A. Academic dishonesty has become a serious concern in many schools.  
-B. There is much cheating problem at schools.  
-C. Schools got a big problem which is cheating.  
-D. Cheating is a very big problem.  
-
-7. [LR · B] Band 6: "Some people think children should start school later." Chọn câu nâng cấp tốt nhất.  
-A. Some people think children should start school later.  
-B. Some people think that start school later is good.  
-C. Many peoples say child should start later school.  
-D. A growing number of people contend that children should start school later.  
-
-8. [GR 1.2 · B] Dùng not only … but also: Online courses are cheaper. They are also more flexible.
-
-9. [GR 1.5 · C] Mở đầu bằng Having: Because she had completed her coursework early, she had time to revise.
-
-10. [GR 1.7 · C] Mở đầu bằng The sharp: Tuition fees have risen sharply, and this has discouraged poorer students.
-
-11. [GR 1.1 · C] Dùng which: Many pupils use tablets in class. This helps them to collaborate.
-
-12. [GR 1.6 · C] Dùng It is … that: Good teachers, not expensive equipment, improve results.
-
-13. [GR 1.2 · C] Mở đầu bằng Rarely: Students rarely have the time to take part in extracurricular activities.
-
-## Bài 7. Biến đổi cấu trúc
-
-*Hướng dẫn:* Viết lại câu theo yêu cầu (có thể chấp nhận nhiều đáp án như ghi trong lời giải).
-
-1. [GR 1.9 · A] Chủ động → bị động: Schools should teach financial literacy.
-
-2. [GR 1.9 · A] Chủ động → bị động: The government has abolished tuition fees.
-
-3. [GR 1.9 · A] Bị động → chủ động: Thousands of scholarships are awarded by the university every year.
-
-4. [GR 1.2 · A] Đảo ngữ với Seldom: Students seldom understand the value of lifelong learning until they leave school.
-
-5. [GR 1.2 · B] Đảo ngữ: As soon as she graduated, she found a job. (No sooner)
-
-6. [GR 1.1 · B] Hai câu thành một câu phức, dùng which: Rote learning is common. It does not develop critical thinking.
-
-7. [GR 1.3 · B] Rút gọn mệnh đề quan hệ: Students who are enrolled on vocational courses gain practical skills.
-
-8. [GR 1.3 · B] Rút gọn mệnh đề quan hệ: Pupils who live in rural areas often lack access to broadband.
-
-9. [GR 1.7 · C] Danh hóa, bắt đầu bằng The introduction of: The government introduced compulsory coding lessons, and this improved digital literacy.
-
-10. [GR 1.7 · C] Danh hóa, bắt đầu bằng Regular: Students attend lessons regularly. This improves their performance.
-
-11. [GR 1.4 · C] Điều kiện hỗn hợp: She didn't study medicine, so she isn't a doctor now.
-
-12. [GR 1.6 · C] Câu nhấn mạnh: Poor funding causes most problems in schools.
-
-13. [GR 1.8 · C] Giảm nhẹ với tend to: Smaller classes improve results.
-
-## Bài 8. Sửa lỗi
-
-*Hướng dẫn:* Mỗi câu có MỘT lỗi. Viết lại phần sai (từ/cụm đã sửa).
-
-1. [LR · A] She graduated university last year.
-
-2. [LR · A] Students must submit their courseworks by Friday.
-
-3. [LR · A] She is a student of medicine at the Oxford University.
-
-4. [LR · A] He is very interested on studying biology.
-
-5. [GR 1.1 · B] A large number of students is dropping out of the course.
-
-6. [LR · B] He has studied English since five years.
-
-7. [LR · B] There is a lot of competitions for places at top universities.
-
-8. [LR · B] Online learning is very convenience for working adults.
-
-9. [LR · C] Pupils should be encouraged to make their homework regularly.
-
-10. [LR · C] By the time she left school, she already decided to become a teacher.
-
-11. [LR · C] Students who don't wanna study hard will fall behind.
-
-12. [LR · C] The school's emphasis in creativity has paid off.
-
-13. [LR · C] Pupils in smaller classes make faster progresses.
-
-## Bài 9. Phát hiện câu sai/đúng
-
-*Hướng dẫn:* Trong 4 câu, chọn câu theo yêu cầu (câu có lỗi hoặc câu đúng).
-
-1. [LR · A] Câu nào có LỖI?  
-A. She enrolled on a part-time course.  
-B. He is studying for a master's degree.  
-C. Pupils must sit an exam in June.  
-D. They explained me the new curriculum.  
-
-2. [GR 1.1 · A] Câu nào ĐÚNG?  
-A. The pupils's academic performance have improved.  
-B. The pupils' academic performance has improved.  
-C. The pupils academic performance has improved.  
-D. The pupil's academic performance have improved.  
-
-3. [GR 1.1 · A] Câu nào có LỖI?  
-A. Pupils who fall behind need extra support.  
-B. The number of mature students have risen sharply.  
-C. Distance learning has become increasingly popular.  
-D. Many students suffer from a lack of motivation.  
-
-4. [GR 1.1 · A] Câu nào ĐÚNG?  
-A. Each of the pupil has a laptop.  
-B. Each of the pupils have a laptop.  
-C. Each of the pupils has a laptop.  
-D. Each of the pupils are having a laptop.  
-
-5. [LR · B] Câu nào có LỖI?  
-A. Despite of the high fees, applications rose.  
-B. Applications rose despite the high fees.  
-C. Although fees were high, applications rose.  
-D. In spite of the high fees, applications rose.  
-
-6. [GR 1.2 · B] Câu nào ĐÚNG?  
-A. Not only the curriculum reformed but the exam system revised.  
-B. Not only was the curriculum reform, but the exam system was also revised.  
-C. Not only was the curriculum reformed, but the exam system was also revised.  
-D. Not only the curriculum was reformed, but also the exam system was revised.  
-
-7. [GR 1.2 · B] Câu nào có LỖI?  
-A. Rarely students enjoy exams.  
-B. Little did he know that he would fail.  
-C. Never has education been more accessible.  
-D. Seldom do teachers have enough time to mark every essay.  
-
-8. [GR 1.4 · B] Câu nào ĐÚNG?  
-A. If she had worked harder at school, she would be at university now.  
-B. If she has worked harder at school, she would be at university now.  
-C. If she worked harder at school, she would have been at university now.  
-D. If she would have worked harder at school, she would be at university now.  
-
-9. [GR 1.9 · C] Câu nào có LỖI?  
-A. It is widely believed that rote learning is outdated.  
-B. It is said that pupils to improve in smaller classes.  
-C. Teachers are thought to be underpaid.  
-D. Students are said to benefit from smaller classes.  
-
-10. [GR 1.10 · C] Câu nào ĐÚNG?  
-A. The more students practise, the better they perform.  
-B. The more students practising, the better they perform.  
-C. More students practise, better they perform.  
-D. The more students practise, the more better they perform.  
-
-11. [LR · C] Câu nào có LỖI?  
-A. Teachers are expected to impart knowledge to pupils.  
-B. Parents try to instil good manners in their children.  
-C. Schools can foster creativity in pupils.  
-D. Teachers impart pupils with knowledge.  
-
-12. [LR · C] Câu nào ĐÚNG?  
-A. Fewer students sat the exam than last year.  
-B. Less number of students sat the exam than last year.  
-C. Less students sat the exam than last year.  
-D. Fewer student sat the exam than last year.  
-
-13. [GR 1.6 · C] Câu nào ĐÚNG?  
-A. What needs the school is more qualified teachers.  
-B. It the school needs more qualified teachers.  
-C. That the school needs is more qualified teachers.  
-D. What the school needs is more qualified teachers.  
-
-## Bài 10. Liên kết
-
-*Hướng dẫn:* Câu 1–3: sắp xếp câu thành đoạn (viết thứ tự các chữ cái). Câu 4–9: chọn từ nối đúng. Câu 10–13: sửa lỗi từ nối.
-
-1. [LR · A] Sắp xếp:
-   (A) This approach rewards memory rather than understanding.
-   (B) Rote learning is still common in many classrooms.
-   (C) As a result, pupils struggle to apply what they know in new situations.
-   (D) Critics therefore argue that the curriculum should be revised.
-
-2. [LR · A] Sắp xếp:
-   (A) Moreover, it saves commuting time.
-   (B) Distance learning offers considerable flexibility.
-   (C) Nevertheless, it requires strong self-discipline.
-   (D) Learners can fit their study around work.
-
-3. [LR · A] Sắp xếp:
-   (A) In contrast, student-centred approaches encourage independent thinking.
-   (B) In teacher-centred classrooms, the teacher is the main source of knowledge.
-   (C) Pupils in such classrooms tend to be passive listeners.
-
-4. [LR · A] ___ the high cost, many students still apply to top universities.  
-A. Because  
-B. Despite  
-C. However  
-D. Although  
-
-5. [LR · B] Online learning is convenient; ___, it can feel isolating.  
-A. for example  
-B. however  
-C. therefore  
-D. moreover  
-
-6. [LR · B] Pupils practise daily. ___, their results improve steadily.  
-A. Consequently  
-B. Nevertheless  
-C. In contrast  
-D. Whereas  
-
-7. [LR · B] Private schools are expensive. ___, state schools are free.  
-A. Similarly  
-B. As a result  
-C. In contrast  
-D. For instance  
-
-8. [LR · B] ___ exam results matter, schools should also develop character.  
-A. While  
-B. Because  
-C. Unless  
-D. So that  
-
-9. [LR · C] She worked hard ___ she could win a scholarship.  
-A. so that  
-B. in spite of  
-C. whereas  
-D. unless  
-
-10. [LR · C] Sửa lỗi: Although fees are high, but many students still apply.
-
-11. [LR · C] Sửa lỗi từ nối: Distance learning is flexible. However, it is also cheap.
-
-12. [LR · C] Sửa lỗi: In spite of fees were high, applications rose.
-
-13. [LR · C] Sửa lỗi: Because of pupils were bored, they dropped out.
-
-## Bài 11. Cloze (điền chỗ trống trong đoạn văn)
-
-*Hướng dẫn:* Đọc hai đoạn dưới đây rồi chọn đáp án đúng cho từng chỗ trống đánh số.
-
-**Đoạn Writing (điền chỗ trống 1–7):**
-
-In recent years, there has been a heated debate over whether universities should **(1)** tuition fees. Supporters argue that doing so would **(2)** access to higher education for students from low-income families, many of whom are put off by the prospect of heavy student debt. **(3)**, opponents contend that taxpayers should not fund degrees that mainly benefit individuals. They add that public money is limited and might be better spent on primary schools. Having **(4)** both sides of the argument, I believe that a more educated workforce **(5)** economic growth over time. **(6)** the initial cost is substantial, the long-term gains outweigh it, since graduates typically earn more and therefore pay more tax. For this reason, it is governments rather than individuals **(7)** should shoulder the burden of paying for higher education.
-
-**Đoạn Speaking (điền chỗ trống 8–13):**
-
-Examiner: Did you enjoy school?
-Candidate: Well, to be honest, I have **(8)** feelings about it. I loved sports and music, but exams were a nightmare. I used to **(9)** the books only the night before, which meant I was often **(10)** the midnight oil. Looking back, it was a steep learning curve, but I think it gave me a head **(11)** in life. As for maths, I just couldn't get my head **(12)** it at first, but I got there **(13)**, thanks to a really patient tutor. Loads of my friends felt the same. I'm a lot more confident now, and I'd say I have a real knack for explaining difficult ideas to others, which is why I'm thinking of teaching.
-
-1. [LR · A] Chỗ trống (1):  
-A. cancel  
-B. erase  
-C. abolish  
-D. defeat  
-
-2. [LR · A] Chỗ trống (2):  
-A. lengthen  
-B. strengthen  
-C. widen  
-D. heighten  
-
-3. [LR · A] Chỗ trống (3):  
-A. Similarly  
-B. As a result  
-C. On the other hand  
-D. For example  
-
-4. [GR 1.5 · A] Chỗ trống (4):  
-A. been weigh up  
-B. weigh up  
-C. weighed up  
-D. weighing up  
-
-5. [GR 1.1 · B] Chỗ trống (5):  
-A. stimulates  
-B. is stimulate  
-C. stimulate  
-D. stimulating  
-
-6. [LR · B] Chỗ trống (6):  
-A. Because of  
-B. However  
-C. Despite  
-D. Although  
-
-7. [GR 1.6 · B] Chỗ trống (7):  
-A. whom  
-B. which  
-C. that  
-D. whose  
-
-8. [LR · B] Chỗ trống (8):  
-A. blended  
-B. mixed  
-C. combined  
-D. joined  
-
-9. [LR · C] Chỗ trống (9):  
-A. strike  
-B. beat  
-C. hit  
-D. knock  
-
-10. [LR · C] Chỗ trống (10):  
-A. burning  
-B. burned  
-C. burn  
-D. burnt  
-
-11. [LR · C] Chỗ trống (11):  
-A. start  
-B. go  
-C. beginning  
-D. head  
-
-12. [LR · C] Chỗ trống (12):  
-A. round  
-B. in  
-C. off  
-D. up  
-
-13. [LR · C] Chỗ trống (13):  
-A. at the end of  
-B. by the end  
-C. on end  
-D. in the end  
-
-## Bài 12. Sắp xếp từ thành câu
-
-*Hướng dẫn:* Sắp xếp các từ/cụm thành câu hoàn chỉnh (viết lại cả câu).
-
-1. [GR 1.9 · A] / tuition fees / should / be / abolished /
-
-2. [GR 1.9 · A] / is / being / currently / The curriculum / revised /
-
-3. [GR 1.10 · A] / than / are / More / ever / students / enrolling / before /
-
-4. [GR 1.2 · A] / Reading / vocabulary / not only / but also / improves / fosters / critical thinking /
-
-5. [GR 1.2 · B] / do / what / pupils / Seldom / they / question / are / taught /
-
-6. [GR 1.9 · B] / widely / Rote learning / as / is / criticised / outdated /
-
-7. [GR 1.1 · B] / who / Pupils / need / fall behind / extra support / to catch up /
-
-8. [GR 1.4 · B] / If / I / harder / studied / had / would / I / be / a doctor / now /
-
-9. [GR 1.6 · C] / It / that / teachers / is / shape / a child's future /
-
-10. [GR 1.5 · C] / Having / the exam / failed / she / decided / to resit it /
-
-11. [GR 1.6 · C] / matters / What / most / not / exam results / is / but / character /
-
-12. [GR 1.9 · C] / said / Students / benefit / are / to / from / smaller classes /
-
-13. [GR 1.10 · C] / read / The more / their vocabulary / pupils / the wider / becomes /
-
-## Bài 13. Ghép nửa câu và ghép từ với định nghĩa
-
-*Hướng dẫn:* Câu 1–8: ghép nửa câu với phần kết thích hợp (Danh sách 1). Câu 9–13: ghép từ với định nghĩa tiếng Anh (Danh sách 2). Viết chữ cái.
-
-**Danh sách 1 – nửa sau của câu (a–h), dùng cho câu 1–8:**
-
-a. …so that they can study without taking on student debt.
-b. …to equip students with hands-on skills.
-c. …whereas others thrive under pressure.
-d. …unless the curriculum is revised.
-e. …because they are being bullied.
-f. …which has widened access to higher education.
-g. …despite having little free time.
-h. …owing to the prohibitive fees.
-
-**Danh sách 2 – định nghĩa (a–g), dùng cho câu 9–13:**
-
-a. the act of presenting someone else's work or ideas as your own
-b. absence from school without permission
-c. the subjects studied in a school or course
-d. a long piece of written work on a specific topic, usually done for a degree
-e. the ability to read and write
-f. money given to a student to pay for their studies
-g. a person who has completed a first university degree
-
-1. [LR · A] Some pupils play truant…
-
-2. [LR · A] Vocational courses are designed…
-
-3. [LR · A] Some students find exams overwhelming,…
-
-4. [LR · A] Standards will continue to fall…
-
-5. [LR · B] The government has increased funding for universities,…
-
-6. [LR · B] Many working adults enrol on evening classes,…
-
-7. [LR · B] Many families cannot afford private schools…
-
-8. [LR · B] Some universities offer generous scholarships,…
-
-9. [LR · C] truancy
-
-10. [LR · C] plagiarism
-
-11. [LR · C] curriculum
-
-12. [LR · C] dissertation
-
-13. [LR · C] literacy
-
-## Bài 14. Speaking: câu trả lời tự nhiên
-
-*Hướng dẫn:* Câu 1–9: chọn phương án tự nhiên nhất khi nói. Câu 10–13: viết lại câu văn viết thành văn nói tự nhiên bằng từ cho sẵn.
-
-1. [LR · A] Examiner: "Did you enjoy school?"  
-A. I regarded my schooling as an enjoyable experience.  
-B. It is stated that school was enjoyable.  
-C. Yeah, mostly. I loved the sports side of things, though I wasn't a big fan of exams.  
-D. School: enjoy.  
-
-2. [LR · A] Examiner: "Do you think children spend too much time on homework?"  
-A. Homework is excessively burdensome upon pupils, thereby…  
-B. Yes.  
-C. To be honest, I think it depends. Some homework is useful, but it can get out of hand.  
-D. I am agreeing to this.  
-
-3. [LR · A] Examiner: "What would you change about the education system in your country?"  
-A. I have no ideas.  
-B. Well, if I could change one thing, it'd probably be the heavy focus on exams.  
-C. The change of one thing is exam.  
-D. Education system must be reformed immediately.  
-
-4. [LR · A] Examiner: "Do you prefer studying alone or with others?"  
-A. Prefer alone.  
-B. I guess it depends. For revising, I prefer to hit the books on my own, but group work's great for projects.  
-C. Group study is an activity I consider beneficial.  
-D. Studying alone is more beneficial than studying with others as it is.  
-
-5. [LR · B] Examiner: "Is it important to go to university?"  
-A. No.  
-B. Hmm, that's a tricky one. For some careers it's essential, but I'd say it's not for everyone.  
-C. University attendance constitutes an imperative prerequisite.  
-D. Importance is big.  
-
-6. [LR · B] Giám khảo hỏi: "Do you like learning online?" Bạn đã nói "Yes, I do." Cách mở rộng ý tự nhiên nhất là:  
-A. Yes, I do. I don't know.  
-B. Yes, I do — it's really flexible. For example, I can watch lessons whenever it suits me.  
-C. Yes, I do. Yes. I really do like it.  
-D. Yes, I do. Furthermore, it is notable that online platforms facilitate pedagogical processes.  
-
-7. [LR · B] Giám khảo: "Who was your favourite teacher?" Bạn nói: "My maths teacher." Cách mở rộng tốt nhất:  
-A. She had a real knack for making difficult ideas easy to follow.  
-B. Maths is a subject at school.  
-C. She is a teacher of maths.  
-D. Teacher was good teaching.  
-
-8. [LR · B] Bạn cần thời gian suy nghĩ cho câu "What would you change about schools?". Câu đệm tự nhiên nhất:  
-A. That's an interesting question — let me think for a second.  
-B. Next question, please.  
-C. I do not know the answer.  
-D. Uh uh uh uh uh.  
-
-9. [LR · C] Để đưa ví dụ khi nói, cách nào tự nhiên nhất?  
-A. For example is my school.  
-B. Take my school, for instance — we had a huge focus on tests.  
-C. School is example.  
-D. Example my school test.  
-
-10. [LR · C] Văn nói tự nhiên (dùng have to): Students are required to attend lessons regularly.
-
-11. [LR · C] Văn nói tự nhiên (dùng I reckon): It is my contention that homework should be abolished.
-
-12. [LR · C] Văn nói tự nhiên (dùng couldn't follow): I was unable to comprehend the lecture.
-
-13. [LR · C] Văn nói tự nhiên (dùng a lot of và nervous): A considerable number of my peers experienced anxiety prior to examinations.
-
-## Bài 15. Task 1: số liệu và xu hướng
-
-*Hướng dẫn:* Câu 1–5: dùng Dữ liệu A, chọn câu đúng/sai theo yêu cầu. Câu 6–10: dùng Dữ liệu B, điền từ/số. Câu 11–13: chọn cách paraphrase đúng.
-
-**Dữ liệu minh họa A (số liệu giả định để luyện tập)** – tỷ lệ người 18 tuổi học đại học (%):
-
-| Năm | Country X | Country Y |
-|---|---|---|
-| 2000 | 20 | 30 |
-| 2010 | 35 | 30 |
-| 2020 | 50 | 40 |
-
-**Dữ liệu minh họa B (số liệu giả định)** – số người ghi danh học nghề (nghìn người):
-
-| Năm | 2015 | 2017 | 2019 | 2021 |
-|---|---|---|---|---|
-| Ghi danh | 80 | 80 | 120 | 90 |
-
-**Khung từ (câu 6–9):** rose / fell / remained stable / peaked / recovered / doubled
-
-1. [LR · A] Dữ liệu A – Câu nào ĐÚNG?  
-A. In 2000, Country X's figure was higher than Country Y's.  
-B. Country Y's figure doubled by 2020.  
-C. The proportion in Country X rose steadily from 20% to 50%.  
-D. The proportion in Country Y fell between 2000 and 2020.  
-
-2. [LR · A] Dữ liệu A – Câu nào KHÔNG chính xác?  
-A. Country X's figure was lower in 2020 than in 2000.  
-B. By 2020, Country X exceeded Country Y by 10 percentage points.  
-C. Country Y's figure remained stable between 2000 and 2010.  
-D. Country X overtook Country Y in 2010.  
-
-3. [LR · A] Dữ liệu A – Câu nào ĐÚNG?  
-A. Country Y's proportion fell sharply in 2010.  
-B. Country Y's proportion peaked in 2010.  
-C. Country Y's proportion remained unchanged between 2000 and 2010, before climbing to 40% in 2020.  
-D. Country Y's proportion fluctuated wildly.  
-
-4. [LR · A] Dữ liệu A – Cụm nào mô tả đúng nhất xu hướng của Country X?  
-A. a dramatic fall  
-B. a steady rise  
-C. a period of stability  
-D. a slight fluctuation  
-
-5. [LR · B] Dữ liệu A – Câu nào ĐÚNG?  
-A. By 2020, the figure for Country X had risen by 15 percentage points.  
-B. By 2020, the figure for Country X had risen by 30 per cent.  
-C. By 2020, the figure for Country X had risen by 30 percentage points.  
-D. By 2020, the figure for Country X had risen by 50%.  
-
-6. [LR · B] Dữ liệu B: Enrolment ___ at 80,000 between 2015 and 2017.
-
-7. [LR · B] Dữ liệu B: It then ___ sharply to 120,000 in 2019.
-
-8. [LR · B] Dữ liệu B: It ___ at 120,000 in 2019, the highest figure in the period.
-
-9. [LR · C] Dữ liệu B: By 2021, enrolment ___ to 90,000.
-
-10. [LR · C] Dữ liệu B: In 2021 the figure was ___ thousand higher than in 2015.
-
-11. [LR · C] Chọn cách paraphrase đúng cho: "The chart shows the percentage of 18-year-olds in higher education in two countries."  
-A. The chart explains why 18-year-olds go to university.  
-B. The table lists the teachers in two countries.  
-C. The graph compares the fees of two countries.  
-D. The graph illustrates the proportion of 18-year-olds who were in higher education in two countries.  
-
-12. [LR · C] Chọn cách paraphrase đúng cho: "The table gives information about enrolment on vocational courses."  
-A. The table shows the fees of vocational courses.  
-B. The table compares academic courses.  
-C. The table predicts future fees for vocational courses.  
-D. The table provides data on the number of students enrolled on vocational courses.  
-
-13. [LR · C] Chọn cách paraphrase đúng cho: "A significantly higher proportion of women than men took part."  
-A. Women were considerably more likely than men to take part.  
-B. Women were considerably less likely than men to take part.  
-C. Men participated more than women.  
-D. Women and men participated equally.  
-
-## Bài 16. Ôn tập tích lũy
-
-*Hướng dẫn:* Chủ đề 1 chưa có chủ đề trước nên bài này trộn toàn bộ nội dung của chủ đề hiện tại (từ chủ đề 2 trở đi sẽ trộn thêm các chủ đề trước). Chọn đáp án đúng nhất.
-
-1. [LR · A] The ___ has fallen since the school introduced mentoring.  
-A. drop-off percent  
-B. dropped rate  
-C. dropout rate  
-D. dropping speed  
-
-2. [LR · A] Critics say that ___ has made degrees less valuable as more students receive top marks.  
-A. mark increase  
-B. grade inflation  
-C. grade deflation  
-D. score swell  
-
-3. [LR · A] Parents often study ___ when choosing a school.  
-A. league lists  
-B. league charts  
-C. league tables  
-D. table leagues  
-
-4. [LR · A] Children with exceptional ability are often described as ___.  
-A. endowing  
-B. presented  
-C. gifted  
-D. donated  
-
-5. [LR · B] A school that educates boys and girls together is called ___.  
-A. co-operative  
-B. co-ordinated  
-C. co-educational  
-D. coherent  
-
-6. [LR · B] An adult who begins a degree later in life is a ___ student.  
-A. ripe  
-B. aged  
-C. mature  
-D. elder  
-
-7. [LR · B] The study of teaching methods and theory is called ___.  
-A. ideology  
-B. archaeology  
-C. pedagogy  
-D. geology  
-
-8. [LR · B] A school-leaver is…  
-A. a teacher who left a school  
-B. a person who has left the country  
-C. a pupil excluded from class  
-D. a young person who has recently finished school  
-
-9. [LR · C] Having a famous mother gave her ___ in her acting career.  
-A. a head start  
-B. a steep learning curve  
-C. flying colours  
-D. the midnight oil  
-
-10. [GR 1.2 · C] Hardly ___ the lesson begun when the fire alarm rang.  
-A. was  
-B. has  
-C. did  
-D. had  
-
-11. [GR 1.8 · C] Smaller classes ___ improve results, although the evidence is mixed.  
-A. must  
-B. certainly  
-C. will always  
-D. may  
-
-12. [GR 1.1 · C] Some universities have been accused of ___ students rather than teaching them to think.  
-A. spoon-feed  
-B. spoon-feeding  
-C. spoon-fed  
-D. to spoon-feed  
-
-13. [LR · C] Which sentence is the most natural in a Speaking test?  
-A. I reckon it's a good idea.  
-B. I hereby state that the idea is indubitably acceptable.  
-C. It is my contention that it constitutes a favourable proposition.  
-D. It is indubitable that this represents a good notion.  
+## Bài 1. Chọn theo ngữ cảnh (phần 1)
+
+Câu 1: You partly agree. Which thesis statement shows the reader exactly which part?
+A. I partly agree and partly disagree with this particular statement.
+B. I support uniforms in primary schools but not for older pupils.
+C. Uniforms are a controversial matter that deserves discussion.
+D. There are good points and bad points about wearing uniforms.
+
+Câu 2: Ministers say they will ___ standards, although inspection results have yet to ___.
+A. raise / raise
+B. raise / rise
+C. rise / raise
+D. arise / rise
+
+Câu 3: Art is ___ from age 14: pupils may drop it, and about half do.
+A. compulsory
+B. essential
+C. optional
+D. mandatory
+
+Câu 4: Apprentices learn theory on Monday and apply it on site all week, which helps to ___ between study and work.
+A. measure the gap
+B. leave a gap
+C. bridge the gap
+D. widen the gap
+
+Câu 5: She failed the test twice but ___ and passed on the third attempt.
+A. persisted
+B. resisted
+C. insisted
+D. consisted
+
+Câu 6: "Most students support the change." Which sentence keeps the same meaning?
+A. A handful of students are in favour of the change.
+B. Every single student is in favour of the change.
+C. Students are divided equally over the change.
+D. The majority of students are in favour of the change.
+
+Câu 7: Point: School sport builds resilience. Which Explain sentence does more than repeat the Point?
+A. Losing matches teaches pupils to recover and try a different approach.
+B. Sport at school is a very good way of making children more resilient.
+C. Resilience is an important quality that all young people should build.
+D. For instance, our team lost five games before winning the final.
+
+Câu 8: Her tutor gave hints but never full solutions, because he did not want to ___ her.
+A. overwork
+B. underrate
+C. discourage
+D. spoon-feed
+
+Câu 9: Fees are now so high that university is ___ most families on low incomes.
+A. open at no cost to
+B. within reach of
+C. free of charge to
+D. beyond the means of
+
+Câu 10: Which sentence does NOT contain a dangling participle?
+A. Having studied all night, it was hard for Lan to focus.
+B. Having studied all night, the exam felt exhausting to Lan.
+C. Having studied all night, the questions looked blurry.
+D. Having studied all night, Lan felt exhausted in the exam.
+
+Câu 11: "Describe a teacher who helped you." Which detail makes the talk most vivid?
+A. She taught at a school which was in my home province.
+B. Teachers are important because they help students to learn.
+C. She was a very good teacher and everyone really liked her.
+D. She once stayed behind to redraw a graph until I got it.
+
+Câu 12: A figure goes from 20% to 30%. Which sentence is correct in both measures?
+A. It rose by 10 percentage points, or by 10 per cent.
+B. It rose by 10 per cent, or by 50 percentage points.
+C. It rose by 10 percentage points, or by 50 per cent.
+D. It rose by 50 percentage points, or by 30 per cent.
+
+Câu 13: Problem: pupils skip school because they are bullied. Which solution tackles the root cause?
+A. a confidential way to report bullies and act quickly
+B. free breakfast for every pupil who arrives early
+C. heavier fines for parents whose children miss lessons
+D. a later start to the school day for older pupils
+
+Câu 14: Sales went 50, 90, 60, 60. Which description is correct?
+A. They peaked in year two, fell, and then levelled off.
+B. They rose steadily, peaked at the end, and then fell.
+C. They fell sharply, recovered, and then kept climbing.
+D. They levelled off first, then peaked in the final year.
+
+Câu 15: ___ urban schools often have laboratories, many rural ones do not.
+A. Unless
+B. So that
+C. Whereas
+D. Since
+
+Câu 16: Task: "Schools should teach children how to manage money." Which paraphrase keeps the same scope?
+A. It is argued that schools should replace maths with banking.
+B. It is argued that financial skills belong in the school curriculum.
+C. It is argued that parents must give their children more money.
+D. It is argued that all adults should take courses in economics.
+
+Câu 17: Fifty adults ___ on the course in May, but only thirty ever came to class.
+A. attended
+B. graduated
+C. enrolled
+D. qualified
+
+Câu 18: "Do you like reading?" Which answer has a natural length and style?
+A. I do. I like reading. Reading is what I like doing a lot.
+B. Yes, I do.
+C. I do, mostly on the bus. It makes the journey fly by.
+D. Reading is an activity which, since ancient civilisations, has shaped us.
+
+Câu 19: Which cause explains dropping out best for a student with two jobs?
+A. a surplus of free time between classes
+B. a rise in the number of library books
+C. a lack of interest in university sport
+D. a lack of time to keep up with the work
+
+Câu 20: "Why do some adults return to study?" Which answer generalises at the right level for Part 3?
+A. Many want better prospects, especially if their field is shrinking.
+B. Adult study is a phenomenon which can be seen in many countries today.
+C. My dad went back to study because he was bored at home.
+D. I would like to go back to study when I am about forty.
+
+## Bài 2. Chọn theo ngữ cảnh (phần 2)
+
+Câu 1: Task: school budgets are cut. Which is a LONG-TERM consequence?
+A. the cancellation of next term's school trips
+B. larger classes from the start of September
+C. a shortage of printer paper in the spring
+D. a workforce that is less skilled a decade later
+
+Câu 2: He reads about space for hours although no one marks it: his motivation is ___.
+A. competitive
+B. financial
+C. external
+D. intrinsic
+
+Câu 3: ___ he revised for weeks, he failed the listening paper.
+A. Although
+B. Because
+C. Despite
+D. Unless
+
+Câu 4: Rich pupils scored 70 and poor pupils 50; five years later, 80 and 60. The gap has ___.
+A. narrowed
+B. disappeared
+C. widened
+D. stayed the same
+
+Câu 5: A single final exam rewards pupils who cope with pressure; ___ spreads that risk across the year.
+A. standardised testing
+B. rote learning
+C. continuous assessment
+D. grade inflation
+
+Câu 6: He left school without a single formal ___, yet he can repair any engine you give him.
+A. qualification
+B. experience
+C. ability
+D. knowledge
+
+Câu 7: Reading scores were already rising slowly; the new library ___ them, adding twelve points in one year.
+A. launched
+B. boosted
+C. generated
+D. triggered
+
+Câu 8: Studying from home with no timetable calls for ___.
+A. strict supervision
+B. blind obedience
+C. peer pressure
+D. self-discipline
+
+Câu 9: A small survey of ONE school found higher scores in small classes. Which conclusion is justified?
+A. Smaller classes may help, at least in schools like this one.
+B. Smaller classes cannot possibly affect results in any way.
+C. Smaller classes may perhaps possibly seem to help somewhat.
+D. Smaller classes clearly raise results in schools everywhere.
+
+Câu 10: The national ___ was reformed, so every subject and year group changed; my maths ___ simply gained one new topic.
+A. timetable / syllabus
+B. curriculum / syllabus
+C. syllabus / curriculum
+D. curriculum / timetable
+
+Câu 11: Claim: "Libraries help people without internet." Which example is most convincing?
+A. A jobseeker can use a library computer to submit applications.
+B. Libraries can be found in many towns in various countries.
+C. The internet has changed the way that people find things.
+D. Many people like libraries because they are quiet places.
+
+Câu 12: A paragraph covers travel costs, tuition fees and rent. Which topic sentence covers them best?
+A. Rent in large cities has become extremely high for students.
+B. Students face many different problems during their studies.
+C. Tuition fees should be abolished by the government at once.
+D. Cost is the main barrier that keeps poorer students away.
+
+Câu 13: Which sentence means "Chuông reo ngay sau khi thầy bắt đầu giảng"?
+A. Not until the lesson began did the bell ever ring.
+B. Seldom had the lesson begun when the bell rang.
+C. Hardly had the lesson begun when the bell rang.
+D. Only after the bell rang had the lesson begun.
+
+Câu 14: Which sentence implies that ONLY some pupils get extra help?
+A. Pupils, all of whom struggle with reading, receive help.
+B. Pupils, who struggle with reading, receive extra help.
+C. Pupils receive extra help, as they struggle with reading.
+D. Pupils who struggle with reading receive extra help.
+
+Câu 15: Rewrite in English: "Vì không giỏi toán nên năm ngoái tôi đã không chọn ngành kỹ thuật."
+A. If I were better at maths, I will have chosen engineering.
+B. If I had been better at maths, I would choose it last year.
+C. If I am better at maths, I would have chosen engineering.
+D. If I were better at maths, I would have chosen engineering.
+
+Câu 16: Which sentence keeps the cause and effect right? "Fees rose. Fewer people applied."
+A. The fall in applications led to a rise in fees.
+B. The rise in fees led to a fall in applications.
+C. The rise in fees coincided with applications.
+D. The rise of fee applications led to a fall.
+
+Câu 17: She reads novels easily but cannot work out her change: the gap is in her ___.
+A. vocabulary
+B. memory
+C. numeracy
+D. literacy
+
+Câu 18: Admittedly, exams cause stress. ___
+A. Therefore, schools ought to abolish all formal exams at once.
+B. Indeed, many pupils sleep badly and some even skip meals in May.
+C. Likewise, teachers report feeling anxious when results are due.
+D. Yet coursework alone can be copied, which makes grades less reliable.
+
+Câu 19: The inspector praised the school's ___ standards: work was demanding but fair.
+A. severe
+B. rigid
+C. rigorous
+D. stringent
+
+Câu 20: Previous sentence: "Many schools now teach coding." Which sentence follows most smoothly?
+A. Another point is that school meals have changed.
+B. Employers increasingly seek a number of things.
+C. In the past, pupils mostly studied from books.
+D. This skill is increasingly sought by employers.
+
+## Bài 3. Chọn theo ngữ cảnh (phần 3)
+
+Câu 1: Grouping pupils by test scores into separate classes is called ___.
+A. steaming
+B. streaming
+C. sharing
+D. screening
+
+Câu 2: Explaining a problem to a classmate is a form of ___ learning.
+A. pair of
+B. peer
+C. parent
+D. pier
+
+Câu 3: Science students ___ a quarter of all enrolments.
+A. accounted
+B. counted for
+C. accounted for
+D. accounted to
+
+Câu 4: Which closing line works best for "Describe a teacher"?
+A. So that is all that I have to say about this topic now.
+B. Thank you for listening, and please ask me anything else.
+C. In conclusion, this essay has discussed one teacher.
+D. That's why I still check my work the way she showed me.
+
+Câu 5: High fees may discourage students ___.
+A. for applying
+B. from applying
+C. not apply
+D. to apply
+
+Câu 6: ___ the right support, weaker pupils can catch up quickly.
+A. Giving
+B. Give
+C. To give
+D. Given
+
+Câu 7: Please remember ___ your form before Friday.
+A. submit
+B. to submit
+C. submitted
+D. submitting
+
+Câu 8: Which argument relies only on how many people believe something?
+A. A trial found no link between uniforms and grades.
+B. Uniforms may save time, according to some families.
+C. Schools differ, so results may not be the same everywhere.
+D. Most parents think uniforms raise grades, so they do.
+
+Câu 9: A plumbing course that leads straight to a trade is ___ training.
+A. vocational
+B. theoretical
+C. abstract
+D. academic
+
+Câu 10: Which claim confuses timing with cause?
+A. Scores may have risen because of the extra reading lessons.
+B. Scores rose after the new paint, so the paint raised them.
+C. Scores rose, and the school also repainted its classrooms.
+D. Scores rose, though the reason has not yet been studied.
+
+Câu 11: Enrolment ___ steadily since 2020.
+A. is rising
+B. rose up
+C. had raise
+D. has risen
+
+Câu 12: Attendance fell ___ a lack of transport.
+A. owing to
+B. because
+C. since that
+D. as a result
+
+Câu 13: There ___ be a library here before the flats were built.
+A. used to
+B. would
+C. was used to
+D. use to
+
+Câu 14: For "Discuss both views and give your opinion", the body should ___.
+A. describe the history of the topic in date order only
+B. list examples without stating any view of your own
+C. argue for one view and never mention the other one
+D. explain each view and make your own position clear
+
+Câu 15: Useful ___ tells a pupil what to do next, not just a score.
+A. feeding
+B. backup
+C. payback
+D. feedback
+
+Câu 16: "Why do pupils lose interest? What can be done?" The essay must ___.
+A. give causes and then solutions that address them
+B. describe one pupil's day from morning to evening
+C. compare two views and decide which one is better
+D. agree or disagree with the idea of losing interest
+
+Câu 17: Which phrase buys thinking time naturally?
+A. Wait. Wait. Please wait for a moment now.
+B. I shall now commence my considered answer.
+C. That's an interesting one; let me think.
+D. Your question is a question that you asked.
+
+Câu 18: Constant chatter can ___ a lesson and slow everyone down.
+A. disrupt
+B. corrupt
+C. distribute
+D. erupt
+
+Câu 19: She has ___ great progress this term.
+A. made
+B. worked
+C. done
+D. taken
+
+Câu 20: Some pupils skip meals to study. ___ habits can harm concentration.
+A. Such
+B. That much
+C. So
+D. Same as
+
+Câu 21: Sport not only builds fitness ___ teaches teamwork.
+A. but also
+B. and also not
+C. or else
+D. as well
+
+## Bài 4. Chọn theo ngữ cảnh (phần 4)
+
+Câu 1: University and college belong to ___ education.
+A. secondary
+B. primary
+C. tertiary
+D. elementary
+
+Câu 2: With practice, most learners are capable ___ reading a full report.
+A. in
+B. for
+C. to
+D. of
+
+Câu 3: You say "He go" and notice. What is the best repair?
+A. He go, he go, he go there on every day.
+B. He go, and I will now restart my whole answer.
+C. He go. That was wrong. I am very bad at this.
+D. He go, sorry, he goes there every day.
+
+Câu 4: Unlike a loan, a ___ does not have to be paid back.
+A. deposit
+B. debt
+C. grant
+D. mortgage
+
+Câu 5: Which thesis answers "Do the advantages of studying abroad outweigh the disadvantages?"
+A. Many students now choose to study in a foreign country.
+B. Studying abroad has both advantages and disadvantages for people.
+C. Though costly, it offers gains that clearly exceed the drawbacks.
+D. Governments ought to make studying abroad much cheaper.
+
+Câu 6: The course was ___ a success that it was repeated.
+A. such
+B. so
+C. very
+D. too
+
+Câu 7: She ___ the exam in June and is still waiting to hear whether she got through.
+A. succeeded
+B. sat
+C. gained
+D. passed
+
+Câu 8: A paragraph on the cost of university should not suddenly discuss ___.
+A. loans that students must repay
+B. the design of the campus logo
+C. the rent near large universities
+D. how fees affect poorer families
+
+Câu 9: The library charged a ___ because the books were returned late.
+A. fine
+B. fare
+C. tuition
+D. fee
+
+Câu 10: Some argue girls' schools may ___ pupils to choose physics without fear of stereotypes.
+A. encourage
+B. warn
+C. forbid
+D. discourage
+
+Câu 11: Examiners ___ speaking against four published criteria.
+A. access
+B. excess
+C. assess
+D. assist
+
+Câu 12: Pupils who only ___ formulas may be lost when a question is worded differently.
+A. apply
+B. memorise
+C. question
+D. analyse
+
+Câu 13: A person studying for a first degree is an ___.
+A. alumnus
+B. undergraduate
+C. graduate
+D. postgraduate
+
+Câu 14: In a ___, a small group discusses readings and everyone is expected to speak.
+A. scholarship
+B. lecture
+C. seminar
+D. syllabus
+
+Câu 15: Older pupils can ___ younger ones how to use the library.
+A. know
+B. learn
+C. teach
+D. study
+
+Câu 16: Recorded lessons let shift workers study at a time that ___ them.
+A. agrees
+B. suits
+C. matches with
+D. fits to
+
+Câu 17: By next June, she ___ her degree.
+A. finishes
+B. will be finishing
+C. will have finished
+D. has finished
+
+Câu 18: ___ pupil is given a timetable on the first day.
+A. All
+B. Each
+C. Both
+D. Several
+
+Câu 19: The lab needs new ___ before the research can start.
+A. equipment
+B. an equipment
+C. equipments
+D. equipping
+
+Câu 20: Children ___ a first language without formal lessons.
+A. require
+B. achieve
+C. inquire
+D. acquire
+
+## Bài 5. Chọn theo ngữ cảnh (phần 5)
+
+Câu 1: Two hours of homework a night can ___ time for sleep and hobbies.
+A. add up
+B. turn into
+C. look into
+D. eat into
+
+Câu 2: Schools should reward effort ___ simply ranking pupils.
+A. rather than
+B. instead than
+C. more that
+D. other as
+
+Câu 3: You forget "stapler". Which reply keeps you fluent?
+A. the little tool you press to join sheets of paper
+B. I do not know this word, so I will stop answering
+C. a stapler is a stapler, which is called a stapler
+D. the thing, the thing, you know, the thing, that one
+
+Câu 4: A scholarship ___ him to study abroad.
+A. let
+B. made
+C. enabled
+D. had
+
+Câu 5: Taking a gap year can help school-leavers ___ what they really want to study.
+A. work off
+B. work out
+C. look out
+D. make out of
+
+Câu 6: Small classes ___ to help weaker pupils most.
+A. are said
+B. say
+C. are saying
+D. have said
+
+Câu 7: Neither the principal nor the teachers ___ aware of the change.
+A. were
+B. is
+C. was
+D. has
+
+Câu 8: Literacy is one of the most important ___ a school can build.
+A. skilled
+B. skills
+C. skilful
+D. skill
+
+Câu 9: "How has school changed?" Which answer compares clearly?
+A. We copied from boards; now pupils often research online.
+B. I liked my school because my friends were also there.
+C. School is a place where children go to learn many things.
+D. Schools will probably change a lot in the far future.
+
+Câu 10: Children often ___ adults they admire, including their reading habits.
+A. initiate
+B. imitate
+C. intimidate
+D. irritate
+
+Câu 11: It is essential that every child ___ to read.
+A. learns to
+B. learning
+C. learn
+D. will learn
+
+Câu 12: Debate club, held after lessons, is an ___ activity.
+A. external
+B. excessive
+C. extracurricular
+D. extraordinary
+
+Câu 13: Maths and science were chosen by 30% and 20% of pupils ___.
+A. respectively
+B. relatively
+C. respectfully
+D. respectably
+
+Câu 14: As jobs change, adults may need to ___ their skills throughout life.
+A. update
+B. uphold
+C. outdate
+D. upset
+
+Câu 15: In 1990, only 5% of adults ___ a degree.
+A. will hold
+B. have held
+C. held
+D. hold
+
+Câu 16: A figure of 49.6% is best described as ___ half.
+A. well over
+B. far below
+C. just under
+D. just over
+
+Câu 17: The school held a week of talks to ___ awareness of online safety.
+A. rise
+B. arouse up
+C. arise
+D. raise
+
+Câu 18: Placements can improve a graduate's ___, or chance of being hired.
+A. employability
+B. employment rate
+C. employee
+D. employer
+
+Câu 19: Buying second-hand textbooks is an ___ choice for students on a tight budget.
+A. economic
+B. economics
+C. economical
+D. economist
+
+Câu 20: Giving extra help to those who start behind aims at ___, not identical treatment.
+A. equivalence
+B. equity
+C. equality of sameness
+D. equation
+
+## Bài 6. Tìm lỗi (phần 1)
+
+Câu 1: Topic sentence: "There are many things about this." What is wrong with it?
+A. It does not say what the paragraph will claim about which issue.
+B. It names a topic but puts two separate claims into one sentence.
+C. It makes a claim, but the claim is too narrow to fill a paragraph.
+D. It states an opinion, which belongs only in the conclusion.
+
+Câu 2: "Attendance is voluntary, so those who miss a class are punished." What is wrong?
+A. so cannot join two clauses with different subjects.
+B. those needs a singular verb: is punished.
+C. voluntary is only used for charity work, not classes.
+D. If attendance is voluntary, absence cannot be punished.
+
+Câu 3: "The government has risen the fees, so enrolment has fallen." Which correction keeps the meaning?
+A. The fees have been risen by the government, so enrolment has fallen.
+B. The government has raised the fees, so enrolment has fallen.
+C. The government has arisen the fees, so enrolment has fallen.
+D. The government has raised the fees, so enrolment has been felled.
+
+Câu 4: "Skipping one lesson ruins a person's whole career." What is the flaw in the reasoning?
+A. It exaggerates the result without a reasonable causal chain.
+B. whole cannot go before the noun career.
+C. Skipping should be To skip when used as a subject.
+D. ruins should be in a future tense because careers lie ahead.
+
+Câu 5: "The number peaked at 10 in 2001 and then rose to 30." What is wrong?
+A. peaked takes to, not at, before a figure.
+B. rose is transitive, so it needs an object.
+C. in 2001 should be on 2001 for years.
+D. After a peak, the figure cannot go any higher.
+
+Câu 6: "For example, everyone knows that education is good." Why is this not an example?
+A. It gives a case, but the case comes from too few people to count.
+B. It only repeats a general claim and gives no case.
+C. It supports the opposite claim from the one in the paragraph.
+D. It explains a cause of the claim instead of showing its effect.
+
+Câu 7: "Pollution may contribute to asthma" became "Pollution causes asthma". What changed?
+A. A possible contribution became a certain cause.
+B. The tense changed from present to past.
+C. Only the style changed; the meaning is identical.
+D. An uncountable noun became countable.
+
+Câu 8: "A degree automatically gives graduates every practical skill." What is the main problem?
+A. automatically must go at the end of the sentence.
+B. graduates must be the possessive graduates'.
+C. It is an absolute claim that equates a degree with practical ability.
+D. degree is uncountable, so it cannot take a.
+
+Câu 9: Why is this sentence weak? "Extra tuition boosted pupils' anxiety."
+A. boost usually goes with positive things; for anxiety use heighten.
+B. It must be passive because tutoring cannot cause anything by itself.
+C. boost is intransitive, so it cannot take an object.
+D. anxiety is countable, so it needs an.
+
+Câu 10: A candidate recites a memorised 90-second paragraph for "Where do you live?". What is the biggest risk?
+A. Going off the point and sounding unnatural, so being interrupted.
+B. Running out of time, because Part 1 allows each answer exactly thirty seconds.
+C. Losing vocabulary marks only, since memorised words are never counted at all.
+D. Sounding fluent but too formal, which lowers pronunciation more than anything.
+
+Câu 11: "My only brother who lives in Hue is a teacher." Given "only brother", what should change?
+A. Change lives to living and keep who.
+B. Put commas around who lives in Hue.
+C. Delete only, since the relative clause already means only one.
+D. Change who to which because brother follows only.
+
+Câu 12: "Some pupils study abroad. It is expensive. They learn a language. It helps them." Why is this hard to follow?
+A. It and they do not clearly show what they refer to.
+B. Pronouns are not allowed in Task 2 paragraphs.
+C. abroad is an adverb, so it cannot end a sentence.
+D. Each sentence is too short to count as a sentence.
+
+Câu 13: "The implementation of the introduction of the usage of tablets caused improvement." What is the best fix?
+A. The usage introduction of tablets was the cause of it.
+B. Implementing of the introduction of tablets improved.
+C. Introducing tablets improved results.
+D. The introduction implementation of tablets improved.
+
+Câu 14: "Harsh discipline inside school guarantees self-discipline later." What is most doubtful?
+A. Obeying under supervision may not become self-control when nobody is watching.
+B. Strict discipline only works on young pupils, not older ones.
+C. No school is named, so readers cannot judge how strict it is.
+D. Self-discipline is inborn, so school cannot affect it at all.
+
+Câu 15: "Although online study is cheap, however it is lonely, so it is good." What is the most serious flaw in the reasoning?
+A. The sentence is about study, so it must include a figure.
+B. The conclusion goes against the point just stressed.
+C. Repeating it twice destroys cohesion.
+D. cheap is too simple for readers to understand the point.
+
+Câu 16: "He insisted in studying despite his difficulties." The meaning is "kept trying". Which fix is right?
+A. He consisted in studying despite his difficulties.
+B. He persisted in studying despite his difficulties.
+C. He insisted to study despite his difficulties.
+D. He persisted to study despite of his difficulties.
+
+Câu 17: "We should revise the curriculum the night before the exam." Why is the word wrong?
+A. Before an exam pupils review their notes, not the curriculum.
+B. curriculum means only the exam paper, which pupils cannot see early.
+C. curriculum is what teachers revise, so pupils can only attend it.
+D. curriculum is a yearly plan, so it can be reviewed only after exams.
+
+Câu 18: "Poor pupils improved by 10 points, so inequality has fallen." Why is this wrong?
+A. The other group also rose 10 points, so the gap is unchanged.
+B. Ten points is too small a change to say anything about inequality at all.
+C. Poor pupils started lower, so a 10-point rise is a bigger gain in percentage terms.
+D. An improvement cannot be judged until the same pupils have been tested again.
+
+Câu 19: "Coursework is fairer because nobody can get help with it." What is the flaw in the reasoning?
+A. The claim is true only for younger pupils, so it needs that limit.
+B. The premise is false: home assignments are the easiest to get help with.
+C. The conclusion is fine, but fairness should be defined as difficulty.
+D. It confuses fairness with cost, since coursework takes longer to mark.
+
+Câu 20: "Digital literacy simply means being able to type quickly." What is wrong?
+A. It is only about reading on screens, so it should be digital numeracy.
+B. It should mean coding, since fast typing is not enough to write software.
+C. The definition is right but too informal; change simply to merely.
+D. It also covers finding, judging and using information safely.
+
+## Bài 7. Tìm lỗi (phần 2)
+
+Câu 1: "She attended on an evening course but never went." What is the core error?
+A. attend means being there, which clashes with never going; the word needed is enrolled.
+B. attend must be present tense because evening courses repeat weekly.
+C. evening should be in the evening before course.
+D. never must come after went.
+
+Câu 2: "Only when she failed she did realise the problem." How should it be fixed?
+A. Only when did she fail she realised the problem.
+B. Only when she failed did she realise the problem.
+C. Only when she did fail she realised the problem.
+D. Only did she fail when she realised the problem.
+
+Câu 3: "Spoon-feeding is a supportive method that builds independence." What is wrong?
+A. The method is supportive but too costly to build independence widely.
+B. The term means strict testing, which pushes pupils to work alone.
+C. The claim needs hedging, because spoon-feeding builds it only slowly.
+D. The meaning of the term clashes with building independence.
+
+Câu 4: Thesis: "I fully agree." Body 2 argues at length that the opposite view is right and never answers it. What is the problem?
+A. fully is an adverb that cannot go with agree.
+B. The position is inconsistent because the concession is never rebutted.
+C. The thesis is too short; it must be at least three lines.
+D. Body 2 must never mention an opposing view.
+
+Câu 5: "Whereas pupils were tired, they went to bed." What is wrong?
+A. This is purpose, so So that is needed to show sleep prevents tiredness.
+B. The relationship is fine; only whereas needs to move to the middle.
+C. This is cause, so Because is needed, not contrast.
+D. This is concession, so Although is needed for the clauses to fit.
+
+Câu 6: Paragraph: "Libraries matter. They are important. Many people use them. So they matter." What is the main problem?
+A. It is too short; making each sentence longer would be enough.
+B. It uses the present simple where the past is required.
+C. The ideas go in a circle with no reason or mechanism.
+D. It lacks linking words, so the sentences cannot be read together.
+
+Câu 7: What is the flaw in this reasoning? "My brother hated school, so school clearly fails most boys."
+A. clearly is misplaced because adverbs must go at the end.
+B. Moving from past to present tense is ungrammatical.
+C. It moves from one case to a majority without any limit.
+D. A comma is missing before so, so the clauses are unrelated.
+
+Câu 8: "The share fell from 40% to 30%, a drop of 10 per cent." How should it be fixed?
+A. a drop of 10 per cents
+B. a drop of 30 percentage points
+C. a drop of 10 percentage points
+D. a drop to 10 percentage points
+
+Câu 9: "Abolishing fees would make university free." Which counter-argument is most accurate?
+A. Universities would get fuller, so campuses might be crowded.
+B. Some subjects are much harder than others.
+C. abolish was historically used only for slavery.
+D. Students still pay living costs, and taxpayers cover the tuition.
+
+Câu 10: A Part 2 answer lists: tall, short hair, aged 40, teaches maths, then stops. What is missing?
+A. A fuller physical description, so that the listener can picture the face.
+B. A general comment on why teaching is an important job in any society.
+C. A list of further personality adjectives such as kind, patient and clever.
+D. A story showing how this person affected you.
+
+Câu 11: "If schools will get more money, they will hire staff." What is the error?
+A. money is countable, so it should be more moneys.
+B. The if-clause is about the future but takes the present simple: get.
+C. hire takes to before staff.
+D. they cannot replace the noun schools.
+
+Câu 12: "Class sizes fell. Nevertheless, teachers gave more feedback." Why is the linker wrong?
+A. The second idea restates the first, so In other words is needed.
+B. The ideas are cause and effect, not contrast; use As a result.
+C. The second idea is an example, so For instance is needed.
+D. The ideas merely happen together, so Meanwhile is needed.
+
+Câu 13: Which sentence has a LOGIC error although its grammar is correct?
+A. Means-tested grants might bridge the gap between rich and poor.
+B. Paid internships could help to narrow the gap between rich and poor.
+C. Charging for internships would bridge the gap between rich and poor.
+D. Unpaid internships abroad may widen the gap between rich and poor.
+
+Câu 14: "Dropout rates are high; therefore the teachers are bad." What is the error?
+A. rates is plural, so the first clause needs is high.
+B. therefore cannot follow a semicolon.
+C. It blames one cause when money, health and family also matter.
+D. bad is too short a word for academic writing.
+
+Câu 15: "Walking to school, the rain soaked my books." Why is this wrong?
+A. to school should be at school after walk.
+B. It says the rain was walking to school.
+C. soaked must be present tense to match Walking.
+D. books cannot be the object of soak.
+
+Câu 16: "Her teacher is very childish with pupils, so they trust her." Which word should be used?
+A. childlike or playful, because childish is critical and means immature.
+B. infantile, because it means innocent and easy to approach.
+C. immature, because it also means youthful but is more formal.
+D. youthful, because it describes naive behaviour that earns trust.
+
+Câu 17: "Pupils find lessons boring, so schools should lock the gates." What is wrong?
+A. The solution blocks the symptom and ignores the boredom.
+B. The solution is too expensive for the small size of the problem.
+C. The cause is right, but the plan should lock the gates earlier.
+D. The solution suits older pupils but not those in primary school.
+
+Câu 18: The task says "some children". The writer changes it to "all children". What happens?
+A. It is only a spelling slip, so few grammar marks are lost.
+B. Nothing, because some and all are synonyms.
+C. The essay improves because strong claims usually score higher.
+D. The task's meaning changes, so the argument can drift off the question.
+
+Câu 19: "Paying pupils for grades builds a love of learning." Which objection is most on target?
+A. Some parents may refuse to pay their children.
+B. grades is plural, so the verb should be build.
+C. Many schools lack the budget, so the plan is hard to run.
+D. Rewards may make pupils study for money and stop when the money stops.
+
+Câu 20: A Part 3 answer only tells a story about a cousin and draws no conclusion. What is missing?
+A. More detail about the cousin, so the example feels real to the examiner.
+B. A second story about another relative to show that this is common.
+C. A personal opinion about whether the cousin made the right choice.
+D. A general point that the story illustrates.
+
+## Bài 8. Tìm lỗi (phần 3)
+
+Câu 1: "I made my homework and did a mistake." What is the fix?
+A. I did my homework and did a mistake.
+B. I worked my homework and had done mistake.
+C. I made my homework and took a mistake.
+D. I did my homework and made a mistake.
+
+Câu 2: "My uncle learnt me to read before I started school." What is the fix?
+A. My uncle teached me reading before I started school.
+B. My uncle studied me to read before I started school.
+C. My uncle taught me to read before I started school.
+D. My uncle learnt to me reading before I started school.
+
+Câu 3: "Pupils can study either art and music." What is the fix?
+A. Pupils can study either of art and music.
+B. Pupils can study either art nor music.
+C. Pupils can study neither art or music.
+D. Pupils can study either art or music.
+
+Câu 4: "She is able of solving the problem." What is the fix?
+A. She is able in solving the problem.
+B. She is able solve to the problem.
+C. She is able for solving the problem.
+D. She is able to solve the problem.
+
+Câu 5: "Vocational courses are for weak pupils only." Why is this a poor claim?
+A. Such courses lead to no jobs, so strong pupils are right to avoid them.
+B. The claim should say mostly, since a few strong pupils also attend.
+C. Weak pupils do better on academic courses, so the advice is reversed.
+D. Skill and interest, not weakness, may lead pupils to choose them.
+
+Câu 6: "He passed the exam but failed it, so he will retake." What is wrong?
+A. passed should be took, since passing and failing contradict.
+B. retake should be remake, since an exam is made by students.
+C. failed should be lost, because exams can be won or lost.
+D. so should be but, because the last clause shows a contrast.
+
+Câu 7: "Instead of to punish, teachers could talk." What is the fix?
+A. Instead punishing of, teachers could talk.
+B. Instead of punishing, teachers could talk.
+C. Instead of punish, teachers could talk.
+D. Instead to punishing, teachers could talk.
+
+Câu 8: "Punish the whole class so the one noisy pupil learns." Why is this criticised?
+A. It is too mild to change the behaviour of the pupil who was noisy.
+B. Pupils who did nothing wrong bear the cost of one person's act.
+C. Punishing a group is unfair only when the pupils are very young.
+D. The noisy pupil cannot learn anything unless the teacher explains it.
+
+Câu 9: "He stopped to study after school because he quit education." What is the fix?
+A. He stopped studying after school because he quit education.
+B. He stopped to studying after school as he quit education.
+C. He stopped for study after school as he quit education.
+D. He stopped study after school because he quit education.
+
+Câu 10: "I have graduated in 2022." How should it be fixed?
+A. I have been graduated in 2022.
+B. I graduated in 2022.
+C. I am graduated since 2022.
+D. I had graduate in 2022.
+
+Câu 11: An essay gives view A in 200 words and view B in one line. What is the problem?
+A. View B should always come before view A.
+B. Body paragraphs must not give any view.
+C. The two views are not developed fairly.
+D. The essay is too formal for this task.
+
+Câu 12: "My friend's gap year was great, so all students should take one." What is the problem?
+A. great is too informal, so fantastic would prove the point.
+B. A gap year cannot be taken, because it can only be given.
+C. One positive case cannot show what suits every student.
+D. all students should be every students in formal writing.
+
+Câu 13: "I want to win more knowledge about history." What is the fix?
+A. I want to achieve more knowledges on history.
+B. I want to take more knowledge of the history.
+C. I want to gain more knowledge about history.
+D. I want to earn more knowledges about history.
+
+Câu 14: "I would have long hair when I was at school." Why is this wrong for a past state?
+A. would needs a time expression such as every day to refer to the past.
+B. would suggests she chose the hair, while had suggests she did not.
+C. would is too formal for speaking about childhood in Part 1.
+D. would expresses repeated actions, not states such as having hair.
+
+Câu 15: "The school lets pupils to use the lab after class." What is the fix?
+A. The school lets to pupils use the lab after class.
+B. The school lets pupils use the lab after class.
+C. The school allows pupils use the lab after class.
+D. The school lets pupils using the lab after class.
+
+Câu 16: An answer to "How have classrooms changed?" describes only today. What is missing?
+A. the name of the speaker's head teacher
+B. a list of subjects in alphabetical order
+C. a prediction about the next century
+D. the earlier situation to contrast with
+
+Câu 17: "Homework is good, so more homework is always better." What is the flaw?
+A. The first claim is false, so no amount of homework can ever help.
+B. It needs a figure for how much homework is given at present.
+C. Gains may shrink or reverse once pupils become exhausted.
+D. It ignores that pupils dislike homework, which makes it useless.
+
+Câu 18: "Peer pressure is always harmful to students." Which counter-example works?
+A. Students of the same age often sit in the same classroom.
+B. A gang persuades a pupil to skip lessons every Friday.
+C. A study group's high standards push a member to prepare.
+D. A teacher sets a deadline for the whole of the class.
+
+Câu 19: "Top sets score higher, which proves streaming improves learning." What is missing?
+A. A more formal word than higher to describe the exam scores.
+B. The names of the teachers who were given the lower sets.
+C. Those pupils were chosen for high scores, so they began ahead.
+D. The number of desks in each of the top-set classrooms used.
+
+Câu 20: "I wore my blue shirt and passed, so the shirt helps me pass." What is the error?
+A. It uses the past tense for something still true.
+B. It treats a coincidence as if it were the cause.
+C. It should say clothes instead of the word shirt.
+D. so cannot be used after a clause joined by and.
+
+Câu 21: "Girls' schools get better grades, so mixing causes low grades." What should be checked?
+A. whether boys and girls wear uniforms of the same colour
+B. whether the schools differ in income or selective entry
+C. whether the schools begin their lessons on the same day
+D. whether grades is spelled with a capital letter in reports
+
+## Bài 9. Tìm lỗi (phần 4)
+
+Câu 1: "Everyone uses this study app, so it must work." What is missing?
+A. evidence that the app is cheaper than the other apps on sale
+B. evidence that users actually learn more with it
+C. evidence that even more people will download it next year
+D. evidence that the users enjoy opening the app every day
+
+Câu 2: "The student paid a high fare to sit the exam." What is the fix?
+A. The student paid a high fee to sit the exam.
+B. The student paid a high tuition to sit the exam.
+C. The student paid a high fine to sit the exam.
+D. The student paid a high wage to sit the exam.
+
+Câu 3: "Online courses are flexible, so everyone finishes them." What is wrong?
+A. Flexible courses are usually shorter, so finishing is not the issue.
+B. The claim needs most instead of everyone, which would make it true.
+C. Flexibility helps only those who study at night, not the others.
+D. Flexibility does not give people motivation or time to finish.
+
+Câu 4: "Art, respectively, was popular." Why is this wrong?
+A. Art should be Arts, because subjects are always written plural.
+B. respectively must be the first word of every Task 1 sentence.
+C. popular cannot describe a school subject such as art at all.
+D. respectively needs two or more items matched with figures in order.
+
+Câu 5: "Teachers encourage pupils asking questions." How should it be fixed?
+A. Teachers encourage pupils to ask questions.
+B. Teachers encourage pupils for asking questions.
+C. Teachers encourage that pupils to ask questions.
+D. Teachers encourage to pupils asking questions.
+
+Câu 6: "It was such difficult that many gave up." How should it be fixed?
+A. It was such a difficult that many gave up.
+B. It was too difficult that many gave up.
+C. It was so difficult that many gave up.
+D. It was so difficult as many gave up.
+
+Câu 7: "He is a graduate who has not yet finished his first degree." What is wrong?
+A. A first degree does not count, so he should be called a school-leaver.
+B. He should be called a postgraduate, since his study continues.
+C. A graduate has finished, so he should be called an undergraduate.
+D. The sentence is possible if he has already completed most modules.
+
+Câu 8: "Fees rose and grants fell. This are serious changes." What is the fix?
+A. Such are serious change.
+B. This are a serious change.
+C. Those is serious changes.
+D. These are serious changes.
+
+Câu 9: "The teacher gave me many feedbacks." What is the fix?
+A. The teacher made me a lot of feedback.
+B. The teacher gave me a lot of feedback.
+C. The teacher gave me a lot of feedbacks.
+D. The teacher gave to me many feedback.
+
+Câu 10: "She did many researches and homeworks last week." What is the fix?
+A. She did a lot of research and homework last week.
+B. She did many research and many homework last week.
+C. She did a lot of researches and homework last week.
+D. She made much researches and homeworks last week.
+
+Câu 11: "Clubs build teamwork, so they should replace all academic lessons." What is wrong?
+A. A real benefit does not justify removing everything else.
+B. teamwork is plural, so the verb build should be builds.
+C. Clubs are not activities, so they cannot build anything.
+D. replace must be followed by to instead of a direct object.
+
+Câu 12: "Exactly about 33% chose history." What is wrong?
+A. 33% must always be written as a third.
+B. history needs the article the before it.
+C. Exactly and about contradict each other.
+D. chose should be choose for any chart.
+
+Câu 13: "Higher education is compulsory, so most adults skip it." What is wrong?
+A. If something is compulsory, only adults are allowed to choose it.
+B. If something is compulsory, people are not free to skip it.
+C. The sentence needs Although, since skipping contrasts with cost.
+D. The logic holds if most adults have already completed it.
+
+Câu 14: A candidate stays silent for ten seconds before every answer. What would help most?
+A. a memorised speech that fits every question asked
+B. asking the examiner to answer the question first
+C. speaking much faster once the answer has begun
+D. a short natural phrase while organising the idea
+
+Câu 15: "Learning ends at graduation, so adults need no courses." Which fact most weakens this?
+A. Graduation ceremonies are often held in large public halls.
+B. Many tools used at work did not exist when staff graduated.
+C. University degrees usually take several years to complete.
+D. Some adults enjoy reading novels in their spare evenings.
+
+Câu 16: "She memorised the theory, so she clearly understands it." What is the flaw?
+A. Memorising takes time, so she may have forgotten other subjects.
+B. Theory is less useful than practice, so understanding is irrelevant.
+C. She should have memorised examples too, which would prove it.
+D. Recalling words does not show that she can explain or use them.
+
+Câu 17: A speaker stops to correct every tiny slip. What is the main risk?
+A. Vocabulary marks are removed for using sorry.
+B. Each correction counts as two separate mistakes.
+C. The examiner is not allowed to hear corrections.
+D. Fluency suffers because the flow keeps breaking.
+
+Câu 18: "We accessed the pupils' progress with a short test." Which word is meant?
+A. assisted, because a test is designed to help the examiner
+B. accepted, because a test can only accept or reject progress
+C. assessed, because access means to reach or enter something
+D. addressed, because progress is a place that receives letters
+
+Câu 19: "Not only schools teach facts, but also values." What is the fix?
+A. Schools teach facts not only, but also values.
+B. Schools teach not only facts but also values.
+C. Not only schools teach facts but values as also.
+D. Schools not only teach facts but also they values.
+
+Câu 20: "The lecture of 200 students was a lively two-way tutorial." Why is this odd?
+A. two-way means that the students walked in both directions.
+B. A tutorial is very small, so 200 people cannot be in one.
+C. A lecture must be given online, so no students attend it.
+D. lively describes only animals and cannot describe a class.
+
+## Bài 10. Tìm lỗi (phần 5)
+
+Câu 1: "It is believed that homework to be useful." What is the fix?
+A. Homework is believed to be useful.
+B. It believes that homework is useful.
+C. Homework believes to be useful.
+D. Homework is believed that to be useful.
+
+Câu 2: "One of the problem are large classes." What is the fix?
+A. One of problem are the large classes.
+B. One of the problem is large classes.
+C. One of the problems are large classes.
+D. One of the problems is large classes.
+
+Câu 3: An essay lists five causes and no solution. What is the effect on Task Response?
+A. Part of the question is left unanswered.
+B. The grammar score becomes zero at once.
+C. The essay counts as off topic entirely.
+D. Nothing, since causes include solutions.
+
+Câu 4: "Teaching in small groups, the pupils improved." What is wrong?
+A. small groups is uncountable and cannot follow the word in.
+B. improved must be improving so that both verbs match in form.
+C. It sounds as if the pupils were the ones doing the teaching.
+D. Teaching should be Teach, because the clause opens a sentence.
+
+Câu 5: A talk ends abruptly with "...and yeah." What would improve it?
+A. a short line on why it still matters
+B. a repeat of the whole talk in brief
+C. a list of every other teacher met since
+D. a question asking for the examiner's view
+
+Câu 6: "This time tomorrow I will take my exam, in the middle of it." Which form fits?
+A. would take, because the exam is only imagined and not real
+B. will be taking, because the action will be in progress then
+C. will have taken, because the exam will already be over then
+D. am taking, because the present is used for any future event
+
+Câu 7: "It is a thing." Why is this a poor paraphrase?
+A. thing is a swear word in formal spoken English.
+B. It is must never be used to begin an answer.
+C. A paraphrase has to be longer than one minute.
+D. It gives no use or feature to identify the object.
+
+Câu 8: "Due to the school was far, she left." What is the fix?
+A. Because of the school was far, she left.
+B. Due to the school was so far, she left.
+C. Because the school was far, she left.
+D. Owing to that the school far, she left.
+
+Câu 9: "It is vital that the school provides to all a meal." What is the main problem?
+A. provides to all a meal should be provides all pupils with a meal.
+B. a meal should be meal, since food can never be counted at all.
+C. It is vital must be written as There is vital in formal prose.
+D. that should be omitted, because vital cannot take any clause.
+
+Câu 10: "Teachers should be role models, so they must never make mistakes." What is the flaw?
+A. role models is singular, so must never should be never musts.
+B. so is used only for results in the past, not for obligations.
+C. Showing how to handle a mistake can itself set a good example.
+D. mistakes are done, not made, in any formal English sentence.
+
+Câu 11: "She took a scholarship that she must repay with interest." What is it really?
+A. a grant, because any money for study is given free of charge
+B. a subsidy, because it lowers the price the university charges
+C. a loan, because money that is repaid with interest is borrowed
+D. a salary, because students earn it by attending their classes
+
+Câu 12: "There are pros and cons, which this essay will discuss." Why is this weak for an outweigh question?
+A. It gives a view too early, before the pros have been explained.
+B. It should promise to discuss only the advantages in detail.
+C. It does not say who experiences the pros and the cons.
+D. It does not say which side is heavier.
+
+Câu 13: "Fees account 60% of income." What is the fix?
+A. Fees account for 60% of income.
+B. Fees account to 60% of income.
+C. Fees make for 60% of income.
+D. Fees are accounted 60% of income.
+
+Câu 14: A chart shows forecasts for 2040: "Numbers reached 9 million in 2040." What is the fix?
+A. Numbers have been reaching 9 million in 2040.
+B. Numbers had reached 9 million in the year 2040.
+C. Numbers are projected to reach 9 million in 2040.
+D. Numbers were reached to 9 million by the 2040.
+
+Câu 15: A paragraph on homework ends: "Also, school meals are tasty." What is wrong?
+A. It moves to a new point, so it only needs a linker such as Moreover.
+B. It states an opinion that needs a statistic before it can be used.
+C. It is too short, so it should be developed into two sentences.
+D. It adds an unrelated idea that breaks the paragraph's focus.
+
+Câu 16: "Every students has to wear a uniform." What is the fix?
+A. Every student has to wear a uniform.
+B. All student have to wear a uniform.
+C. Every students have to wear a uniform.
+D. Each of student has to wear a uniform.
+
+Câu 17: "Universities only exist to make students employable." What is the main objection?
+A. employable is a noun and cannot follow the verb make here.
+B. only cannot be used together with a plural subject in essays.
+C. Study also serves research, citizenship and personal growth.
+D. Universities is plural, so exist should be written as exists.
+
+Câu 18: "Every school got the same budget, so every pupil had the same chance." What is ignored?
+A. Pupils and areas begin with very different needs and resources.
+B. Budgets change every year, so the comparison cannot be made.
+C. Equal budgets are fair only if schools have the same number of staff.
+D. The claim is right for money but wrong for the length of lessons.
+
+Câu 19: "The government's economical policy cut school funding." What is the fix?
+A. The government's economically policy cut school funding.
+B. The government's economic policy cut school funding.
+C. The government's economy policy cut the school funding.
+D. The government's economics policy cut school funding.
+
+Câu 20: "Awareness of the issue has raised." What is the fix?
+A. Awareness of the issue has arisen up.
+B. Awareness of the issue has been rise.
+C. Awareness of the issue has risen.
+D. Awareness of the issue has raising.
+
+## Bài 11. Vận dụng chủ đề mới (phần 1)
+
+Câu 1: Transport topic: "Trains are fast. ___, tickets are costly."
+A. In other words
+B. For instance
+C. That said
+D. Therefore
+
+Câu 2: Work topic: which sentence is about intrinsic motivation?
+A. She stays late because a bonus depends on the result.
+B. She stays late because solving the problem is satisfying.
+C. She stays late because her manager checks the clock.
+D. She stays late because overtime is paid at a higher rate.
+
+Câu 3: Public health topic: state an unlikely assumption. Which sentence is correct?
+A. If fruit had been free, people might eat more of it now then.
+B. If fruit was free tomorrow, people will eat more of it.
+C. If fruit were free, people might eat considerably more of it.
+D. If fruit would be free, people might eat more of it.
+
+Câu 4: A paragraph covers: exercise reduces obesity, improves sleep and lowers stress. Which topic sentence fits?
+A. Stress is a serious problem for people of all ages.
+B. Daily physical activity benefits both body and mind.
+C. Daily physical activity is the best way to lose weight.
+D. Schools need more money to build new sports facilities.
+
+Câu 5: Environment topic: which sentence is correct?
+A. As sea levels raise, governments must rise flood barriers.
+B. As sea levels rise, governments must raise flood barriers.
+C. As sea levels are risen, governments must raise flood barriers.
+D. As sea levels rise, governments must arise flood barriers.
+
+Câu 6: Transport topic, position: FOR free buses. Which sentence concedes and then rebuts in the right direction?
+A. While it is costly, the price would also be a burden on the city.
+B. While it is popular, many people already enjoy travelling by bus.
+C. While it cuts traffic, the cost to taxpayers would be considerable.
+D. While it is costly, the savings from less congestion may offset this.
+
+Câu 7: "Describe a skill you learnt." Which sentence moves naturally into your feelings about it?
+A. Looking back, what I'm proudest of is that I didn't give up.
+B. In conclusion, this essay has described one of my skills.
+C. The skill is cooking, which is a skill that people have.
+D. Secondly, the feeling. I will now talk about my feeling.
+
+Câu 8: Healthcare topic: which sentence uses prohibitive correctly?
+A. The prohibited price of the drug puts it out of reach of many.
+B. The prohibitive drug price allows many patients to buy it.
+C. The prohibitive price of the drug puts it out of reach of many.
+D. The prohibitive quality of the drug makes it popular with many.
+
+Câu 9: "Do you prefer mornings or evenings?" Which answer fits this type of question?
+A. Mornings and evenings are two parts of every single day.
+B. I woke up quite early this morning to catch a bus.
+C. Evenings, definitely. My mind only wakes up after lunch.
+D. Yes, I do. I prefer it very much indeed, to be honest.
+
+Câu 10: Driving test topic: which sentence gives a drawback of testing only once?
+A. One test encourages learners to practise before the day.
+B. One test is cheap to run and simple for examiners to mark.
+C. One test may not reflect how a person usually drives.
+D. One test gives every candidate exactly the same conditions.
+
+Câu 11: Environment topic: the idea is "plastic waste has never been as high as now". Which sentence is correct?
+A. Never before have there been so much plastic waste.
+B. Never before there has been so much plastic waste.
+C. Never before has been there so much plastic waste.
+D. Never before has there been so much plastic waste.
+
+Câu 12: Recycling topic: after "Households are asked to sort their waste.", choose the best next sentence.
+A. Busy families, however, are found in many large cities.
+B. Such sorting, however, takes time that busy families lack.
+C. Time is something that busy families often do not have.
+D. Waste has been produced by people for thousands of years.
+
+Câu 13: Technology topic: which sentence is cautious but still takes a position?
+A. For many users, heavy phone use is likely to disrupt sleep.
+B. Phone use destroys the sleep of every person who owns one.
+C. It is a fact that phones are the only cause of poor sleep.
+D. Some people might say that phones could maybe affect things.
+
+Câu 14: Transport topic: traffic jams happen because parents drive children to school. Which solution fits?
+A. safe school buses on the busiest residential routes
+B. a new car park built right beside each school gate
+C. longer lunch breaks for primary school teachers
+D. higher bus fares during the morning rush hour
+
+Câu 15: Shopping topic: which sentence uses whereas correctly?
+A. Online shops open all night, whereas most high-street stores close.
+B. Online shops open all night, whereas customers can buy at midnight.
+C. Whereas online shops open all night, so people like them.
+D. Online shops open all night, whereas this is very convenient.
+
+Câu 16: Cities topic: "Cities grow fast, and this strains housing." Which nominalised version is correct?
+A. Rapidly urban growth places a strain on housing.
+B. Rapid urban growth places a strain on housing.
+C. Rapid urban growing places a strain on housing.
+D. Rapid urban growth places a strain to housing.
+
+Câu 17: Health topic: which sentence uses literacy sensibly in its wider sense?
+A. Health literacy helps patients recover without any medicine.
+B. Health literacy helps patients understand and act on advice.
+C. Health literacy means patients can read very long novels.
+D. Health literacy helps patients to the understanding of advice.
+
+Câu 18: Budget topic: spending on books fell from 8 million to 4 million. Which sentence is correct?
+A. Spending on books fell to 8 million.
+B. Spending on books fell by 8 million.
+C. Spending on books halved.
+D. Spending on books doubled.
+
+Câu 19: Work topic: praise a manager who is consistent but listens. Which word fits?
+A. firm
+B. bossy
+C. inflexible
+D. stubborn
+
+Câu 20: Recruitment topic: which sentence clearly separates qualifications from ability?
+A. Some firms now test what applicants can do, not just what they hold.
+B. Some firms now test whether applicants attended a good university.
+C. Some firms now prefer applicants with several degrees and diplomas.
+D. Some firms now test the degrees that applicants have been awarded.
+
+## Bài 12. Vận dụng chủ đề mới (phần 2)
+
+Câu 1: Museum visitors went 30 → 10 → 25 (thousand). Which sentence is correct?
+A. Visitor numbers soared before collapsing at the end.
+B. Visitor numbers recovered partially after a steep fall.
+C. Visitor numbers recovered fully after a steep fall.
+D. Visitor numbers declined steadily over the whole period.
+
+Câu 2: Gym topic: which sentence gives a suitable solution for people who quit halfway?
+A. A higher joining fee could stop people from ever starting.
+B. Many members give up within the first couple of months.
+C. A buddy system could help new members stay the course.
+D. Closing early could leave members with more free time.
+
+Câu 3: Income topic: two groups' pay rose from 10 and 20 to 20 and 40. Which sentence is correct?
+A. Both doubled, so the absolute gap grew from 10 to 20.
+B. Both rose by 10, so the absolute gap stayed the same.
+C. Only the higher group doubled, so the gap grew to 20.
+D. Both doubled, so the absolute gap stayed at exactly 10.
+
+Câu 4: Topic: "Tourism harms local cultures." Which paraphrase is most accurate?
+A. Some contend that local cultures are harmful to foreign visitors.
+B. Some contend that tourism brings money to host communities.
+C. Some contend that visitors can erode the traditions of host communities.
+D. Some contend that visitors always destroy every culture they see.
+
+Câu 5: Work topic: which sentence correctly criticises hand-holding training?
+A. Spoon-feeding to new staff may leave them unable to solve.
+B. Spoon-feeding new staff may leave them unable to solve problems.
+C. Spoon-feeding new staff may help them to solve problems alone.
+D. Spoon-fed new staff may leave training them unable to solve.
+
+Câu 6: Health topic: many villages have no doctor. Which sentence addresses that gap?
+A. Video clinics could bridge the gap from villages with city care.
+B. Video clinics could widen the gap between villages and city care.
+C. Video clinics could bridge the gap between doctors and hospitals.
+D. Video clinics could bridge the gap between villages and city care.
+
+Câu 7: Careers topic: which sentence is correct?
+A. Facing by rising costs, many graduates delay further study.
+B. Faced with rising costs, further study is delayed by many.
+C. Faced with rising costs, many graduates delay further study.
+D. Faced with rising costs, the delay affects many graduates.
+
+Câu 8: Health topic: which sentence uses boost most naturally?
+A. Regular exercise can boost older people's loneliness.
+B. Regular exercise can boost to older people's confidence.
+C. Regular exercise can boost older people's confidence.
+D. Regular exercise can boost older people's risk of falls.
+
+Câu 9: Sport topic: which sentence is correct?
+A. Athletes who resist with training often see late gains.
+B. Athletes who insist with training often see late gains.
+C. Athletes who persist training of often see late gains.
+D. Athletes who persist with training often see late gains.
+
+Câu 10: Sport topic: which sentence correctly says training builds self-discipline?
+A. Obeying a coach's whistle shows that athletes cannot choose.
+B. Being punished for lateness proves athletes are self-reliant.
+C. Training in a team means athletes never need to decide.
+D. Training alone at dawn can teach athletes to manage themselves.
+
+Câu 11: School election topic: which sentence keeps the meaning "compulsory"?
+A. Voting in school council elections should be optional.
+B. Voting in school council elections should be permitted.
+C. Voting in school council elections should be compulsory.
+D. Voting in school council elections should be encouraged.
+
+Câu 12: Speaking topic: "Why do people learn languages?" Which personal example matches the reason "for work"?
+A. My aunt studied Korean to deal with her firm's clients.
+B. My aunt studied Korean because she loves their dramas.
+C. Lots of people in the world study various languages.
+D. My aunt says that Korean is a very interesting language.
+
+Câu 13: Health topic: many people join a fitness class and then quit. Which sentence is correct?
+A. Many people attend fitness classes but never go to any of them.
+B. Many people enrol fitness classes but soon stop attending.
+C. Many people stop enrolling after they attend on fitness classes.
+D. Many people enrol on fitness classes but soon stop attending.
+
+Câu 14: Personal finance topic: which sentence means "make finance part of the school programme"?
+A. Money management should be revised from the school curriculum.
+B. Money management should be built into the school curriculum.
+C. The school curriculum should be built into money management.
+D. Money management should be built into the school timetable bell.
+
+Câu 15: Topic: "Few young people read newspapers." Which paraphrase is correct?
+A. Young people read a few newspapers every day.
+B. Newspaper reading is fairly common among the young.
+C. Newspaper reading is uncommon among the young.
+D. No young people ever read newspapers these days.
+
+Câu 16: Technology topic: the idea is "every phone stores private data". Which sentence is correct?
+A. Phones which hold private data should be protected.
+B. Phones, which hold private data, should be protected.
+C. Phones, which holds private data, should be protected.
+D. Phones, that hold private data, should be protected.
+
+Câu 17: Parks topic. Point: "Parks improve mental health." Which example supports it?
+A. A family living near a park may see the value of its home rise.
+B. An office worker who walks there at lunch may return visibly calmer.
+C. A park with mature trees can lower summer temperatures nearby.
+D. A city that builds parks may attract more tourists and investors.
+
+Câu 18: Energy saving topic: which sentence gives a short-term benefit?
+A. Future generations would inherit cleaner air and water.
+B. Households would see lower bills within a month or two.
+C. The climate would be more stable by the end of the century.
+D. The economy would slowly shift towards new industries.
+
+Câu 19: "Should schools ban phones?" Which answer has a position, a reason and an exception?
+A. Mostly, since they distract; though older pupils might use them in research.
+B. It depends on many things, and there are many things to consider.
+C. Yes, they should, because they should not be allowed in schools.
+D. Phones are now extremely common among pupils in schools around the world.
+
+Câu 20: Zoo topic, position: "acceptable only for conservation". Which sentence is correct?
+A. Zoos are never justified, whatever purpose they may serve.
+B. Zoos are justified only where they help species survive.
+C. Zoos are justified because families enjoy visiting them.
+D. Zoos have both supporters and critics around the world.
+
+## Bài 13. Vận dụng chủ đề mới (phần 3)
+
+Câu 1: Energy topic: which sentence is correct?
+A. Gas made of a third of supply.
+B. Gas consisted a third of supply.
+C. Gas made up a third of supply.
+D. Gas was made up a third supply.
+
+Câu 2: Economy topic: which sentence uses grant and loan correctly?
+A. The farm got a grant with interest and a free loan to keep.
+B. The farm granted a loan from the bank and borrowed a gift.
+C. The farm got a grant it keeps and a loan it must repay.
+D. The farm got a grant it must repay and a loan it keeps.
+
+Câu 3: Work topic: which sentence is correct?
+A. A mentor learnt the system to me, and I studied it fast.
+B. A mentor taught to me the system, and I knew it slowly.
+C. A mentor learnt me the system, and I taught it quickly.
+D. A mentor taught me the system, and I learnt it quickly.
+
+Câu 4: "My cold went after I took vitamin C, so vitamin C cured it." Which statement avoids this error with another remedy?
+A. Every person who drinks tea will recover from any cold.
+B. I felt better after the tea, so the tea cured my cold.
+C. I felt better after the tea, but rest may have done it.
+D. I drank the tea on Monday, and on Monday I drank tea.
+
+Câu 5: Health topic: which sentence has no error?
+A. Many visits were cancelled because staff's illness.
+B. Many visits were cancelled due to staff were ill.
+C. Many visits were cancelled because of staff illness.
+D. Many visits were cancelled owing that staff were ill.
+
+Câu 6: Environment topic: choose the well-formed sentence.
+A. One of main causes of the smog are heavy traffics.
+B. One of the main cause of smog are heavy traffic.
+C. One from the main causes of smog is heavy traffic.
+D. One of the main causes of smog is heavy traffic.
+
+Câu 7: Which health sentence is grammatically sound?
+A. Doctors recommend him taking to more rest.
+B. Doctors recommend him that he takes more rest.
+C. Doctors recommend that he to take more rest.
+D. Doctors recommend that he take more rest.
+
+Câu 8: Health topic: which outline fits "Some favour prevention, others treatment. Discuss."?
+A. case for prevention; case for treatment; which I favour and why
+B. definition of health; history of hospitals; a short summary
+C. causes of disease; effects of disease; solutions to disease
+D. three benefits of prevention; three more benefits of prevention
+
+Câu 9: Technology topic: which second sentence links best after "Many apps reward daily streaks."?
+A. Apps are used on phones and tablets.
+B. This design keeps users coming back.
+C. A design is a plan for making things.
+D. They were users who come back daily.
+
+Câu 10: Health topic: which sentence means "she gave up smoking"?
+A. She stopped to smoke last year.
+B. She stopped smoking last year.
+C. She stopped for smoking last year.
+D. She remembered to stop and smoke.
+
+Câu 11: Travel topic: which sentence is correct?
+A. The desk gives a useful information and helps with a luggage.
+B. The desk gives many information and helps with many luggage.
+C. The desk gives useful informations and helps with luggages.
+D. The desk gives useful information and helps with luggage.
+
+Câu 12: Health topic: which sentence uses "primary", as a level of service, correctly?
+A. Secondary care is for pupils who are at secondary school.
+B. Primary care is the first contact; hospitals handle complex cases.
+C. Primary care is the last resort after every hospital has failed.
+D. Tertiary care is the first place people go with a mild cold.
+
+Câu 13: Environment topic: which example shows positive peer influence?
+A. A street starts sorting waste after neighbours begin doing so.
+B. A company paints all of its delivery lorries a bright green.
+C. A city fines households that put glass in the wrong bin.
+D. A family throws everything into one bin as they always did.
+
+Câu 14: The task asks whether the advantages of remote work outweigh the disadvantages. Which thesis answers it?
+A. The loss of contact is real, but the saved time matters more.
+B. Remote work has benefits, and it also has some drawbacks.
+C. Remote work has grown quickly in many industries recently.
+D. Companies should decide for themselves where staff work.
+
+Câu 15: Health topic: which sentence is correct?
+A. Warnings may deter people from smoking indoors.
+B. Warnings may deter to people from the indoor smoke.
+C. Warnings may deter people not smoking indoors at all.
+D. Warnings may deter people to smoke inside buildings.
+
+Câu 16: Pick the accurate sentence about a health issue.
+A. Patients should make an effort and make exercises.
+B. Patients should do an effort and make some exercise.
+C. Patients should give an effort and do an exercise.
+D. Patients should make an effort and do some exercise.
+
+Câu 17: City topic: which policy punishes many people for what only a few do?
+A. asking volunteers to help clean the park once a month
+B. fining the visitors who are seen leaving litter in a park
+C. closing a park to all because a few visitors leave litter
+D. adding bins at the places where most litter is dropped
+
+Câu 18: Environment topic: which sentence belongs in a paragraph on recycling costs?
+A. Sorting plants are expensive to build and to staff.
+B. Solar panels have become cheaper in recent years.
+C. Rainforests are home to a great many kinds of birds.
+D. Some cities have introduced bicycle lanes downtown.
+
+Câu 19: Technology topic: which sentence uses inversion correctly?
+A. Not only it saves time, but does it also cut errors.
+B. Not only it does save time, but also cutting errors.
+C. Not only saves it time, but it also is cutting errors.
+D. Not only does it save time, but it also cuts errors.
+
+Câu 20: You forget "vaccine". Which description works?
+A. something with a name that begins with a letter v
+B. an injection that helps the body resist a disease
+C. the stuff you get when you go to a certain place
+D. a medical thing that is used by some of the doctors
+
+Câu 21: Transport topic: which sentence is correct?
+A. Cities could widen pavements rather that roads.
+B. Cities could widen pavements more as the roads.
+C. Cities could widen pavements instead than roads.
+D. Cities could widen pavements rather than roads.
+
+## Bài 14. Vận dụng chủ đề mới (phần 4)
+
+Câu 1: Work topic: which sentence shows what an extracurricular role can prove?
+A. Running a club shows an employer you can organise people.
+B. Running a club shows an employer you attended every lesson.
+C. Running a club is something that students may do after class.
+D. Running a club proves you will never make a mistake at work.
+
+Câu 2: Which work sentence is grammatically sound?
+A. Each of manager has a different style of it.
+B. Every of the managers has a different style.
+C. Each of the managers has a different style.
+D. Each of the managers have a different style.
+
+Câu 3: City topic: which sentence is correct?
+A. Rents are so high that young workers move away.
+B. Rents are too high that young workers move away.
+C. Rents are so a high that young workers move away.
+D. Rents are such high that young workers move away.
+
+Câu 4: Media topic: which argument wrongly treats popularity as proof?
+A. The story cites a report that readers can look up.
+B. The story was shared widely, but it is still unchecked.
+C. The story has a million shares, so it must be true.
+D. The story is popular, which is why it needs checking.
+
+Câu 5: Economy topic: which argument generalises from a single case?
+A. Online sales rose in several regions, so demand may be changing.
+B. Some shops thrived online, while others lost their customers.
+C. A survey of many shops found mixed results from selling online.
+D. A shop next door thrived after moving online, so all shops will.
+
+Câu 6: Work topic: which sentence has no error?
+A. She is working there since three years until now.
+B. She worked there since three years and still does.
+C. She has worked there for three years and still does.
+D. She works there for three years and she still does.
+
+Câu 7: "How has shopping changed?" Which answer contrasts the past with the present?
+A. I usually shop on Saturdays with my mother near our house.
+B. Shopping is when you exchange money for goods that you want.
+C. People once carried cash, whereas now many just tap a card.
+D. Shops are open, shops are closed, and shops sell all things.
+
+Câu 8: Transport topic: which sentence correctly separates sitting a test from succeeding in it?
+A. He made the driving test twice and won it the second time.
+B. He took the driving test twice and passed the second time.
+C. He gave the driving test twice and succeeded it the second time.
+D. He passed the driving test twice and took it the second time.
+
+Câu 9: Technology topic: which sentence is correct?
+A. The device has able to store a whole library.
+B. The device is capable to store a whole library.
+C. The device is capable of storing a whole library.
+D. The device is able of storing the whole library.
+
+Câu 10: Which technology sentence is grammatically sound?
+A. In ten years many of us will have learn with AI tutors.
+B. In ten years many of us will be learning with AI tutors.
+C. In ten years many of us will learning with AI tutors.
+D. In ten years many of us are learnt by the AI tutors.
+
+Câu 11: Health topic: choose the well-formed sentence.
+A. The drug is neither cheap or easy to obtain.
+B. The drug is either cheap nor it is easy to get.
+C. The drug is not neither cheap nor easy to get.
+D. The drug is neither cheap nor easy to obtain.
+
+Câu 12: Work topic: which comment is the most useful feedback?
+A. The chart is bad and you should try to do a better one.
+B. The chart was made by you on Monday in the small office.
+C. The chart is clear; add the units so readers can compare.
+D. The chart is fine; it is a chart and it looks like a chart.
+
+Câu 13: Technology topic: choose the well-formed sentence.
+A. We use to own one phone, and we would to share it at night.
+B. We used to own one phone, and we would share it each evening.
+C. We were used to own one phone, which we would sharing it.
+D. We would own one phone, and we are used to share it nightly.
+
+Câu 14: Work topic: choose the well-formed sentence.
+A. The new tool enables that staff work at home.
+B. The new tool allows staff to work from home.
+C. The new tool allows staff work from the home.
+D. The new tool makes staff to work from home.
+
+Câu 15: In a job interview, you need a moment to think. Which reply buys time and still moves into an answer?
+A. Good question. The example that comes to mind is last year.
+B. Please repeat it five times so that I can write it all down.
+C. I do not know, and I would rather not try to think about it.
+D. Question. Answer. I am now going to give you the answer.
+
+Câu 16: Which environment sentence is grammatically sound?
+A. Planted along roads, the heat is reduced by trees.
+B. Planted along roads, trees can reduce heat.
+C. Planting along roads, trees can reduce heat.
+D. Being plant along roads, trees can reduce the heat.
+
+Câu 17: Data: spending was 2.1 million, then 3.9 million. Which is best?
+A. It rose by half.
+B. It more than doubled.
+C. It roughly tripled.
+D. It nearly doubled.
+
+Câu 18: Population data from 2000 to today: which is correct?
+A. The total is grown since the 2000.
+B. The total grew since 2000 to now.
+C. The total will grow since 2000.
+D. The total has grown since 2000.
+
+Câu 19: Society topic: which thesis treats both routes fairly?
+A. Both routes deserve funding because economies need each.
+B. Both routes exist and are found in a lot of countries.
+C. Academic routes matter, while trades are a last resort.
+D. Trades matter, so universities should be closed down.
+
+Câu 20: Health topic: which sentence uses assess correctly?
+A. A nurse will assess your condition before choosing a treatment.
+B. A nurse will access your condition before assessing the ward.
+C. A nurse will assessment your condition before any treatment.
+D. A nurse will assess to your condition before the treatment.
+
+## Bài 15. Vận dụng chủ đề mới (phần 5)
+
+Câu 1: Health topic: which sentence says that a good habit helps only up to a point?
+A. Exercise harms everyone, so nobody should ever try any of it.
+B. Exercise is a way of moving the body that many people know.
+C. Exercise helps, but training daily without rest can cause harm.
+D. Exercise helps, so training without any rest helps far more.
+
+Câu 2: Work topic: which sentence applies "flexibility needs discipline"?
+A. Home working is flexible because it has a lot of flexibility.
+B. Home working frees your hours, so there is nothing to manage.
+C. Home working frees your hours but demands that you manage them.
+D. Home working is work that is done in the employee's own home.
+
+Câu 3: Work topic: which event is closest to a seminar?
+A. an employee reading safety rules alone at her own desk
+B. eight staff debating a report that all of them have read
+C. a director addressing four hundred staff without questions
+D. a company emailing the same notice to every department
+
+Câu 4: Technology topic: which sentence links change to lifelong learning?
+A. Software was learnt once, so no worker ever needs more.
+B. Software changes so fast that workers must keep retraining.
+C. Software changes, and workers also change their own desks.
+D. Software is used by workers in offices and in many factories.
+
+Câu 5: Traffic topic: which plan answers "Why is traffic worse? How can it be eased?"
+A. more cars and poor buses; a history of the motor car
+B. buses are slow; trains are slow; bicycles are slow too
+C. I agree it is worse; I also agree it should be eased
+D. more cars and poor buses; better buses and road pricing
+
+Câu 6: Work topic: which collocation is right?
+A. New staff earn an experience at job.
+B. New staff make experiences in the job.
+C. New staff win experience on the job.
+D. New staff gain experience on the job.
+
+Câu 7: Technology topic: which sentence shows that reproducing something is not the same as mastering it?
+A. Copying code from a site means you can certainly write it.
+B. Copying code from a site does not mean you can write it.
+C. Writing code is popular, and copying it is popular too.
+D. Code can be copied from many sites by using a keyboard.
+
+Câu 8: Family topic: which sentence shows adults teaching by example rather than by instruction?
+A. Parents who lecture on reading may never open any book.
+B. Parents who read may pass the habit on without a lecture.
+C. Parents are adults who have children living at their home.
+D. Parents should read because reading is a thing to be read.
+
+Câu 9: Work topic: which sentence gives a balanced view of women-only networks?
+A. They can build confidence, and they also make people confident.
+B. They are useless, since every office already has men and women.
+C. They are networks that only women are able to join at work.
+D. They can build confidence, though they should not replace mixed ones.
+
+Câu 10: Economy topic: which sentence is correct?
+A. The sector is expected to grow next year.
+B. The sector expects to be grown next year.
+C. It is expected the sector to grow next year.
+D. The sector is expected that it grows next year.
+
+Câu 11: Work topic: which sentence uses "graduates" and "undergraduates" correctly?
+A. The firm hires postgraduates who never attended university.
+B. The firm hires graduates and gives internships to undergraduates.
+C. The firm hires pupils who have completed a doctoral degree.
+D. The firm hires undergraduates who finished degrees long ago.
+
+Câu 12: For "Describe a journey", which ending shows why the journey still matters today?
+A. There are many journeys that people make every year.
+B. A journey is travel from one place to another place.
+C. The journey has now ended and so has my description.
+D. I still take that road when I need to clear my head.
+
+Câu 13: Giving a work presentation, you misstate a figure. What is best?
+A. Blame the slide and refuse to give any more figures.
+B. Apologise at length and begin the talk once more.
+C. Say nothing and hope that nobody has noticed it.
+D. Say "sorry, fifteen, not fifty" and carry on.
+
+Câu 14: Sport topic: which claim ignores that the group was chosen for the very quality being measured?
+A. Some players are faster than others when a season begins.
+B. Elite club players run faster, so the club makes people fast.
+C. Players who train more may tire less in the second half.
+D. The club recruits fast players and then trains them hard.
+
+Câu 15: Health topic: which sentence uses "fee" and "fine" correctly?
+A. The clinic charges a fee, and fines patients who miss visits.
+B. The clinic charges a fare, and fines the doctors' salaries.
+C. The clinic charges a tuition for every visit a patient makes.
+D. The clinic charges a fine, and fees patients who miss visits.
+
+Câu 16: Transport topic: choose the well-formed sentence.
+A. Cars carried respectively 60% of the commuters in the city.
+B. Cars and buses carried 60% and 25% of commuters respectively.
+C. Cars and buses respectively carried commuters of the city.
+D. Cars and buses carried 60% of commuters and respectively.
+
+Câu 17: Health topic: which policy reflects equity?
+A. exactly one nurse in every district of any size
+B. fewer nurses wherever patients are hardest to reach
+C. a single fee charged to all patients for each visit
+D. more nurses in areas where illness is most common
+
+Câu 18: Family topic: which sentence is right?
+A. Grandparents helped rise the children while costs raised.
+B. Grandparents helped arise the children while costs rose.
+C. Grandparents helped raise the children while costs raised.
+D. Grandparents helped raise the children while costs rose.
+
+Câu 19: Society topic: which thesis balances jobs and wider learning?
+A. Degrees should prepare people for work without being only that.
+B. Degrees should prepare people for work and for nothing besides.
+C. Degrees are things that universities give to their students.
+D. Degrees have no link to work, so employers should ignore them.
+
+Câu 20: Transport topic: which sentence uses both words correctly?
+A. Small cars are economically and may ease economy strain.
+B. Small cars are economical and may ease economic strain.
+C. Small cars are economic and may ease economical strain.
+D. Small cars are economy and may ease the economics strain.

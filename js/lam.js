@@ -1,4 +1,5 @@
 // Màn làm bài và kết quả.
+import { glyph } from './icons.js';
 import { get } from './caidat.js';
 import { grade, rightAnswer, toneMarks, norm } from './cham.js';
 import { markdown, esc } from './md.js';
@@ -44,7 +45,7 @@ function tick() {
 
 // Khối nghe: nút phát, ba tốc độ.
 const RATES = [['0.6', 'Chậm'], ['0.85', 'Vừa'], ['1.1', 'Nhanh']];
-const listenBox = () => `<div class="listen"><button class="play" aria-label="Nghe"><span></span><span></span><span></span><b>▶ Nghe</b></button>
+const listenBox = () => `<div class="listen"><button class="play" aria-label="Nghe"><span></span><span></span><span></span><b>${glyph('phat')}</b></button>
   <div class="chips rates">${RATES.map(([v, t]) => `<button class="chip ${get('tocdo') === v ? 'on' : ''}" data-rate="${v}">${t}</button>`).join('')}</div><p class="hint say-note"></p></div>`;
 
 function play(q) {
@@ -57,7 +58,7 @@ function play(q) {
   });
 }
 
-const bar = () => `<header class="top"><a class="key" href="${state.back}" aria-label="Thoát">✕</a>
+const bar = () => `<header class="top"><a class="key" href="${state.back}" aria-label="Thoát">${glyph('dong')}</a>
   <div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="${state.qs.length}" aria-valuenow="${state.at}"><b style="width:${(state.at / state.qs.length) * 100}%"></b></div>
   <span class="count">${state.at + 1}/${state.qs.length}</span>${state.end ? `<span class="clock" role="timer">${clockText()}</span>` : ''}</header>`;
 
@@ -96,8 +97,8 @@ function question() {
       ${multi ? '<p class="hint">Chọn nhiều đáp án</p>' : ''}
       ${q.listen ? listenBox() : ''}
       <div class="answers">${body}</div>
-      <div class="feedback" aria-live="polite"></div>
-      <button class="big" id="main">${q.kind === 'mau' ? 'Xem đáp án mẫu' : 'Trả lời'}</button>
+      <div class="foot"><div class="feedback" aria-live="polite"></div>
+      <button class="big" id="main">${q.kind === 'mau' ? 'Xem đáp án mẫu' : 'Trả lời'}</button></div>
     </section></div>`;
 
   const $ = (s) => [...state.box.querySelectorAll(s)];
@@ -129,7 +130,6 @@ function question() {
       $('.rates button').forEach((x) => x.classList.toggle('on', x === b));
       play(q);
     }));
-    if (get('tudoc') === 'bat') play(q);
   }
   $('#main')[0].addEventListener('click', submit);
   scrollTo(0, 0);
@@ -266,7 +266,7 @@ function submit() {
   }
   if (q.listen) feedback.insertAdjacentHTML('beforeend', `<p class="transcript"><small>Bạn vừa nghe:</small> ${esc(q.listen.text)}</p>`);
   // chữ Hán trong đáp án thì mời viết lại cho nhớ
-  const han = scored && q.kind === 'fill' && q.blanks.map((b) => b[0]).join('').match(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]+/u)?.[0];
+  const han = get('tieng') === 'Trung' && scored && q.kind === 'fill' && q.blanks.map((b) => b[0]).join('').match(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]+/u)?.[0];
   if (han) {
     feedback.insertAdjacentHTML('beforeend', '<button class="chip pen">✍ Tập viết chữ này</button>');
     feedback.querySelector('.pen').addEventListener('click', () => openPad(han));
@@ -292,7 +292,7 @@ function result() {
   const stars = !scored.length ? 0 : ratio >= 0.9 ? 3 : ratio >= 0.7 ? 2 : ratio >= 0.4 ? 1 : 0;
   const wrong = scored.filter((d) => !d.ok);
   const given = (d) => (d.q.kind === 'match' ? d.given : d.q.kind === 'tf' ? (d.given === 'Đ' ? 'Đúng' : 'Sai') : d.given.join(d.q.kind === 'mc' ? ', ' : d.q.kind === 'order' ? (d.q.options ? ' – ' : ' ') : ' · '));
-  state.box.innerHTML = `<header class="top"><a class="key" href="${state.back}" aria-label="Thoát">✕</a><h1>Kết quả</h1><span class="key ghost"></span></header>
+  state.box.innerHTML = `<header class="top"><a class="key" href="${state.back}" aria-label="Thoát">${glyph('dong')}</a><h1>Kết quả</h1><span class="key ghost"></span></header>
     <section class="card score">
       ${state.timeUp ? `<p class="bad">Hết giờ, còn ${state.timeUp} câu chưa làm.</p>` : ''}
       ${scored.length ? `<div class="stars" aria-label="${stars} trên 3 sao">${[1, 2, 3].map((n) => `<span class="${n <= stars ? 'lit' : ''}" style="--i:${n}">★</span>`).join('')}</div>

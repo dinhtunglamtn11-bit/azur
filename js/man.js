@@ -1,4 +1,5 @@
 // Các màn Ôn lại, Xu, Thống kê (dựng nội dung và gắn nút).
+import { glyph } from './icons.js';
 import { XU, NHO } from './cauhinh.js';
 import { rightAnswer } from './cham.js';
 import { esc } from './md.js';
@@ -11,7 +12,7 @@ import { PLAN_KEY } from './sanh.js';
 import { balance, transfer, refund, day } from './xu.js';
 import { stats, backup, readBackup } from './thongke.js';
 
-const head = (title) => `<header class="top"><a class="key" href="#/" aria-label="Quay lại">◀</a><h1>${title}</h1><a class="key" href="#/caidat" aria-label="Cài đặt">⚙</a></header>`;
+const head = (title) => `<header class="top"><a class="key" href="#/" aria-label="Quay lại">${glyph('lui')}</a><h1>${title}</h1><a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>`;
 const when = (at) => new Date(at).toLocaleString('vi-VN', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
 const percent = (t) => (t.n ? Math.round((t.ok / t.n) * 100) : 0);
 const KIND = { mc: 'Trắc nghiệm', tf: 'Đúng/sai', fill: 'Điền, viết', order: 'Sắp xếp', match: 'Nối', nghe: 'Nghe', viet: 'Tập viết chữ' };

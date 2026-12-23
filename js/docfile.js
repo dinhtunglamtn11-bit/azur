@@ -173,6 +173,12 @@ export function sectionType(title, items) {
 
 // Ghép đề với lời giải của cùng một bộ. files: [{name, text}]
 export function parseDeck(files) {
+  // file .json đã ghi sẵn từng câu kèm cách chấm, khỏi phải đoán từ chữ
+  const ready = files.filter((f) => f.name.endsWith('.json')).flatMap((f) => JSON.parse(f.text).sections.map((s) => ({
+    ...s, file: f.name, line: 1, qs: s.items.map(({ q, ...item }) => ({ item, q })),
+  })));
+  for (const s of ready) { for (const x of s.qs) x.section = s; s.items = s.qs.map((x) => x.item); }
+  if (ready.length) return { sections: ready, errors: [] };
   const all = files.flatMap((f) => splitSections(f.text, f.name));
   const answers = new Map(all.filter((s) => s.answer).map((s) => [s.key, s]));
   const errors = [];

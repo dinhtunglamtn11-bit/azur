@@ -19,7 +19,7 @@ export function spokenPassage(passage) {
 
 export function fromSection(section) {
   const out = [];
-  for (const entry of questionsOf(section)) {
+  for (const entry of section.qs || questionsOf(section)) {
     const { item, q } = entry;
     if (item.listen) {
       if (q.kind !== 'mau') out.push({ ...entry, q: { ...q, listen: { text: item.listen, lang: langOf(item.listen), type: 'doan' } } });

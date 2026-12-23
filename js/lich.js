@@ -28,21 +28,28 @@ export function mastery(rows) {
 // Các ngày có học trước hôm nay, cũ trước.
 export const studyDays = (rows, today) => [...new Set(rows.filter(study).map((r) => day(r.at)))].filter((d) => d < today).sort();
 
-// Vị trí trong vòng 30 ngày: ngày 32 quay lại như ngày 2.
-export const position = (n) => (n < 2 ? 1 : ((n - 2) % 30) + 2);
+// 'YYYYMMDD' → số năm, tháng, ngày và ngày cuối của tháng đó.
+export function monthOf(today) {
+  const y = +today.slice(0, 4), m = +today.slice(4, 6), d = +today.slice(6);
+  return { y, m, d, last: new Date(y, m, 0).getDate() };
+}
+
+// Các bài ra vào ngày d của một tháng có `last` ngày.
+export const levelsOn = (d, last) => BAI.filter((b) => (b.cuoi ? d === last : b.khi.includes(d)));
 
 // 3 từ của ngày học thứ n.
 export const wordsOfDay = (words, n) => words.slice((n - 1) * TU_MOI_NGAY, n * TU_MOI_NGAY);
 
 const shuffle = (a, rand) => a.map((x) => [rand(), x]).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
 
-// saved: câu đã lưu; words: toàn bộ từ của ngày theo thứ tự. Trả { n, p, tests }.
+// Bài nào ra hôm nay là theo ngày trên lịch. saved: câu đã lưu; words: toàn bộ từ của ngày theo thứ tự. Trả { n, tests }.
+// n là số ngày đã học tính cả hôm nay: chưa học ngày nào thì chưa có bài.
 export function planDay({ rows, saved = [], words = [], wordDays, today = day(), rand = Math.random }) {
   const days = studyDays(rows, today);
   // ngày nào đã phát 3 từ nào
   const given = (wordDays || days).filter((d) => d < today);
   const n = days.length + 1;
-  const p = position(n);
+  const { y, m, d, last } = monthOf(today);
   const past = rows.filter((r) => study(r) && day(r.at) < today && !r.qid.startsWith('viet-'));
   const seen = new Map(); // khóa -> { deck, qid, last, days }
   const touch = (deck, qid, d, at) => {
@@ -61,8 +68,10 @@ export function planDay({ rows, saved = [], words = [], wordDays, today = day(),
   const used = new Set();
   const tests = [];
   for (const level of BAI) {
-    if (n < 2 || !level.khi.includes(p)) continue;
-    const inWindow = new Set(days.slice(-level.ngay));
+    if (n < 2 || !levelsOn(d, last).includes(level)) continue;
+    // bài cuối tháng gom từ mùng 1; bài khác lùi đúng số ngày trên lịch
+    const span = level.cuoi ? d - 1 : level.ngay;
+    const inWindow = new Set(Array.from({ length: span }, (_, i) => day(new Date(y, m - 1, d - i - 1, 12).getTime())));
     const memo = new Map();
     const recent = (key) => {
       let hit = memo.get(key);
@@ -85,11 +94,21 @@ export function planDay({ rows, saved = [], words = [], wordDays, today = day(),
     // câu yếu trong khoảng ngày này trước, rồi tới câu lâu chưa gặp
     const weakList = [...weak].filter((k) => seen.has(k)).sort((a, b) => recent(b) - recent(a) || seen.get(a).last - seen.get(b).last);
     take(weakList, Math.round(level.cau * TYLE_YEU));
-    // từ vòng thứ hai: kèm vài câu sai nhiều nhất của trước đây
-    if (n > 31 && level.ngay > 1) take([...wrong].sort((a, b) => b.wrong - a.wrong).map((e) => keyOf(e.deck, e.qid)), items.length + Math.ceil(level.cau / 10));
+    // đã học từ tháng trước: kèm vài câu sai nhiều nhất của trước đây
+    if (days[0] < `${today.slice(0, 6)}01` && level.ngay > 1) take([...wrong].sort((a, b) => b.wrong - a.wrong).map((e) => keyOf(e.deck, e.qid)), items.length + Math.ceil(level.cau / 10));
     take(shuffle([...seen.keys()].filter((k) => !weak.has(k) && recent(k)), rand), level.cau);
     take(weakList, level.cau);
+    // nghỉ nhiều ngày thì khoảng này ít câu: lấy thêm câu cũ cho đủ
+    take(shuffle([...seen.keys()].filter((k) => !weak.has(k)), rand), level.cau);
     if (items.length) tests.push({ id: level.id, items });
   }
-  return { n, p, tests };
+  return { n, tests };
+}
+
+// Sức học một ngày cho lịch: số câu đã trả lời, tỉ lệ đúng, mức nước 0–4; chấm vàng khi đúng từ 90% (ít nhất 10 câu).
+export function dayPower(list) {
+  const n = list.length;
+  const pct = n ? Math.round((list.filter((r) => r.ok).length / n) * 100) : 0;
+  const muc = !n ? 0 : n < 20 ? 1 : n < 50 ? 2 : n < 100 ? 3 : 4;
+  return { n, pct, muc, vang: n >= 10 && pct >= 90 };
 }

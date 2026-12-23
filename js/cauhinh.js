@@ -21,14 +21,14 @@ export const THI = {
 };
 
 // ----- Sảnh: các bài kiểm tra theo ngày học -----
-// khi: ngày trong vòng 30 ngày có bài; ngay: ôn mấy ngày học trước đó; cau: số câu; xu: hệ số xu.
+// khi: ngày trong tháng (dương lịch) có bài; cuoi: ra vào ngày cuối tháng; ngay: ôn mấy ngày lịch trước đó; cau: số câu; xu: hệ số xu.
 export const BAI = [
-  { id: '1', sao: 1, ten: 'Ôn hôm trước', ngay: 1, cau: 30, xu: 2, khi: Array.from({ length: 30 }, (_, i) => i + 2) },
+  { id: '1', sao: 1, ten: 'Ôn hôm trước', ngay: 1, cau: 30, xu: 2, khi: Array.from({ length: 31 }, (_, i) => i + 1) },
   { id: '2', sao: 2, ten: 'Ôn 3 ngày', ngay: 3, cau: 50, xu: 3, khi: [4, 7, 10, 13, 16, 19, 22, 25, 28, 31] },
   { id: '3', sao: 3, ten: 'Ôn 7 ngày', ngay: 7, cau: 120, xu: 4, khi: [8, 15, 22, 29] },
   { id: '4', sao: 4, ten: 'Ôn 14 ngày', ngay: 14, cau: 150, xu: 5, khi: [15, 29] },
   { id: '5', sao: 5, mau: 'ba', ten: 'Ôn 21 ngày', ngay: 21, cau: 180, xu: 6, khi: [22] },
-  { id: '5t', sao: 5, mau: 'thang', ten: 'Ôn cả 30 ngày', ngay: 30, cau: 320, xu: 8, khi: [31] },
+  { id: '5t', sao: 5, mau: 'thang', ten: 'Ôn cả tháng', ngay: 30, cau: 320, xu: 8, khi: [], cuoi: true },
 ];
 export const TYLE_YEU = 0.7; // phần câu sai và câu đã lưu trong mỗi bài
 export const NHO = 3; // đúng liên tiếp mấy ngày khác nhau thì coi là thuộc

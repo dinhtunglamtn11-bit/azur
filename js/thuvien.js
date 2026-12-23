@@ -1,7 +1,10 @@
 // Gom file thành bộ bài. Thêm mục mới: tạo thư mục trong noidung và thêm 1 dòng ở muc.json.
 
 export function describeFile({ muc, file }) {
-  const base = file.replace(/\.md$/i, '');
+  const base = file.replace(/\.(md|json)$/i, '');
+  // Hàn, Nhật, Pháp: S = giai đoạn, L = bài
+  const s = base.match(/^(BaiTap|LyThuyet|TheTu)_S(\d+)_L(\d+)/);
+  if (s) return { muc, nhom: `Giai đoạn ${s[2]}`, so: +s[3], laTaiLieu: s[1] !== 'BaiTap' };
   let m = base.match(/^(BaiTap|TuVung_NguPhap)_HSK(\d+)_ChuDe(\d+)/);
   if (m) return { muc, nhom: `HSK ${m[2]}`, so: +m[3], laTaiLieu: m[1] !== 'BaiTap' };
   m = base.match(/^GiaiDoan(\d+)_ChuDe(\d+)/);
