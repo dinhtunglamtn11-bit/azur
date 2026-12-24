@@ -101,7 +101,8 @@ export function lines(body) {
   return body.split('\n').map((l) => l.trim()).filter(Boolean).flatMap((l) => {
     const m = l.match(/^([A-Z][A-Z .']+):\s*(.+)$/);
     const who = m ? m[1] : '';
-    return (m ? m[2] : l).replace(/[*_]/g, '').match(/[^.!?]+(?:[.!?]+["”’)]*|$)\s*/g).map((s) => ({ who, say: s.trim() })).filter((x) => x.say);
+    // chỉ ngắt ở dấu câu có khoảng trắng theo sau, để "3.5" hay "p.m." không bị cắt đôi
+    return (m ? m[2] : l).replace(/[*_]/g, '').match(/[\s\S]+?(?:(?<!\b[ap]\.m)[.!?]+["”’)]*(?=\s|$)|$)\s*/g).map((s) => ({ who, say: s.trim() })).filter((x) => x.say);
   });
 }
 
@@ -117,7 +118,20 @@ async function englishVoices() {
   return en.sort((a, b) => rank(a) - rank(b));
 }
 
-async function play(body, onStart, onEnd) {
+// đoán giọng nam hay nữ qua tên giọng; không đoán được (thường gặp trên Android) thì chỉ đổi cao độ
+const NU = /female|zira|hazel|susan|heera|libby|sonia|jenny|aria|samantha|karen|moira|tessa|fiona|victoria|catherine|linda/i;
+const NAM = /\bmale|david|mark\b|george|ryan|guy\b|daniel|alex\b|fred|james|richard/i;
+export function giong(who, voices, speakers) {
+  const n = speakers.indexOf(who);
+  if (!/^(WO)?MAN\b/.test(who)) return { voice: voices[n % voices.length], pitch: [1, 1.3, 0.75, 1.15][n % 4] };
+  const nu = who.startsWith('W');
+  const hai = who.endsWith('TWO') ? 1 : 0;
+  const hop = voices.filter((v) => (nu ? NU.test(v.name) : NAM.test(v.name) && !NU.test(v.name)));
+  if (hop.length) return { voice: hop[hai % hop.length], pitch: hai && hop.length === 1 ? (nu ? 1.2 : 0.85) : 1 };
+  return { voice: voices[0], pitch: (nu ? 1.3 : 0.75) + hai * 0.15 };
+}
+
+export async function play(body, onStart, onEnd, rate = 0.95) {
   const voices = await englishVoices();
   if (!voices.length) return false;
   const list = lines(body);
@@ -128,12 +142,12 @@ async function play(body, onStart, onEnd) {
     if (mine !== run) return;
     if (i >= list.length) { onEnd(); return; }
     const u = new SpeechSynthesisUtterance(list[i].say);
-    const n = speakers.indexOf(list[i].who);
-    u.voice = voices[n % voices.length];
+    const g = giong(list[i].who, voices, speakers);
+    u.voice = g.voice;
     u.lang = u.voice.lang;
     // máy chỉ có một giọng thì đổi cao độ để phân biệt người nói
-    u.pitch = [1, 1.3, 0.75, 1.15][n % 4];
-    u.rate = 0.95;
+    u.pitch = g.pitch;
+    u.rate = rate;
     if (i === 0) u.onstart = onStart;
     u.onend = () => say(i + 1);
     u.onerror = () => { if (mine === run) onEnd(); };

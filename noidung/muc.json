@@ -1,7 +1,9 @@
 [
   { "id": "hsk", "ten": "HSK", "ngonNgu": "Trung" },
+  { "id": "hskk", "ten": "HSKK", "ngonNgu": "Trung" },
   { "id": "thuongmai", "ten": "BC", "ngonNgu": "Trung" },
   { "id": "tienganh", "ten": "IELTS", "ngonNgu": "Anh" },
+  { "id": "toeic", "ten": "TOEIC", "ngonNgu": "Anh" },
   { "id": "topik", "ten": "TOPIK", "ngonNgu": "Hàn" },
   { "id": "jlpt", "ten": "JLPT", "ngonNgu": "Nhật" },
   { "id": "delf", "ten": "DELF", "ngonNgu": "Pháp" }

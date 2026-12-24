@@ -630,7 +630,175 @@
 
 20. Đáp án: B – role. · Trọng tâm: grandparents' role
 
-## Bài 16. Điền từ theo chữ cái đầu (phần 1)
+## Bài 16. Kết hợp từ (phần 1)
+
+1. Đáp án: D – “Hold a grudge”. · Trọng tâm: vocabulary – hold
+
+2. Đáp án: A – “Married to”. · Trọng tâm: vocabulary – to
+
+3. Đáp án: B – “Close to”. · Trọng tâm: vocabulary – to
+
+4. Đáp án: C – “Rebel against”. · Trọng tâm: vocabulary – against
+
+5. Đáp án: A – “Get on with”. · Trọng tâm: vocabulary – on
+
+6. Đáp án: A – “Put differences aside”. · Trọng tâm: vocabulary – put
+
+7. Đáp án: A – “Since childhood”. · Trọng tâm: vocabulary – since
+
+8. Đáp án: B – “Engaged to”. · Trọng tâm: vocabulary – engaged
+
+9. Đáp án: D – “Fall out”. · Trọng tâm: vocabulary – out
+
+10. Đáp án: D – “Named after”. · Trọng tâm: vocabulary – after
+
+11. Đáp án: C – “Child”. · Trọng tâm: vocabulary – child
+
+12. Đáp án: A – “Reach a compromise”. · Trọng tâm: vocabulary – compromise
+
+13. Đáp án: C – “Influence on”. · Trọng tâm: vocabulary – on
+
+14. Đáp án: C – “Get married”. · Trọng tâm: vocabulary – get
+
+15. Đáp án: D – “Set an example”. · Trọng tâm: vocabulary – example
+
+16. Đáp án: A – “Bring up”. · Trọng tâm: vocabulary – bring
+
+17. Đáp án: C – “Keep in touch”. · Trọng tâm: vocabulary – keep
+
+18. Đáp án: C – “Start a family”. · Trọng tâm: vocabulary – start
+
+19. Đáp án: B – “Spend quality time”. · Trọng tâm: vocabulary – spend
+
+20. Đáp án: A – “In common”. · Trọng tâm: vocabulary – common
+
+21. Đáp án: B – “Make time”. · Trọng tâm: vocabulary – make
+
+22. Đáp án: C – “Respect for”. · Trọng tâm: vocabulary – for
+
+23. Đáp án: B – “Take care of”. · Trọng tâm: vocabulary – of
+
+24. Đáp án: D – “Take after”. · Trọng tâm: vocabulary – after
+
+25. Đáp án: A – “Hit it off” = get on well. · Trọng tâm: vocabulary – off
+
+## Bài 17. Dạng từ (phần 1)
+
+1. Đáp án: D – “Childlike” is positive. · Trọng tâm: vocabulary – childlike
+
+2. Đáp án: C – An adjective follows “very”. · Trọng tâm: vocabulary – forgiving
+
+3. Đáp án: B – An adjective follows “been”. · Trọng tâm: vocabulary – divorced
+
+4. Đáp án: B – “Trustworthy” = can be trusted. · Trọng tâm: vocabulary – trustworthy
+
+5. Đáp án: A – A past participle follows “been”. · Trọng tâm: vocabulary – neglected
+
+6. Đáp án: B – An adjective modifies “bond”. · Trọng tâm: vocabulary – parental
+
+7. Đáp án: D – A noun is needed. · Trọng tâm: vocabulary – childhood
+
+8. Đáp án: A – An adjective follows “felt”. · Trọng tâm: vocabulary – jealous
+
+9. Đáp án: A – An adjective follows “very”. · Trọng tâm: vocabulary – supportive
+
+10. Đáp án: D – An adverb modifies “united”. · Trọng tâm: vocabulary – closely
+
+11. Đáp án: A – A noun follows “the”. · Trọng tâm: vocabulary – separation
+
+12. Đáp án: C – A noun for the period. · Trọng tâm: vocabulary – adolescence
+
+13. Đáp án: B – “Childish” = immature (negative). · Trọng tâm: vocabulary – childish
+
+14. Đáp án: D – An adjective; “dependant” is a person. · Trọng tâm: vocabulary – dependent
+
+15. Đáp án: D – A noun follows “her”. · Trọng tâm: vocabulary – devotion
+
+16. Đáp án: B – An adjective follows “is”. · Trọng tâm: vocabulary – obligatory
+
+17. Đáp án: C – An adverb modifies “changed”. · Trọng tâm: vocabulary – considerably
+
+18. Đáp án: D – A noun for the activity. · Trọng tâm: vocabulary – parenting
+
+19. Đáp án: D – An adjective follows “very”. · Trọng tâm: vocabulary – affectionate
+
+20. Đáp án: A – An adjective follows “be”. · Trọng tâm: vocabulary – independent
+
+21. Đáp án: D – A noun follows “strong”. · Trọng tâm: vocabulary – resemblance
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+1. Đáp án: A – Favouritism. · Trọng tâm: vocabulary – favouritism
+
+2. Đáp án: C – Sibling rivalry. · Trọng tâm: vocabulary – sibling rivalry
+
+3. Đáp án: B – Estranged. · Trọng tâm: vocabulary – estranged
+
+4. Đáp án: D – Acquaintance. · Trọng tâm: vocabulary – acquaintance
+
+5. Đáp án: C – Curfew. · Trọng tâm: vocabulary – curfew
+
+6. Đáp án: A – Spouse. · Trọng tâm: vocabulary – spouse
+
+7. Đáp án: B – Temperament. · Trọng tâm: vocabulary – temperament
+
+8. Đáp án: A – Generation. · Trọng tâm: vocabulary – generation
+
+9. Đáp án: D – Obligation. · Trọng tâm: vocabulary – obligation
+
+10. Đáp án: C – Adopt ≠ adapt. · Trọng tâm: vocabulary – adopt
+
+11. Đáp án: C – Reconciliation. · Trọng tâm: vocabulary – reconciliation
+
+12. Đáp án: C – Dependant. · Trọng tâm: vocabulary – dependant
+
+13. Đáp án: A – Foster. · Trọng tâm: vocabulary – foster
+
+14. Đáp án: B – Extended family. · Trọng tâm: vocabulary – extended family
+
+15. Đáp án: D – Sibling. · Trọng tâm: vocabulary – sibling
+
+16. Đáp án: B – Guardian. · Trọng tâm: vocabulary – guardian
+
+17. Đáp án: C – Reunion. · Trọng tâm: vocabulary – reunion
+
+18. Đáp án: B – Authoritative parents are firm but explain. · Trọng tâm: vocabulary – authoritarian
+
+19. Đáp án: B – “Confident” is an adjective. · Trọng tâm: vocabulary – confidant
+
+20. Đáp án: C – Chore. · Trọng tâm: vocabulary – chore
+
+21. Đáp án: C – Permissive. · Trọng tâm: vocabulary – permissive
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+1. Đáp án: B – Inseparable. · Trọng tâm: vocabulary – precise paraphrase
+
+2. Đáp án: B – Hit it off. · Trọng tâm: vocabulary – precise paraphrase
+
+3. Đáp án: C – “Sole” = only. · Trọng tâm: vocabulary – precise paraphrase
+
+4. Đáp án: D – Look up to. · Trọng tâm: vocabulary – precise paraphrase
+
+5. Đáp án: A – Take after. · Trọng tâm: vocabulary – precise paraphrase
+
+6. Đáp án: D – Nuclear family. · Trọng tâm: vocabulary – precise paraphrase
+
+7. Đáp án: A – Birth rate. · Trọng tâm: vocabulary – precise paraphrase
+
+8. Đáp án: B – Compromise. · Trọng tâm: vocabulary – precise paraphrase
+
+9. Đáp án: D – Fall out. · Trọng tâm: vocabulary – precise paraphrase
+
+10. Đáp án: D – Overprotective. · Trọng tâm: vocabulary – precise paraphrase
+
+11. Đáp án: A – Drift apart = gradual. · Trọng tâm: vocabulary – precise paraphrase
+
+12. Đáp án: C – Spoil. · Trọng tâm: vocabulary – precise paraphrase
+
+13. Đáp án: B – Empathise. · Trọng tâm: vocabulary – precise paraphrase
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 1. Đáp án: nuclear
 
@@ -672,44 +840,220 @@
 
 20. Đáp án: up
 
-## Bài 17. Điền từ theo chữ cái đầu (phần 2)
+21. Đáp án: down
 
-1. Đáp án: down
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
-2. Đáp án: family
+1. Đáp án: family
 
-3. Đáp án: eye
+2. Đáp án: eye
 
-4. Đáp án: sensitive
+3. Đáp án: sensitive
 
-5. Đáp án: knit / tight-knit
+4. Đáp án: knit / tight-knit
 
-6. Đáp án: apart
+5. Đáp án: apart
 
-7. Đáp án: open
+6. Đáp án: open
 
-8. Đáp án: boundaries
+7. Đáp án: boundaries
 
-9. Đáp án: attached
+8. Đáp án: attached
+
+9. Đáp án: to
 
 10. Đáp án: to
 
-11. Đáp án: to
+11. Đáp án: adopted
 
-12. Đáp án: adopted
+12. Đáp án: inherited
 
-13. Đáp án: inherited
+13. Đáp án: proposed
 
-14. Đáp án: proposed
+14. Đáp án: reminds
 
-15. Đáp án: reminds
+15. Đáp án: lend
 
-16. Đáp án: lend
+16. Đáp án: rate
 
-17. Đáp án: rate
+17. Đáp án: balance
 
-18. Đáp án: balance
+18. Đáp án: care
 
-19. Đáp án: care
+19. Đáp án: out
 
-20. Đáp án: out
+20. Đáp án: relative
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+1. Đáp án: sibling
+
+2. Đáp án: spouse
+
+3. Đáp án: offspring
+
+4. Đáp án: guardian
+
+5. Đáp án: ancestor
+
+6. Đáp án: descendant
+
+7. Đáp án: in-laws
+
+8. Đáp án: only child
+
+9. Đáp án: single parent
+
+10. Đáp án: nuclear family
+
+11. Đáp án: extended family
+
+12. Đáp án: household
+
+13. Đáp án: upbringing
+
+14. Đáp án: nurture
+
+15. Đáp án: raise
+
+16. Đáp án: adopt
+
+17. Đáp án: foster
+
+18. Đáp án: discipline
+
+19. Đáp án: spoil
+
+20. Đáp án: pamper
+
+21. Đáp án: Overprotective
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+1. Đáp án: authoritarian
+
+2. Đáp án: permissive
+
+3. Đáp án: supportive
+
+4. Đáp án: role model
+
+5. Đáp án: chore
+
+6. Đáp án: curfew
+
+7. Đáp án: pocket money
+
+8. Đáp án: bond
+
+9. Đáp án: rapport
+
+10. Đáp án: intimacy
+
+11. Đáp án: affection
+
+12. Đáp án: companionship
+
+13. Đáp án: trust
+
+14. Đáp án: Loyalty
+
+15. Đáp án: acquaintance
+
+16. Đáp án: confidant
+
+17. Đáp án: get on with
+
+18. Đáp án: fall out with
+
+19. Đáp án: make up
+
+20. Đáp án: look up to
+
+21. Đáp án: take after
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+1. Đáp án: drift apart
+
+2. Đáp án: confide in
+
+3. Đáp án: marriage
+
+4. Đáp án: engagement
+
+5. Đáp án: wedding
+
+6. Đáp án: divorce
+
+7. Đáp án: separation
+
+8. Đáp án: childhood
+
+9. Đáp án: adolescence
+
+10. Đáp án: adulthood
+
+11. Đáp án: old age
+
+12. Đáp án: birth rate
+
+13. Đáp án: childcare
+
+14. Đáp án: Elderly care
+
+15. Đáp án: dependant
+
+16. Đáp án: breadwinner
+
+17. Đáp án: homemaker
+
+18. Đáp án: Gender role
+
+19. Đáp án: independence
+
+20. Đáp án: emotional support
+
+## Bài 25. Điền từ theo chữ cái đầu (phần 6)
+
+1. Đáp án: generation
+
+2. Đáp án: reunion
+
+3. Đáp án: filial
+
+4. Đáp án: relationship
+
+5. Đáp án: friendship
+
+6. Đáp án: partner
+
+7. Đáp án: conflict
+
+8. Đáp án: compromise
+
+9. Đáp án: quarrel
+
+10. Đáp án: reconciliation
+
+11. Đáp án: Forgiveness
+
+12. Đáp án: jealousy
+
+13. Đáp án: Rivalry
+
+14. Đáp án: Favouritism
+
+15. Đáp án: neglect
+
+16. Đáp án: obligation
+
+17. Đáp án: resemblance
+
+18. Đáp án: temperament
+
+19. Đáp án: Empathy
+
+20. Đáp án: estranged
+
+21. Đáp án: inseparable

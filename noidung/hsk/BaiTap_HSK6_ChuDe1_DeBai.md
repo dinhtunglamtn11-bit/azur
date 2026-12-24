@@ -485,1497 +485,1497 @@
 
 ## Bài 3. Viết chữ Hán cho các pinyin sau. (474 từ)
 
-1. duǎnquē
-2. érxí
-3. gōngjī
-4. bēngkuì
-5. yīliàn
-6. pèifú
-7. zìzé
-8. bēiguān
-9. xīnxǐ
-10. chéngnuò
-11. quàn
-12. rènkě
-13. hángkōng
-14. dìnghūn
-15. búliào
-16. xīnānlǐdé
-17. chuítóusàngqì
-18. gūdú
-19. xiāngyìng
-20. zhùfú
-21. mǎhu
-22. kělián
-23. fáng'ài
-24. qīnmì
-25. píngfán
-26. jú
-27. kěn
-28. zhízi
-29. xǐshì
-30. jīngxǐ
-31. miǎnqiǎng
-32. chángguī
-33. bófù
-34. méikāiyǎnxiào
-35. shèxiǎng
-36. tuányuán
-37. chūlì
-38. lìdù
-39. xìzhì
-40. kěwàng
-41. zuǒyòuwéinán
-42. yuánmǎn
-43. xīndǐ
-44. róngyù
-45. shīdù
-46. nǚxù
-47. rènzhī
-48. dānwu
-49. tánpàn
-50. wèibì
-51. kūzào
-52. yí
-53. duìkàng
-54. pínkùn
-55. rénxíngdào
-56. shìdù
-57. dìngzhì
-58. yāyì
-59. gǎnēn
-60. shí
-61. bùyóuzìzhǔ
-62. xīnmù
-63. hòubèi
-64. hūnyīn
-65. shǎn
-66. qǔ
-67. zhǎngbèi
-68. tècháng
-69. duōyú
-70. shǒubì
-71. tóngháng
-72. jīngyà
-73. jiùjiu
-74. shǒuzúwúcuò
-75. dāi
-76. qìfēn
-77. ruòdiǎn
-78. wèi
-79. àomàn
-80. bǎngyàng
-81. shèngyú
-82. hǎogǎn
-83. suìyuè
-84. bùdé
-85. ěxin
-86. běnshēn
-87. wàipó
-88. cúnchǔ
-89. píngděng
-90. fāchóu
-91. yuányú
-92. jiāolǜ
-93. kǒnghuāng
-94. gōnggào
-95. fèngxiàn
-96. èyì
-97. méimao
-98. hèn
-99. rénjia
-100. gāngà
-101. yīngxióng
-102. xīnshì
-103. yījiù
-104. gūpì
-105. miànbù
-106. gǎnjī
-107. chóngbài
-108. rèdù
-109. bǎigǎnjiāojí
-110. wúyōuwúlǜ
-111. lìchǎng
-112. bózi
-113. fǎnsī
-114. wéizhǐ
-115. rènxìng
-116. shìjué
-117. gēnzōng
-118. xìnlài
-119. zhīxīn
-120. gǎnxiǎng
-121. kù
-122. wúyí
-123. háobù
-124. lǐniàn
-125. rěnshòu
-126. biǎojiě
-127. shǒushì
-128. wāi
-129. mìyǒu
-130. nèijiù
-131. dùliàng
-132. hòurén
-133. gǎnrǎn
-134. wùjiě
-135. yǒngqì
-136. shūshū
-137. xǐyuè
-138. yīlài
-139. zhīsuǒyǐ
-140. kǒngjù
-141. háowú
-142. gōngrèn
-143. shòuchǒngruòjīng
-144. zhòngrén
-145. shàngdàng
-146. huígù
-147. nǎohuǒ
-148. zìdà
-149. shétou
-150. dǒngshì
-151. píláo
-152. duìlì
-153. jìngài
-154. zìyuàn
-155. zìzūn
-156. màoxiǎn
-157. chēnghu
-158. pòqiè
-159. jiāodiǎn
-160. bànyǎn
-161. dǎjià
-162. pèiǒu
-163. xīnxiōng
-164. tōngxùn
-165. xīnjié
-166. duóqǔ
-167. tàikōng
-168. zìlǜ
-169. zǔsūn
-170. qīngxiàng
-171. fúdù
-172. xīn'ài
-173. héxié
-174. qiǎomiào
-175. xiàndù
-176. chǎojià
-177. bēishāng
-178. jìngzhòng
-179. shīluò
-180. shǒufǎ
-181. rèntóng
-182. qiúhūn
-183. chǎngcì
-184. dǎnliàng
-185. táoqì
-186. hányì
-187. lǎoxiāng
-188. guòdù
-189. yīyībùshě
-190. guān'ài
-191. júmiàn
-192. àidài
-193. liánxiǎng
-194. jiěmèi
-195. lìjīng
-196. qīngtīng
-197. xiāngchóu
-198. zhǎngzhě
-199. nèihán
-200. rénjūn
-201. shào'ér
-202. tónglíngrén
-203. míngqi
-204. búgù
-205. àonǎo
-206. kùnrǎo
-207. sǐwáng
-208. xiōngmèi
-209. yuèmǔ
-210. kàndài
-211. tōutōu
-212. xiàoróng
-213. gūgu
-214. zāodào
-215. tiáopí
-216. hānhòu
-217. xiàngwǎng
-218. bèixīn
-219. zé
-220. gōngpó
-221. shíbié
-222. fēnwéi
-223. xiǎotōur
-224. zhōngtóu
-225. lǐxìng
-226. gǔtou
-227. niándù
-228. guì
-229. xīnsuì
-230. chóu
-231. hòudào
-232. tānlán
-233. cāicè
-234. bì
-235. hùzhù
-236. qíngxing
-237. zú
-238. bùjīn
-239. kànsì
-240. miànzi
-241. tǐtiē
-242. mái
-243. xīnlíng
-244. jīqíng
-245. bùzhǐ
-246. yùwàng
-247. wěiqu
-248. shànyì
-249. yìyú
-250. yíhàn
-251. gēnsuí
-252. kànzhòng
-253. rénwéi
-254. nónghòu
-255. zāoyù
-256. yīyī
-257. fūqī
-258. jiāshǔ
-259. yǎnguāng
-260. rénshì
-261. zìwǒ
-262. wàigōng
-263. mì
-264. réngōngzhìnéng
-265. ànshì
-266. tóngbàn
-267. zàiyì
-268. zhàng'ài
-269. xián
-270. quēxiàn
-271. jiāyuán
-272. xiǎnzhù
-273. tóunǎo
-274. tòuguò
-275. bèipò
-276. zhòngxīn
-277. fènnù
-278. wèichéngniánrén
-279. jiāngù
-280. xióngxīn
-281. jīngrén
-282. pòlì
-283. dānyōu
-284. zǔxiān
-285. huáijiù
-286. zhōngshí
-287. jīngxīn
-288. tèxìng
-289. duǒbì
-290. rèncuò
-291. péitóng
-292. lúnliú
-293. bùyǐ
-294. yǐbiàn
-295. jiānáo
-296. yóurén
-297. múyàng
-298. xìnniàn
-299. shénjīng
-300. qínglǚ
-301. búshì
-302. zhīyīn
-303. hùnluàn
-304. bī
-305. zhìyǒu
-306. qīnshǔ
-307. shěnměi
-308. jiānbǎng
-309. zhěntou
-310. zhìyí
-311. tuánjié
-312. wàisheng
-313. zhēnxīn
-314. huáiniàn
-315. dàodé
-316. tūn
-317. rèndìng
-318. gāoshàng
-319. yōuyì
-320. zhèngpài
-321. zhōngchéng
-322. hòudài
-323. xíngtài
-324. búzhìyú
-325. sōng
-326. zhōudào
-327. chéngyì
-328. pǔsù
-329. qīpiàn
-330. xiōng
-331. xīnsuān
-332. guānhuái
-333. jiānjué
-334. liúliàn
-335. jiāndìng
-336. yǒngxiàn
-337. gānrǎo
-338. duó
-339. yíhuò
-340. jiéchū
-341. wáwa
-342. chéngxìn
-343. qīwàng
-344. chuàngyì
-345. huānlè
-346. zìzhù
-347. tǎntèbùān
-348. lǎngdú
-349. gǔqì
-350. xīnyuàn
-351. shānggǎn
-352. wǎnxī
-353. chíjiǔ
-354. jiǎohuá
-355. jīfā
-356. wàng
-357. yuèfù
-358. tuō
-359. jià
-360. huànxiǎng
-361. xiézhù
-362. gāoshǒu
-363. xǐchūwàngwài
-364. sùzhì
-365. tèyì
-366. jīngxià
-367. zhémó
-368. tè
-369. qìfèn
-370. zhàomíng
-371. jìndù
-372. fūrén
-373. wéinán
-374. jīnghuāng
-375. kànbuqǐ
-376. xīngānqíngyuàn
-377. liànrén
-378. yǒngyú
-379. lài
-380. mángrén
-381. huái
-382. cǎinà
-383. yǎnkàn
-384. zàntóng
-385. kànhǎo
-386. yìlì
-387. chóuméikǔliǎn
-388. chūmíng
-389. nánmiǎn
-390. qìdù
-391. yòngxīn
-392. chōngtū
-393. shāngwáng
-394. xīnsī
-395. cánjí
-396. mìdù
-397. guāiqiǎo
-398. qǐfā
-399. kuānhòu
-400. bùyí
-401. bóruò
-402. yìtóng
-403. huítóu
-404. shēngtài
-405. mírén
-406. qīnyǒu
-407. zhāoshǒu
-408. juéwàng
-409. dǐkàng
-410. jiētóu
-411. zìshā
-412. dàfang
-413. cháoxiào
-414. wánqiáng
-415. tánxìng
-416. jīngtōng
-417. yíbèizi
-418. yìyù
-419. héxīn
-420. tónglèi
-421. píngfāngmǐ
-422. fūfù
-423. chàngtōng
-424. zhōngshēn
-425. bùchéng
-426. bàifǎng
-427. xīnténg
-428. jiǎoyìn
-429. qīngxǐng
-430. díyì
-431. bùxǔ
-432. zhēnxiàng
-433. shēnxīn
-434. kǔnǎo
-435. jiānxīn
-436. shǒuxìn
-437. jìmò
-438. zànshǎng
-439. tānxīn
-440. zìháo
-441. qíngjié
-442. kāitóu
-443. xià
-444. wánpí
-445. míbǔ
-446. sīniàn
-447. jiàngé
-448. huīxīn
-449. zìláishuǐ
-450. zhōngděng
-451. zhìpǐn
-452. pànwàng
-453. wā
-454. tángxiōng
-455. yánjìn
-456. zhèngyì
-457. zhǐzé
-458. shíguāng
-459. pǐncháng
-460. juéjiàng
-461. bùshí
-462. bànlǚ
-463. bàinián
-464. tīngjué
-465. qiānxū
-466. yěxīn
-467. shìyí
-468. dòu
-469. bù'ān
-470. nàixìng
-471. wúsuǒwèi
-472. xiǎoqi
-473. zhùshǒu
-474. hěn
+1. miànzi
+2. quàn
+3. yīngxióng
+4. shàngdàng
+5. zhǎngzhě
+6. gāngà
+7. yǐbiàn
+8. xīnténg
+9. wàipó
+10. duó
+11. cháoxiào
+12. jiānxīn
+13. hòudài
+14. jiāndìng
+15. bózi
+16. zhémó
+17. shànyì
+18. gāoshǒu
+19. wèi
+20. tānxīn
+21. qíngxing
+22. quēxiàn
+23. yǒngyú
+24. yuánmǎn
+25. tōngxùn
+26. cúnchǔ
+27. bēngkuì
+28. yí
+29. duǒbì
+30. xīnmù
+31. zhōngshí
+32. jiéchū
+33. múyàng
+34. lìjīng
+35. qìdù
+36. zhèngyì
+37. bēishāng
+38. kàndài
+39. kànbuqǐ
+40. yíhuò
+41. lúnliú
+42. kělián
+43. júmiàn
+44. zhōngshēn
+45. xiàngwǎng
+46. dǐkàng
+47. tòuguò
+48. hòubèi
+49. miǎnqiǎng
+50. shìdù
+51. xīndǐ
+52. jìndù
+53. zhīsuǒyǐ
+54. xīnyuàn
+55. gǎnxiǎng
+56. dǎnliàng
+57. tèxìng
+58. píngděng
+59. qìfēn
+60. gānrǎo
+61. ěxin
+62. mìdù
+63. pèiǒu
+64. dǎjià
+65. shēnxīn
+66. wāi
+67. shǒufǎ
+68. yóurén
+69. cāicè
+70. dàfang
+71. háowú
+72. gōngjī
+73. zìlǜ
+74. yìlì
+75. nónghòu
+76. chǎojià
+77. shìyí
+78. nǚxù
+79. zāoyù
+80. jīngxǐ
+81. huáijiù
+82. píngfán
+83. hùnluàn
+84. tècháng
+85. màoxiǎn
+86. bùxǔ
+87. tuō
+88. zǔxiān
+89. kǒnghuāng
+90. bùyóuzìzhǔ
+91. zhīyīn
+92. zhǐzé
+93. gūpì
+94. hānhòu
+95. jiāngù
+96. pǔsù
+97. kěn
+98. xīnshì
+99. xiǎotōur
+100. shí
+101. qīngtīng
+102. xiǎnzhù
+103. pèifú
+104. qǐfā
+105. fūrén
+106. kāitóu
+107. jiānjué
+108. chǎngcì
+109. kànsì
+110. xīnxiōng
+111. wǎnxī
+112. xīngānqíngyuàn
+113. ruòdiǎn
+114. rénshì
+115. tánpàn
+116. wéizhǐ
+117. xīnānlǐdé
+118. bì
+119. shìjué
+120. qíngjié
+121. jiānáo
+122. xiàoróng
+123. yuányú
+124. zhōngtóu
+125. niándù
+126. wàigōng
+127. dùliàng
+128. shèngyú
+129. qiúhūn
+130. duóqǔ
+131. zhìpǐn
+132. zhùfú
+133. bùchéng
+134. guānhuái
+135. xīnsī
+136. péitóng
+137. zǔsūn
+138. xǐyuè
+139. búliào
+140. xiōngmèi
+141. zhàomíng
+142. jiěmèi
+143. bùdé
+144. yīliàn
+145. bùzhǐ
+146. rénwéi
+147. xià
+148. gǎnjī
+149. wéinán
+150. pànwàng
+151. shānggǎn
+152. jīfā
+153. sīniàn
+154. hángkōng
+155. yīyī
+156. bǎngyàng
+157. fèngxiàn
+158. guāiqiǎo
+159. guì
+160. chóuméikǔliǎn
+161. chéngyì
+162. jiētóu
+163. bùyí
+164. jú
+165. shīluò
+166. jīnghuāng
+167. mìyǒu
+168. tānlán
+169. bī
+170. bóruò
+171. fūfù
+172. tóngbàn
+173. duōyú
+174. tóngháng
+175. wùjiě
+176. shǎn
+177. chūlì
+178. huígù
+179. héxīn
+180. bǎigǎnjiāojí
+181. zhùshǒu
+182. rèndìng
+183. zé
+184. kūzào
+185. huítóu
+186. zànshǎng
+187. pòqiè
+188. lìchǎng
+189. chàngtōng
+190. shào'ér
+191. pǐncháng
+192. shíguāng
+193. chēnghu
+194. érxí
+195. jiǎohuá
+196. chuàngyì
+197. jiānbǎng
+198. zhōudào
+199. hùzhù
+200. mángrén
+201. yōuyì
+202. wáwa
+203. xīnxǐ
+204. xiāngchóu
+205. kànzhòng
+206. zhēnxiàng
+207. cánjí
+208. tè
+209. dàodé
+210. chūmíng
+211. zìyuàn
+212. yíbèizi
+213. lǐxìng
+214. wàisheng
+215. xiōng
+216. juéwàng
+217. dānwu
+218. wàng
+219. wúsuǒwèi
+220. zhǎngbèi
+221. qīnyǒu
+222. zhōngchéng
+223. jīngxià
+224. huīxīn
+225. chéngxìn
+226. tuányuán
+227. tiáopí
+228. zhèngpài
+229. qīngxǐng
+230. gūdú
+231. píngfāngmǐ
+232. tuánjié
+233. zhízi
+234. zhòngxīn
+235. tèyì
+236. yǎnguāng
+237. yíhàn
+238. zìzūn
+239. wèibì
+240. zhàng'ài
+241. bófù
+242. wā
+243. qīngxiàng
+244. zhìyǒu
+245. chóngbài
+246. pòlì
+247. xiézhù
+248. zàiyì
+249. dānyōu
+250. búgù
+251. gāoshàng
+252. rènzhī
+253. nèihán
+254. kùnrǎo
+255. bàifǎng
+256. zìshā
+257. kù
+258. shěnměi
+259. míbǔ
+260. xìzhì
+261. shíbié
+262. fūqī
+263. héxié
+264. gōnggào
+265. chōngtū
+266. èyì
+267. zìdà
+268. yǎnkàn
+269. shǒuzúwúcuò
+270. shòuchǒngruòjīng
+271. qīwàng
+272. jiāyuán
+273. rěnshòu
+274. shénjīng
+275. liánxiǎng
+276. zhōngděng
+277. biǎojiě
+278. xián
+279. bànlǚ
+280. guòdù
+281. tángxiōng
+282. sōng
+283. bàinián
+284. bùyǐ
+285. zhòngrén
+286. bùjīn
+287. běnshēn
+288. shèxiǎng
+289. jiāolǜ
+290. jiāodiǎn
+291. kuānhòu
+292. àidài
+293. méikāiyǎnxiào
+294. dāi
+295. miànbù
+296. díyì
+297. hèn
+298. zìzé
+299. nèijiù
+300. méimao
+301. liúliàn
+302. lǎoxiāng
+303. ànshì
+304. jīqíng
+305. rénxíngdào
+306. tónglíngrén
+307. jiǎoyìn
+308. zú
+309. xìnniàn
+310. fáng'ài
+311. chíjiǔ
+312. hòurén
+313. rénjūn
+314. kěwàng
+315. fēnwéi
+316. zhīxīn
+317. wánqiáng
+318. xìnlài
+319. rènxìng
+320. gǔqì
+321. fènnù
+322. shāngwáng
+323. dòu
+324. hěn
+325. tàikōng
+326. rèdù
+327. gǔtou
+328. dìngzhì
+329. bànyǎn
+330. bùshí
+331. xǐshì
+332. jīngyà
+333. liànrén
+334. jiùjiu
+335. kànhǎo
+336. búshì
+337. rènkě
+338. róngyù
+339. xǐchūwàngwài
+340. lǎngdú
+341. xióngxīn
+342. nánmiǎn
+343. kǔnǎo
+344. shēngtài
+345. huànxiǎng
+346. guān'ài
+347. táoqì
+348. gēnsuí
+349. jīngxīn
+350. yìyù
+351. mái
+352. hányì
+353. yìyú
+354. jīngrén
+355. zìzhù
+356. duǎnquē
+357. búzhìyú
+358. tǐtiē
+359. yīlài
+360. shǒubì
+361. bēiguān
+362. lìdù
+363. nǎohuǒ
+364. mírén
+365. shīdù
+366. gōngpó
+367. pínkùn
+368. hǎogǎn
+369. wěiqu
+370. xíngtài
+371. bù'ān
+372. chóu
+373. xīnsuì
+374. tōutōu
+375. zhìyí
+376. gēnzōng
+377. tīngjué
+378. chéngnuò
+379. jiāshǔ
+380. zuǒyòuwéinán
+381. yòngxīn
+382. tónglèi
+383. huáiniàn
+384. shǒushì
+385. shǒuxìn
+386. zàntóng
+387. wèichéngniánrén
+388. jìngài
+389. àonǎo
+390. xiāngyìng
+391. lǐniàn
+392. xiǎoqi
+393. bèixīn
+394. zhāoshǒu
+395. jìngzhòng
+396. xīn'ài
+397. xiàndù
+398. xīnlíng
+399. mǎhu
+400. cǎinà
+401. gǎnrǎn
+402. hòudào
+403. jīngtōng
+404. dìnghūn
+405. tóunǎo
+406. chángguī
+407. gūgu
+408. yùwàng
+409. fāchóu
+410. chuítóusàngqì
+411. yījiù
+412. yǒngqì
+413. jìmò
+414. nàixìng
+415. zìháo
+416. sǐwáng
+417. suìyuè
+418. shūshū
+419. yīyībùshě
+420. huānlè
+421. duìkàng
+422. xīnjié
+423. qǔ
+424. tūn
+425. lài
+426. sùzhì
+427. tǎntèbùān
+428. qìfèn
+429. wúyōuwúlǜ
+430. huái
+431. yěxīn
+432. kǒngjù
+433. dǒngshì
+434. qínglǚ
+435. zhěntou
+436. qīnmì
+437. qīpiàn
+438. zìláishuǐ
+439. mì
+440. hūnyīn
+441. yánjìn
+442. qīnshǔ
+443. yuèmǔ
+444. réngōngzhìnéng
+445. rèntóng
+446. àomàn
+447. yìtóng
+448. duìlì
+449. juéjiàng
+450. qiǎomiào
+451. wánpí
+452. míngqi
+453. wúyí
+454. qiānxū
+455. jià
+456. yǒngxiàn
+457. yāyì
+458. xīnsuān
+459. shétou
+460. gǎnēn
+461. rèncuò
+462. rénjia
+463. yuèfù
+464. fǎnsī
+465. fúdù
+466. zāodào
+467. píláo
+468. zìwǒ
+469. tánxìng
+470. bèipò
+471. háobù
+472. jiàngé
+473. zhēnxīn
+474. gōngrèn
 
 ## Bài 4. Viết nghĩa tiếng Việt của các từ sau. (474 từ)
 
-1. 不宜
-2. 自愿
-3. 妨碍
-4. 心结
-5. 无所谓
-6. 心疼
-7. 周到
-8. 通讯
-9. 吞
-10. 不由自主
-11. 雄心
-12. 心愿
-13. 心思
-14. 受宠若惊
-15. 恐慌
-16. 公认
-17. 歪
-18. 正义
-19. 贪婪
-20. 素质
-21. 上当
-22. 特长
-23. 倾向
-24. 手法
-25. 脖子
-26. 懊恼
-27. 朗读
-28. 娃娃
-29. 承诺
-30. 关怀
-31. 回顾
-32. 调皮
-33. 吵架
-34. 抵抗
-35. 避
-36. 夺
-37. 情形
-38. 人行道
-39. 毫不
-40. 为难
-41. 历经
-42. 招手
-43. 野心
-44. 大方
-45. 认同
-46. 敌意
-47. 感染
-48. 身心
-49. 艰辛
-50. 亲属
-51. 未成年人
-52. 伯父
-53. 以便
-54. 形态
-55. 姐妹
-56. 外甥
-57. 心灵
-58. 惊慌
-59. 压抑
-60. 回头
-61. 愁
-62. 障碍
-63. 向往
-64. 太空
-65. 偷偷
-66. 名气
-67. 头脑
-68. 自我
-69. 左右为难
-70. 内疚
-71. 诚信
-72. 限度
-73. 密友
-74. 公婆
-75. 未必
-76. 骨气
-77. 朴素
-78. 英雄
-79. 望
-80. 圆满
-81. 气氛
-82. 敬重
-83. 轮流
-84. 不止
-85. 配偶
-86. 埋
-87. 信念
-88. 谈判
-89. 惊讶
-90. 顽皮
-91. 荣誉
-92. 眼看
-93. 看中
-94. 不至于
-95. 依依不舍
-96. 恋人
-97. 薄弱
-98. 欺骗
-99. 嫁
-100. 局面
-101. 怀念
-102. 思念
-103. 陪同
-104. 理念
-105. 同行
-106. 心爱
-107. 逗
-108. 猜测
-109. 时光
-110. 道德
-111. 抑郁
-112. 伤感
-113. 奉献
-114. 渴望
-115. 马虎
-116. 人为
-117. 儿媳
-118. 难免
-119. 担忧
-120. 重心
-121. 拜访
-122. 湿度
-123. 赞赏
-124. 透过
-125. 倾听
-126. 人士
-127. 体贴
-128. 肩膀
-129. 孤僻
-130. 不许
-131. 剩余
-132. 混乱
-133. 心甘情愿
-134. 创意
-135. 含义
-136. 枕头
-137. 折磨
-138. 懂事
-139. 坚固
-140. 忐忑不安
-141. 对抗
-142. 人均
-143. 赖
-144. 为止
-145. 欢乐
-146. 感想
-147. 局
-148. 密
-149. 游人
-150. 杰出
-151. 耐性
-152. 识
-153. 夺取
-154. 热度
-155. 愁眉苦脸
-156. 幻想
-157. 嘲笑
-158. 狠
-159. 激情
-160. 闪
-161. 知心
-162. 夫人
-163. 恶意
-164. 氛围
-165. 小气
-166. 伤亡
-167. 平方米
-168. 心安理得
-169. 质疑
-170. 认错
-171. 坚决
-172. 自助
-173. 弹性
-174. 姑姑
-175. 胆量
-176. 相应
-177. 惊人
-178. 同龄人
-179. 多余
-180. 依赖
-181. 不成
+1. 气氛
+2. 公婆
+3. 躲避
+4. 误解
+5. 惊喜
+6. 嫁
+7. 冒险
+8. 夫妻
+9. 忍受
+10. 公告
+11. 真心
+12. 小气
+13. 舌头
+14. 感想
+15. 自尊
+16. 绝望
+17. 堂兄
+18. 为止
+19. 质疑
+20. 诚信
+21. 场次
+22. 祖孙
+23. 感激
+24. 懂事
+25. 夫人
+26. 兄妹
+27. 傲慢
+28. 相应
+29. 娃娃
+30. 骨头
+31. 恨
+32. 后辈
+33. 挚友
+34. 特意
+35. 密友
+36. 存储
+37. 困扰
+38. 气愤
+39. 游人
+40. 毅力
+41. 足
+42. 反思
+43. 耽误
+44. 忠实
+45. 受宠若惊
+46. 怀
+47. 谈判
+48. 感恩
+49. 惊吓
+50. 心甘情愿
+51. 马虎
+52. 含义
+53. 倔强
+54. 用心
+55. 喜事
+56. 惋惜
+57. 侄子
+58. 本身
+59. 无忧无虑
+60. 坚固
+61. 定制
+62. 拜访
+63. 指责
+64. 愁眉苦脸
+65. 贪心
+66. 灰心
+67. 大方
+68. 遭遇
+69. 偷偷
+70. 煎熬
+71. 回顾
+72. 发愁
+73. 好感
+74. 伴侣
+75. 模样
+76. 局面
+77. 抑郁
+78. 叔叔
+79. 依依不舍
+80. 家园
+81. 崇拜
+82. 女婿
+83. 抵抗
+84. 同行
+85. 伤亡
+86. 姐妹
+87. 不料
+88. 依赖
+89. 自我
+90. 恋人
+91. 订婚
+92. 垂头丧气
+93. 亲友
+94. 心碎
+95. 感染
+96. 勉强
+97. 杰出
+98. 局
+99. 赖
+100. 情节
+101. 助手
+102. 失落
+103. 后人
+104. 哇
+105. 无所谓
+106. 平方米
+107. 不止
+108. 勇于
+109. 互助
+110. 短缺
+111. 胆量
+112. 清醒
+113. 少儿
+114. 巧妙
+115. 赞赏
+116. 喜出望外
+117. 无疑
+118. 欢乐
+119. 认同
+120. 认可
+121. 理性
+122. 怀念
+123. 特性
+124. 适宜
+125. 疲劳
+126. 看不起
+127. 不得
+128. 祝福
+129. 不已
+130. 障碍
+131. 坚决
+132. 赞同
+133. 持久
+134. 众人
+135. 吵架
+136. 人为
+137. 年度
+138. 压抑
+139. 忐忑不安
+140. 内疚
+141. 肩膀
+142. 吓
+143. 公认
+144. 对立
+145. 逗
+146. 敬重
+147. 欲望
+148. 激发
+149. 立场
+150. 野心
+151. 夺
+152. 伯父
+153. 眼光
+154. 委屈
+155. 岁月
+156. 狡猾
+157. 以便
+158. 多余
+159. 不时
+160. 心结
+161. 形态
+162. 倾向
+163. 和谐
+164. 素质
+165. 心事
+166. 看似
+167. 肯
+168. 孤独
+169. 不顾
+170. 易于
+171. 创意
+172. 遭到
+173. 轮流
+174. 自愿
+175. 迫切
+176. 可怜
+177. 恐慌
+178. 不成
+179. 悲伤
+180. 密度
+181. 岳父
 182. 盲人
-183. 在意
-184. 留恋
-185. 未
-186. 依旧
-187. 内涵
-188. 自尊
-189. 心底
-190. 立场
-191. 娶
-192. 死亡
-193. 岁月
-194. 少儿
-195. 勇于
-196. 可怜
-197. 协助
-198. 恐惧
-199. 同类
-200. 灰心
-201. 勇气
-202. 指责
-203. 肯
-204. 密度
-205. 无忧无虑
-206. 易于
-207. 叔叔
-208. 喜悦
-209. 适宜
-210. 气度
-211. 进度
-212. 自豪
-213. 遭遇
-214. 看好
-215. 终身
-216. 关爱
-217. 同伴
-218. 伴侣
-219. 毫无
-220. 看待
-221. 魄力
-222. 平凡
-223. 手势
-224. 核心
-225. 航空
-226. 不适
-227. 激发
-228. 不时
-229. 拖
-230. 看不起
-231. 狡猾
-232. 定制
-233. 长辈
-234. 好感
-235. 吓
-236. 被迫
-237. 气愤
-238. 无疑
-239. 悲观
-240. 倔强
-241. 愤怒
-242. 出力
-243. 舅舅
-244. 疑惑
-245. 依恋
-246. 听觉
-247. 互助
-248. 照明
-249. 视觉
-250. 悲伤
-251. 人家
-252. 傲慢
-253. 嫌
-254. 打架
-255. 则
-256. 细致
-257. 手足无措
-258. 弱点
-259. 躲避
-260. 精通
-261. 喜出望外
-262. 场次
-263. 高尚
-264. 喜事
-265. 恶心
-266. 街头
-267. 岳父
-268. 不顾
-269. 浓厚
-270. 侄子
-271. 情节
-272. 存储
-273. 涌现
-274. 乡愁
-275. 宽厚
-276. 手臂
-277. 后代
-278. 真心
-279. 祝福
-280. 表姐
-281. 遭到
-282. 面子
-283. 持久
-284. 年度
-285. 度量
-286. 残疾
-287. 干扰
-288. 不料
-289. 堂兄
-290. 守信
+183. 百感交集
+184. 干扰
+185. 枯燥
+186. 狠
+187. 出力
+188. 向往
+189. 在意
+190. 头脑
+191. 关爱
+192. 怀旧
+193. 娶
+194. 神经
+195. 认定
+196. 审美
+197. 惊人
+198. 平等
+199. 欣喜
+200. 喜悦
+201. 左右为难
+202. 惊讶
+203. 道德
+204. 不禁
+205. 苦恼
+206. 周到
+207. 未必
+208. 看待
+209. 奉献
+210. 人均
+211. 认知
+212. 跟随
+213. 缺陷
+214. 眉开眼笑
+215. 死亡
+216. 守信
+217. 魄力
+218. 荣誉
+219. 埋
+220. 识
+221. 拜年
+222. 混乱
+223. 诚意
+224. 薄弱
+225. 惊慌
+226. 不安
+227. 协助
+228. 脖子
+229. 祖先
+230. 朴素
+231. 焦虑
+232. 雄心
+233. 拖
+234. 吞
+235. 称呼
+236. 识别
+237. 同类
+238. 常规
+239. 显著
+240. 忠诚
+241. 骨气
+242. 自杀
+243. 浓厚
+244. 终身
+245. 自来水
+246. 一同
+247. 依旧
+248. 恐惧
+249. 嫌
+250. 手法
+251. 后代
+252. 厚道
+253. 善意
+254. 眉毛
+255. 信念
+256. 情形
+257. 配偶
+258. 背心
+259. 特长
+260. 气度
+261. 懊恼
+262. 同伴
+263. 思念
+264. 愤怒
+265. 限度
+266. 精心
+267. 爱戴
+268. 源于
+269. 心爱
+270. 扮演
+271. 避
+272. 嘲笑
+273. 夺取
+274. 面部
+275. 憨厚
+276. 设想
+277. 依恋
+278. 人家
+279. 未成年人
+280. 尴尬
+281. 欺骗
+282. 坚定
+283. 街头
+284. 心安理得
+285. 手足无措
+286. 猜测
+287. 弥补
+288. 重心
+289. 人工智能
+290. 看好
 291. 小偷儿
-292. 跟随
-293. 崇拜
-294. 忠诚
-295. 订婚
-296. 足
-297. 心碎
-298. 枯燥
-299. 之所以
-300. 巧妙
-301. 特
-302. 舌头
-303. 券
-304. 平等
-305. 精心
-306. 背心
-307. 开头
-308. 盼望
-309. 失落
-310. 攻击
-311. 特意
-312. 耽误
-313. 顽强
-314. 迫切
-315. 清醒
-316. 中等
-317. 眼光
-318. 不得
-319. 老乡
-320. 祖先
-321. 诚意
-322. 坚定
-323. 心胸
-324. 家属
-325. 孤独
-326. 认可
-327. 亲密
-328. 心酸
-329. 欲望
-330. 自责
-331. 榜样
-332. 挚友
-333. 认知
-334. 模样
-335. 姨
-336. 一辈子
-337. 反思
-338. 善意
-339. 毅力
-340. 敬爱
-341. 制品
-342. 启发
-343. 跪
-344. 适度
-345. 团圆
-346. 缺陷
-347. 源于
-348. 绝望
-349. 看似
-350. 困扰
-351. 品尝
-352. 显著
-353. 畅通
-354. 对立
-355. 佩服
-356. 遗憾
-357. 骨头
-358. 称呼
-359. 求婚
-360. 憨厚
-361. 情侣
-362. 委屈
-363. 百感交集
-364. 外婆
-365. 哇
-366. 寂寞
-367. 优异
-368. 认定
-369. 感激
-370. 高手
-371. 迷人
-372. 勉强
-373. 冒险
-374. 厚道
-375. 忠实
-376. 扮演
-377. 真相
-378. 逼
-379. 出名
-380. 胸
-381. 煎熬
-382. 特性
-383. 乖巧
-384. 尴尬
-385. 眉开眼笑
-386. 后人
-387. 采纳
-388. 理性
-389. 任性
-390. 信赖
-391. 亲友
-392. 怀
-393. 酷
-394. 审美
-395. 感恩
-396. 自杀
-397. 众人
-398. 团结
-399. 弥补
-400. 长者
-401. 欣喜
-402. 惊吓
-403. 识别
-404. 婚姻
-405. 和谐
-406. 公告
-407. 冲突
-408. 暗示
-409. 贫困
-410. 脚印
-411. 幅度
-412. 祖孙
-413. 短缺
-414. 期望
-415. 家园
-416. 忍受
-417. 垂头丧气
-418. 自大
-419. 严禁
-420. 一一
-421. 神经
-422. 联想
-423. 钟头
-424. 助手
-425. 笑容
-426. 生态
-427. 误解
-428. 跟踪
-429. 夫妻
-430. 人工智能
-431. 过渡
-432. 常规
-433. 心目
-434. 松
-435. 惊喜
-436. 拜年
-437. 不已
-438. 爱戴
-439. 淘气
-440. 不禁
-441. 本身
-442. 设想
-443. 焦虑
-444. 夫妇
-445. 焦点
-446. 女婿
-447. 惋惜
-448. 用心
-449. 崩溃
-450. 自律
-451. 自来水
-452. 谦虚
-453. 疲劳
-454. 怀旧
-455. 一同
-456. 间隔
-457. 知音
-458. 岳母
-459. 恼火
-460. 呆
-461. 赞同
-462. 面部
-463. 外公
-464. 苦恼
-465. 后辈
-466. 正派
-467. 心事
-468. 不安
-469. 恨
-470. 力度
-471. 贪心
-472. 兄妹
-473. 发愁
-474. 眉毛
+292. 间隔
+293. 夫妇
+294. 剩余
+295. 透过
+296. 关怀
+297. 知心
+298. 不许
+299. 券
+300. 高手
+301. 看中
+302. 时光
+303. 自律
+304. 钟头
+305. 团圆
+306. 特
+307. 理念
+308. 表姐
+309. 心胸
+310. 外公
+311. 为难
+312. 倾听
+313. 任性
+314. 之所以
+315. 过渡
+316. 儿媳
+317. 渴望
+318. 焦点
+319. 度量
+320. 歪
+321. 顽皮
+322. 调皮
+323. 心灵
+324. 圆满
+325. 航空
+326. 情侣
+327. 信赖
+328. 松
+329. 陪同
+330. 开头
+331. 不适
+332. 照明
+333. 心疼
+334. 同龄人
+335. 佩服
+336. 高尚
+337. 太空
+338. 品尝
+339. 敬爱
+340. 制品
+341. 采纳
+342. 遗憾
+343. 跟踪
+344. 难免
+345. 疑惑
+346. 密
+347. 承诺
+348. 一一
+349. 枕头
+350. 外婆
+351. 自大
+352. 迷人
+353. 不至于
+354. 心酸
+355. 胸
+356. 不宜
+357. 望
+358. 岳母
+359. 谦虚
+360. 担忧
+361. 愁
+362. 酷
+363. 体贴
+364. 恶心
+365. 身心
+366. 湿度
+367. 顽强
+368. 平凡
+369. 团结
+370. 畅通
+371. 攻击
+372. 笑容
+373. 自助
+374. 力度
+375. 宽厚
+376. 适度
+377. 幻想
+378. 激情
+379. 不由自主
+380. 妨碍
+381. 优异
+382. 盼望
+383. 恶意
+384. 自豪
+385. 生态
+386. 悲观
+387. 听觉
+388. 幅度
+389. 舅舅
+390. 毫无
+391. 呆
+392. 老乡
+393. 名气
+394. 折磨
+395. 弹性
+396. 贪婪
+397. 亲密
+398. 淘气
+399. 认错
+400. 闪
+401. 婚姻
+402. 残疾
+403. 热度
+404. 历经
+405. 孤僻
+406. 未
+407. 眼看
+408. 自责
+409. 心底
+410. 逼
+411. 内涵
+412. 求婚
+413. 姑姑
+414. 榜样
+415. 一辈子
+416. 寂寞
+417. 毫不
+418. 面子
+419. 视觉
+420. 暗示
+421. 打架
+422. 恼火
+423. 回头
+424. 上当
+425. 冲突
+426. 跪
+427. 敌意
+428. 贫困
+429. 长辈
+430. 心愿
+431. 正派
+432. 精通
+433. 崩溃
+434. 严禁
+435. 弱点
+436. 英雄
+437. 出名
+438. 手势
+439. 联想
+440. 家属
+441. 姨
+442. 正义
+443. 伤感
+444. 核心
+445. 期望
+446. 涌现
+447. 长者
+448. 耐性
+449. 脚印
+450. 心目
+451. 人士
+452. 朗读
+453. 招手
+454. 外甥
+455. 对抗
+456. 手臂
+457. 通讯
+458. 被迫
+459. 真相
+460. 心思
+461. 勇气
+462. 启发
+463. 艰辛
+464. 细致
+465. 进度
+466. 人行道
+467. 氛围
+468. 则
+469. 乡愁
+470. 亲属
+471. 中等
+472. 知音
+473. 乖巧
+474. 留恋
 
 ## Bài 5. Viết chữ Hán và pinyin cho các từ có nghĩa sau. (474 từ)
 
-1. Năm tháng, thời gian
-2. Trung bình, bậc trung
-3. Dũng cảm, dám
-4. Kiên cố, vững chắc
-5. Đủ, đầy đủ
-6. Thân mật, gần gũi
-7. Nhìn lại, hồi tưởng
-8. độ lượng, tấm lòng
-9. Không được, không xong
-10. Trêu, chọc
-11. Cùng, cùng nhau
-12. ngạo mạn
-13. Cố ý, đặc biệt
-14. phúc hậu
-15. Chưa, không
-16. Buồn nôn
-17. Xương
-18. Hận, căm ghét
-19. Cô độc, cô đơn
-20. Khẳng định, nhận định
-21. hiểu chuyện
-22. Nhận biết, phân biệt
-23. hụt hẫng, mất mát
-24. ủ rũ, thất vọng
-25. Lén lút, vụng trộm
-26. Nhìn, trông
-27. Tiếp nhận, chấp nhận
-28. thiện ý
-29. Lông mày
-30. nghịch ngợm
-31. Thủ pháp, kỹ xảo
-32. khí độ
-33. Lo âu, lo lắng
-34. tham lam
-35. anh em
-36. Hôn nhân
-37. Danh tiếng, tiếng tăm
-38. Suất chiếu, buổi diễn
-39. Tủi thân, oan ức
-40. Lý trí, hợp lý
-41. Ưng ý, chọn được
-42. Thích hợp, phù hợp
-43. ngoan ngoãn, lanh lợi
-44. Keo kiệt, bủn xỉn
-45. dũng khí
-46. chân tay luống cuống
-47. Ngầu, sành điệu
-48. Rõ rệt, đáng kể
-49. người cùng trang lứa
-50. Triết lý, quan niệm
-51. Vinh dự, danh dự
-52. Vẫn như cũ, không thay đổi
-53. Suy ngẫm lại, nhìn lại
-54. Kinh ngạc, ngạc nhiên
-55. Đánh giá có triển vọng, kỳ vọng
-56. Chưa chắc, không hẳn
-57. Đàm phán, thương lượng
-58. Thẩm mỹ, cảm thụ cái đẹp
-59. Nghèo khó, bần cùng
-60. Cùng loại, đồng loại
-61. Cao thủ, người giỏi
-62. bậc cao niên
-63. Buồn bã, đau buồn
-64. Chu đáo, tỉ mỉ
-65. Công nhận, thừa nhận
-66. Tán thưởng, khen ngợi
-67. Hung ác, tàn nhẫn
-68. nút thắt trong lòng
-69. Thành tín, trung thực
-70. Tâm nguyện, mong ước
-71. Tấn công, công kích
-72. Sức mạnh, cường độ
-73. Mộc mạc, giản dị
-74. Lâu bền, bền bỉ
-75. tiếc, đáng tiếc
-76. khoan hậu
-77. Nước máy
-78. Thăm hỏi, đến thăm
-79. Dấu chân
-80. con dâu
-81. Lây nhiễm, nhiễm trùng
-82. Du khách
-83. Nghiêng về, thiên về
-84. Tuyệt vọng
-85. Đáy lòng, tận đáy lòng
-86. Ngực
-87. Cao thượng, cao quý
-88. Chúc Tết, đi chúc Tết
-89. tính kiên nhẫn
-90. hân hoan
-91. Quê hương, mái nhà
-92. Thừa ra, dư ra
-93. Đối kháng, chống lại
-94. Tâm hồn, tâm linh
-95. xảo quyệt
-96. Tự giác, tự kỷ luật
-97. Mỏng manh, yếu kém
-98. Hoàn toàn không có, không hề
-99. tri âm
-100. Người mù
-101. Tấm gương, hình mẫu
-102. Công nhận, được mọi người thừa nhận
-103. Đam mê, nhiệt huyết
-104. Quy tắc thông thường, lệ thường
-105. Quấy rầy, gây nhiễu
-106. Cục, sở
-107. chị em
-108. bướng bỉnh, tùy hứng
-109. Đậm đặc, dày đặc
-110. Lưỡi
-111. Bầu không khí
-112. Miễn cưỡng, gượng ép
-113. vui mừng ngoài mong đợi
-114. Hàm ý, ý nghĩa
-115. lòng tự trọng
-116. Quan tâm, yêu thương
-117. Tiêu điểm, tâm điểm
-118. Không cho phép, không được
-119. Hình thái, hình dạng
-120. Vỉa hè, đường dành cho người đi bộ
-121. ác ý
-122. Thiện cảm, ấn tượng tốt
-123. Ngoan cường, kiên cường
-124. Giới hạn, hạn độ
-125. Nhân sĩ, người
-126. Đi theo, theo sau
-127. người đồng hương
-128. mặt ủ mày chau
-129. Oa, oà
-130. Sở dĩ
-131. con rể
-132. Bất an, lo lắng
-133. Đính hôn
-134. Chê, không ưa
-135. Quá độ, chuyển tiếp
-136. Việc vui, chuyện mừng
-137. Khiêm tốn
-138. Khó xử, lúng túng
-139. Gợi mở, khơi gợi
-140. Phu nhân, bà
-141. yên tâm thoải mái
-142. biết ơn
-143. Sắp, chẳng mấy chốc
-144. sụp đổ, suy sụp
-145. Đồng tình, tán thành
-146. Dáng vẻ, diện mạo
-147. Hạt nhân, cốt lõi
-148. Khơi dậy, kích thích
-149. Nếm, thưởng thức
-150. Kiệt xuất, xuất sắc
-151. Niềm tin, tín niệm
-152. Mơ tưởng, tưởng tượng
-153. Khó tránh khỏi
-154. Chôn, vùi
-155. Khao khát, mong mỏi
-156. Dày, dày đặc
-157. Phiếu, vé
-158. khí phách
-159. Chúc phúc, chúc
-160. được yêu chiều mà lo sợ
-161. yêu mến, kính yêu
-162. Nhân tạo, do con người gây ra
-163. ngột ngạt, nặng nề
-164. Mạo hiểm, phiêu lưu
-165. Kinh ngạc, đáng kinh ngạc
-166. Chịu đựng, nhẫn nhịn
-167. Sản phẩm, chế phẩm
-168. trầm uất
-169. Cảm kích, biết ơn
-170. Quấy nhiễu, gây phiền nhiễu
-171. Bình quân đầu người
-172. lớp sau, hậu bối
-173. bực tức
-174. Mong mỏi, trông mong
-175. Bình đẳng
-176. Nghịch ngợm, tinh nghịch
-177. Thời gian, quãng thời gian
-178. Cháu trai
-179. Không sao cả, không quan trọng
-180. Khâm phục, bái phục
-181. Đánh nhau
-182. Nhiệt độ, độ nóng
-183. lưu luyến
-184. Trông có vẻ, dường như
-185. Ngốc, đần
-186. Em bé, trẻ con
-187. Cô đơn, hiu quạnh
-188. Khoảng cách, khoảng thời gian cách nhau
-189. Tố chất, phẩm chất
-190. Đối xử, nhìn nhận
-191. Dễ, dễ dàng
-192. Theo dõi, bám theo
-193. gan dạ
-194. tham lam, thèm khát
-195. Suốt đời, trọn đời
-196. vui sướng
-197. chua xót
-198. tan nát cõi lòng
-199. Bất chấp, không màng
-200. thấp thỏm bất an
-201. Đoàn kết
-202. Kẻ trộm, kẻ cắp
-203. Trợ thủ, người giúp việc
-204. Tán thành, đồng ý
-205. Không được, không thể
-206. Cho đến, tính đến
-207. Cưới, lấy
-208. Cướp, giành
-209. Hào phóng, rộng rãi
-210. Lỏng, lỏng lẻo
-211. Đặc tính
-212. đôi tình nhân
-213. Lo lắng, phát sầu
-214. Lo lắng, lo âu
-215. Nổi tiếng, có tiếng
-216. Khô khan, buồn tẻ
-217. quyến luyến
-218. Cháu
-219. tham vọng
-220. tự cao tự đại
-221. Quan tâm, chăm lo
-222. Xấu, tồi
-223. Nghiêm cấm
-224. Chống lại, kháng cự
-225. Xuất hiện ồ ạt, nảy sinh nhiều
-226. Cánh tay
-227. Hoài niệm, tưởng nhớ
-228. Nản lòng, chán nản
-229. Tỉnh táo, minh mẫn
-230. tinh nghịch
-231. Dì
-232. Cử chỉ tay, ra hiệu bằng tay
-233. Thông suốt, không bị tắc
-234. chất phác
-235. Khiếm khuyết, khuyết điểm
-236. không tự chủ được
-237. Lo, lo lắng
-238. Quay đầu, ngoảnh lại
-239. Bắt đầu, mở đầu
-240. Chiếu sáng
-241. Làm lỡ, làm chậm trễ
-242. Chính nghĩa, công lý
-243. Đáng thương, tội nghiệp
-244. chú
-245. đứng đắn
-246. Không ngờ, chẳng ngờ
-247. Mắc lừa, bị lừa
-248. bực bội, hối tiếc
-249. Khéo léo, tài tình
-250. Thương, xót
-251. khổ não
-252. Biết, nhận biết
-253. Cấp bách, bức thiết
-254. Anh hùng
-255. Bị ép, buộc phải
-256. Thông tin liên lạc, viễn thông
-257. Thừa, còn lại
-258. Thính giác
-259. tiến thoái lưỡng nan
-260. lưu luyến không rời
-261. Không đến mức, chưa đến nỗi
-262. Vừa phải, thích hợp
-263. Lòng, ngực
-264. cứng đầu, ngang bướng
-265. vợ chồng
-266. bác
-267. Vũ trụ, không gian vũ trụ
-268. Thiếu hụt, khan hiếm
-269. Ý tưởng sáng tạo, sự sáng tạo
-270. Tin cậy, tin tưởng
-271. Cẩu thả, qua loa
-272. tự trách
-273. bà ngoại
-274. Ỷ lại, dựa dẫm
-275. Trốn tránh, né tránh
-276. Tinh thông, thông thạo
-277. Hài hòa, hòa thuận
-278. Nhận lỗi
-279. Thỉnh thoảng, chốc chốc
-280. Sùng bái, tôn thờ
-281. thành ý
-282. tức giận
-283. Sinh thái
-284. Xiêu vẹo, lệch
-285. quan tâm chu đáo
-286. Thể diện, sĩ diện
-287. Vui vẻ, vui mừng
-288. Không ngừng, mãi không thôi
-289. mẹ vợ
-290. tâm sự, nỗi lòng
-291. Để ý, quan tâm
-292. Độ ẩm
-293. áy náy
-294. Lập trường, quan điểm
-295. Bình thường, tầm thường
-296. Thông báo, công bố
-297. Thì, thì lại
-298. Đạo đức
-299. trăm mối cảm xúc ngổn ngang
-300. Chết, tử vong
-301. Gọi, xưng hô
-302. Cảm tưởng, cảm nghĩ
-303. anh họ
-304. Cống hiến, hiến dâng
-305. Liên tưởng
-306. Chịu, bằng lòng
-307. bạn đời, vợ/chồng
-308. Bản thân, tự nó
-309. Năm, hằng năm
-310. Thị giác
-311. Cùng ngành, cùng nghề
-312. trung thực, trung thành
-313. bố mẹ chồng
-314. Lấy chồng, gả
-315. Hỗn loạn, lộn xộn
-316. Không kìm được, bất giác
-317. Nhận thức, hiểu biết
-318. Thiếu nhi, trẻ em
-319. Tự phục vụ, tự giúp mình
-320. nỗi nhớ quê
-321. Kiên quyết
-322. Người nhà, gia quyến
-323. giày vò
-324. bà con bạn bè
-325. Cả đời, suốt đời
-326. Để, nhằm
-327. Không hề, chẳng chút nào
-328. Lắng nghe
-329. Tương ứng, phù hợp
-330. Vai, bờ vai
-331. Lưu trữ, cất giữ
-332. Ép, ép buộc
-333. thù địch
-334. Nhược điểm, điểm yếu
-335. Bầu không khí, không khí
-336. vô lo vô nghĩ
-337. hoảng hốt
-338. Dọa, làm sợ hãi
-339. Hiệp trợ, giúp đỡ
-340. Mật độ
-341. Tàn tật, khuyết tật
-342. Tính đàn hồi
-343. Quỳ
-344. Tự hào
-345. Chuyên tâm, chăm chú
-346. Gian khổ, vất vả
-347. Tổ tiên
-348. Hướng tới, mong ước
-349. lập dị, cô độc
-350. Xung đột, mâu thuẫn
-351. Cổ
-352. bố vợ
-353. người yêu
-354. Bắt nguồn từ
-355. Tự nguyện
-356. Sợ hãi, hoảng sợ
-357. Trong lòng, trong suy nghĩ
-358. Thân thuộc, họ hàng
-359. ông bà và cháu
-360. phu thê
-361. Khó chịu, không khỏe
-362. Nội hàm, ý nghĩa bên trong
-363. Thần kinh
-364. chân tâm, thật lòng
-365. Người đời sau, thế hệ sau
-366. lòng dạ, tầm lòng
-367. Đầu óc, trí óc
-368. Né, tránh
-369. Đối lập
-370. Cậu
-371. Kéo, lôi
-372. Giúp đỡ lẫn nhau, tương trợ
-373. Góp sức, ra sức
-374. Tiếng đồng hồ, giờ
-375. kính yêu
-376. hoảng sợ
-377. Không nghi ngờ gì, chắc chắn
-378. Coi thường, khinh thường
-379. Viên mãn, trọn vẹn
-380. Luân phiên, thay phiên nhau
-381. bạn thân
-382. tiếc nuối
-383. Mét vuông
-384. Thể xác và tinh thần, thân tâm
-385. niềm vui bất ngờ
-386. Dục vọng, ham muốn
-387. Đoàn tụ, sum họp
-388. Bi quan
-389. Thương vong
-390. tri tâm, tâm đầu ý hợp
-391. Không nên, không thích hợp
-392. Tình tiết, cốt truyện
-393. Hứa hẹn, cam kết
-394. làm kinh hãi
-395. Không ngừng
-396. Đời sau, con cháu
-397. trung thành
-398. Đặc biệt, rất
-399. Chất vấn, nghi vấn
-400. Nuốt
-401. Biên độ, mức độ
-402. Vẫy tay
-403. bạn đời
-404. Bậc bề trên, người lớn tuổi
-405. bạn thân thiết
-406. Cùng đi, tháp tùng
-407. Chân tướng, sự thật
-408. Bản thân, tự mình
-409. Cãi nhau
-410. Mệt mỏi, mỏi mệt
-411. Yêu quý, yêu thích
-412. Đặt làm, làm theo yêu cầu
-413. hoài cổ
-414. Cục diện, tình thế
-415. Bị, gặp phải
-416. Tình hình, tình trạng
-417. Kỳ vọng, mong đợi
-418. Tự sát, tự tử
-419. Áo ba lỗ, áo gi-lê
-420. Sở trường, điểm mạnh
-421. khí phách, sự quyết đoán
-422. Mê hoặc, quyến rũ
-423. Trải qua
-424. Ánh mắt
-425. Bạn đồng hành, bạn bè
-426. cam tâm tình nguyện
-427. Nhớ nhung, tưởng nhớ
-428. Phẫn nộ, tức giận
-429. mặt mày hớn hở
-430. Tỉ mỉ, cẩn thận (tính từ)
-431. Chỉ trích, trách móc
-432. Cầu hôn
-433. Hàng không
-434. Xuyên qua
-435. Đóng vai, sắm vai
-436. buồn bã, đa cảm
-437. hùng tâm
-438. Tránh, né tránh
-439. Chế giễu, cười nhạo
-440. ông ngoại
-441. Tỉ mỉ, cẩn thận (tính từ)
-442. Trọng tâm
-443. Chướng ngại, trở ngại
-444. Đoạt lấy, giành lấy
-445. Mặt, vùng mặt
-446. Ám chỉ, gợi ý ngầm
-447. tâm tư, ý nghĩ
-448. Gối, cái gối
-449. Hình dung, tưởng tượng
-450. Nghi ngờ, băn khoăn
-451. Cô
-452. chị họ
-453. Người ta, người khác
-454. Trẻ vị thành niên, người chưa thành niên
-455. Nụ cười, vẻ mặt tươi cười
-456. Hiểu lầm, hiểu sai
-457. Lúng túng, ngượng ngùng
-458. Lừa dối, lừa gạt
-459. Kiên định, vững vàng
-460. Đầu phố, đường phố
-461. nghị lực
-462. kính trọng
-463. Ưu tú, xuất sắc
-464. Cản trở, gây trở ngại
-465. Tiến độ
-466. Gặp phải
-467. Đoán, phỏng đoán
-468. Bù đắp, bổ khuyết
-469. hành hạ
-470. giữ chữ tín
-471. Mọi người
-472. Đọc to, đọc diễn cảm
-473. Trí tuệ nhân tạo
-474. Lần lượt từng cái, từng người một
+1. Gặp phải
+2. Dọa, làm sợ hãi
+3. Làm lỡ, làm chậm trễ
+4. Tủi thân, oan ức
+5. hành hạ
+6. Hàm ý, ý nghĩa
+7. Bình quân đầu người
+8. Giúp đỡ lẫn nhau, tương trợ
+9. Nuốt
+10. Suất chiếu, buổi diễn
+11. Ưng ý, chọn được
+12. Nghiêng về, thiên về
+13. Đồng tình, tán thành
+14. Cả đời, suốt đời
+15. hụt hẫng, mất mát
+16. Cao thượng, cao quý
+17. Du khách
+18. Mỏng manh, yếu kém
+19. Xung đột, mâu thuẫn
+20. Hứa hẹn, cam kết
+21. Chính nghĩa, công lý
+22. Tình tiết, cốt truyện
+23. bạn đời
+24. Trốn tránh, né tránh
+25. Thân mật, gần gũi
+26. Thừa ra, dư ra
+27. Để ý, quan tâm
+28. Thể xác và tinh thần, thân tâm
+29. Đủ, đầy đủ
+30. Vừa phải, thích hợp
+31. Chết, tử vong
+32. tự trách
+33. Cống hiến, hiến dâng
+34. Ý tưởng sáng tạo, sự sáng tạo
+35. Năm, hằng năm
+36. Đầu phố, đường phố
+37. Lây nhiễm, nhiễm trùng
+38. Lông mày
+39. Thị giác
+40. Không sao cả, không quan trọng
+41. Thừa, còn lại
+42. Chỉ trích, trách móc
+43. Kinh ngạc, đáng kinh ngạc
+44. Tự giác, tự kỷ luật
+45. Phu nhân, bà
+46. Mộc mạc, giản dị
+47. Lưu trữ, cất giữ
+48. Nếm, thưởng thức
+49. Tiếng đồng hồ, giờ
+50. quyến luyến
+51. Đặc biệt, rất
+52. Bắt đầu, mở đầu
+53. hiểu chuyện
+54. Viên mãn, trọn vẹn
+55. người cùng trang lứa
+56. con rể
+57. Tấn công, công kích
+58. Sinh thái
+59. chua xót
+60. Tán thành, đồng ý
+61. ông ngoại
+62. Coi thường, khinh thường
+63. Biết, nhận biết
+64. vô lo vô nghĩ
+65. Tiếp nhận, chấp nhận
+66. Kiên định, vững vàng
+67. Hỗn loạn, lộn xộn
+68. phúc hậu
+69. ác ý
+70. Tự hào
+71. đôi tình nhân
+72. Bầu không khí
+73. Đánh giá có triển vọng, kỳ vọng
+74. khí phách, sự quyết đoán
+75. tính kiên nhẫn
+76. Thương vong
+77. Cô độc, cô đơn
+78. Tự nguyện
+79. chân tay luống cuống
+80. Không được, không thể
+81. Nghi ngờ, băn khoăn
+82. Ám chỉ, gợi ý ngầm
+83. Quấy nhiễu, gây phiền nhiễu
+84. lớp sau, hậu bối
+85. Bị, gặp phải
+86. Suy ngẫm lại, nhìn lại
+87. Tin cậy, tin tưởng
+88. Cướp, giành
+89. Cục diện, tình thế
+90. Lâu bền, bền bỉ
+91. Đối kháng, chống lại
+92. nghịch ngợm
+93. khí độ
+94. ủ rũ, thất vọng
+95. thành ý
+96. Dấu chân
+97. nghị lực
+98. tham lam, thèm khát
+99. Thời gian, quãng thời gian
+100. nút thắt trong lòng
+101. Nhận lỗi
+102. Em bé, trẻ con
+103. Công nhận, thừa nhận
+104. Mắc lừa, bị lừa
+105. bạn thân thiết
+106. Thiện cảm, ấn tượng tốt
+107. Lòng, ngực
+108. người đồng hương
+109. Người mù
+110. Chưa, không
+111. Bị ép, buộc phải
+112. Quê hương, mái nhà
+113. Cảm tưởng, cảm nghĩ
+114. Tổ tiên
+115. Tàn tật, khuyết tật
+116. Dục vọng, ham muốn
+117. Xấu, tồi
+118. Thiếu nhi, trẻ em
+119. Cục, sở
+120. Danh tiếng, tiếng tăm
+121. Thân thuộc, họ hàng
+122. Cãi nhau
+123. Khơi dậy, kích thích
+124. Ngoan cường, kiên cường
+125. Cậu
+126. thiện ý
+127. Nhớ nhung, tưởng nhớ
+128. Kiệt xuất, xuất sắc
+129. Hoài niệm, tưởng nhớ
+130. Thủ pháp, kỹ xảo
+131. giữ chữ tín
+132. Hoàn toàn không có, không hề
+133. Chống lại, kháng cự
+134. Nhận biết, phân biệt
+135. khí phách
+136. Trải qua
+137. tức giận
+138. Thính giác
+139. Nhìn, trông
+140. làm kinh hãi
+141. sụp đổ, suy sụp
+142. Chân tướng, sự thật
+143. khổ não
+144. Oa, oà
+145. Gợi mở, khơi gợi
+146. Cấp bách, bức thiết
+147. Bầu không khí, không khí
+148. tiến thoái lưỡng nan
+149. hoảng sợ
+150. Mong mỏi, trông mong
+151. Cầu hôn
+152. mặt ủ mày chau
+153. chú
+154. bà con bạn bè
+155. tham lam
+156. kính yêu
+157. Không đến mức, chưa đến nỗi
+158. Khiếm khuyết, khuyết điểm
+159. Nhận thức, hiểu biết
+160. ngạo mạn
+161. Khó chịu, không khỏe
+162. chất phác
+163. Công nhận, được mọi người thừa nhận
+164. Trọng tâm
+165. Lắng nghe
+166. Xương
+167. Mọi người
+168. Tỉ mỉ, cẩn thận (tính từ)
+169. Thông tin liên lạc, viễn thông
+170. Gọi, xưng hô
+171. Độ ẩm
+172. thù địch
+173. Cô
+174. Tấm gương, hình mẫu
+175. Tuyệt vọng
+176. Liên tưởng
+177. Đóng vai, sắm vai
+178. Ánh mắt
+179. Hào phóng, rộng rãi
+180. Dáng vẻ, diện mạo
+181. Dũng cảm, dám
+182. chị em
+183. bướng bỉnh, tùy hứng
+184. Sở dĩ
+185. Triết lý, quan niệm
+186. Chiếu sáng
+187. vui mừng ngoài mong đợi
+188. Người ta, người khác
+189. Tình hình, tình trạng
+190. Bù đắp, bổ khuyết
+191. Mạo hiểm, phiêu lưu
+192. Bản thân, tự mình
+193. Không được, không xong
+194. Thăm hỏi, đến thăm
+195. tâm sự, nỗi lòng
+196. Nghịch ngợm, tinh nghịch
+197. Nước máy
+198. Đi theo, theo sau
+199. Quỳ
+200. Cổ
+201. Lần lượt từng cái, từng người một
+202. Hình thái, hình dạng
+203. Thể diện, sĩ diện
+204. Tâm hồn, tâm linh
+205. yên tâm thoải mái
+206. tri âm
+207. Không nên, không thích hợp
+208. Hiệp trợ, giúp đỡ
+209. Biên độ, mức độ
+210. buồn bã, đa cảm
+211. khoan hậu
+212. yêu mến, kính yêu
+213. hân hoan
+214. chân tâm, thật lòng
+215. Đoàn kết
+216. anh họ
+217. Mét vuông
+218. Cùng đi, tháp tùng
+219. Khao khát, mong mỏi
+220. tiếc, đáng tiếc
+221. Cùng, cùng nhau
+222. giày vò
+223. bực bội, hối tiếc
+224. chị họ
+225. Cháu trai
+226. mẹ vợ
+227. Quan tâm, yêu thương
+228. Trẻ vị thành niên, người chưa thành niên
+229. Lo lắng, phát sầu
+230. Người nhà, gia quyến
+231. Năm tháng, thời gian
+232. Đặc tính
+233. Kiên quyết
+234. Cố ý, đặc biệt
+235. nỗi nhớ quê
+236. Tự phục vụ, tự giúp mình
+237. niềm vui bất ngờ
+238. người yêu
+239. Tương ứng, phù hợp
+240. Suốt đời, trọn đời
+241. Gian khổ, vất vả
+242. Thần kinh
+243. Chế giễu, cười nhạo
+244. Vai, bờ vai
+245. ngoan ngoãn, lanh lợi
+246. Lo, lo lắng
+247. Thì, thì lại
+248. Cử chỉ tay, ra hiệu bằng tay
+249. Lừa dối, lừa gạt
+250. Xuyên qua
+251. trung thực, trung thành
+252. tiếc nuối
+253. Mặt, vùng mặt
+254. Sở trường, điểm mạnh
+255. hùng tâm
+256. Đầu óc, trí óc
+257. Ngốc, đần
+258. Hình dung, tưởng tượng
+259. Khiêm tốn
+260. Trợ thủ, người giúp việc
+261. Né, tránh
+262. Đậm đặc, dày đặc
+263. Tinh thông, thông thạo
+264. Mật độ
+265. Nhân tạo, do con người gây ra
+266. Tỉ mỉ, cẩn thận (tính từ)
+267. Trông có vẻ, dường như
+268. Nụ cười, vẻ mặt tươi cười
+269. Thông suốt, không bị tắc
+270. Lý trí, hợp lý
+271. lưu luyến
+272. Lo âu, lo lắng
+273. Hướng tới, mong ước
+274. Không ngừng
+275. Tiêu điểm, tâm điểm
+276. Chôn, vùi
+277. Vinh dự, danh dự
+278. Dày, dày đặc
+279. Miễn cưỡng, gượng ép
+280. bực tức
+281. Sức mạnh, cường độ
+282. Hận, căm ghét
+283. Vũ trụ, không gian vũ trụ
+284. Khó xử, lúng túng
+285. tinh nghịch
+286. Quá độ, chuyển tiếp
+287. vui sướng
+288. mặt mày hớn hở
+289. ông bà và cháu
+290. Mơ tưởng, tưởng tượng
+291. quan tâm chu đáo
+292. Tỉnh táo, minh mẫn
+293. Cô đơn, hiu quạnh
+294. Đoạt lấy, giành lấy
+295. Cánh tay
+296. Hiểu lầm, hiểu sai
+297. Mê hoặc, quyến rũ
+298. Không ngừng, mãi không thôi
+299. kính trọng
+300. bà ngoại
+301. Vui vẻ, vui mừng
+302. trăm mối cảm xúc ngổn ngang
+303. Hung ác, tàn nhẫn
+304. Dì
+305. Luân phiên, thay phiên nhau
+306. dũng khí
+307. Anh hùng
+308. anh em
+309. Chịu đựng, nhẫn nhịn
+310. Bản thân, tự nó
+311. Tố chất, phẩm chất
+312. Đoán, phỏng đoán
+313. Bi quan
+314. Đàm phán, thương lượng
+315. Nội hàm, ý nghĩa bên trong
+316. Cảm kích, biết ơn
+317. Nhân sĩ, người
+318. Tính đàn hồi
+319. Chất vấn, nghi vấn
+320. Xuất hiện ồ ạt, nảy sinh nhiều
+321. Bậc bề trên, người lớn tuổi
+322. Quấy rầy, gây nhiễu
+323. Thương, xót
+324. Kỳ vọng, mong đợi
+325. Đánh nhau
+326. Sắp, chẳng mấy chốc
+327. Nhược điểm, điểm yếu
+328. Đoàn tụ, sum họp
+329. Cho đến, tính đến
+330. cam tâm tình nguyện
+331. Trung bình, bậc trung
+332. Để, nhằm
+333. Nghiêm cấm
+334. biết ơn
+335. Khó tránh khỏi
+336. Quy tắc thông thường, lệ thường
+337. Lo lắng, lo âu
+338. Nổi tiếng, có tiếng
+339. Tiến độ
+340. Nghèo khó, bần cùng
+341. hoài cổ
+342. Lỏng, lỏng lẻo
+343. Khô khan, buồn tẻ
+344. Quan tâm, chăm lo
+345. Việc vui, chuyện mừng
+346. Thiếu hụt, khan hiếm
+347. Sản phẩm, chế phẩm
+348. không tự chủ được
+349. Buồn nôn
+350. Lập trường, quan điểm
+351. tan nát cõi lòng
+352. áy náy
+353. cứng đầu, ngang bướng
+354. Giới hạn, hạn độ
+355. Buồn bã, đau buồn
+356. Chu đáo, tỉ mỉ
+357. Bất chấp, không màng
+358. Chúc Tết, đi chúc Tết
+359. Ngực
+360. Áo ba lỗ, áo gi-lê
+361. Đối lập
+362. Kéo, lôi
+363. bố mẹ chồng
+364. Chưa chắc, không hẳn
+365. Ỷ lại, dựa dẫm
+366. trung thành
+367. Không nghi ngờ gì, chắc chắn
+368. Rõ rệt, đáng kể
+369. Sợ hãi, hoảng sợ
+370. Thích hợp, phù hợp
+371. Thẩm mỹ, cảm thụ cái đẹp
+372. Khâm phục, bái phục
+373. Cùng ngành, cùng nghề
+374. Góp sức, ra sức
+375. Đạo đức
+376. Trêu, chọc
+377. Bình thường, tầm thường
+378. Bất an, lo lắng
+379. Chướng ngại, trở ngại
+380. tự cao tự đại
+381. Khoảng cách, khoảng thời gian cách nhau
+382. Đáy lòng, tận đáy lòng
+383. Hôn nhân
+384. bạn thân
+385. Tâm nguyện, mong ước
+386. Lấy chồng, gả
+387. Xiêu vẹo, lệch
+388. Vẫn như cũ, không thay đổi
+389. lòng dạ, tầm lòng
+390. xảo quyệt
+391. Cản trở, gây trở ngại
+392. Chúc phúc, chúc
+393. Đáng thương, tội nghiệp
+394. Hàng không
+395. Keo kiệt, bủn xỉn
+396. Cùng loại, đồng loại
+397. lòng tự trọng
+398. tâm tư, ý nghĩ
+399. Chịu, bằng lòng
+400. con dâu
+401. Chuyên tâm, chăm chú
+402. Không ngờ, chẳng ngờ
+403. Kiên cố, vững chắc
+404. Vẫy tay
+405. Ưu tú, xuất sắc
+406. hoảng hốt
+407. Đam mê, nhiệt huyết
+408. thấp thỏm bất an
+409. Khẳng định, nhận định
+410. Thành tín, trung thực
+411. Nản lòng, chán nản
+412. Không cho phép, không được
+413. Trong lòng, trong suy nghĩ
+414. Cháu
+415. Mệt mỏi, mỏi mệt
+416. Đặt làm, làm theo yêu cầu
+417. trầm uất
+418. Cưới, lấy
+419. Yêu quý, yêu thích
+420. vợ chồng
+421. lập dị, cô độc
+422. được yêu chiều mà lo sợ
+423. Cẩu thả, qua loa
+424. Đối xử, nhìn nhận
+425. Phiếu, vé
+426. bạn đời, vợ/chồng
+427. Nhiệt độ, độ nóng
+428. Bình đẳng
+429. Quay đầu, ngoảnh lại
+430. Thông báo, công bố
+431. Khéo léo, tài tình
+432. Lưỡi
+433. Chê, không ưa
+434. Bạn đồng hành, bạn bè
+435. Đọc to, đọc diễn cảm
+436. tri tâm, tâm đầu ý hợp
+437. Vỉa hè, đường dành cho người đi bộ
+438. Hạt nhân, cốt lõi
+439. bố vợ
+440. Kẻ trộm, kẻ cắp
+441. Ép, ép buộc
+442. Sùng bái, tôn thờ
+443. Trí tuệ nhân tạo
+444. Bắt nguồn từ
+445. Cao thủ, người giỏi
+446. Người đời sau, thế hệ sau
+447. Nhìn lại, hồi tưởng
+448. Phẫn nộ, tức giận
+449. Không hề, chẳng chút nào
+450. Tán thưởng, khen ngợi
+451. đứng đắn
+452. Lén lút, vụng trộm
+453. tham vọng
+454. Đời sau, con cháu
+455. bác
+456. Không kìm được, bất giác
+457. Tự sát, tự tử
+458. Tránh, né tránh
+459. Ngầu, sành điệu
+460. Niềm tin, tín niệm
+461. Dễ, dễ dàng
+462. Thỉnh thoảng, chốc chốc
+463. Đính hôn
+464. lưu luyến không rời
+465. Hài hòa, hòa thuận
+466. Lúng túng, ngượng ngùng
+467. độ lượng, tấm lòng
+468. Kinh ngạc, ngạc nhiên
+469. Gối, cái gối
+470. Theo dõi, bám theo
+471. gan dạ
+472. bậc cao niên
+473. ngột ngạt, nặng nề
+474. phu thê
 
 ## Bài 6. Đánh dấu thanh điệu cho pinyin (chú ý biến điệu của 一 và 不 khi cần).
 
-1. yibian
-2. shushu
-3. xishi
-4. jiemei
-5. jifa
-6. niandu
-7. hanyi
-8. huaijiu
-9. zhize
-10. qipian
-11. zida
-12. poqie
-13. shanyi
-14. zhisuoyi
-15. zhaoshou
-16. renxing
-17. suiyue
-18. pilao
-19. kanbuqi
-20. waipo
-21. zilü
-22. zusun
-23. canji
-24. wanpi
-25. zhiyou
-26. jiangu
-27. kandai
-28. yiyi
-29. nanmian
-30. naixing
-31. chenghu
-32. jiechu
-33. mahu
-34. zhengyi
-35. lianren
-36. kuzao
-37. xiyue
-38. qidu
-39. shijue
-40. gupi
-41. pusu
-42. kongju
-43. qingting
-44. tanpan
-45. zilaishui
-46. bozi
-47. renke
-48. zizhu
-49. teyi
-50. dinghun
-51. zhongcheng
-52. jiayuan
-53. xinshi
-54. yankan
-55. xinlai
-56. zhongshi
-57. haobu
-58. yilian
-59. tuanyuan
-60. ganji
+1. yexin
+2. huitou
+3. renxingdao
+4. toutou
+5. chaoxiao
+6. shengyu
+7. neihan
+8. xiyue
+9. zhiyin
+10. guodu
+11. gongji
+12. duikang
+13. waipo
+14. tangxiong
+15. dafang
+16. siwang
+17. shexiang
+18. qifen
+19. houdai
+20. gaoshang
+21. pinkun
+22. touguo
+23. jiechu
+24. qiwang
+25. mianqiang
+26. wanxi
+27. titie
+28. zida
+29. buyi
+30. miren
+31. caice
+32. laoxiang
+33. yuefu
+34. zhiyi
+35. chengyi
+36. ganen
+37. shoubi
+38. shanyi
+39. weiqu
+40. xishi
+41. zilaishui
+42. pilao
+43. lianxiang
+44. yijiu
+45. gutou
+46. xinsuan
+47. hunluan
+48. guaiqiao
+49. yitong
+50. beixin
+51. qinmi
+52. changtong
+53. chuli
+54. bushi
+55. qingjie
+56. yongxian
+57. chenghu
+58. buyi
+59. chongbai
+60. haowu
 
 ## Bài 7. Nối từ ở cột trái với nghĩa đúng ở cột phải (viết chữ cái tương ứng).
 
@@ -1983,637 +1983,637 @@
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 短缺 | A. Thân mật, gần gũi |
-| 2. 少儿 | B. Thiếu hụt, khan hiếm |
-| 3. 依旧 | C. Dục vọng, ham muốn |
-| 4. 亲密 | D. Thiếu nhi, trẻ em |
-| 5. 限度 | E. bạn thân |
-| 6. 欲望 | F. Giới hạn, hạn độ |
-| 7. 盼望 | G. Vẫn như cũ, không thay đổi |
-| 8. 自豪 | H. Mong mỏi, trông mong |
-| 9. 大方 | I. Hào phóng, rộng rãi |
-| 10. 密友 | J. Tự hào |
+| 1. 重心 | A. Quan tâm, yêu thương |
+| 2. 榜样 | B. Vũ trụ, không gian vũ trụ |
+| 3. 眼看 | C. Trọng tâm |
+| 4. 诚信 | D. ngoan ngoãn, lanh lợi |
+| 5. 关爱 | E. Bản thân, tự mình |
+| 6. 自我 | F. Vẫy tay |
+| 7. 招手 | G. Thành tín, trung thực |
+| 8. 太空 | H. Tấm gương, hình mẫu |
+| 9. 乖巧 | I. Sắp, chẳng mấy chốc |
+| 10. 自愿 | J. Tự nguyện |
 
 **Nhóm 2**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 眉开眼笑 | A. bà ngoại |
-| 2. 朴素 | B. Không đến mức, chưa đến nỗi |
-| 3. 外婆 | C. Mộc mạc, giản dị |
-| 4. 心目 | D. bướng bỉnh, tùy hứng |
-| 5. 不至于 | E. Trong lòng, trong suy nghĩ |
-| 6. 伯父 | F. bác |
-| 7. 残疾 | G. Ưu tú, xuất sắc |
-| 8. 优异 | H. Tàn tật, khuyết tật |
-| 9. 任性 | I. mặt mày hớn hở |
-| 10. 佩服 | J. Khâm phục, bái phục |
+| 1. 长者 | A. Bình đẳng |
+| 2. 抵抗 | B. Thông suốt, không bị tắc |
+| 3. 依依不舍 | C. phúc hậu |
+| 4. 平等 | D. Coi thường, khinh thường |
+| 5. 厚道 | E. lưu luyến không rời |
+| 6. 适度 | F. Vừa phải, thích hợp |
+| 7. 看不起 | G. bậc cao niên |
+| 8. 通讯 | H. Chống lại, kháng cự |
+| 9. 畅通 | I. Nghi ngờ, băn khoăn |
+| 10. 疑惑 | J. Thông tin liên lạc, viễn thông |
 
 **Nhóm 3**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 以便 | A. không tự chủ được |
-| 2. 毫不 | B. Hận, căm ghét |
-| 3. 存储 | C. Thích hợp, phù hợp |
-| 4. 迷人 | D. chân tay luống cuống |
-| 5. 不由自主 | E. Để, nhằm |
-| 6. 婚姻 | F. Không hề, chẳng chút nào |
-| 7. 恨 | G. Lưu trữ, cất giữ |
-| 8. 手足无措 | H. Tấn công, công kích |
-| 9. 适宜 | I. Hôn nhân |
-| 10. 攻击 | J. Mê hoặc, quyến rũ |
+| 1. 跪 | A. Quỳ |
+| 2. 夺取 | B. bà con bạn bè |
+| 3. 受宠若惊 | C. được yêu chiều mà lo sợ |
+| 4. 涌现 | D. Chất vấn, nghi vấn |
+| 5. 高尚 | E. Đầu óc, trí óc |
+| 6. 场次 | F. Sùng bái, tôn thờ |
+| 7. 头脑 | G. Suất chiếu, buổi diễn |
+| 8. 质疑 | H. Cao thượng, cao quý |
+| 9. 崇拜 | I. Xuất hiện ồ ạt, nảy sinh nhiều |
+| 10. 亲友 | J. Đoạt lấy, giành lấy |
 
 **Nhóm 4**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 透过 | A. ông ngoại |
-| 2. 宽厚 | B. thù địch |
-| 3. 敌意 | C. Không sao cả, không quan trọng |
-| 4. 同行 | D. khoan hậu |
-| 5. 无所谓 | E. lòng tự trọng |
-| 6. 尴尬 | F. Cùng ngành, cùng nghề |
-| 7. 不得 | G. Không được, không thể |
-| 8. 外公 | H. Ám chỉ, gợi ý ngầm |
-| 9. 自尊 | I. Lúng túng, ngượng ngùng |
-| 10. 暗示 | J. Xuyên qua |
+| 1. 拖 | A. Thể xác và tinh thần, thân tâm |
+| 2. 家属 | B. Mê hoặc, quyến rũ |
+| 3. 胸 | C. Cùng ngành, cùng nghề |
+| 4. 身心 | D. Kéo, lôi |
+| 5. 立场 | E. Lập trường, quan điểm |
+| 6. 局 | F. Ngực |
+| 7. 敬重 | G. Cục, sở |
+| 8. 迷人 | H. kính trọng |
+| 9. 显著 | I. Rõ rệt, đáng kể |
+| 10. 同行 | J. Người nhà, gia quyến |
 
 **Nhóm 5**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 跟随 | A. Không nên, không thích hợp |
-| 2. 愤怒 | B. Tán thành, đồng ý |
-| 3. 姑姑 | C. Phẫn nộ, tức giận |
-| 4. 定制 | D. Sắp, chẳng mấy chốc |
-| 5. 不宜 | E. Thông tin liên lạc, viễn thông |
-| 6. 心胸 | F. Đặt làm, làm theo yêu cầu |
-| 7. 遭遇 | G. Gặp phải |
-| 8. 赞同 | H. Cô |
-| 9. 通讯 | I. lòng dạ, tầm lòng |
-| 10. 眼看 | J. Đi theo, theo sau |
+| 1. 伯父 | A. Năm tháng, thời gian |
+| 2. 弥补 | B. Viên mãn, trọn vẹn |
+| 3. 圆满 | C. chú |
+| 4. 感激 | D. mặt mày hớn hở |
+| 5. 寂寞 | E. bác |
+| 6. 手法 | F. Bù đắp, bổ khuyết |
+| 7. 同伴 | G. Cô đơn, hiu quạnh |
+| 8. 叔叔 | H. Thủ pháp, kỹ xảo |
+| 9. 岁月 | I. Cảm kích, biết ơn |
+| 10. 眉开眼笑 | J. Bạn đồng hành, bạn bè |
 
 **Nhóm 6**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 感恩 | A. Thể diện, sĩ diện |
-| 2. 崩溃 | B. biết ơn |
-| 3. 夺取 | C. Hàng không |
-| 4. 面子 | D. Đoạt lấy, giành lấy |
-| 5. 名气 | E. Thì, thì lại |
-| 6. 则 | F. Thỉnh thoảng, chốc chốc |
-| 7. 荣誉 | G. Vinh dự, danh dự |
-| 8. 家属 | H. sụp đổ, suy sụp |
-| 9. 不时 | I. Danh tiếng, tiếng tăm |
-| 10. 航空 | J. Người nhà, gia quyến |
+| 1. 和谐 | A. tâm sự, nỗi lòng |
+| 2. 认定 | B. Nghiêm cấm |
+| 3. 酷 | C. Cảm tưởng, cảm nghĩ |
+| 4. 严禁 | D. Ngầu, sành điệu |
+| 5. 心事 | E. Đoàn kết |
+| 6. 团结 | F. Khẳng định, nhận định |
+| 7. 欺骗 | G. Trêu, chọc |
+| 8. 含义 | H. Hài hòa, hòa thuận |
+| 9. 逗 | I. Hàm ý, ý nghĩa |
+| 10. 感想 | J. Lừa dối, lừa gạt |
 
 **Nhóm 7**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 家园 | A. Xiêu vẹo, lệch |
-| 2. 被迫 | B. Đối lập |
-| 3. 惊讶 | C. Bị, gặp phải |
-| 4. 心爱 | D. Quê hương, mái nhà |
-| 5. 遭到 | E. Cháu trai |
-| 6. 娃娃 | F. Kinh ngạc, ngạc nhiên |
-| 7. 狡猾 | G. Yêu quý, yêu thích |
-| 8. 歪 | H. Bị ép, buộc phải |
-| 9. 对立 | I. Em bé, trẻ con |
-| 10. 侄子 | J. xảo quyệt |
+| 1. 手足无措 | A. Ánh mắt |
+| 2. 恶意 | B. chân tay luống cuống |
+| 3. 眼光 | C. Nhiệt độ, độ nóng |
+| 4. 热度 | D. yên tâm thoải mái |
+| 5. 迫切 | E. Ưng ý, chọn được |
+| 6. 看中 | F. ác ý |
+| 7. 夺 | G. Cướp, giành |
+| 8. 心安理得 | H. Khô khan, buồn tẻ |
+| 9. 枯燥 | I. khổ não |
+| 10. 苦恼 | J. Cấp bách, bức thiết |
 
 **Nhóm 8**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 拜年 | A. Cảm tưởng, cảm nghĩ |
-| 2. 寂寞 | B. Khiêm tốn |
-| 3. 舅舅 | C. Luân phiên, thay phiên nhau |
-| 4. 轮流 | D. hoảng hốt |
-| 5. 焦点 | E. Tiêu điểm, tâm điểm |
-| 6. 适度 | F. Vừa phải, thích hợp |
-| 7. 惊慌 | G. Cô đơn, hiu quạnh |
-| 8. 手法 | H. Thủ pháp, kỹ xảo |
-| 9. 谦虚 | I. Cậu |
-| 10. 感想 | J. Chúc Tết, đi chúc Tết |
+| 1. 渴望 | A. Cầu hôn |
+| 2. 感染 | B. Dũng cảm, dám |
+| 3. 订婚 | C. bướng bỉnh, tùy hứng |
+| 4. 死亡 | D. Kiên quyết |
+| 5. 任性 | E. Không ngừng, mãi không thôi |
+| 6. 不已 | F. Lý trí, hợp lý |
+| 7. 坚决 | G. Chết, tử vong |
+| 8. 理性 | H. Lây nhiễm, nhiễm trùng |
+| 9. 求婚 | I. Đính hôn |
+| 10. 勇于 | J. Khao khát, mong mỏi |
 
 **Nhóm 9**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 拜访 | A. dũng khí |
-| 2. 脚印 | B. Nụ cười, vẻ mặt tươi cười |
-| 3. 勇气 | C. Thăm hỏi, đến thăm |
-| 4. 显著 | D. Khô khan, buồn tẻ |
-| 5. 愁眉苦脸 | E. mặt ủ mày chau |
-| 6. 笑容 | F. Rõ rệt, đáng kể |
-| 7. 审美 | G. Hạt nhân, cốt lõi |
-| 8. 核心 | H. Mét vuông |
-| 9. 枯燥 | I. Dấu chân |
-| 10. 平方米 | J. Thẩm mỹ, cảm thụ cái đẹp |
+| 1. 盲人 | A. Người mù |
+| 2. 淘气 | B. ngạo mạn |
+| 3. 本身 | C. Đạo đức |
+| 4. 道德 | D. cam tâm tình nguyện |
+| 5. 不禁 | E. Tấn công, công kích |
+| 6. 傲慢 | F. Bản thân, tự nó |
+| 7. 心甘情愿 | G. Nhận biết, phân biệt |
+| 8. 攻击 | H. chị em |
+| 9. 姐妹 | I. Không kìm được, bất giác |
+| 10. 识别 | J. Nghịch ngợm, tinh nghịch |
 
 **Nhóm 10**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 傲慢 | A. Người ta, người khác |
-| 2. 坚决 | B. Chỉ trích, trách móc |
-| 3. 人家 | C. Trêu, chọc |
-| 4. 逗 | D. Cùng, cùng nhau |
-| 5. 野心 | E. ngạo mạn |
-| 6. 一同 | F. Cô độc, cô đơn |
-| 7. 孤独 | G. ngột ngạt, nặng nề |
-| 8. 指责 | H. Kiên quyết |
-| 9. 平凡 | I. tham vọng |
-| 10. 压抑 | J. Bình thường, tầm thường |
+| 1. 恼火 | A. con dâu |
+| 2. 发愁 | B. sụp đổ, suy sụp |
+| 3. 设想 | C. Hình dung, tưởng tượng |
+| 4. 崩溃 | D. Cậu |
+| 5. 舅舅 | E. Để ý, quan tâm |
+| 6. 儿媳 | F. bực tức |
+| 7. 贪婪 | G. Hào phóng, rộng rãi |
+| 8. 大方 | H. Lo lắng, phát sầu |
+| 9. 狡猾 | I. xảo quyệt |
+| 10. 在意 | J. tham lam, thèm khát |
 
 **Nhóm 11**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 巧妙 | A. người yêu |
-| 2. 惋惜 | B. tiếc nuối |
-| 3. 小气 | C. anh họ |
-| 4. 愁 | D. Keo kiệt, bủn xỉn |
-| 5. 望 | E. Khéo léo, tài tình |
-| 6. 堂兄 | F. Nhìn, trông |
-| 7. 心甘情愿 | G. Tủi thân, oan ức |
-| 8. 力度 | H. cam tâm tình nguyện |
-| 9. 恋人 | I. Sức mạnh, cường độ |
-| 10. 委屈 | J. Lo, lo lắng |
+| 1. 不顾 | A. Lâu bền, bền bỉ |
+| 2. 哇 | B. Oa, oà |
+| 3. 可怜 | C. Bất chấp, không màng |
+| 4. 真心 | D. Đáng thương, tội nghiệp |
+| 5. 关怀 | E. Bắt đầu, mở đầu |
+| 6. 心灵 | F. Hoài niệm, tưởng nhớ |
+| 7. 持久 | G. chân tâm, thật lòng |
+| 8. 开头 | H. Tâm hồn, tâm linh |
+| 9. 骨气 | I. khí phách |
+| 10. 怀念 | J. Quan tâm, chăm lo |
 
 **Nhóm 12**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 马虎 | A. Đặc biệt, rất |
-| 2. 骨气 | B. Cao thủ, người giỏi |
-| 3. 特性 | C. Đặc tính |
-| 4. 自律 | D. Cản trở, gây trở ngại |
-| 5. 留恋 | E. lưu luyến |
-| 6. 气愤 | F. Miễn cưỡng, gượng ép |
-| 7. 特 | G. Cẩu thả, qua loa |
-| 8. 高手 | H. Tự giác, tự kỷ luật |
-| 9. 妨碍 | I. tức giận |
-| 10. 勉强 | J. khí phách |
+| 1. 佩服 | A. Thân thuộc, họ hàng |
+| 2. 岳母 | B. Công nhận, thừa nhận |
+| 3. 认可 | C. Trải qua |
+| 4. 垂头丧气 | D. mẹ vợ |
+| 5. 亲属 | E. Bình thường, tầm thường |
+| 6. 荣誉 | F. Vinh dự, danh dự |
+| 7. 平凡 | G. Tinh thông, thông thạo |
+| 8. 情节 | H. ủ rũ, thất vọng |
+| 9. 历经 | I. Tình tiết, cốt truyện |
+| 10. 精通 | J. Khâm phục, bái phục |
 
 **Nhóm 13**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 配偶 | A. Bản thân, tự mình |
-| 2. 老乡 | B. người đồng hương |
-| 3. 认可 | C. niềm vui bất ngờ |
-| 4. 惊喜 | D. Cầu hôn |
-| 5. 求婚 | E. Đầu phố, đường phố |
-| 6. 特长 | F. Trải qua |
-| 7. 自我 | G. bạn đời, vợ/chồng |
-| 8. 历经 | H. Công nhận, thừa nhận |
-| 9. 街头 | I. Sở trường, điểm mạnh |
-| 10. 困扰 | J. Quấy nhiễu, gây phiền nhiễu |
+| 1. 善意 | A. Trung bình, bậc trung |
+| 2. 航空 | B. Chúc phúc, chúc |
+| 3. 生态 | C. Sinh thái |
+| 4. 视觉 | D. Thị giác |
+| 5. 中等 | E. Hàng không |
+| 6. 祝福 | F. Không được, không xong |
+| 7. 不成 | G. thiện ý |
+| 8. 模样 | H. Không đến mức, chưa đến nỗi |
+| 9. 小气 | I. Keo kiệt, bủn xỉn |
+| 10. 不至于 | J. Dáng vẻ, diện mạo |
 
 **Nhóm 14**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 酷 | A. Ngầu, sành điệu |
-| 2. 依依不舍 | B. giày vò |
-| 3. 煎熬 | C. ngoan ngoãn, lanh lợi |
-| 4. 手臂 | D. Cánh tay |
-| 5. 上当 | E. Tổ tiên |
-| 6. 祖先 | F. bực tức |
-| 7. 娶 | G. Mắc lừa, bị lừa |
-| 8. 恼火 | H. lưu luyến không rời |
-| 9. 乖巧 | I. Cưới, lấy |
-| 10. 人行道 | J. Vỉa hè, đường dành cho người đi bộ |
+| 1. 心思 | A. hoảng hốt |
+| 2. 喜出望外 | B. Tán thành, đồng ý |
+| 3. 调皮 | C. Không hề, chẳng chút nào |
+| 4. 惊慌 | D. vui mừng ngoài mong đợi |
+| 5. 同龄人 | E. lòng tự trọng |
+| 6. 毫不 | F. tinh nghịch |
+| 7. 忠诚 | G. người cùng trang lứa |
+| 8. 娶 | H. tâm tư, ý nghĩ |
+| 9. 赞同 | I. trung thành |
+| 10. 自尊 | J. Cưới, lấy |
 
 **Nhóm 15**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 欢乐 | A. Sợ hãi, hoảng sợ |
-| 2. 坚固 | B. Hài hòa, hòa thuận |
-| 3. 和谐 | C. Kiên cố, vững chắc |
-| 4. 看似 | D. Thương vong |
-| 5. 儿媳 | E. chú |
-| 6. 激发 | F. Quan tâm, yêu thương |
-| 7. 伤亡 | G. Khơi dậy, kích thích |
-| 8. 关爱 | H. con dâu |
-| 9. 叔叔 | I. Vui vẻ, vui mừng |
-| 10. 恐惧 | J. Trông có vẻ, dường như |
+| 1. 激发 | A. Giới hạn, hạn độ |
+| 2. 憨厚 | B. Nếm, thưởng thức |
+| 3. 限度 | C. Khơi dậy, kích thích |
+| 4. 品尝 | D. chất phác |
+| 5. 压抑 | E. Chế giễu, cười nhạo |
+| 6. 脖子 | F. Thừa, còn lại |
+| 7. 嘲笑 | G. tự trách |
+| 8. 剩余 | H. ngột ngạt, nặng nề |
+| 9. 自责 | I. hoài cổ |
+| 10. 怀旧 | J. Cổ |
 
 **Nhóm 16**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 厚道 | A. Thể xác và tinh thần, thân tâm |
-| 2. 奉献 | B. Chết, tử vong |
-| 3. 互助 | C. phúc hậu |
-| 4. 认错 | D. Nhận lỗi |
-| 5. 身心 | E. Cống hiến, hiến dâng |
-| 6. 小偷儿 | F. Thị giác |
-| 7. 钟头 | G. Bạn đồng hành, bạn bè |
-| 8. 同伴 | H. Kẻ trộm, kẻ cắp |
-| 9. 死亡 | I. Tiếng đồng hồ, giờ |
-| 10. 视觉 | J. Giúp đỡ lẫn nhau, tương trợ |
+| 1. 恐惧 | A. kính yêu |
+| 2. 心目 | B. Đối lập |
+| 3. 吵架 | C. Sợ hãi, hoảng sợ |
+| 4. 赖 | D. Xấu, tồi |
+| 5. 亲密 | E. Thân mật, gần gũi |
+| 6. 恋人 | F. Hoàn toàn không có, không hề |
+| 7. 爱戴 | G. yêu mến, kính yêu |
+| 8. 对立 | H. người yêu |
+| 9. 毫无 | I. Trong lòng, trong suy nghĩ |
+| 10. 敬爱 | J. Cãi nhau |
 
 **Nhóm 17**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 猜测 | A. Gối, cái gối |
-| 2. 缺陷 | B. quyến luyến |
-| 3. 脖子 | C. tiếc, đáng tiếc |
-| 4. 依恋 | D. Trốn tránh, né tránh |
-| 5. 担忧 | E. Khiếm khuyết, khuyết điểm |
-| 6. 嘲笑 | F. Chế giễu, cười nhạo |
-| 7. 左右为难 | G. Cổ |
-| 8. 遗憾 | H. Lo lắng, lo âu |
-| 9. 枕头 | I. tiến thoái lưỡng nan |
-| 10. 躲避 | J. Đoán, phỏng đoán |
+| 1. 懂事 | A. tri âm |
+| 2. 出力 | B. bạn đời, vợ/chồng |
+| 3. 审美 | C. hiểu chuyện |
+| 4. 配偶 | D. tiếc nuối |
+| 5. 岳父 | E. Hạt nhân, cốt lõi |
+| 6. 核心 | F. bố vợ |
+| 7. 幻想 | G. Mơ tưởng, tưởng tượng |
+| 8. 惋惜 | H. Thẩm mỹ, cảm thụ cái đẹp |
+| 9. 兄妹 | I. Góp sức, ra sức |
+| 10. 知音 | J. anh em |
 
 **Nhóm 18**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 出力 | A. bạn thân thiết |
-| 2. 向往 | B. Ép, ép buộc |
-| 3. 逼 | C. Nhược điểm, điểm yếu |
-| 4. 不适 | D. Bất chấp, không màng |
-| 5. 看好 | E. Khó chịu, không khỏe |
-| 6. 含义 | F. nỗi nhớ quê |
-| 7. 弱点 | G. Góp sức, ra sức |
-| 8. 乡愁 | H. Đánh giá có triển vọng, kỳ vọng |
-| 9. 挚友 | I. Hướng tới, mong ước |
-| 10. 不顾 | J. Hàm ý, ý nghĩa |
+| 1. 信赖 | A. Tin cậy, tin tưởng |
+| 2. 夫妇 | B. Khó xử, lúng túng |
+| 3. 煎熬 | C. Bất an, lo lắng |
+| 4. 遭到 | D. Chôn, vùi |
+| 5. 为难 | E. Nhận lỗi |
+| 6. 不安 | F. phu thê |
+| 7. 埋 | G. Bị, gặp phải |
+| 8. 惊人 | H. Tự sát, tự tử |
+| 9. 自杀 | I. Kinh ngạc, đáng kinh ngạc |
+| 10. 认错 | J. giày vò |
 
 **Nhóm 19**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 制品 | A. trung thực, trung thành |
-| 2. 吓 | B. người cùng trang lứa |
-| 3. 看待 | C. Vẫy tay |
-| 4. 招手 | D. Hiệp trợ, giúp đỡ |
-| 5. 同龄人 | E. Theo dõi, bám theo |
-| 6. 协助 | F. Nghịch ngợm, tinh nghịch |
-| 7. 听觉 | G. Sản phẩm, chế phẩm |
-| 8. 淘气 | H. Dọa, làm sợ hãi |
-| 9. 忠实 | I. Thính giác |
-| 10. 跟踪 | J. Đối xử, nhìn nhận |
+| 1. 人均 | A. Tính đàn hồi |
+| 2. 欣喜 | B. hân hoan |
+| 3. 手臂 | C. Lòng, ngực |
+| 4. 券 | D. Cánh tay |
+| 5. 度量 | E. Hung ác, tàn nhẫn |
+| 6. 弹性 | F. Mộc mạc, giản dị |
+| 7. 朴素 | G. Vỉa hè, đường dành cho người đi bộ |
+| 8. 怀 | H. Bình quân đầu người |
+| 9. 狠 | I. độ lượng, tấm lòng |
+| 10. 人行道 | J. Phiếu, vé |
 
 **Nhóm 20**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 拖 | A. Nội hàm, ý nghĩa bên trong |
-| 2. 夫妻 | B. Ánh mắt |
-| 3. 终身 | C. Triết lý, quan niệm |
-| 4. 误解 | D. Suốt đời, trọn đời |
-| 5. 灰心 | E. vợ chồng |
-| 6. 内涵 | F. bố vợ |
-| 7. 为难 | G. Khó xử, lúng túng |
-| 8. 理念 | H. Kéo, lôi |
-| 9. 眼光 | I. Nản lòng, chán nản |
-| 10. 岳父 | J. Hiểu lầm, hiểu sai |
+| 1. 无忧无虑 | A. Thiện cảm, ấn tượng tốt |
+| 2. 神经 | B. Thần kinh |
+| 3. 诚意 | C. Thông báo, công bố |
+| 4. 好感 | D. quan tâm chu đáo |
+| 5. 公告 | E. Tổ tiên |
+| 6. 长辈 | F. Ngốc, đần |
+| 7. 祖先 | G. Bậc bề trên, người lớn tuổi |
+| 8. 体贴 | H. vô lo vô nghĩ |
+| 9. 呆 | I. Lấy chồng, gả |
+| 10. 嫁 | J. thành ý |
 
 **Nhóm 21**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 神经 | A. Vai, bờ vai |
-| 2. 干扰 | B. hoài cổ |
-| 3. 怀旧 | C. Thân thuộc, họ hàng |
-| 4. 眉毛 | D. Lông mày |
-| 5. 亲属 | E. Cảm kích, biết ơn |
-| 6. 自大 | F. Quấy rầy, gây nhiễu |
-| 7. 感激 | G. Đối kháng, chống lại |
-| 8. 度量 | H. tự cao tự đại |
-| 9. 对抗 | I. Thần kinh |
-| 10. 肩膀 | J. độ lượng, tấm lòng |
+| 1. 承诺 | A. đứng đắn |
+| 2. 拜年 | B. Ỷ lại, dựa dẫm |
+| 3. 惊喜 | C. Trí tuệ nhân tạo |
+| 4. 人工智能 | D. niềm vui bất ngờ |
+| 5. 暗示 | E. trầm uất |
+| 6. 依赖 | F. Cố ý, đặc biệt |
+| 7. 正派 | G. Chúc Tết, đi chúc Tết |
+| 8. 特意 | H. Hứa hẹn, cam kết |
+| 9. 抑郁 | I. Không nên, không thích hợp |
+| 10. 不宜 | J. Ám chỉ, gợi ý ngầm |
 
 **Nhóm 22**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 勇于 | A. Oa, oà |
-| 2. 哇 | B. vui mừng ngoài mong đợi |
-| 3. 创意 | C. Dũng cảm, dám |
-| 4. 思念 | D. Người đời sau, thế hệ sau |
-| 5. 喜出望外 | E. Trí tuệ nhân tạo |
-| 6. 后人 | F. Quay đầu, ngoảnh lại |
-| 7. 回头 | G. Nhớ nhung, tưởng nhớ |
-| 8. 用心 | H. Ý tưởng sáng tạo, sự sáng tạo |
-| 9. 人均 | I. Bình quân đầu người |
-| 10. 人工智能 | J. Chuyên tâm, chăm chú |
+| 1. 孤独 | A. nghị lực |
+| 2. 顽皮 | B. Chưa, không |
+| 3. 毅力 | C. Đoàn tụ, sum họp |
+| 4. 制品 | D. Cô độc, cô đơn |
+| 5. 未 | E. Kinh ngạc, ngạc nhiên |
+| 6. 躲避 | F. Sản phẩm, chế phẩm |
+| 7. 团圆 | G. Lúng túng, ngượng ngùng |
+| 8. 尴尬 | H. Trốn tránh, né tránh |
+| 9. 倾听 | I. Lắng nghe |
+| 10. 惊讶 | J. nghịch ngợm |
 
 **Nhóm 23**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 源于 | A. Tự phục vụ, tự giúp mình |
-| 2. 诚信 | B. con rể |
-| 3. 崇拜 | C. Hoài niệm, tưởng nhớ |
-| 4. 女婿 | D. Thành tín, trung thực |
-| 5. 知心 | E. tri tâm, tâm đầu ý hợp |
-| 6. 高尚 | F. nghị lực |
-| 7. 怀念 | G. Sùng bái, tôn thờ |
-| 8. 不料 | H. Không ngờ, chẳng ngờ |
-| 9. 毅力 | I. Bắt nguồn từ |
-| 10. 自助 | J. Cao thượng, cao quý |
+| 1. 小偷儿 | A. Mạo hiểm, phiêu lưu |
+| 2. 吓 | B. Cháu |
+| 3. 特长 | C. Đam mê, nhiệt huyết |
+| 4. 折磨 | D. Kẻ trộm, kẻ cắp |
+| 5. 外甥 | E. Kiên định, vững vàng |
+| 6. 冒险 | F. Dọa, làm sợ hãi |
+| 7. 向往 | G. Hướng tới, mong ước |
+| 8. 坚定 | H. Quá độ, chuyển tiếp |
+| 9. 过渡 | I. Sở trường, điểm mạnh |
+| 10. 激情 | J. hành hạ |
 
 **Nhóm 24**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 心思 | A. Bầu không khí |
-| 2. 呆 | B. Cử chỉ tay, ra hiệu bằng tay |
-| 3. 闪 | C. chất phác |
-| 4. 密度 | D. Ngốc, đần |
-| 5. 氛围 | E. chân tâm, thật lòng |
-| 6. 手势 | F. tâm tư, ý nghĩ |
-| 7. 憨厚 | G. Mật độ |
-| 8. 真心 | H. Cố ý, đặc biệt |
-| 9. 特意 | I. Né, tránh |
-| 10. 相应 | J. Tương ứng, phù hợp |
+| 1. 不料 | A. Ý tưởng sáng tạo, sự sáng tạo |
+| 2. 后代 | B. Cử chỉ tay, ra hiệu bằng tay |
+| 3. 真相 | C. Không ngờ, chẳng ngờ |
+| 4. 忍受 | D. Cùng, cùng nhau |
+| 5. 创意 | E. bà ngoại |
+| 6. 手势 | F. Đời sau, con cháu |
+| 7. 助手 | G. Trợ thủ, người giúp việc |
+| 8. 一同 | H. Chân tướng, sự thật |
+| 9. 嫌 | I. Chịu đựng, nhẫn nhịn |
+| 10. 外婆 | J. Chê, không ưa |
 
 ## Bài 8. Chọn từ khác loại với các từ còn lại (khoanh tròn), giải thích ngắn gọn.
 
-1. A. 券   B. 心目   C. 同伴   D. 浓厚
-2. A. 酷   B. 不得   C. 向往   D. 回顾
-3. A. 公认   B. 平凡   C. 小气   D. 呆
-4. A. 夫人   B. 自来水   C. 内涵   D. 谈判
-5. A. 显著   B. 淘气   C. 照明   D. 畅通
-6. A. 招手   B. 时光   C. 众人   D. 手势
-7. A. 未成年人   B. 心灵   C. 听觉   D. 采纳
-8. A. 拜年   B. 优异   C. 尴尬   D. 迷人
-9. A. 心目   B. 弹性   C. 薄弱   D. 枕头
-10. A. 局   B. 冒险   C. 夫人   D. 密度
-11. A. 被迫   B. 婚姻   C. 躲避   D. 协助
-12. A. 吵架   B. 周到   C. 精心   D. 出名
-13. A. 焦虑   B. 惊讶   C. 听觉   D. 枯燥
-14. A. 精心   B. 陪同   C. 赞同   D. 认错
-15. A. 暗示   B. 跪   C. 信念   D. 向往
-16. A. 限度   B. 心目   C. 酷   D. 岁月
-17. A. 显著   B. 氛围   C. 酷   D. 精心
-18. A. 娶   B. 认知   C. 钟头   D. 自助
-19. A. 呆   B. 认可   C. 诚信   D. 周到
-20. A. 密   B. 奉献   C. 自豪   D. 诚信
-21. A. 平等   B. 恐惧   C. 航空   D. 惊人
-22. A. 舅舅   B. 名气   C. 夫人   D. 马虎
-23. A. 反思   B. 出名   C. 迫切   D. 亲密
-24. A. 巧妙   B. 密   C. 歪   D. 岁月
-25. A. 嘲笑   B. 忍受   C. 密   D. 短缺
-26. A. 嫁   B. 愤怒   C. 出力   D. 陪同
-27. A. 真相   B. 指责   C. 不顾   D. 关爱
-28. A. 游人   B. 面部   C. 家园   D. 勇于
-29. A. 太空   B. 心愿   C. 焦虑   D. 含义
-30. A. 浓厚   B. 艰辛   C. 跟踪   D. 人为
+1. A. 坚固   B. 热度   C. 众人   D. 进度
+2. A. 出名   B. 照明   C. 适宜   D. 呆
+3. A. 打架   B. 短缺   C. 寂寞   D. 识
+4. A. 神经   B. 心爱   C. 制品   D. 券
+5. A. 反思   B. 为止   C. 祖先   D. 审美
+6. A. 对立   B. 心疼   C. 认可   D. 手势
+7. A. 理念   B. 自杀   C. 肩膀   D. 心愿
+8. A. 被迫   B. 审美   C. 密   D. 赞同
+9. A. 逼   B. 祝福   C. 弱点   D. 死亡
+10. A. 艰辛   B. 拜年   C. 灰心   D. 显著
+11. A. 识   B. 巧妙   C. 发愁   D. 崇拜
+12. A. 神经   B. 进度   C. 局   D. 适度
+13. A. 渴望   B. 剩余   C. 太空   D. 嫁
+14. A. 采纳   B. 特性   C. 夺   D. 跟随
+15. A. 迷人   B. 枯燥   C. 认同   D. 畅通
+16. A. 热度   B. 心底   C. 认知   D. 小偷儿
+17. A. 陪同   B. 婚姻   C. 心愿   D. 后代
+18. A. 关怀   B. 局面   C. 心疼   D. 为止
+19. A. 过渡   B. 愤怒   C. 愁   D. 冒险
+20. A. 大方   B. 无疑   C. 亲密   D. 平凡
+21. A. 迫切   B. 场次   C. 听觉   D. 好感
+22. A. 心疼   B. 制品   C. 特长   D. 后代
+23. A. 认知   B. 限度   C. 情形   D. 神经
+24. A. 家园   B. 通讯   C. 含义   D. 涌现
+25. A. 骨头   B. 限度   C. 不安   D. 小偷儿
+26. A. 长辈   B. 时光   C. 平凡   D. 家属
+27. A. 对立   B. 太空   C. 舅舅   D. 焦点
+28. A. 弱点   B. 认知   C. 关爱   D. 肯
+29. A. 后人   B. 神经   C. 真相   D. 人为
+30. A. 优异   B. 期望   C. 枯燥   D. 贫困
 
 ## Bài 9. Xếp các từ sau vào đúng cột từ loại (danh từ / động từ / tính từ / phó từ – từ khác).
 
-**Danh sách 1:** 忍受、高尚、岳母、一一、侄子、脚印、理念、岳父、联想、认知、嫁、懂事、相应、情节、看似、无所谓、儿媳、限度、用心、未、毫无、恐慌、调皮、担忧
+**Danh sách 1:** 盲人、躲避、混乱、欲望、不料、感恩、周到、认同、遭到、惊喜、祝福、诚信、用心、偷偷、陪同、勇于、招手、雄心、惊人、制品、神经、外公、以便、好感
 
-**Danh sách 2:** 好感、立场、忠实、吞、出力、逼、适宜、激发、困扰、高手、煎熬、浓厚、大方、祝福、本身、自我、死亡、真相、未、夫妻、视觉、惊喜、坚决、场次
+**Danh sách 2:** 逼、期望、暗示、上当、贫困、伴侣、杰出、敬爱、魄力、老乡、未必、难免、惊喜、定制、宽厚、遗憾、认可、街头、限度、偷偷、特、气氛、反思、高手
 
-**Danh sách 3:** 难免、通讯、伴侣、亲友、认定、度量、采纳、岁月、赞赏、启发、毫无、枕头、生态、情侣、愤怒、感恩、高尚、本身、未、自豪、自大、跟随、对立、夺
+**Danh sách 3:** 特、模样、畅通、夫妇、氛围、岁月、惊吓、识、伯父、坚固、望、毫无、轮流、不禁、马虎、激情、嘲笑、认知、缺陷、诚信、涌现、审美、适度、情形
 
 # PHẦN C2. ÔN TẬP TỪ VỰNG HSK 1 – HSK 5
 
 ## Bài 10. Viết pinyin và nghĩa tiếng Việt của các từ HSK 1 sau.
 
-1. 她
+1. 女
 2. 也
-3. 家人
-4. 女
-5. 家里
-6. 孩子
-7. 儿子
-8. 没关系
-9. 家
-10. 很
-11. 介绍
-12. 对不起
-13. 七
-14. 国外
-15. 哪
-16. 我们
-17. 女朋友
-18. 她们
-19. 小朋友
-20. 小姐
-21. 谢谢
+3. 爷爷
+4. 个
+5. 呢
+6. 女人
+7. 口
+8. 小
+9. 认识
+10. 几
+11. 男人
+12. 介绍
+13. 二
+14. 家人
+15. 很
+16. 您
+17. 儿子
+18. 九
+19. 是不是
+20. 老
+21. 孩子
 22. 人
-23. 男朋友
-24. 不客气
-25. 高兴
-26. 他们
-27. 呢
-28. 八
-29. 认识
-30. 你
+23. 都
+24. 三
+25. 网友
+26. 男
+27. 家里
+28. 外国
+29. 十
+30. 工人
 
 ## Bài 11. Viết pinyin và nghĩa tiếng Việt của các từ HSK 2 sau.
 
-1. 全身
-2. 改变
-3. 咱们
-4. 像
-5. 爱情
-6. 漂亮
-7. 影响
-8. 行为
-9. 友好
-10. 老朋友
-11. 相信
-12. 什么样
-13. 声音
-14. 可是
-15. 欢迎
-16. 头发
-17. 喊
-18. 腿
+1. 放心
+2. 开心
+3. 普通
+4. 得
+5. 青年
+6. 信心
+7. 坏人
+8. 实在
+9. 大家
+10. 小时候
+11. 急
+12. 感动
+13. 生
+14. 喂
+15. 大人
+16. 感觉
+17. 眼
+18. 想起
 19. 不同
-20. 自己
-21. 小时候
-22. 想法
-23. 面前
-24. 开心
-25. 姓
-26. 表示
-27. 愿意
-28. 心情
-29. 来自
-30. 请求
-31. 想起
-32. 平等
-33. 好
-34. 气
-35. 不如
-36. 青年
-37. 不太
-38. 态度
-39. 公平
-40. 嘴
+20. 什么样
+21. 脚
+22. 表示
+23. 求
+24. 但
+25. 样子
+26. 中年
+27. 改变
+28. 头发
+29. 见过
+30. 心中
+31. 出生
+32. 来自
+33. 老朋友
+34. 爱人
+35. 可怕
+36. 不过
+37. 心情
+38. 以为
+39. 漂亮
+40. 家庭
 
 ## Bài 12. Viết pinyin và nghĩa tiếng Việt của các từ HSK 3 sau.
 
-1. 否认
-2. 精神
-3. 乐观
-4. 亲人
-5. 敢
-6. 主意
-7. 相当
-8. 适应
-9. 一切
-10. 受
-11. 家属
-12. 怕
-13. 长处
-14. 失去
-15. 久
-16. 观念
-17. 个性
-18. 生命
-19. 反应
-20. 姑娘
-21. 真实
-22. 表现
-23. 性别
-24. 谈话
-25. 显得
-26. 成熟
-27. 坚决
-28. 痛苦
-29. 离婚
-30. 根本
-31. 母亲
-32. 场合
-33. 谈
-34. 头脑
-35. 麻烦
-36. 交往
-37. 绝对
-38. 其实
-39. 反正
-40. 热爱
+1. 克服
+2. 性别
+3. 简直
+4. 子女
+5. 愿望
+6. 互相
+7. 性格
+8. 任何
+9. 支持
+10. 难道
+11. 热爱
+12. 使
+13. 可靠
+14. 信
+15. 满足
+16. 同意
+17. 母亲
+18. 个人
+19. 应当
+20. 老头儿
+21. 敢
+22. 印象
+23. 好奇
+24. 比较
+25. 分别
+26. 确实
+27. 打听
+28. 千万
+29. 眼前
+30. 优点
+31. 光明
+32. 体会
+33. 表面
+34. 受
+35. 深刻
+36. 死
+37. 头脑
+38. 指
+39. 批评
+40. 交往
 
 ## Bài 13. Viết pinyin và nghĩa tiếng Việt của các từ HSK 4 sau.
 
-1. 诚实
-2. 嗯
-3. 原来
+1. 母女
+2. 猜
+3. 气
 4. 反对
-5. 意见
-6. 考虑
-7. 年龄
-8. 死
-9. 究竟
-10. 老家
-11. 儿童
-12. 想法
-13. 父子
-14. 相反
-15. 理解
-16. 懒
-17. 愉快
-18. 害羞
-19. 难道
-20. 脾气
-21. 对方
-22. 幸福
-23. 兄弟
-24. 不论
-25. 性
-26. 受不了
-27. 少年
-28. 尽管
-29. 谈
-30. 青年
-31. 烦
-32. 态度
-33. 千万
-34. 女性
-35. 肯定
-36. 气
-37. 母女
-38. 放弃
-39. 不过
-40. 内心
+5. 烦恼
+6. 晚安
+7. 兄弟
+8. 感动
+9. 不得不
+10. 强
+11. 爱情
+12. 约会
+13. 确实
+14. 甚至
+15. 当时
+16. 受不了
+17. 性格
+18. 回忆
+19. 父母
+20. 好好
+21. 老家
+22. 笨
+23. 自信
+24. 青年
+25. 伤心
+26. 考虑
+27. 脾气
+28. 敢
+29. 互相
+30. 眼前
+31. 故意
+32. 生命
+33. 得意
+34. 亲戚
+35. 嗯
+36. 粗
+37. 开玩笑
+38. 男士
+39. 点头
+40. 并
 
 ## Bài 14. Viết pinyin và nghĩa tiếng Việt của các từ HSK 5 sau.
 
-1. 胆小
-2. 脸色
-3. 活力
-4. 眼光
-5. 一向
-6. 彼此
-7. 倒是
-8. 摔倒
-9. 温和
-10. 扶
-11. 意识
-12. 不利
-13. 吓
-14. 悲伤
-15. 不幸
-16. 不足
-17. 可惜
-18. 肯定
-19. 如同
-20. 明明
-21. 心态
-22. 愁
-23. 一身
-24. 一下子
-25. 抬头
-26. 尤其
-27. 无奈
-28. 鬼
-29. 稍
-30. 邻居
-31. 胡子
-32. 辈
-33. 起码
-34. 不止
-35. 脾气
-36. 呆
-37. 戒
-38. 过敏
-39. 骗子
-40. 打扮
+1. 必需
+2. 一辈子
+3. 招手
+4. 幽默
+5. 指责
+6. 胆
+7. 怨
+8. 女性
+9. 眼光
+10. 倒是
+11. 鼓励
+12. 感想
+13. 回忆
+14. 时常
+15. 逃
+16. 皮肤
+17. 偷偷
+18. 不利
+19. 动机
+20. 完了
+21. 双手
+22. 戒
+23. 不免
+24. 舍不得
+25. 悲伤
+26. 摔倒
+27. 冲动
+28. 疯
+29. 严肃
+30. 胡子
+31. 男性
+32. 信念
+33. 不止
+34. 打扰
+35. 起码
+36. 骗
+37. 看出
+38. 安慰
+39. 胆小
+40. 将要
 
 # PHẦN D. BÀI TẬP NGỮ PHÁP
 
 ## Bài 15. Chọn đáp án đúng điền vào chỗ trống. (Ghi chú [NP …] cho biết mục ngữ pháp HSK 6 liên quan.)
 
 **Câu 1:** 听说自己被录取了，他___高兴了。   [NP 1.1]
-A. 不提多
+A. 别提很
 B. 别说多
-C. 别提多
-D. 别提很
+C. 不提多
+D. 别提多
 
 **Câu 2:** 爸爸看见我拿回来的奖状，___骄傲了。   [NP 1.1]
-A. 不提多
-B. 别说多
+A. 别提多
+B. 不提多
 C. 别提很
-D. 别提多
+D. 别说多
 
 **Câu 3:** 搬进新家以后，妈妈___满意了。   [NP 1.1]
 A. 不提多
-B. 别提多
-C. 别说多
-D. 别提很
+B. 别提很
+C. 别提多
+D. 别说多
 
 **Câu 4:** 一个人在国外过春节，我心里___难受了。   [NP 1.1]
 A. 别说多
-B. 别提很
-C. 不提多
-D. 别提多
+B. 别提多
+C. 别提很
+D. 不提多
 
 **Câu 5:** 听到父亲住院的消息，他___马上飞回家去。   [NP 1.2]
 A. 舍不得
@@ -2622,142 +2622,142 @@ C. 免不了
 D. 来不及
 
 **Câu 6:** 看到那只可爱的小狗，女儿___把它抱回家。   [NP 1.2]
-A. 恨不得
+A. 舍不得
 B. 免不了
-C. 舍不得
+C. 恨不得
 D. 来不及
 
 **Câu 7:** 考试前一天，我___一天有四十八个小时。   [NP 1.2]
-A. 免不了
-B. 恨不得
-C. 舍不得
-D. 来不及
+A. 恨不得
+B. 来不及
+C. 免不了
+D. 舍不得
 
 **Câu 8:** 他被同事当众批评，___找个地缝钻进去。   [NP 1.2]
 A. 舍不得
-B. 恨不得
+B. 免不了
 C. 来不及
-D. 免不了
+D. 恨不得
 
 **Câu 9:** 他说得这么透彻，___你不信服。   [NP 1.3]
-A. 不如
-B. 不由得
-C. 不妨
-D. 不曾
-
-**Câu 10:** 想起过去的苦难，___掉下眼泪来。   [NP 1.3]
-A. 不妨
-B. 不如
-C. 不曾
-D. 不由得
-
-**Câu 11:** 看到孩子们天真的笑脸，大家___笑了起来。   [NP 1.3]
-A. 不由得
-B. 不曾
-C. 不妨
-D. 不如
-
-**Câu 12:** 听着熟悉的家乡歌曲，他___想起了母亲。   [NP 1.3]
 A. 不妨
 B. 不如
 C. 不由得
 D. 不曾
 
-**Câu 13:** 看着窗外的大雪，她___想起了故乡的冬天。   [NP 1.4]
-A. 不如
-B. 不禁
-C. 不曾
-D. 不妨
-
-**Câu 14:** 听到这个好消息，大家___欢呼起来。   [NP 1.4]
-A. 不妨
-B. 不禁
-C. 不如
-D. 不曾
-
-**Câu 15:** 他的表演太精彩了，观众们___鼓起掌来。   [NP 1.4]
+**Câu 10:** 想起过去的苦难，___掉下眼泪来。   [NP 1.3]
 A. 不如
 B. 不曾
-C. 不禁
+C. 不妨
+D. 不由得
+
+**Câu 11:** 看到孩子们天真的笑脸，大家___笑了起来。   [NP 1.3]
+A. 不由得
+B. 不妨
+C. 不曾
+D. 不如
+
+**Câu 12:** 听着熟悉的家乡歌曲，他___想起了母亲。   [NP 1.3]
+A. 不曾
+B. 不由得
+C. 不如
 D. 不妨
 
-**Câu 16:** 回顾这几年的经历，他___感叹时间过得真快。   [NP 1.4]
+**Câu 13:** 看着窗外的大雪，她___想起了故乡的冬天。   [NP 1.4]
+A. 不曾
+B. 不禁
+C. 不妨
+D. 不如
+
+**Câu 14:** 听到这个好消息，大家___欢呼起来。   [NP 1.4]
+A. 不禁
+B. 不曾
+C. 不如
+D. 不妨
+
+**Câu 15:** 他的表演太精彩了，观众们___鼓起掌来。   [NP 1.4]
 A. 不如
 B. 不妨
 C. 不禁
 D. 不曾
 
+**Câu 16:** 回顾这几年的经历，他___感叹时间过得真快。   [NP 1.4]
+A. 不妨
+B. 不如
+C. 不曾
+D. 不禁
+
 **Câu 17:** 老板很___我的难处，同意我晚半个小时上班。   [NP 1.5]
-A. 体谅
-B. 感谢
-C. 责备
-D. 原谅
+A. 原谅
+B. 体谅
+C. 感谢
+D. 责备
 
 **Câu 18:** 父母整天忙着工作，希望孩子们能___他们的辛苦。   [NP 1.5]
-A. 体谅
-B. 感谢
-C. 原谅
+A. 感谢
+B. 原谅
+C. 体谅
 D. 责备
 
 **Câu 19:** 昨天我没做完作业是因为生病了，所以老师___了我。   [NP 1.5]
-A. 感谢
-B. 责备
-C. 埋怨
-D. 原谅
+A. 原谅
+B. 感谢
+C. 责备
+D. 埋怨
 
 **Câu 20:** 他诚恳地向朋友道歉，希望朋友能___他。   [NP 1.5]
-A. 原谅
-B. 责备
-C. 埋怨
-D. 感谢
+A. 感谢
+B. 埋怨
+C. 责备
+D. 原谅
 
 **Câu 21:** 第一次在这么多人面前发言，___有点紧张。   [NP 1.6]
-A. 不宜
-B. 不必
+A. 不必
+B. 未必
 C. 难免
-D. 未必
+D. 不宜
 
 **Câu 22:** 刚到一个陌生的城市，___会想家。   [NP 1.6]
-A. 未必
-B. 不必
+A. 难免
+B. 未必
 C. 不宜
-D. 难免
+D. 不必
 
 **Câu 23:** 人都有犯错的时候，工作中___出现一些失误。   [NP 1.6]
 A. 不宜
-B. 未必
-C. 难免
+B. 难免
+C. 未必
 D. 不必
 
 **Câu 24:** 听到老朋友去世的消息，他___有些伤感。   [NP 1.6]
 A. 不必
-B. 不免
-C. 未必
-D. 不宜
+B. 未必
+C. 不宜
+D. 不免
 
 **Câu 25:** 一点小事就哭，你___太爱哭了。   [NP 1.7]
-A. 未免
-B. 未必
-C. 毕竟
-D. 未曾
+A. 未必
+B. 未免
+C. 未曾
+D. 毕竟
 
 **Câu 26:** 为了一件衣服花三千块，这___太浪费了。   [NP 1.7]
 A. 毕竟
-B. 未曾
-C. 未必
+B. 未必
+C. 未曾
 D. 未免
 
 **Câu 27:** 你这样说话，___有点不礼貌。   [NP 1.7]
 A. 毕竟
-B. 未免
-C. 未必
-D. 未曾
+B. 未曾
+C. 未免
+D. 未必
 
 **Câu 28:** 他才二十岁就想当总经理，想法___太天真了。   [NP 1.7]
 A. 未免
-B. 未曾
+B. 毕竟
 C. 未必
-D. 毕竟
+D. 未曾
 
 **Câu 29:** 他再怎么忙，也___连吃饭的时间都没有吧。   [NP 1.8]
 A. 不止
@@ -2766,275 +2766,275 @@ C. 不宜
 D. 不得
 
 **Câu 30:** 只是感冒而已，___请假一个星期。   [NP 1.8]
-A. 不得
-B. 不至于
-C. 不止
-D. 不宜
-
-**Câu 31:** 朋友之间闹点矛盾，___绝交吧。   [NP 1.8]
-A. 不宜
-B. 不止
+A. 不止
+B. 不宜
 C. 不至于
 D. 不得
+
+**Câu 31:** 朋友之间闹点矛盾，___绝交吧。   [NP 1.8]
+A. 不至于
+B. 不得
+C. 不止
+D. 不宜
 
 **Câu 32:** 你不用这么紧张，考试没通过也___毕不了业。   [NP 1.8]
 A. 不得
 B. 不宜
-C. 不至于
-D. 不止
+C. 不止
+D. 不至于
 
 **Câu 33:** 你以为我不想去吗？我___不想去呢！   [NP 1.9]
-A. 未必
-B. 何尝
-C. 不妨
-D. 何必
+A. 何必
+B. 未必
+C. 何尝
+D. 不妨
 
 **Câu 34:** 父母___不希望孩子轻松一点，但竞争太激烈了。   [NP 1.9]
-A. 不妨
-B. 何尝
-C. 未必
-D. 何必
+A. 何尝
+B. 不妨
+C. 何必
+D. 未必
 
 **Câu 35:** 他___没有努力过？只是运气不好罢了。   [NP 1.9]
-A. 未必
-B. 何尝
-C. 不妨
-D. 何必
+A. 何必
+B. 不妨
+C. 未必
+D. 何尝
 
 **Câu 36:** 我___不知道这样做不对，可是我没有别的办法。   [NP 1.9]
-A. 何尝
-B. 未必
+A. 未必
+B. 何尝
 C. 何必
 D. 不妨
 
 **Câu 37:** 他今天怎么没来上班？___生病了？   [NP 1.10]
 A. 何必
-B. 何尝
-C. 莫非
-D. 偏偏
-
-**Câu 38:** 灯还亮着，___他还在工作？   [NP 1.10]
-A. 何必
 B. 偏偏
 C. 何尝
 D. 莫非
 
-**Câu 39:** 她最近总是心不在焉，___有什么心事？   [NP 1.10]
+**Câu 38:** 灯还亮着，___他还在工作？   [NP 1.10]
 A. 偏偏
-B. 何必
-C. 莫非
-D. 何尝
-
-**Câu 40:** 你们都不说话，___我说错了什么？   [NP 1.10]
-A. 何尝
-B. 何必
-C. 莫非
-D. 偏偏
-
-**Câu 41:** 大家都是朋友，你___这么客气呢？   [NP 1.11]
-A. 莫非
-B. 未必
+B. 莫非
 C. 何尝
 D. 何必
 
-**Câu 42:** 事情已经过去了，你___再提起呢？   [NP 1.11]
+**Câu 39:** 她最近总是心不在焉，___有什么心事？   [NP 1.10]
+A. 莫非
+B. 偏偏
+C. 何必
+D. 何尝
+
+**Câu 40:** 你们都不说话，___我说错了什么？   [NP 1.10]
 A. 何必
-B. 未必
+B. 偏偏
 C. 莫非
 D. 何尝
 
-**Câu 43:** 既然他不愿意，你___勉强他呢？   [NP 1.11]
-A. 何尝
+**Câu 41:** 大家都是朋友，你___这么客气呢？   [NP 1.11]
+A. 何必
 B. 莫非
-C. 何必
+C. 何尝
 D. 未必
+
+**Câu 42:** 事情已经过去了，你___再提起呢？   [NP 1.11]
+A. 未必
+B. 何必
+C. 何尝
+D. 莫非
+
+**Câu 43:** 既然他不愿意，你___勉强他呢？   [NP 1.11]
+A. 未必
+B. 莫非
+C. 何尝
+D. 何必
 
 **Câu 44:** 为了这点小事吵架，___呢？   [NP 1.11]
-A. 莫非
+A. 未必
 B. 何尝
 C. 何必
-D. 未必
+D. 莫非
 
 **Câu 45:** 贵的东西___就是好的东西。   [NP 1.12]
-A. 未免
+A. 未必
 B. 未曾
-C. 不免
-D. 未必
+C. 未免
+D. 不免
 
 **Câu 46:** 他看起来很凶，其实___是个坏人。   [NP 1.12]
 A. 未免
-B. 不免
+B. 未必
 C. 未曾
-D. 未必
+D. 不免
 
 **Câu 47:** 学历高的人___能力强。   [NP 1.12]
-A. 未免
-B. 不免
-C. 未必
-D. 未曾
+A. 不免
+B. 未曾
+C. 未免
+D. 未必
 
 **Câu 48:** 你觉得这样做是对的，别人___同意。   [NP 1.12]
 A. 未免
-B. 未必
-C. 不免
-D. 未曾
+B. 未曾
+C. 未必
+D. 不免
 
 **Câu 49:** 吃什么我都___，你们决定吧。   [NP 1.13]
-A. 无非
-B. 无论
-C. 无所谓
-D. 无从
+A. 无论
+B. 无所谓
+C. 无从
+D. 无非
 
 **Câu 50:** 他对别人的看法总是表现得___。   [NP 1.13]
-A. 无从
-B. 无非
-C. 无论
-D. 无所谓
+A. 无论
+B. 无从
+C. 无所谓
+D. 无非
 
 **Câu 51:** 对他来说，输赢___，重要的是参与。   [NP 1.13]
 A. 无所谓
 B. 无非
-C. 无从
-D. 无论
+C. 无论
+D. 无从
 
 **Câu 52:** 她对自己的成绩一点儿也不在乎，什么都___。   [NP 1.13]
-A. 无所谓
-B. 无从
-C. 无论
-D. 无非
+A. 无论
+B. 无非
+C. 无从
+D. 无所谓
 
 **Câu 53:** 看到灾区人民的坚强，志愿者们感动___。   [NP 1.14]
+A. 不曾
+B. 不如
+C. 不已
+D. 不必
+
+**Câu 54:** 想起当年没有珍惜机会，他至今后悔___。   [NP 1.14]
 A. 不已
 B. 不如
 C. 不曾
 D. 不必
 
-**Câu 54:** 想起当年没有珍惜机会，他至今后悔___。   [NP 1.14]
-A. 不已
-B. 不曾
-C. 不如
-D. 不必
-
 **Câu 55:** 面对眼前的美景，游客们赞叹___。   [NP 1.14]
-A. 不已
+A. 不曾
 B. 不必
 C. 不如
-D. 不曾
+D. 不已
 
 **Câu 56:** 听到女儿考上了名牌大学，母亲激动___。   [NP 1.14]
 A. 不必
 B. 不已
-C. 不如
-D. 不曾
+C. 不曾
+D. 不如
 
 **Câu 57:** 加班了一整个星期，他疲惫___。   [NP 1.15]
-A. 不曾
-B. 不如
-C. 不免
-D. 不堪
+A. 不免
+B. 不堪
+C. 不曾
+D. 不如
 
 **Câu 58:** 暴雨过后，整个村子变得破烂___。   [NP 1.15]
-A. 不曾
-B. 不免
-C. 不如
-D. 不堪
+A. 不堪
+B. 不曾
+C. 不免
+D. 不如
 
 **Câu 59:** 长期的压力让他痛苦___。   [NP 1.15]
 A. 不如
-B. 不免
+B. 不曾
+C. 不免
+D. 不堪
+
+**Câu 60:** 公司因为债务问题已经___重负。   [NP 1.15]
+A. 不免
+B. 不如
 C. 不堪
 D. 不曾
 
-**Câu 60:** 公司因为债务问题已经___重负。   [NP 1.15]
-A. 不堪
-B. 不曾
-C. 不如
-D. 不免
-
 **Câu 61:** 李阳天天帮我复习功课，我要是考不上，都对不起___了。   [NP 1.16]
-A. 大家
-B. 别人
-C. 人家
-D. 自己
+A. 各自
+B. 彼此
+C. 本身
+D. 人家
 
 **Câu 62:** 不要总是羡慕___的生活，自己的生活也很精彩。   [NP 1.16]
-A. 每个
-B. 自己
-C. 别人
-D. 大家
+A. 自己
+B. 别人
+C. 大家
+D. 每个
 
 **Câu 63:** 做事要先为___着想，不能只想着自己。   [NP 1.16]
 A. 自己
-B. 每个
-C. 大家
-D. 别人
+B. 大家
+C. 别人
+D. 每个
 
 ## Bài 17. Sắp xếp các từ sau thành câu hoàn chỉnh.
 
-1. 回来 / 奖状 / 的 / 骄傲 / 。 / ， / 多 / 我 / 拿 / 看见 / 了 / 别提 / 爸爸
-2. 了 / 新 / 妈妈 / 。 / 别提 / 搬进 / ， / 满意 / 以后 / 家 / 多
-3. 过 / 春节 / 。 / 别提 / ， / 难受 / 在 / 心里 / 国外 / 多 / 一个 / 人 / 我 / 了
-4. 队员 / 。 / ， / 了 / 别提 / 多 / 们 / 以后 / 了 / 比赛 / 沮丧 / 输
-5. ， / 那 / 只 / 女儿 / 它 / 恨不得 / 把 / 的 / 抱 / 回家 / 小狗 / 可爱 / 看到 / 。
-6. 考试 / ， / 恨不得 / 有 / 一天 / 我 / 小时 / 前一天 / 。 / 四十八个
-7. 批评 / 钻进去 / 。 / 恨不得 / 当众 / 地缝 / ， / 同事 / 找个 / 被 / 他
-8. 我 / 好久没 / 立刻 / 朋友 / 她 / 找 / 。 / 恨不得 / 去 / 见到 / ，
-9. 下 / 想起 / 来 / 。 / 苦难 / 眼泪 / 不由得 / ， / 的 / 掉 / 过去
-10. 笑脸 / 大家 / 不由得 / 笑了起来 / 们 / 天 / 看到 / 孩子 / 真的 / ， / 。
-11. 。 / 想起 / 的 / 家乡 / 熟悉 / 母亲 / 了 / 他 / 着 / 听 / 歌曲 / ， / 不由得
-12. 我们 / 摆在 / ， / 眼前 / 证据 / 相信 / 不由得 / 。 / 不
-13. 不禁 / 听到 / 。 / 大家 / 起来 / 这个 / 好消息 / 欢呼 / ，
-14. ， / 。 / 掌来 / 他 / 太精彩 / 不禁 / 观众们 / 表演 / 的 / 鼓起 / 了
-15. 时间 / 过得 / 回顾 / 经历 / 这 / 感叹 / 他 / 不禁 / 几年 / 的 / 。 / 真快 / ，
-16. 走进 / 不禁 / 教室 / 有些 / 的 / ， / 伤感 / 空荡荡 / 我 / 。
-17. 能 / 体谅 / 忙 / 们 / 他们 / ， / 辛苦 / 孩子 / 。 / 的 / 父母 / 希望 / 着 / 整天 / 工作
-18. 了 / 没 / 原谅 / 做完作业 / 我 / 老师 / 昨天 / ， / 生病 / 所以 / 。 / 我 / 是因为 / 了
-19. 地向 / 原谅 / 朋友 / 他 / ， / 诚恳 / 他 / 希望 / 能 / 。 / 道歉 / 朋友
-20. 从不 / 。 / 的 / 抱怨 / 压力 / 丈夫 / 体谅 / 主动 / 她 / ，
-21. 一个 / 。 / 陌生 / ， / 的 / 难免会 / 城市 / 想家 / 刚到
-22. 中 / ， / 都 / 一些 / 的 / 失误 / 犯错 / 。 / 人 / 难免 / 时候 / 出现 / 工作 / 有
-23. 老朋友 / 听到 / 不免有些 / 伤感 / 他 / 。 / 消息 / 去世 / ， / 的
-24. 孩子 / 。 / 淘气 / 也 / 小 / 年纪 / 一些 / 难免 / 的 / 是 / ，
-25. 了 / 未免太 / 一件 / ， / 。 / 花 / 三千块 / 衣服 / 这 / 为了 / 浪费
-26. 礼貌 / 说话 / 。 / 未免 / 你 / 有点 / ， / 这样 / 不
-27. 他 / 才 / 想法 / 了 / 想 / 太天真 / 未免 / 总经理 / 当 / 就 / 二十岁 / ， / 。
-28. 小事 / 的 / 有些 / 未免 / 这么点儿 / 这么 / 小题大做 / ， / 。 / 气 / 大 / 就生
-29. 星期 / 感冒 / 不至于 / 而已 / 。 / 只是 / 请假 / ， / 一个
-30. 不至于 / 矛盾 / 朋友 / 闹点 / ， / 之间 / 绝交 / 。 / 吧
-31. 也 / 没 / 考试 / 。 / ， / 这么 / 你 / 紧张 / 不了 / 业 / 通过 / 不至于 / 毕 / 不用
-32. 点 / ， / 买不起 / 价格 / 是 / 了 / 不至于 / 贵 / 。 / 但
-33. 激烈 / 父母 / 了 / 一点 / 不 / 但 / 太 / ， / 孩子 / 。 / 何尝 / 希望 / 轻松 / 竞争
-34. 过 / 不好 / 只是 / 。 / 何尝 / 没有 / 他 / 运气 / 罢了 / 努力 / ？
-35. 知道 / 这样 / 别的 / 做 / ， / 不 / 办法 / 不 / 何尝 / 对 / 我 / 可是 / 没有 / 我 / 。
-36. 何尝 / 过 / 呢 / 不想 / 上 / 好日子 / 谁 / ？
-37. 还 / 在 / 他 / 着 / 工作 / ， / ？ / 莫非 / 亮 / 灯 / 还
-38. 心事 / ？ / 总是 / 她 / 什么 / 最近 / 心不在焉 / 莫非 / ， / 有
-39. 不 / 什么 / ， / 我 / 说错 / 都 / 莫非 / ？ / 你们 / 说话 / 了
-40. 回家 / 莫非 / 路上 / ， / 这么晚 / 了 / 不成 / 没 / 还 / 出事 / ？
-41. 再 / ？ / 何必 / 了 / 提起 / 你 / 呢 / 已经 / ， / 过去 / 事情
-42. 愿意 / 既然 / 你 / 何必 / 他 / 他 / 勉强 / 不 / ？ / 呢 / ，
-43. 为了 / 吵架 / 何必 / ， / 小事 / ？ / 呢 / 这点
-44. 何必 / 明天 / 就 / 到 / ？ / ， / 了 / 着急 / 你 / 呢 / 就 / 今天
-45. 坏人 / 个 / 。 / 其实 / 是 / 未必 / 看起来 / ， / 凶 / 他 / 很
-46. 能力 / 人 / 。 / 强 / 学历 / 未必 / 的 / 高
-47. 觉得 / ， / 的 / 你 / 是 / 同意 / 这样 / 未必 / 。 / 别人 / 对 / 做
-48. 比赛 / 第一名 / 能 / ， / 这次 / 未必 / 他 / 。 / 拿到
-49. 。 / 看法 / 表现 / 的 / 得 / 总是 / 对 / 别人 / 无所谓 / 他
-50. 重要 / 是 / 输赢 / 无所谓 / 参与 / ， / 的 / 。 / 来说 / ， / 对 / 他
-51. 成绩 / 无所谓 / 也 / 自己 / 什么 / 。 / 都 / 不在乎 / 的 / 一点儿 / 她 / ， / 对
-52. 无所谓 / ， / 来说 / 。 / 好坏 / 喜欢 / 对于 / 运动 / 人 / 的 / 天气
-53. 没有 / 珍惜 / ， / 当年 / 他 / 后悔不已 / 至今 / 想起 / 。 / 机会
-54. 游客 / 眼前 / 面对 / 美景 / 赞叹不已 / ， / 的 / 。 / 们
-55. 母亲 / 女儿 / 激动不已 / 。 / 名牌大学 / 考上 / 听到 / ， / 了
-56. 事 / 他 / 提起 / 一 / 。 / 这件 / 就 / 感慨不已
-57. 过后 / ， / 暴雨 / 村子 / 破烂不堪 / 整个 / 变得 / 。
-58. 让 / 他 / 痛苦不堪 / 。 / 的 / 压力 / 长期
-59. 问题 / 已经 / 公司 / 债务 / 。 / 不堪重负 / 因为
-60. 刚跑 / 的 / 完 / 选手 / 们 / 都 / 。 / 马拉松 / 狼狈不堪
-61. ？ / 人家 / 跑 / 。 / 吗 / 跟不上 / 嘛 / 慢点儿 / 不行 / 你
-62. 总是 / 很 / 别人 / 生活 / 羡慕 / 不要 / ， / 的 / 生活 / 也 / 的 / 。 / 精彩 / 自己
-63. 他 / ， / 就 / 原谅 / 已经 / 道歉 / 了 / 你 / 。 / 都 / 吧 / 人家
-64. 要 / 别人 / 先为 / 不能 / ， / 着想 / 。 / 做事 / 自己 / 想着 / 只
+1. 我 / 多 / 爸爸 / 拿 / ， / 。 / 奖状 / 的 / 别提 / 骄傲 / 看见 / 回来 / 了
+2. 妈妈 / 家 / 搬进 / 。 / 满意 / 了 / 新 / ， / 以后 / 多 / 别提
+3. 我 / 在 / 。 / 心里 / 别提 / 多 / 国外 / 春节 / 人 / 了 / ， / 一个 / 难受 / 过
+4. 比赛 / 了 / 们 / 队员 / 输 / ， / 以后 / 。 / 沮丧 / 多 / 别提 / 了
+5. 恨不得 / 。 / 那 / 可爱 / 抱 / 的 / ， / 小狗 / 女儿 / 只 / 看到 / 回家 / 把 / 它
+6. 四十八个 / 小时 / 。 / 前一天 / 考试 / 我 / 恨不得 / 有 / ， / 一天
+7. 恨不得 / 钻进去 / 被 / 他 / 。 / ， / 地缝 / 同事 / 批评 / 当众 / 找个
+8. 恨不得 / 去 / 见到 / 好久没 / ， / 朋友 / 我 / 。 / 她 / 立刻 / 找
+9. 想起 / ， / 不由得 / 苦难 / 眼泪 / 掉 / 。 / 下 / 来 / 的 / 过去
+10. 看到 / 不由得 / 真的 / 孩子 / 天 / 大家 / 。 / 们 / 笑脸 / ， / 笑了起来
+11. 熟悉 / 的 / 他 / 家乡 / 想起 / 了 / 不由得 / ， / 。 / 听 / 歌曲 / 着 / 母亲
+12. 我们 / 。 / 证据 / 眼前 / 不由得 / 摆在 / ， / 相信 / 不
+13. 好消息 / 不禁 / 大家 / 听到 / 。 / 欢呼 / ， / 起来 / 这个
+14. 了 / ， / 他 / 不禁 / 掌来 / 表演 / 的 / 。 / 观众们 / 太精彩 / 鼓起
+15. 过得 / 回顾 / 真快 / 他 / 几年 / 感叹 / 。 / 不禁 / 经历 / 这 / 的 / ， / 时间
+16. 。 / 空荡荡 / ， / 的 / 走进 / 有些 / 不禁 / 伤感 / 教室 / 我
+17. 着 / 工作 / 体谅 / ， / 们 / 辛苦 / 的 / 希望 / 整天 / 孩子 / 能 / 他们 / 父母 / 。 / 忙
+18. 没 / 老师 / 生病 / 。 / 原谅 / 做完作业 / 了 / 我 / 我 / 是因为 / 所以 / 了 / 昨天 / ，
+19. 诚恳 / 道歉 / 他 / 。 / 他 / ， / 地向 / 希望 / 原谅 / 朋友 / 朋友 / 能
+20. 从不 / 体谅 / 的 / 主动 / 压力 / 。 / ， / 抱怨 / 丈夫 / 她
+21. 陌生 / 。 / 想家 / 刚到 / 的 / ， / 难免会 / 城市 / 一个
+22. 。 / ， / 出现 / 中 / 一些 / 工作 / 时候 / 有 / 人 / 的 / 失误 / 难免 / 都 / 犯错
+23. 他 / 听到 / 的 / ， / 伤感 / 去世 / 不免有些 / 消息 / 老朋友 / 。
+24. 孩子 / 难免 / 。 / 的 / 小 / 是 / 也 / 年纪 / ， / 淘气 / 一些
+25. 三千块 / 为了 / 一件 / 。 / 花 / 衣服 / 这 / ， / 了 / 浪费 / 未免太
+26. ， / 有点 / 礼貌 / 不 / 。 / 未免 / 这样 / 你 / 说话
+27. 了 / 未免 / ， / 总经理 / 就 / 二十岁 / 想 / 他 / 。 / 才 / 当 / 想法 / 太天真
+28. 小事 / ， / 气 / 这么点儿 / 大 / 的 / 就生 / 小题大做 / 有些 / 。 / 这么 / 未免
+29. 感冒 / 星期 / 请假 / 而已 / 只是 / 不至于 / ， / 。 / 一个
+30. 。 / ， / 绝交 / 矛盾 / 吧 / 不至于 / 之间 / 闹点 / 朋友
+31. 也 / ， / 毕 / 通过 / 没 / 不了 / 不至于 / 考试 / 。 / 这么 / 紧张 / 你 / 业 / 不用
+32. 贵 / 不至于 / 点 / 但 / 。 / 了 / 是 / ， / 价格 / 买不起
+33. 竞争 / 一点 / 轻松 / 太 / 了 / 。 / 父母 / 不 / 孩子 / 激烈 / ， / 希望 / 但 / 何尝
+34. ？ / 努力 / 没有 / 只是 / 运气 / 不好 / 罢了 / 何尝 / 他 / 。 / 过
+35. 知道 / 可是 / 对 / 办法 / 何尝 / 不 / 我 / 没有 / 这样 / ， / 做 / 。 / 我 / 别的 / 不
+36. 谁 / 何尝 / 不想 / 好日子 / 过 / 呢 / 上 / ？
+37. 在 / 亮 / 灯 / ， / ？ / 工作 / 莫非 / 还 / 还 / 着 / 他
+38. 心事 / 有 / 什么 / ？ / 心不在焉 / ， / 她 / 总是 / 莫非 / 最近
+39. 你们 / 什么 / 了 / ？ / 莫非 / 不 / 都 / 说错 / 我 / 说话 / ，
+40. 出事 / 没 / 回家 / 路上 / 还 / ？ / 莫非 / 这么晚 / ， / 不成 / 了
+41. 事情 / ？ / 你 / 过去 / 提起 / 何必 / 再 / 了 / ， / 已经 / 呢
+42. 不 / 何必 / 愿意 / 呢 / 勉强 / 他 / 你 / 他 / ？ / ， / 既然
+43. ， / 何必 / 呢 / 吵架 / 这点 / 为了 / 小事 / ？
+44. 你 / 到 / ？ / 何必 / ， / 呢 / 今天 / 了 / 明天 / 着急 / 就 / 就
+45. 坏人 / ， / 看起来 / 凶 / 未必 / 其实 / 个 / 。 / 他 / 是 / 很
+46. 能力 / 未必 / 的 / 高 / 学历 / 。 / 人 / 强
+47. 做 / 是 / 的 / 未必 / 觉得 / 你 / 这样 / 同意 / 对 / ， / 。 / 别人
+48. 他 / 能 / 。 / 拿到 / 第一名 / 未必 / ， / 这次 / 比赛
+49. 别人 / 他 / 看法 / 对 / 无所谓 / 。 / 的 / 总是 / 得 / 表现
+50. 。 / 参与 / 无所谓 / 重要 / ， / 是 / 他 / 输赢 / ， / 来说 / 对 / 的
+51. 自己 / 成绩 / 对 / 不在乎 / 什么 / 都 / 无所谓 / 也 / 的 / 一点儿 / 。 / ， / 她
+52. 无所谓 / 好坏 / 天气 / 来说 / 喜欢 / 运动 / ， / 的 / 人 / 对于 / 。
+53. 。 / 想起 / 珍惜 / 至今 / 他 / ， / 没有 / 机会 / 当年 / 后悔不已
+54. 眼前 / ， / 游客 / 赞叹不已 / 的 / 们 / 面对 / 。 / 美景
+55. 激动不已 / 名牌大学 / 。 / 听到 / 女儿 / 考上 / 母亲 / ， / 了
+56. 提起 / 事 / 一 / 感慨不已 / 这件 / 就 / 。 / 他
+57. 过后 / 村子 / 。 / ， / 破烂不堪 / 变得 / 整个 / 暴雨
+58. 压力 / 长期 / 痛苦不堪 / 。 / 他 / 的 / 让
+59. 。 / 已经 / 公司 / 因为 / 债务 / 问题 / 不堪重负
+60. 选手 / 狼狈不堪 / 完 / 都 / 刚跑 / 的 / 马拉松 / 们 / 。
+61. 不行 / 跑 / 。 / 吗 / 人家 / ？ / 慢点儿 / 你 / 跟不上 / 嘛
+62. 不要 / 精彩 / 的 / 也 / 很 / 羡慕 / 别人 / 。 / 生活 / 的 / 总是 / ， / 自己 / 生活
+63. 已经 / 。 / ， / 都 / 你 / 人家 / 就 / 原谅 / 道歉 / 了 / 吧 / 他
+64. 别人 / 自己 / 只 / 着想 / 要 / 做事 / 。 / 不能 / 想着 / ， / 先为
 
 ## Bài 18. Mỗi câu sau có một lỗi sai. Tìm và sửa lại cho đúng.
 
@@ -3057,227 +3057,227 @@ D. 别人
 
 ## Bài 19. Chọn từ vựng HSK 6 thích hợp điền vào chỗ trống.
 
-**Câu 1:** 小林：对不起，我不该乱___。
-A. 反思
-B. 猜测
-C. 抽奖
-D. 欺骗
+**Câu 1:** 听到父亲住院的消息，他恨___马上飞回家去。
+A. 对立
+B. 取代
+C. 下单
+D. 不得
 
-**Câu 2:** 面对眼前的美景，游客们赞叹___。
-A. 混合
-B. 不已
-C. 覆盖
-D. 搜集
+**Câu 2:** 很多___下班后只想一个人待着，对身边的邻居几乎一无所知；节假日里，与其说是休息，不如说是躲避社交。
+A. 周边
+B. 菊花
+C. 白领
+D. 母语
 
-**Câu 3:** ___这几年的经历，他不禁感叹时间过得真快。
-A. 不得
-B. 调动
-C. 遭受
-D. 回顾
+**Câu 3:** 对他来说，输赢___，重要的是参与。
+A. 不至于
+B. 无所谓
+C. 看得起
+D. 数字化
 
-**Câu 4:** 其实，真诚的___、一个微笑、一句问候，都能拉近人与人之间的距离。
-A. 伴随
-B. 挫折
-C. 交谈
-D. 探讨
+**Câu 4:** 女儿：是啊，妈妈，我一想到要离开家，心里就___。
+A. 不安
+B. 晴朗
+C. 优异
+D. 严厉
 
-**Câu 5:** 在现代都市里，人们每天挤在拥挤的地铁里，却常常感到___。
-A. 诚信
-B. 对称
-C. 衰老
-D. 孤独
+**Câu 5:** 在现代___里，人们每天挤在拥挤的地铁里，却常常感到孤独。
+A. 都市
+B. 祖国
+C. 暴力
+D. 后者
 
 **Câu 6:** 心理专家指出，长期的孤独会让人变得敏感、脆弱，甚至引发___和抑郁。
-A. 焦虑
-B. 单纯
-C. 中等
-D. 干燥
+A. 优异
+B. 心爱
+C. 剧烈
+D. 焦虑
 
-**Câu 7:** 很多___下班后只想一个人待着，对身边的邻居几乎一无所知；节假日里，与其说是休息，不如说是躲避社交。
-A. 白领
-B. 政策
-C. 名胜
-D. 心灵
-
-**Câu 8:** 很多白领下班后只想一个人待着，对身边的邻居几乎一无所知；节假日里，与其说是休息，不如说是___社交。
-A. 讲解
-B. 躲避
-C. 相连
-D. 培育
-
-**Câu 9:** 其实，___本身并不可怕，可怕的是我们对待它的态度。
-A. 定制
-B. 指责
-C. 源于
-D. 挫折
-
-**Câu 10:** 如果总是抱怨环境、嫉妒别人，只会让自己越来越消沉；相反，如果能冷静地___问题，从中吸取教训，就会变得更加坚强。
-A. 反思
-B. 补偿
-C. 遗传
-D. 涌现
-
-**Câu 11:** 只是感冒而已，___请假一个星期。
-A. 看得起
-B. 数字化
-C. 看不起
-D. 不至于
-
-**Câu 12:** 看到那只可爱的小狗，女儿恨___把它抱回家。
-A. 拜年
-B. 不得
-C. 对立
-D. 歌唱
-
-**Câu 13:** 其实我也有点儿___你，工作太辛苦了。
-A. 拐弯
-B. 按摩
-C. 心疼
-D. 继承
-
-**Câu 14:** 孩子年纪小，___一些也是难免的。
-A. 一流
-B. 晴朗
-C. 淘气
-D. 恰当
-
-**Câu 15:** ___不会辜负每一个努力的人。
-A. 学位
-B. 岁月
-C. 公安
-D. 外科
-
-**Câu 16:** 第一次在这么多人面前发言，___有点紧张。
-A. 初步
-B. 贫困
-C. 严厉
-D. 难免
-
-**Câu 17:** 自信的人相信自己的能力，但并不否定别人；自大的人则___他人，听不进任何批评。
-A. 无所谓
-B. 数字化
-C. 看不起
-D. 不至于
-
-**Câu 18:** 吃什么我都___，你们决定吧。
-A. 看得起
-B. 看不起
+**Câu 7:** 价格是贵了点，但___买不起。
+A. 看不起
+B. 不至于
 C. 数字化
 D. 无所谓
 
-**Câu 19:** 看到___人民的坚强，志愿者们感动不已。
-A. 灾区
-B. 象棋
-C. 技巧
-D. 含义
+**Câu 8:** 心理专家指出，长期的孤独会让人变得敏感、脆弱，甚至___焦虑和抑郁。
+A. 死亡
+B. 简化
+C. 引发
+D. 拖延
 
-**Câu 20:** 心理专家指出，长期的孤独会让人变得敏感、___，甚至引发焦虑和抑郁。
-A. 脆弱
-B. 新颖
-C. 枯燥
-D. 沉重
+**Câu 9:** 有的人___打击以后一蹶不振，对未来失去了信心；有的人则勇于面对，把挫折当作成长的机会。
+A. 遭到
+B. 招收
+C. 涌现
+D. 感激
 
-**Câu 21:** 心理学家认为，一个人能否取得成功，在很大程度上取决于他怎样___失败。
+**Câu 10:** 看到灾区人民的坚强，志愿者们感动___。
+A. 测量
+B. 不已
+C. 受灾
+D. 传染
+
+**Câu 11:** 看到___人民的坚强，志愿者们感动不已。
+A. 一带
+B. 模样
+C. 城镇
+D. 灾区
+
+**Câu 12:** 他才二十岁就想当总经理，想法未免太___了。
+A. 巧妙
+B. 国产
+C. 天真
+D. 小气
+
+**Câu 13:** 其实我也有点儿___你，工作太辛苦了。
+A. 检验
+B. 往来
+C. 心疼
+D. 当选
+
+**Câu 14:** 心理学家认为，一个人能否取得成功，在很大程度上取决于他怎样___失败。
 A. 看待
-B. 限于
-C. 招生
-D. 遗传
+B. 冲突
+C. 相差
+D. 赞同
 
-**Câu 22:** 他才二十岁就想当总经理，想法未免太___了。
-A. 长寿
-B. 天真
-C. 贵重
-D. 温和
+**Câu 15:** 有的人遭到打击以后一蹶不振，对未来失去了信心；有的人则勇于面对，把___当作成长的机会。
+A. 保健
+B. 看中
+C. 奔跑
+D. 挫折
 
-**Câu 23:** 暴雨___，整个村子变得破烂不堪。
-A. 灰尘
-B. 民间
-C. 过后
-D. 祖先
+**Câu 16:** 如果总是抱怨环境、嫉妒别人，只会让自己越来越消沉；相反，如果能冷静地___问题，从中吸取教训，就会变得更加坚强。
+A. 看似
+B. 反思
+C. 布置
+D. 观光
 
-**Câu 24:** 为了___这种状态，不少人开始参加志愿活动、读书会或者兴趣小组，在互助中找到归属感。
-A. 争吵
-B. 摆脱
-C. 证实
-D. 倍增
-
-**Câu 25:** 只有这样，___真正拥有强大的内心，而不是一时的虚荣。
-A. 难点
-B. 等级
-C. 才能
-D. 伤员
-
-**Câu 26:** 在现代___里，人们每天挤在拥挤的地铁里，却常常感到孤独。
-A. 皇帝
-B. 都市
-C. 金属
-D. 祖国
-
-**Câu 27:** 培养自信需要一个过程：首先，要对自己有清醒的认识；其次，要___给自己设定合理的目标；最后，在每一次进步中肯定自己。
-A. 动漫
+**Câu 17:** 培养自信需要一个过程：首先，要对自己有清醒的认识；其次，要___给自己设定合理的目标；最后，在每一次进步中肯定自己。
+A. 金子
 B. 学会
-C. 公安
-D. 总裁
+C. 电力
+D. 账单
 
-**Câu 28:** 女儿：是啊，妈妈，我一想到要离开家，心里就___。
-A. 坚决
-B. 新颖
-C. 不安
-D. 温柔
+**Câu 18:** 第一次在这么多人面前发言，___有点紧张。
+A. 持久
+B. 孤独
+C. 昂贵
+D. 难免
 
-**Câu 29:** 为了摆脱这种状态，不少人开始参加志愿活动、读书会或者兴趣小组，在___中找到归属感。
-A. 繁殖
+**Câu 19:** 很多白领下班后只想一个人待着，对身边的邻居几乎一无所知；节假日里，与其说是休息，不如说是___社交。
+A. 修复
+B. 得知
+C. 躲避
+D. 激发
+
+**Câu 20:** 真正自信的人敢于承认自己的缺陷，也___向别人学习。
+A. 乐于
+B. 征求
+C. 激励
+D. 发电
+
+**Câu 21:** 小林：对不起，我不该乱___。
+A. 念书
+B. 压缩
+C. 解读
+D. 猜测
+
+**Câu 22:** 暴雨___，整个村子变得破烂不堪。
+A. 过后
+B. 灾难
+C. 田径
+D. 乐曲
+
+**Câu 23:** 为了___这种状态，不少人开始参加志愿活动、读书会或者兴趣小组，在互助中找到归属感。
+A. 承办
+B. 摆脱
+C. 简化
+D. 欺骗
+
+**Câu 24:** 真正自信的人敢于承认自己的___，也乐于向别人学习。
+A. 年度
+B. 理念
+C. 缺陷
+D. 侄子
+
+**Câu 25:** 自信的人相信自己的能力，但并不否定别人；自大的人则___他人，听不进任何批评。
+A. 数字化
+B. 无所谓
+C. 不至于
+D. 看不起
+
+**Câu 26:** 有的人遭到___以后一蹶不振，对未来失去了信心；有的人则勇于面对，把挫折当作成长的机会。
+A. 后退
+B. 倾听
+C. 打击
+D. 干扰
+
+**Câu 27:** 如果总是抱怨环境、嫉妒别人，只会让自己越来越消沉；相反，如果能冷静地反思问题，从中___教训，就会变得更加坚强。
+A. 消耗
+B. 吸取
+C. 崇拜
+D. 调节
+
+**Câu 28:** 心理专家指出，长期的孤独会让人变得敏感、___，甚至引发焦虑和抑郁。
+A. 脆弱
+B. 长寿
+C. 恐惧
+D. 急切
+
+**Câu 29:** 只有这样，___真正拥有强大的内心，而不是一时的虚荣。
+A. 偶像
+B. 题材
+C. 花生
+D. 才能
+
+**Câu 30:** 为了摆脱这种状态，不少人开始参加志愿活动、读书会或者兴趣小组，在___中找到归属感。
+A. 忽略
 B. 互助
-C. 理财
-D. 延续
+C. 树立
+D. 结果
 
-**Câu 30:** 真正自信的人敢于承认自己的缺陷，也___向别人学习。
-A. 感染
-B. 乐于
-C. 培育
-D. 相连
+**Câu 31:** 在现代都市里，人们每天挤在拥挤的地铁里，却常常感到___。
+A. 抽象
+B. 有机
+C. 孤独
+D. 崭新
 
-**Câu 31:** 有的人___打击以后一蹶不振，对未来失去了信心；有的人则勇于面对，把挫折当作成长的机会。
-A. 协助
-B. 遭到
-C. 透过
-D. 通风
+**Câu 32:** 孩子年纪小，___一些也是难免的。
+A. 淘气
+B. 贵重
+C. 地道
+D. 坚硬
 
-**Câu 32:** 如果总是抱怨环境、嫉妒别人，只会让自己越来越消沉；相反，如果能冷静地反思问题，从中___教训，就会变得更加坚强。
-A. 抵达
-B. 忍受
-C. 吸取
-D. 不已
+**Câu 33:** ___这几年的经历，他不禁感叹时间过得真快。
+A. 求职
+B. 回顾
+C. 转移
+D. 自助
 
-**Câu 33:** 有的人遭到打击以后一蹶不振，对未来失去了信心；有的人则___面对，把挫折当作成长的机会。
-A. 勇于
-B. 佩服
-C. 遗传
-D. 会见
+**Câu 34:** ___不会辜负每一个努力的人。
+A. 空地
+B. 成效
+C. 岁月
+D. 相声
 
-**Câu 34:** 我一直把你们当作最___的朋友。
-A. 亲密
-B. 愤怒
-C. 马虎
-D. 不安
+**Câu 35:** 其实，真诚的___、一个微笑、一句问候，都能拉近人与人之间的距离。
+A. 交谈
+B. 质疑
+C. 打造
+D. 捐赠
 
-**Câu 35:** 心理专家指出，长期的孤独会让人变得敏感、脆弱，甚至___焦虑和抑郁。
-A. 拜访
-B. 引发
-C. 争议
-D. 进化
+**Câu 36:** 有的人遭到打击以后一蹶不振，对未来失去了信心；有的人则___面对，把挫折当作成长的机会。
+A. 主办
+B. 点燃
+C. 消防
+D. 勇于
 
-**Câu 36:** 有的人遭到___以后一蹶不振，对未来失去了信心；有的人则勇于面对，把挫折当作成长的机会。
-A. 订婚
-B. 下单
-C. 取代
-D. 打击
-
-**Câu 37:** 真正自信的人敢于承认自己的___，也乐于向别人学习。
-A. 菊花
-B. 母语
-C. 内衣
-D. 缺陷
+**Câu 37:** 我一直把你们当作最___的朋友。
+A. 单调
+B. 显著
+C. 亲密
+D. 听话
 
 ## Bài 20. Ôn ngữ pháp HSK 5 và HSK 1 – HSK 4: chọn đáp án đúng.
 
@@ -3521,38 +3521,38 @@ Ví dụ: 他很努力，所以成绩很好。→ 他很努力，因此成绩很
 
 ## Bài 24. Chọn từ trong khung điền vào chỗ trống (mỗi từ dùng một lần, có từ thừa).
 
-**Khung từ:** 别人  ·  何尝  ·  原谅  ·  别提多  ·  恨不得  ·  未必  ·  无所谓  ·  不堪  ·  不至于  ·  不由得
+**Khung từ:** 不禁  ·  原谅  ·  未必  ·  不已  ·  何必  ·  无所谓  ·  恨不得  ·  别人  ·  别提多  ·  难免
 
-1. 爸爸看见我拿回来的奖状，__骄傲了。
-2. 看到那只可爱的小狗，女儿__把它抱回家。
-3. 想起过去的苦难，__掉下眼泪来。
-4. 这次比赛，他__能拿到第一名。
-5. 父母__不希望孩子轻松一点，但竞争太激烈了。
-6. 做事要先为__着想，不能只想着自己。
-7. 长期的压力让他痛苦__。
-8. 只是感冒而已，__请假一个星期。
+1. 做事要先为__着想，不能只想着自己。
+2. 考试前一天，我__一天有四十八个小时。
+3. 走进空荡荡的教室，我__有些伤感。
+4. 他看起来很凶，其实__是个坏人。
+5. 他对别人的看法总是表现得__。
+6. 既然他不愿意，你__勉强他呢？
+7. 人都有犯错的时候，工作中__出现一些失误。
+8. 比赛输了以后，队员们__沮丧了。
 
-**Khung từ:** 不已  ·  难免  ·  别人  ·  不由得  ·  体谅  ·  无所谓  ·  恨不得  ·  何尝  ·  未免  ·  不堪
+**Khung từ:** 不禁  ·  何必  ·  别人  ·  无所谓  ·  不堪  ·  未必  ·  不已  ·  人家  ·  恨不得  ·  别提多
 
-1. 长期的压力让他痛苦__。
-2. 谁__不想过上好日子呢？
-3. 证据摆在眼前，__我们不相信。
-4. 她主动__丈夫的压力，从不抱怨。
-5. 一点小事就哭，你__太爱哭了。
-6. 看到灾区人民的坚强，志愿者们感动__。
-7. 看到那只可爱的小狗，女儿__把它抱回家。
-8. 对于喜欢运动的人来说，天气好坏__。
+1. 对于喜欢运动的人来说，天气好坏__。
+2. 做事要先为__着想，不能只想着自己。
+3. 走进空荡荡的教室，我__有些伤感。
+4. 搬进新家以后，妈妈__满意了。
+5. 大家都是朋友，你__这么客气呢？
+6. 看到那只可爱的小狗，女儿__把它抱回家。
+7. 看到灾区人民的坚强，志愿者们感动__。
+8. 贵的东西__就是好的东西。
 
-**Khung từ:** 恨不得  ·  不免  ·  人家  ·  无所谓  ·  原谅  ·  不至于  ·  不由得  ·  不已  ·  莫非  ·  未免
+**Khung từ:** 别提多  ·  不堪  ·  不禁  ·  未免  ·  人家  ·  体谅  ·  无所谓  ·  恨不得  ·  不至于  ·  莫非
 
-1. 你这样说话，__有点不礼貌。
-2. 听到老朋友去世的消息，他__有些伤感。
-3. 这么晚还没回家，__路上出事了不成？
-4. 李阳天天帮我复习功课，我要是考不上，都对不起__了。
-5. 只是感冒而已，__请假一个星期。
-6. 昨天我没做完作业是因为生病了，所以老师__了我。
-7. 看到那只可爱的小狗，女儿__把它抱回家。
-8. 面对眼前的美景，游客们赞叹__。
+1. 回顾这几年的经历，他__感叹时间过得真快。
+2. 搬进新家以后，妈妈__满意了。
+3. 好久没见到朋友，我__立刻去找她。
+4. 她最近总是心不在焉，__有什么心事？
+5. 你这样说话，__有点不礼貌。
+6. 老板很__我的难处，同意我晚半个小时上班。
+7. 公司因为债务问题已经__重负。
+8. 他对别人的看法总是表现得__。
 
 ## Bài 25. Nối vế câu ở cột trái với vế phù hợp ở cột phải.
 
@@ -3560,40 +3560,40 @@ Ví dụ: 他很努力，所以成绩很好。→ 他很努力，因此成绩很
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 好久没见到朋友， | A. 我恨不得立刻去找她。 |
-| 2. 听说自己被录取了， | B. 她不禁想起了故乡的冬天。 |
-| 3. 我何尝不知道这样做不对， | C. 什么都无所谓。 |
-| 4. 价格是贵了点， | D. 但不至于买不起。 |
-| 5. 刚到一个陌生的城市， | E. 难免会想家。 |
-| 6. 看着窗外的大雪， | F. 他未必能拿到第一名。 |
-| 7. 这次比赛， | G. 他别提多高兴了。 |
-| 8. 她对自己的成绩一点儿也不在乎， | H. 可是我没有别的办法。 |
+| 1. 做事要先为别人着想， | A. 难免会想家。 |
+| 2. 刚到一个陌生的城市， | B. 何必呢？ |
+| 3. 父母何尝不希望孩子轻松一点， | C. 但竞争太激烈了。 |
+| 4. 你这样说话， | D. 未免有点不礼貌。 |
+| 5. 走进空荡荡的教室， | E. 游客们赞叹不已。 |
+| 6. 面对眼前的美景， | F. 不能只想着自己。 |
+| 7. 老板很体谅我的难处， | G. 同意我晚半个小时上班。 |
+| 8. 为了这点小事吵架， | H. 我不禁有些伤感。 |
 
 **Nhóm 2**
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 你觉得这样做是对的， | A. 不由得我们不相信。 |
-| 2. 考试前一天， | B. 我恨不得一天有四十八个小时。 |
-| 3. 他再怎么忙， | C. 淘气一些也是难免的。 |
-| 4. 看到灾区人民的坚强， | D. 也不至于连吃饭的时间都没有吧。 |
-| 5. 孩子年纪小， | E. 别人未必同意。 |
-| 6. 这么晚还没回家， | F. 志愿者们感动不已。 |
-| 7. 做事要先为别人着想， | G. 莫非路上出事了不成？ |
-| 8. 证据摆在眼前， | H. 不能只想着自己。 |
+| 1. 刚到一个陌生的城市， | A. 别提多骄傲了。 |
+| 2. 父母何尝不希望孩子轻松一点， | B. 大家不由得笑了起来。 |
+| 3. 看到那只可爱的小狗， | C. 但竞争太激烈了。 |
+| 4. 看到孩子们天真的笑脸， | D. 天气好坏无所谓。 |
+| 5. 对于喜欢运动的人来说， | E. 其实未必是个坏人。 |
+| 6. 他看起来很凶， | F. 你何必这么客气呢？ |
+| 7. 大家都是朋友， | G. 难免会想家。 |
+| 8. 爸爸看见我拿回来的奖状， | H. 女儿恨不得把它抱回家。 |
 
 **Nhóm 3**
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 证据摆在眼前， | A. 莫非有什么心事？ |
-| 2. 做事要先为别人着想， | B. 想法未免太天真了。 |
-| 3. 看到那只可爱的小狗， | C. 不由得我们不相信。 |
-| 4. 她最近总是心不在焉， | D. 工作中难免出现一些失误。 |
-| 5. 他才二十岁就想当总经理， | E. 女儿恨不得把它抱回家。 |
-| 6. 价格是贵了点， | F. 但不至于买不起。 |
-| 7. 人都有犯错的时候， | G. 不能只想着自己。 |
-| 8. 搬进新家以后， | H. 妈妈别提多满意了。 |
+| 1. 看到灾区人民的坚强， | A. 他不禁感叹时间过得真快。 |
+| 2. 证据摆在眼前， | B. 不由得我们不相信。 |
+| 3. 你不用这么紧张， | C. 志愿者们感动不已。 |
+| 4. 比赛输了以后， | D. 队员们别提多沮丧了。 |
+| 5. 回顾这几年的经历， | E. 我恨不得立刻去找她。 |
+| 6. 好久没见到朋友， | F. 难免会想家。 |
+| 7. 刚到一个陌生的城市， | G. 他未必能拿到第一名。 |
+| 8. 这次比赛， | H. 考试没通过也不至于毕不了业。 |
 
 ## Bài 26. Đọc bảng "四位朋友的性格对比" rồi trả lời câu hỏi.
 
@@ -3635,23 +3635,23 @@ Ví dụ: 他很努力，所以成绩很好。→ 他很努力，因此成绩很
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 你为什么这么难过？ | A. 挺大的，晚上经常失眠。 |
-| 2. 你为什么不原谅他？ | B. 他当众让我难堪，我一时过不去。 |
-| 3. 你最近压力大吗？ | C. 我失恋了，心里特别难受。 |
-| 4. 他性格怎么样？ | D. 她比较孤僻，不太爱和人来往。 |
+| 1. 你为什么这么难过？ | A. 他当众让我难堪，我一时过不去。 |
+| 2. 你为什么不原谅他？ | B. 挺大的，晚上经常失眠。 |
+| 3. 你最近压力大吗？ | C. 她比较孤僻，不太爱和人来往。 |
+| 4. 他性格怎么样？ | D. 开朗大方，很容易相处。 |
 | 5. 听说你要结婚了？ | E. 是啊，下个月举行婚礼。 |
-| 6. 她为什么总是躲着人？ | F. 开朗大方，很容易相处。 |
+| 6. 她为什么总是躲着人？ | F. 我失恋了，心里特别难受。 |
 
 **Bảng 2**
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 你看起来心事重重。 | A. 是啊，每到过年就格外想念亲人。 |
-| 2. 他为什么那么自信？ | B. 因为他准备得很充分。 |
-| 3. 你想家了吧？ | C. 我在担心父母的健康。 |
-| 4. 他怎么那么爱发脾气？ | D. 工作压力太大了，情绪有些失控。 |
+| 1. 你看起来心事重重。 | A. 我想先积累经验，再考虑创业。 |
+| 2. 他为什么那么自信？ | B. 是啊，每到过年就格外想念亲人。 |
+| 3. 你想家了吧？ | C. 工作压力太大了，情绪有些失控。 |
+| 4. 他怎么那么爱发脾气？ | D. 我在担心父母的健康。 |
 | 5. 你对未来有什么打算？ | E. 失败是成功之母，要敢于面对。 |
-| 6. 你怎么看待失败？ | F. 我想先积累经验，再考虑创业。 |
+| 6. 你怎么看待失败？ | F. 因为他准备得很充分。 |
 
 ## Bài 29. Đọc bài sau và làm bài tập. Bài đọc 1：面对挫折
 
@@ -3859,84 +3859,84 @@ Ví dụ: 他很努力，所以成绩很好。→ 他很努力，因此成绩很
 
 ## Bài 35. Dịch các câu sau sang tiếng Việt. (80 câu)
 
-1. 证据摆在眼前，不由得我们不相信。
-2. 学历高的人未必能力强。
-3. 考试前一天，我恨不得一天有四十八个小时。
-4. 昨天我没做完作业是因为生病了，所以老师原谅了我。
-5. 看到灾区人民的坚强，志愿者们感动不已。
-6. 他被同事当众批评，恨不得找个地缝钻进去。
-7. 李阳天天帮我复习功课，我要是考不上，都对不起人家了。
-8. 你跑慢点儿不行吗？人家跟不上嘛。
-9. 孩子年纪小，淘气一些也是难免的。
-10. 朋友之间闹点矛盾，不至于绝交吧。
-11. 灯还亮着，莫非他还在工作？
-12. 搬进新家以后，妈妈别提多满意了。
-13. 刚跑完马拉松的选手们都狼狈不堪。
-14. 加班了一整个星期，他疲惫不堪。
-15. 她最近总是心不在焉，莫非有什么心事？
-16. 这次比赛，他未必能拿到第一名。
-17. 父母何尝不希望孩子轻松一点，但竞争太激烈了。
-18. 你们都不说话，莫非我说错了什么？
-19. 听到女儿考上了名牌大学，母亲激动不已。
-20. 爸爸看见我拿回来的奖状，别提多骄傲了。
-21. 这么晚还没回家，莫非路上出事了不成？
-22. 你这样说话，未免有点不礼貌。
-23. 为了这点小事吵架，何必呢？
-24. 为了一件衣服花三千块，这未免太浪费了。
-25. 看到那只可爱的小狗，女儿恨不得把它抱回家。
-26. 听到父亲住院的消息，他恨不得马上飞回家去。
-27. 吃什么我都无所谓，你们决定吧。
-28. 他看起来很凶，其实未必是个坏人。
-29. 一点小事就哭，你未免太爱哭了。
-30. 贵的东西未必就是好的东西。
-31. 既然他不愿意，你何必勉强他呢？
-32. 老板很体谅我的难处，同意我晚半个小时上班。
-33. 听到这个好消息，大家不禁欢呼起来。
-34. 她主动体谅丈夫的压力，从不抱怨。
-35. 他今天怎么没来上班？莫非生病了？
-36. 看着窗外的大雪，她不禁想起了故乡的冬天。
-37. 暴雨过后，整个村子变得破烂不堪。
-38. 看到孩子们天真的笑脸，大家不由得笑了起来。
-39. 刚到一个陌生的城市，难免会想家。
-40. 对他来说，输赢无所谓，重要的是参与。
-41. 他对别人的看法总是表现得无所谓。
-42. 公司因为债务问题已经不堪重负。
-43. 听着熟悉的家乡歌曲，他不由得想起了母亲。
-44. 不要总是羡慕别人的生活，自己的生活也很精彩。
-45. 我何尝不知道这样做不对，可是我没有别的办法。
-46. 比赛输了以后，队员们别提多沮丧了。
-47. 他诚恳地向朋友道歉，希望朋友能原谅他。
-48. 做事要先为别人着想，不能只想着自己。
-49. 这么点儿小事就生这么大的气，未免有些小题大做。
-50. 想起当年没有珍惜机会，他至今后悔不已。
-51. 他才二十岁就想当总经理，想法未免太天真了。
-52. 听到老朋友去世的消息，他不免有些伤感。
-53. 你不用这么紧张，考试没通过也不至于毕不了业。
-54. 你以为我不想去吗？我何尝不想去呢！
-55. 听说自己被录取了，他别提多高兴了。
-56. 一个人在国外过春节，我心里别提多难受了。
-57. 事情已经过去了，你何必再提起呢？
-58. 走进空荡荡的教室，我不禁有些伤感。
-59. 他再怎么忙，也不至于连吃饭的时间都没有吧。
-60. 他的表演太精彩了，观众们不禁鼓起掌来。
-61. 你觉得这样做是对的，别人未必同意。
-62. 人家都已经道歉了，你就原谅他吧。
-63. 长期的压力让他痛苦不堪。
-64. 第一次在这么多人面前发言，难免有点紧张。
-65. 谁何尝不想过上好日子呢？
-66. 明天就到了，你何必今天就着急呢？
-67. 他一提起这件事就感慨不已。
-68. 面对眼前的美景，游客们赞叹不已。
-69. 人都有犯错的时候，工作中难免出现一些失误。
-70. 好久没见到朋友，我恨不得立刻去找她。
-71. 她对自己的成绩一点儿也不在乎，什么都无所谓。
-72. 他说得这么透彻，不由得你不信服。
-73. 只是感冒而已，不至于请假一个星期。
-74. 他何尝没有努力过？只是运气不好罢了。
-75. 父母整天忙着工作，希望孩子们能体谅他们的辛苦。
-76. 回顾这几年的经历，他不禁感叹时间过得真快。
-77. 想起过去的苦难，不由得掉下眼泪来。
+1. 想起过去的苦难，不由得掉下眼泪来。
+2. 孩子年纪小，淘气一些也是难免的。
+3. 回顾这几年的经历，他不禁感叹时间过得真快。
+4. 你不用这么紧张，考试没通过也不至于毕不了业。
+5. 听到老朋友去世的消息，他不免有些伤感。
+6. 他说得这么透彻，不由得你不信服。
+7. 他一提起这件事就感慨不已。
+8. 老板很体谅我的难处，同意我晚半个小时上班。
+9. 搬进新家以后，妈妈别提多满意了。
+10. 学历高的人未必能力强。
+11. 朋友之间闹点矛盾，不至于绝交吧。
+12. 为了一件衣服花三千块，这未免太浪费了。
+13. 不要总是羡慕别人的生活，自己的生活也很精彩。
+14. 我何尝不知道这样做不对，可是我没有别的办法。
+15. 她对自己的成绩一点儿也不在乎，什么都无所谓。
+16. 公司因为债务问题已经不堪重负。
+17. 面对眼前的美景，游客们赞叹不已。
+18. 他才二十岁就想当总经理，想法未免太天真了。
+19. 明天就到了，你何必今天就着急呢？
+20. 暴雨过后，整个村子变得破烂不堪。
+21. 只是感冒而已，不至于请假一个星期。
+22. 听到这个好消息，大家不禁欢呼起来。
+23. 这么晚还没回家，莫非路上出事了不成？
+24. 你这样说话，未免有点不礼貌。
+25. 想起当年没有珍惜机会，他至今后悔不已。
+26. 她最近总是心不在焉，莫非有什么心事？
+27. 加班了一整个星期，他疲惫不堪。
+28. 看到灾区人民的坚强，志愿者们感动不已。
+29. 刚跑完马拉松的选手们都狼狈不堪。
+30. 走进空荡荡的教室，我不禁有些伤感。
+31. 考试前一天，我恨不得一天有四十八个小时。
+32. 听到女儿考上了名牌大学，母亲激动不已。
+33. 父母何尝不希望孩子轻松一点，但竞争太激烈了。
+34. 他何尝没有努力过？只是运气不好罢了。
+35. 贵的东西未必就是好的东西。
+36. 他诚恳地向朋友道歉，希望朋友能原谅他。
+37. 听着熟悉的家乡歌曲，他不由得想起了母亲。
+38. 为了这点小事吵架，何必呢？
+39. 人都有犯错的时候，工作中难免出现一些失误。
+40. 看到孩子们天真的笑脸，大家不由得笑了起来。
+41. 你们都不说话，莫非我说错了什么？
+42. 这么点儿小事就生这么大的气，未免有些小题大做。
+43. 第一次在这么多人面前发言，难免有点紧张。
+44. 价格是贵了点，但不至于买不起。
+45. 比赛输了以后，队员们别提多沮丧了。
+46. 他看起来很凶，其实未必是个坏人。
+47. 人家都已经道歉了，你就原谅他吧。
+48. 证据摆在眼前，不由得我们不相信。
+49. 吃什么我都无所谓，你们决定吧。
+50. 他今天怎么没来上班？莫非生病了？
+51. 父母整天忙着工作，希望孩子们能体谅他们的辛苦。
+52. 昨天我没做完作业是因为生病了，所以老师原谅了我。
+53. 灯还亮着，莫非他还在工作？
+54. 好久没见到朋友，我恨不得立刻去找她。
+55. 刚到一个陌生的城市，难免会想家。
+56. 她主动体谅丈夫的压力，从不抱怨。
+57. 爸爸看见我拿回来的奖状，别提多骄傲了。
+58. 看着窗外的大雪，她不禁想起了故乡的冬天。
+59. 他对别人的看法总是表现得无所谓。
+60. 听到父亲住院的消息，他恨不得马上飞回家去。
+61. 对他来说，输赢无所谓，重要的是参与。
+62. 谁何尝不想过上好日子呢？
+63. 看到那只可爱的小狗，女儿恨不得把它抱回家。
+64. 既然他不愿意，你何必勉强他呢？
+65. 他再怎么忙，也不至于连吃饭的时间都没有吧。
+66. 一点小事就哭，你未免太爱哭了。
+67. 你觉得这样做是对的，别人未必同意。
+68. 他被同事当众批评，恨不得找个地缝钻进去。
+69. 李阳天天帮我复习功课，我要是考不上，都对不起人家了。
+70. 你以为我不想去吗？我何尝不想去呢！
+71. 你跑慢点儿不行吗？人家跟不上嘛。
+72. 一个人在国外过春节，我心里别提多难受了。
+73. 听说自己被录取了，他别提多高兴了。
+74. 长期的压力让他痛苦不堪。
+75. 他的表演太精彩了，观众们不禁鼓起掌来。
+76. 事情已经过去了，你何必再提起呢？
+77. 这次比赛，他未必能拿到第一名。
 78. 对于喜欢运动的人来说，天气好坏无所谓。
-79. 价格是贵了点，但不至于买不起。
-80. 大家都是朋友，你何必这么客气呢？
+79. 大家都是朋友，你何必这么客气呢？
+80. 做事要先为别人着想，不能只想着自己。
 

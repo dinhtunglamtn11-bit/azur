@@ -481,1864 +481,1864 @@
 
 ## Bài 3. Viết chữ Hán cho các pinyin sau.
 
-1. kuīběn → 亏本
-2. tóupiào → 投票
-3. quánzhí → 全职
-4. bǎihuò → 百货
-5. tōngsuō → 通缩
-6. dǎoshī → 导师
-7. zhǐshì → 指示
-8. lúnzi → 轮子
-9. lǐ → 理
-10. tóusù → 投诉
-11. xuéyuán → 学员
-12. tíshì → 提示
-13. zhāoshōu → 招收
-14. kòu → 扣
-15. huì → 汇
-16. zǒngjiān → 总监
-17. chèxiāo → 撤销
-18. fēngōng → 分工
-19. nándiǎn → 难点
-20. dàijià → 代价
-21. chéngbàn → 承办
-22. tuīcè → 推测
-23. wěituō → 委托
-24. shūchū → 输出
-25. shěnjì → 审计
-26. zhuānkē → 专科
-27. lǜ → 率
-28. bǎifēndiǎn → 百分点
-29. kǎohé → 考核
-30. gàilǜ → 概率
-31. duìzhàng → 对账
-32. jiěyuē → 解约
-33. fāngwèi → 方位
-34. zhànbǐ → 占比
-35. qiántí → 前提
-36. pīfā → 批发
-37. yìchù → 益处
-38. bǎoyán → 保研
-39. lǐkē → 理科
-40. tūpò → 突破
-41. juānkuǎn → 捐款
-42. liètóu → 猎头
-43. gǔpiào → 股票
-44. dìnghuò → 订货
-45. gōngxù → 工序
-46. xiàxún → 下旬
-47. bólǎnhuì → 博览会
-48. kǎoyàn → 考验
-49. jiǎnyàn → 检验
-50. gāoděng → 高等
-51. dìngdān → 订单
-52. cóngwèi → 从未
-53. jiézhì → 截至
-54. yántǎo → 研讨
-55. shàngxún → 上旬
-56. zhùshì → 注释
-57. wàihuì → 外汇
-58. cháxún → 查询
-59. sǔnshāng → 损伤
-60. gōnghuò → 供货
-61. wǎngnián → 往年
-62. yánhán → 严寒
-63. pínglùn → 评论
-64. dìngshí → 定时
-65. zhōngxún → 中旬
-66. cèhuà → 策划
-67. shìxiàng → 事项
-68. jièjiàn → 借鉴
-69. kāití → 开题
-70. tuìhuò → 退货
-71. bǐfang → 比方
-72. chéng → 乘
-73. yíngyú → 盈余
-74. zhāoshēng → 招生
-75. wéiguī → 违规
-76. rùmén → 入门
-77. zhuàn → 转
-78. cǎijí → 采集
-79. gǎngwèi → 岗位
-80. jīngshāng → 经商
-81. zòngzi → 粽子
-82. xīnkuǎn → 新款
-83. zhòngbiāo → 中标
-84. fùyǔ → 赋予
-85. hàoxué → 好学
-86. huìlǜ → 汇率
-87. xuéfēn → 学分
-88. lǐpéi → 理赔
-89. fāpiào → 发票
-90. qiújiù → 求救
-91. zhìjiǎn → 质检
-92. miǎnshuì → 免税
-93. shìwù → 事务
-94. fǔdǎo → 辅导
-95. jiàoàn → 教案
-96. shǔ → 属
-97. yíxìliè → 一系列
-98. zuānyán → 钻研
-99. yòngcān → 用餐
-100. yú'é → 余额
-101. fùjiàn → 附件
-102. chíyǒu → 持有
-103. zhànghù → 账户
-104. ángguì → 昂贵
-105. zhuānyòng → 专用
-106. quánlì → 权力
-107. gùwèn → 顾问
-108. bǔcháng → 补偿
-109. chūhuò → 出货
-110. sōují → 搜集
-111. nóngchǎnpǐn → 农产品
-112. kēpǔ → 科普
-113. zhíyuán → 职员
-114. jīnzi → 金子
-115. qīhuò → 期货
-116. hù → 户
-117. zhuānzhù → 专注
-118. kuàijì → 会计
-119. fǔzhù → 辅助
-120. jiùdú → 就读
-121. kùfáng → 库房
-122. rùzhí → 入职
-123. jiùsuàn → 就算
-124. zhī → 支
-125. diànpù → 店铺
-126. dǒngshìzhǎng → 董事长
-127. yùqī → 预期
-128. tōngzhàng → 通胀
-129. chú → 除
-130. háoshēng → 毫升
-131. yōuxiān → 优先
-132. jiàoxùn → 教训
-133. yíngyèé → 营业额
-134. dāndiào → 单调
-135. qiú → 求
-136. chuàngbàn → 创办
-137. zhīpiào → 支票
-138. qiānjiāwànhù → 千家万户
-139. gōngdì → 工地
-140. lìlǜ → 利率
-141. kèliú → 客流
-142. jiǎncè → 检测
-143. duìjiē → 对接
-144. tóubiāo → 投标
-145. shūsòng → 输送
-146. xīnshui → 薪水
-147. chìzì → 赤字
-148. xìngjiàbǐ → 性价比
-149. xuéwèi → 学位
-150. suànshì → 算是
-151. gòngjì → 共计
-152. shuàilǐng → 率领
-153. xiàncún → 现存
-154. dàilǐ → 代理
-155. pínggū → 评估
-156. chāyì → 差异
-157. kāichuàng → 开创
-158. kuàngkè → 旷课
-159. hébìng → 合并
-160. yùdìng → 预定
-161. chǎngshāng → 厂商
-162. shíhuì → 实惠
-163. yàodiǎn → 要点
-164. cóngyè → 从业
-165. shízú → 十足
-166. qīnglǐ → 清理
-167. xiàoguī → 校规
-168. jìchéng → 继承
-169. gōngyì → 公益
-170. gǎizào → 改造
-171. xuéwen → 学问
-172. bùzhòu → 步骤
-173. dàikuǎn → 贷款
-174. fēnjí → 分级
-175. wùliú → 物流
-176. jiàndìng → 鉴定
-177. jīnshǔ → 金属
-178. cáizhì → 材质
-179. shōucáng → 收藏
-180. bǔtiē → 补贴
-181. xiéhuì → 协会
-182. jiàngxīn → 降薪
-183. jiàowù → 教务
-184. páiliàn → 排练
-185. shōugòu → 收购
-186. zhuǎnzhàng → 转账
-187. tuīxiāo → 推销
-188. lízhí → 离职
-189. kāishè → 开设
-190. tíqǔ → 提取
-191. pòchǎn → 破产
-192. chǎnchū → 产出
-193. jiānzhí → 兼职
-194. xuǎnkè → 选课
-195. zhuǎnyí → 转移
-196. zhuāntí → 专题
-197. zhāodài → 招待
-198. wǎnghòu → 往后
-199. zhíwèi → 职位
-200. yànhuì → 宴会
-201. qūfēn → 区分
-202. jīn'é → 金额
-203. chǎngjiā → 厂家
-204. hàokè → 好客
-205. shàngshì → 上市
-206. shìhòu → 事后
-207. shāngbiāo → 商标
-208. biāoshū → 标书
-209. fù → 副
-210. róngliàng → 容量
-211. kǎochá → 考察
-212. língshòu → 零售
-213. chōngjī → 冲击
-214. zhé → 折
-215. guóchǎn → 国产
-216. zhāo → 招
-217. jīnróng → 金融
-218. jīnpái → 金牌
-219. céngmiàn → 层面
-220. cèliáng → 测量
-221. héngliáng → 衡量
-222. lùyòng → 录用
-223. zhuǎnshēn → 转身
-224. zhuǎnràng → 转让
-225. zuān → 钻
-226. qiúzhí → 求职
-227. rónghé → 融合
-228. jiùyèlǜ → 就业率
-229. tōngyòng → 通用
-230. jiājiāhùhù → 家家户户
-231. zhōngdiǎn → 终点
-232. yínglì → 盈利
-233. dāngjīn → 当今
-234. mǎijiā → 买家
-235. rìyì → 日益
-236. zhànyǒu → 占有
-237. pèisòng → 配送
-238. cáiwù → 财务 / 财物
-239. suànle → 算了
-240. zhàiquàn → 债券
-241. yín → 银
-242. jīnqián → 金钱
-243. bìxiū → 必修
-244. zīchǎn → 资产
-245. wéiyuē → 违约
-246. kuǎn → 款
-247. kǎoyán → 考研
-248. guīhuà → 规划
-249. túdì → 徒弟
-250. huìjiàn → 会见
-251. zhìlǐ → 治理
-252. gōngfu → 工夫
-253. lǐcái → 理财
-254. guìzhòng → 贵重
-255. jígé → 及格
-256. shuìlǜ → 税率
-257. shēng → 升
-258. yìlùn → 议论
-259. dānchún → 单纯
-260. zhuāngbèi → 装备
-261. yùnyíng → 运营
-262. yǐnyòng → 引用
-263. dāngdài → 当代
-264. dǐyā → 抵押
-265. jìnzhǎn → 进展
-266. kèwài → 课外
-267. tuìkuǎn → 退款
-268. chǎndì → 产地
-269. guānyuán → 官员
-270. rìhòu → 日后
-271. yànzhèng → 验证
-272. kē → 科
-273. jiāndū → 监督
-274. bùzhì → 布置
-275. fángjià → 房价
-276. gǔdōng → 股东
-277. tánlùn → 谈论
-278. zhízé → 职责
-279. zīběn → 资本
-280. lǚyuē → 履约
-281. zhīchū → 支出
-282. xùyuē → 续约
-283. céngcì → 层次
-284. bǔkè → 补课
-285. kètí → 课题
-286. shāngyuán → 伤员
-287. lùntán → 论坛
-288. jiāxīn → 加薪
-289. píngxuǎn → 评选
-290. láiwǎng → 来往
-291. kòngxián → 空闲
-292. zǒngcái → 总裁
-293. yuánlǐ → 原理
-294. xiàoyìng → 效应
-295. zǒngsuàn → 总算
-296. fāfàng → 发放
-297. liúrù → 流入
-298. xuǎnxiū → 选修
-299. fēngshōu → 丰收
-300. zǒngjì → 总计
-301. jiésuàn → 结算
-302. zhōngduàn → 中断
-303. xiétiáo → 协调
-304. shísù → 时速
-305. yàosù → 要素
-306. zhùlǐ → 助理
-307. yè → 业
-308. děngjí → 等级
-309. kèjiàn → 课件
-310. chēngzuò → 称作
-311. chǔxù → 储蓄
-312. guīfàn → 规范
-313. xuǎntí → 选题
-314. shàngjí → 上级
-315. guānshuì → 关税
-316. xuéhuì → 学会
-317. guàkē → 挂科
-318. huànhuò → 换货
-319. cāngkù → 仓库
-320. cáichǎn → 财产
-321. xiàlìngyíng → 夏令营
-322. huìkuǎn → 汇款
-323. dǎkǎ → 打卡
-324. zhùxuéjīn → 助学金
-325. cāngchǔ → 仓储
-326. xúnqiú → 寻求
-327. chǐcùn → 尺寸
-328. fúlì → 福利
-329. zhāobiāo → 招标
-330. cáiyuán → 裁员
-331. huòbì → 货币
-332. yínpái → 银牌
-333. pèibèi → 配备
-334. tuōyán → 拖延
-335. huǐyuē → 毁约
-336. xīqǔ → 吸取
-337. guīju → 规矩
-338. xiàoyǒu → 校友
-339. pǐnzhì → 品质
-340. xiāoshòué → 销售额
-341. zhíwù → 职务
-342. yòngchù → 用处
-343. xǔkě → 许可
-344. zhuījiū → 追究
-345. jiǎnjiè → 简介
-346. péicháng → 赔偿
-347. chǎogǔ → 炒股
-348. zhǔguǎn → 主管
-349. tàntǎo → 探讨
-350. huà → 划
-351. wéiquán → 维权
-352. xuélì → 学历
-353. shēngzhí → 升职
-354. jījīn → 基金
-355. dìnggòu → 订购
-356. zhuānlì → 专利
-357. máolì → 毛利
-358. cānzhǎn → 参展
-359. qiāng → 枪
-360. dàshī → 大师
-361. qǐdiǎn → 起点
-362. kuòzhǎn → 扩展
-363. bǔkǎo → 补考
-364. shāngjiā → 商家
-365. tícái → 题材
-366. lìnián → 历年
-367. mìshū → 秘书
-368. hésuàn → 核算
-369. qǔdài → 取代
-370. xìliè → 系列
-371. yònggōng → 用功
-372. jítuán → 集团
-373. bèiyòng → 备用
-374. shuǐdào → 水稻
-375. míng'é → 名额
-376. zhuǎnhuàn → 转换
-377. cáifù → 财富
-378. zhǐdìng → 指定
-379. diànshāng → 电商
-380. yòngrén → 用人
-381. shízhì → 实质
-382. sǔnhuài → 损坏
-383. lìxī → 利息
-384. dāngxià → 当下
-385. xìndài → 信贷
-386. shòuhòu → 售后
-387. xiàdān → 下单
-388. màijiā → 卖家
-389. luòhòu → 落后
-390. cúnzhé → 存折
-391. dǎobì → 倒闭
-392. tiáokuǎn → 条款
-393. zǒnglǐ → 总理
-394. zhíbān → 值班
-395. nàshuì → 纳税
-396. shōuqǔ → 收取
-397. zhèngquàn → 证券
-398. bǐzhòng → 比重
-399. shíxíshēng → 实习生
-400. jìng → 净
-401. zhāiyào → 摘要
-402. yǐndǎo → 引导
-403. chuàngjiàn → 创建
-404. gǔshì → 股市
-405. shēngxué → 升学
-406. shīfu → 师父
-407. pèitào → 配套
-408. zhǎngfú → 涨幅
-409. huàfēn → 划分
-410. màoyì → 贸易
-411. zhēngqiú → 征求
-412. zhōuqī → 周期
-413. tóuzī → 投资
-414. cìpǐn → 次品
-415. shízhèng → 实证
-416. qǐshì → 启示
-417. chàngxiāo → 畅销
-418. zhǔbàn → 主办
-419. zhìxù → 秩序
-420. dānbǎo → 担保
-421. dǒngshì → 董事
-422. cǎigòu → 采购
-423. diēfú → 跌幅
-424. gōngyìng → 供应
-425. chuànglì → 创立
-426. qiúzhù → 求助
-427. páifàng → 排放
-428. xiūdìng → 修订
-429. fāxíng → 发行
-430. fēnqī → 分期
-431. shìzhí → 市值
-432. cáiwù → 财务 / 财物
-433. chǔcún → 储存
-434. shīyèlǜ → 失业率
-435. rénshì → 人事
-436. fùyù → 富裕
-437. xuéjí → 学籍
-438. jiāncè → 监测
-439. tiānjiā → 添加
-440. chǎnghé → 场合
-441. tuīxíng → 推行
-442. dìngjià → 定价
-443. dītàn → 低碳
-444. duōkuī → 多亏
-445. tuìshuì → 退税
-446. hùnhé → 混合
-447. kuīsǔn → 亏损
-448. zhìguānzhòngyào → 至关重要
-449. duìhuàn → 兑换
-450. hándōng → 寒冬
-451. shìfàn → 示范
-452. zhàngdān → 账单
-453. shōuyì → 收益
-454. niánzhōng → 年终
-455. cǎipiào → 彩票
-456. yíchǎn → 遗产
-457. xīnxīng → 新兴
-458. dǎzào → 打造
-459. jìnhuò → 进货
-460. qiánqī → 前期
-461. táotài → 淘汰
-462. yùliào → 预料
-463. shuìwù → 税务
-464. shuàixiān → 率先
-465. kēmù → 科目
-466. qǔkuǎn → 取款
-467. xiànhuò → 现货
-468. lǚxíng → 履行
-469. gōngjǐ → 供给
-470. quèlì → 确立
+1. gǔshì → 股市
+2. dìnggòu → 订购
+3. zhuǎnyí → 转移
+4. jīnqián → 金钱
+5. fángjià → 房价
+6. kǎoyàn → 考验
+7. tóubiāo → 投标
+8. tuīxiāo → 推销
+9. jiěyuē → 解约
+10. shuàilǐng → 率领
+11. gōngyìng → 供应
+12. duìzhàng → 对账
+13. suànshì → 算是
+14. zhíwù → 职务
+15. zhuāntí → 专题
+16. huànhuò → 换货
+17. bùzhòu → 步骤
+18. shōuqǔ → 收取
+19. kòu → 扣
+20. jiājiāhùhù → 家家户户
+21. zhíwèi → 职位
+22. qǐshì → 启示
+23. gōngjǐ → 供给
+24. shísù → 时速
+25. míng'é → 名额
+26. huìkuǎn → 汇款
+27. kǎohé → 考核
+28. gòngjì → 共计
+29. máolì → 毛利
+30. chǔcún → 储存
+31. cāngkù → 仓库
+32. rùzhí → 入职
+33. gǔpiào → 股票
+34. zhízé → 职责
+35. yǐndǎo → 引导
+36. yánhán → 严寒
+37. zīběn → 资本
+38. zhànbǐ → 占比
+39. bǔkǎo → 补考
+40. gōngxù → 工序
+41. shìfàn → 示范
+42. wéiquán → 维权
+43. shēngzhí → 升职
+44. xīnkuǎn → 新款
+45. fāxíng → 发行
+46. chǎnghé → 场合
+47. qīnglǐ → 清理
+48. kǎoyán → 考研
+49. cáiwù → 财务 / 财物
+50. liètóu → 猎头
+51. láiwǎng → 来往
+52. yùqī → 预期
+53. xuǎntí → 选题
+54. bólǎnhuì → 博览会
+55. shìzhí → 市值
+56. quèlì → 确立
+57. dǒngshì → 董事
+58. zhīpiào → 支票
+59. tōngyòng → 通用
+60. dāngdài → 当代
+61. tuīcè → 推测
+62. jiàngxīn → 降薪
+63. bǔcháng → 补偿
+64. zhōngduàn → 中断
+65. zhuǎnhuàn → 转换
+66. pòchǎn → 破产
+67. shàngshì → 上市
+68. dānchún → 单纯
+69. mǎijiā → 买家
+70. zhuǎnshēn → 转身
+71. tánlùn → 谈论
+72. nàshuì → 纳税
+73. jīngshāng → 经商
+74. zhòngbiāo → 中标
+75. pèitào → 配套
+76. jiésuàn → 结算
+77. jìnzhǎn → 进展
+78. sōují → 搜集
+79. xuéfēn → 学分
+80. qīhuò → 期货
+81. chǎnchū → 产出
+82. bǎifēndiǎn → 百分点
+83. xuélì → 学历
+84. zhāobiāo → 招标
+85. rìhòu → 日后
+86. píngxuǎn → 评选
+87. hébìng → 合并
+88. háoshēng → 毫升
+89. zhànyǒu → 占有
+90. shūsòng → 输送
+91. lùyòng → 录用
+92. zhuàn → 转
+93. chēngzuò → 称作
+94. shuǐdào → 水稻
+95. yíngyèé → 营业额
+96. mìshū → 秘书
+97. shízhèng → 实证
+98. tōngzhàng → 通胀
+99. quánlì → 权力
+100. lǐ → 理
+101. guàkē → 挂科
+102. yònggōng → 用功
+103. xiàoyìng → 效应
+104. héngliáng → 衡量
+105. shēng → 升
+106. dānbǎo → 担保
+107. xīnxīng → 新兴
+108. zhāo → 招
+109. shīfu → 师父
+110. yuánlǐ → 原理
+111. bǐzhòng → 比重
+112. duìjiē → 对接
+113. zhǐshì → 指示
+114. wǎngnián → 往年
+115. huǐyuē → 毁约
+116. lǐkē → 理科
+117. rénshì → 人事
+118. zhàiquàn → 债券
+119. zhāoshōu → 招收
+120. yíngyú → 盈余
+121. cáifù → 财富
+122. shìwù → 事务
+123. suànle → 算了
+124. chuànglì → 创立
+125. bìxiū → 必修
+126. kuàngkè → 旷课
+127. yùliào → 预料
+128. zhèngquàn → 证券
+129. wéiyuē → 违约
+130. tuīxíng → 推行
+131. xìngjiàbǐ → 性价比
+132. chǎndì → 产地
+133. shízú → 十足
+134. cānzhǎn → 参展
+135. túdì → 徒弟
+136. zhuījiū → 追究
+137. lǚyuē → 履约
+138. cáichǎn → 财产
+139. bǎihuò → 百货
+140. bǔkè → 补课
+141. xìliè → 系列
+142. kòngxián → 空闲
+143. sǔnshāng → 损伤
+144. bùzhì → 布置
+145. jiāxīn → 加薪
+146. dàshī → 大师
+147. dìngshí → 定时
+148. zǒngjiān → 总监
+149. zhùshì → 注释
+150. shīyèlǜ → 失业率
+151. diànpù → 店铺
+152. hésuàn → 核算
+153. hù → 户
+154. gàilǜ → 概率
+155. zhuǎnzhàng → 转账
+156. jiàoxùn → 教训
+157. zhēngqiú → 征求
+158. diànshāng → 电商
+159. cháxún → 查询
+160. zhuānkē → 专科
+161. yàosù → 要素
+162. kètí → 课题
+163. zhōngxún → 中旬
+164. céngmiàn → 层面
+165. lúnzi → 轮子
+166. kāití → 开题
+167. xiànhuò → 现货
+168. chuàngbàn → 创办
+169. wěituō → 委托
+170. xuǎnkè → 选课
+171. shāngjiā → 商家
+172. chìzì → 赤字
+173. yè → 业
+174. dǐyā → 抵押
+175. shōugòu → 收购
+176. yōuxiān → 优先
+177. niánzhōng → 年终
+178. tiáokuǎn → 条款
+179. huìjiàn → 会见
+180. qiānjiāwànhù → 千家万户
+181. chú → 除
+182. miǎnshuì → 免税
+183. shìxiàng → 事项
+184. guìzhòng → 贵重
+185. duìhuàn → 兑换
+186. chéngbàn → 承办
+187. shǔ → 属
+188. dǎoshī → 导师
+189. qūfēn → 区分
+190. hándōng → 寒冬
+191. fēnqī → 分期
+192. qiúzhí → 求职
+193. tūpò → 突破
+194. pīfā → 批发
+195. xuéwen → 学问
+196. chǎogǔ → 炒股
+197. lìxī → 利息
+198. kāishè → 开设
+199. lǐcái → 理财
+200. zuān → 钻
+201. shuìlǜ → 税率
+202. yòngchù → 用处
+203. nóngchǎnpǐn → 农产品
+204. chèxiāo → 撤销
+205. jiǎncè → 检测
+206. chéng → 乘
+207. yùdìng → 预定
+208. jiàoàn → 教案
+209. shìhòu → 事后
+210. xǔkě → 许可
+211. cāngchǔ → 仓储
+212. zòngzi → 粽子
+213. shuìwù → 税务
+214. zǒngjì → 总计
+215. dītàn → 低碳
+216. jīnróng → 金融
+217. jījīn → 基金
+218. biāoshū → 标书
+219. dàilǐ → 代理
+220. dìngdān → 订单
+221. chàngxiāo → 畅销
+222. xìndài → 信贷
+223. kùfáng → 库房
+224. bǐfang → 比方
+225. gǎizào → 改造
+226. qiúzhù → 求助
+227. fǔzhù → 辅助
+228. xiàoguī → 校规
+229. zhàngdān → 账单
+230. shōucáng → 收藏
+231. cóngwèi → 从未
+232. fāfàng → 发放
+233. shuàixiān → 率先
+234. fù → 副
+235. jiāndū → 监督
+236. tuōyán → 拖延
+237. xiāoshòué → 销售额
+238. zhuānlì → 专利
+239. xúnqiú → 寻求
+240. kèwài → 课外
+241. zhuāngbèi → 装备
+242. zǒngsuàn → 总算
+243. fēnjí → 分级
+244. chuàngjiàn → 创建
+245. lìlǜ → 利率
+246. xiéhuì → 协会
+247. zhāodài → 招待
+248. jiāncè → 监测
+249. guīju → 规矩
+250. pínggū → 评估
+251. zhé → 折
+252. zhíbān → 值班
+253. cúnzhé → 存折
+254. jiǎnjiè → 简介
+255. jiézhì → 截至
+256. xuéhuì → 学会
+257. chūhuò → 出货
+258. gùwèn → 顾问
+259. yòngrén → 用人
+260. kēmù → 科目
+261. zuānyán → 钻研
+262. fāngwèi → 方位
+263. shíhuì → 实惠
+264. xīnshui → 薪水
+265. chǔxù → 储蓄
+266. jìchéng → 继承
+267. wǎnghòu → 往后
+268. xuéwèi → 学位
+269. yàodiǎn → 要点
+270. yànhuì → 宴会
+271. xuéjí → 学籍
+272. jìng → 净
+273. jiùdú → 就读
+274. dǎzào → 打造
+275. luòhòu → 落后
+276. dàikuǎn → 贷款
+277. shūchū → 输出
+278. shízhì → 实质
+279. hàokè → 好客
+280. xiàncún → 现存
+281. kuàijì → 会计
+282. dāndiào → 单调
+283. xuǎnxiū → 选修
+284. xiūdìng → 修订
+285. zhíyuán → 职员
+286. juānkuǎn → 捐款
+287. huìlǜ → 汇率
+288. gōnghuò → 供货
+289. chíyǒu → 持有
+290. diēfú → 跌幅
+291. zīchǎn → 资产
+292. páiliàn → 排练
+293. fùjiàn → 附件
+294. guīhuà → 规划
+295. wéiguī → 违规
+296. ángguì → 昂贵
+297. dāngxià → 当下
+298. gāoděng → 高等
+299. qǐdiǎn → 起点
+300. cǎigòu → 采购
+301. rùmén → 入门
+302. zhōuqī → 周期
+303. yíxìliè → 一系列
+304. yùnyíng → 运营
+305. pǐnzhì → 品质
+306. shāngyuán → 伤员
+307. qǔkuǎn → 取款
+308. fùyù → 富裕
+309. cóngyè → 从业
+310. jiǎnyàn → 检验
+311. yín → 银
+312. xiàlìngyíng → 夏令营
+313. dìnghuò → 订货
+314. xuéyuán → 学员
+315. zhìxù → 秩序
+316. qiújiù → 求救
+317. cáiyuán → 裁员
+318. màoyì → 贸易
+319. chǎngjiā → 厂家
+320. kēpǔ → 科普
+321. kāichuàng → 开创
+322. qiántí → 前提
+323. céngcì → 层次
+324. wàihuì → 外汇
+325. cèliáng → 测量
+326. lǐpéi → 理赔
+327. cǎipiào → 彩票
+328. páifàng → 排放
+329. shěnjì → 审计
+330. děngjí → 等级
+331. yǐnyòng → 引用
+332. jiùsuàn → 就算
+333. xiàxún → 下旬
+334. qiú → 求
+335. cáizhì → 材质
+336. jiàndìng → 鉴定
+337. hùnhé → 混合
+338. tiānjiā → 添加
+339. jígé → 及格
+340. zhuānzhù → 专注
+341. zhuǎnràng → 转让
+342. tuìkuǎn → 退款
+343. chōngjī → 冲击
+344. tōngsuō → 通缩
+345. liúrù → 流入
+346. zhǐdìng → 指定
+347. kèjiàn → 课件
+348. gǎngwèi → 岗位
+349. tóuzī → 投资
+350. rónghé → 融合
+351. kuīsǔn → 亏损
+352. huà → 划
+353. shíxíshēng → 实习生
+354. xùyuē → 续约
+355. dāngjīn → 当今
+356. sǔnhuài → 损坏
+357. dàijià → 代价
+358. jīnshǔ → 金属
+359. zhùlǐ → 助理
+360. tàntǎo → 探讨
+361. zǒnglǐ → 总理
+362. guīfàn → 规范
+363. jiàowù → 教务
+364. shōuyì → 收益
+365. dǎkǎ → 打卡
+366. chāyì → 差异
+367. rìyì → 日益
+368. tíshì → 提示
+369. zhīchū → 支出
+370. gōngdì → 工地
+371. huì → 汇
+372. pèibèi → 配备
+373. xiàoyǒu → 校友
+374. róngliàng → 容量
+375. zhìguānzhòngyào → 至关重要
+376. cáiwù → 财务 / 财物
+377. kē → 科
+378. màijiā → 卖家
+379. tícái → 题材
+380. zhǔguǎn → 主管
+381. yànzhèng → 验证
+382. gǔdōng → 股东
+383. huòbì → 货币
+384. fēngōng → 分工
+385. lǜ → 率
+386. qiánqī → 前期
+387. zhī → 支
+388. zhāoshēng → 招生
+389. nándiǎn → 难点
+390. zhìjiǎn → 质检
+391. kuīběn → 亏本
+392. shòuhòu → 售后
+393. xiàdān → 下单
+394. jīnpái → 金牌
+395. yìchù → 益处
+396. zhànghù → 账户
+397. yíchǎn → 遗产
+398. qǔdài → 取代
+399. lùntán → 论坛
+400. duōkuī → 多亏
+401. yìlùn → 议论
+402. zhìlǐ → 治理
+403. jièjiàn → 借鉴
+404. zhǔbàn → 主办
+405. yántǎo → 研讨
+406. jiānzhí → 兼职
+407. yínpái → 银牌
+408. fēngshōu → 丰收
+409. zhuānyòng → 专用
+410. wùliú → 物流
+411. zhāiyào → 摘要
+412. yú'é → 余额
+413. bèiyòng → 备用
+414. língshòu → 零售
+415. guānyuán → 官员
+416. pèisòng → 配送
+417. chǎngshāng → 厂商
+418. jìnhuò → 进货
+419. jīn'é → 金额
+420. xiétiáo → 协调
+421. hàoxué → 好学
+422. lìnián → 历年
+423. jítuán → 集团
+424. cèhuà → 策划
+425. zhùxuéjīn → 助学金
+426. zhōngdiǎn → 终点
+427. fǔdǎo → 辅导
+428. guóchǎn → 国产
+429. fāpiào → 发票
+430. fúlì → 福利
+431. dǒngshìzhǎng → 董事长
+432. lǚxíng → 履行
+433. kǎochá → 考察
+434. tíqǔ → 提取
+435. quánzhí → 全职
+436. zhǎngfú → 涨幅
+437. fùyǔ → 赋予
+438. shēngxué → 升学
+439. xīqǔ → 吸取
+440. bǔtiē → 补贴
+441. lízhí → 离职
+442. yínglì → 盈利
+443. shāngbiāo → 商标
+444. huàfēn → 划分
+445. tóupiào → 投票
+446. gōngfu → 工夫
+447. pínglùn → 评论
+448. yòngcān → 用餐
+449. shàngxún → 上旬
+450. péicháng → 赔偿
+451. kuòzhǎn → 扩展
+452. cìpǐn → 次品
+453. tóusù → 投诉
+454. tuìhuò → 退货
+455. tuìshuì → 退税
+456. kèliú → 客流
+457. jīnzi → 金子
+458. gōngyì → 公益
+459. guānshuì → 关税
+460. jiùyèlǜ → 就业率
+461. dìngjià → 定价
+462. táotài → 淘汰
+463. chǐcùn → 尺寸
+464. dǎobì → 倒闭
+465. cǎijí → 采集
+466. kuǎn → 款
+467. zǒngcái → 总裁
+468. bǎoyán → 保研
+469. qiāng → 枪
+470. shàngjí → 上级
 
 ## Bài 4. Viết nghĩa tiếng Việt của các từ sau.
 
-1. 店铺 (diànpù) → Cửa hàng, cửa tiệm
-2. 导师 (dǎoshī) → Người hướng dẫn, giáo viên hướng dẫn
-3. 下单 (xiàdān) → Đặt hàng, lên đơn
-4. 提示 (tíshì) → Nhắc nhở, gợi ý
-5. 规范 (guīfàn) → Quy phạm, tiêu chuẩn; Chuẩn mực, đúng quy chuẩn; Quy chuẩn hóa, quy định
-6. 改造 (gǎizào) → Cải tạo, cải tổ, cải biến
-7. 除 (chú) → Bỏ, loại trừ, trừ bỏ; chia (toán học); Ngoài, trừ
-8. 董事长 (dǒngshìzhǎng) → chủ tịch hội đồng quản trị
-9. 概率 (gàilǜ) → Xác suất
-10. 房价 (fángjià) → Giá nhà
-11. 职位 (zhíwèi) → Chức vị, vị trí công việc
-12. 盈余 (yíngyú) → thặng dư
-13. 供货 (gōnghuò) → cung cấp hàng
-14. 开创 (kāichuàng) → Mở ra, khai sáng, sáng lập
-15. 关税 (guānshuì) → thuế quan
-16. 创立 (chuànglì) → Sáng lập, thành lập
-17. 实习生 (shíxíshēng) → thực tập sinh
-18. 从未 (cóngwèi) → Chưa bao giờ, chưa từng
-19. 发放 (fāfàng) → Phát, cấp phát
-20. 低碳 (dītàn) → Ít các-bon, carbon thấp
-21. 解约 (jiěyuē) → hủy hợp đồng
-22. 降薪 (jiàngxīn) → giảm lương
-23. 验证 (yànzhèng) → Kiểm chứng, xác minh, xác thực
-24. 创办 (chuàngbàn) → Sáng lập, thành lập
-25. 升学 (shēngxué) → Lên lớp, học lên (cấp trên)
-26. 终点 (zhōngdiǎn) → Điểm cuối, đích, chỗ kết thúc
-27. 划 (huà) → Vạch, phân định; chuyển (khoản tiền); trù tính
-28. 算是 (suànshì) → Được coi là, xem như là; Cuối cùng thì
-29. 零售 (língshòu) → bán lẻ
-30. 维权 (wéiquán) → bảo vệ quyền lợi
-31. 供给 (gōngjǐ) → Cung cấp, cung ứng
-32. 乘 (chéng) → Nhân (phép nhân trong toán học)
-33. 订货 (dìnghuò) → đặt hàng
-34. 占比 (zhànbǐ) → Tỉ lệ, tỉ trọng
-35. 账户 (zhànghù) → tài khoản
-36. 宴会 (yànhuì) → Tiệc, yến tiệc
-37. 损坏 (sǔnhuài) → Hư hại, làm hỏng
-38. 征求 (zhēngqiú) → Trưng cầu, xin (ý kiến)
-39. 供应 (gōngyìng) → Cung ứng, cung cấp
-40. 资本 (zīběn) → Tư bản, vốn
-41. 从业 (cóngyè) → Làm nghề, hành nghề
-42. 预期 (yùqī) → Dự kiến, mong đợi, kỳ vọng
-43. 算了 (suànle) → Thôi, bỏ qua, cho qua; Thôi đi, thôi vậy (cuối câu)
-44. 审计 (shěnjì) → kiểm toán
-45. 指定 (zhǐdìng) → Chỉ định
-46. 尺寸 (chǐcùn) → Kích thước, kích cỡ
-47. 要素 (yàosù) → Yếu tố, nhân tố cốt yếu
-48. 补贴 (bǔtiē) → Trợ cấp, bù đắp; Tiền trợ cấp, phụ cấp
-49. 简介 (jiǎnjiè) → Giới thiệu vắn tắt; Bản giới thiệu tóm tắt
-50. 招收 (zhāoshōu) → Tuyển, thu nhận (người)
-51. 招生 (zhāoshēng) → Tuyển sinh
-52. 前期 (qiánqī) → Giai đoạn đầu, thời kỳ trước
-53. 金融 (jīnróng) → Tài chính, tiền tệ
-54. 指示 (zhǐshì) → Chỉ thị, chỉ ra; Chỉ thị
-55. 考验 (kǎoyàn) → Thử thách
-56. 共计 (gòngjì) → Tổng cộng
-57. 秩序 (zhìxù) → Trật tự
-58. 总计 (zǒngjì) → Tổng cộng
-59. 清理 (qīnglǐ) → Dọn dẹp, thanh lý, xử lý
-60. 难点 (nándiǎn) → Điểm khó, chỗ khó
-61. 协调 (xiétiáo) → Hài hoà, cân đối; Điều phối, phối hợp, điều hoà
-62. 上旬 (shàngxún) → Thượng tuần, mười ngày đầu tháng
-63. 科普 (kēpǔ) → Phổ biến khoa học; giải thích dễ hiểu
-64. 摘要 (zhāiyào) → tóm tắt
-65. 博览会 (bólǎnhuì) → Hội chợ triển lãm
-66. 厂商 (chǎngshāng) → Nhà sản xuất, hãng
-67. 率领 (shuàilǐng) → Dẫn dắt, chỉ huy, thống lĩnh
-68. 农产品 (nóngchǎnpǐn) → Nông sản
-69. 大师 (dàshī) → Đại sư, bậc thầy
-70. 利率 (lìlǜ) → lãi suất
-71. 收藏 (shōucáng) → Sưu tầm, cất giữ; lưu (vào mục yêu thích)
-72. 全职 (quánzhí) → toàn thời gian
-73. 经商 (jīngshāng) → Kinh doanh, buôn bán
-74. 新兴 (xīnxīng) → Mới nổi, đang lên
-75. 产出 (chǎnchū) → Sản xuất ra; đầu ra, sản lượng
-76. 中断 (zhōngduàn) → Gián đoạn, cắt đứt
-77. 销售额 (xiāoshòué) → doanh số
-78. 汇 (huì) → Chuyển (tiền), gửi (tiền); hội tụ, tập hợp
-79. 融合 (rónghé) → Dung hợp, hòa nhập, hòa quyện
-80. 主管 (zhǔguǎn) → Phụ trách, quản lý; Người phụ trách, quản lý
-81. 参展 (cānzhǎn) → Tham gia triển lãm
-82. 求 (qiú) → Cầu xin, nhờ; tìm kiếm, theo đuổi; yêu cầu
-83. 补考 (bǔkǎo) → thi lại
-84. 效应 (xiàoyìng) → Hiệu ứng
-85. 搜集 (sōují) → Thu thập, sưu tầm
-86. 求助 (qiúzhù) → Nhờ giúp đỡ, cầu viện
-87. 结算 (jiésuàn) → quyết toán, thanh toán
-88. 运营 (yùnyíng) → Vận hành kinh doanh, khai thác; đi vào hoạt động
-89. 次品 (cìpǐn) → hàng kém chất lượng
-90. 财务 (cáiwù) → Tài vụ, tài chính
-91. 议论 (yìlùn) → Bàn tán, bàn luận; Lời bàn tán, ý kiến
-92. 及格 (jígé) → đạt, qua môn
-93. 开设 (kāishè) → Mở (cửa hàng, khóa học), thành lập
-94. 对账 (duìzhàng) → đối chiếu sổ sách
-95. 属 (shǔ) → Thuộc về, trực thuộc; cầm tinh (con giáp)
-96. 财物 (cáiwù) → Tài sản, của cải, đồ đạc
-97. 职员 (zhíyuán) → Nhân viên, viên chức
-98. 免税 (miǎnshuì) → Miễn thuế
-99. 产地 (chǎndì) → Nơi sản xuất, xuất xứ
-100. 入职 (rùzhí) → nhận việc
-101. 库房 (kùfáng) → nhà kho
-102. 薪水 (xīnshui) → Tiền lương
-103. 代价 (dàijià) → Cái giá, giá phải trả
-104. 衡量 (héngliáng) → Cân nhắc, đánh giá, đo lường
-105. 股东 (gǔdōng) → cổ đông
-106. 学位 (xuéwèi) → Học vị
-107. 布置 (bùzhì) → Bố trí, sắp đặt; giao (nhiệm vụ, bài tập)
-108. 往年 (wǎngnián) → Những năm trước, các năm trước
-109. 考察 (kǎochá) → Khảo sát, thị sát
-110. 严寒 (yánhán) → Giá rét, rét buốt
-111. 招 (zhāo) → Tuyển, chiêu mộ; vẫy tay gọi; chuốc lấy, gây ra
-112. 金属 (jīnshǔ) → Kim loại
-113. 课题 (kètí) → Đề tài, vấn đề (nghiên cứu)
-114. 订单 (dìngdān) → Đơn đặt hàng
-115. 拖延 (tuōyán) → Trì hoãn, kéo dài, dây dưa
-116. 实证 (shízhèng) → thực chứng
-117. 证券 (zhèngquàn) → chứng khoán
-118. 工夫 (gōngfu) → Thời gian, khoảng thời gian; công sức
-119. 步骤 (bùzhòu) → Bước, trình tự, các bước
-120. 称作 (chēngzuò) → Gọi là, được gọi là
-121. 亏本 (kuīběn) → lỗ vốn
-122. 引导 (yǐndǎo) → Hướng dẫn, dẫn dắt
-123. 毫升 (háoshēng) → Mililít (ml)
-124. 投诉 (tóusù) → Khiếu nại, tố cáo
-125. 承办 (chéngbàn) → Đảm nhận tổ chức, đứng ra tổ chức
-126. 千家万户 (qiānjiāwànhù) → Muôn nhà, mọi gia đình
-127. 财富 (cáifù) → Của cải, tài sản
-128. 账单 (zhàngdān) → Hoá đơn
-129. 汇款 (huìkuǎn) → Chuyển tiền, gửi tiền; Khoản tiền chuyển
-130. 区分 (qūfēn) → Phân biệt, phân loại
-131. 进展 (jìnzhǎn) → Tiến triển, có tiến bộ
-132. 期货 (qīhuò) → hợp đồng tương lai
-133. 副 (fù) → Phó (chức vụ); phụ, thứ yếu
-134. 提取 (tíqǔ) → Rút (tiền); nhận (hành lý); chiết xuất, trích xuất
-135. 取代 (qǔdài) → Thay thế, thế chỗ
-136. 比方 (bǐfang) → Ví như, lấy ví dụ, so sánh
-137. 资产 (zīchǎn) → Tài sản
-138. 周期 (zhōuqī) → Chu kỳ
-139. 补课 (bǔkè) → Học bù, dạy bù
-140. 进货 (jìnhuò) → nhập hàng
-141. 配套 (pèitào) → Đồng bộ, hoàn chỉnh; đi kèm, phối hợp thành bộ
-142. 裁员 (cáiyuán) → cắt giảm nhân sự
-143. 学员 (xuéyuán) → Học viên
-144. 求救 (qiújiù) → Cầu cứu, kêu cứu
-145. 代理 (dàilǐ) → Đại lý; thay mặt, quyền (chức vụ)
-146. 场合 (chǎnghé) → Trường hợp, dịp, hoàn cảnh
-147. 电商 (diànshāng) → thương mại điện tử
-148. 通胀 (tōngzhàng) → lạm phát
-149. 银 (yín) → Bạc (kim loại); màu bạc
-150. 财产 (cáichǎn) → Tài sản
-151. 占有 (zhànyǒu) → Chiếm hữu, sở hữu; chiếm (tỉ lệ)
-152. 学会 (xuéhuì) → Học hội, hội học thuật, hiệp hội khoa học
-153. 装备 (zhuāngbèi) → Trang bị; Trang thiết bị
-154. 总算 (zǒngsuàn) → Rốt cuộc, cuối cùng cũng
-155. 支 (zhī) → Chống, đỡ; chi (tiền), rút (tiền); điều đi
-156. 股市 (gǔshì) → Thị trường chứng khoán
-157. 引用 (yǐnyòng) → trích dẫn
-158. 税率 (shuìlǜ) → thuế suất
-159. 市值 (shìzhí) → giá trị thị trường
-160. 货币 (huòbì) → Tiền tệ
-161. 用处 (yòngchù) → Công dụng, tác dụng, chỗ dùng
-162. 确立 (quèlì) → Xác lập, thiết lập
-163. 评估 (pínggū) → Đánh giá, thẩm định
-164. 会见 (huìjiàn) → Hội kiến, gặp mặt, tiếp kiến
-165. 寻求 (xúnqiú) → Tìm kiếm, mưu cầu
-166. 十足 (shízú) → Đầy đủ, hoàn toàn, mười phân vẹn mười
-167. 金子 (jīnzi) → Vàng
-168. 福利 (fúlì) → Phúc lợi; Mang lại phúc lợi, làm lợi cho
-169. 粽子 (zòngzi) → Bánh ú, bánh chưng (bánh gạo nếp gói lá, ăn dịp Tết Đoan Ngọ)
-170. 好学 (hàoxué) → Ham học, hiếu học
-171. 专题 (zhuāntí) → Chuyên đề
-172. 探讨 (tàntǎo) → Thảo luận, nghiên cứu, tìm hiểu
-173. 国产 (guóchǎn) → Sản xuất trong nước, hàng nội địa
-174. 分级 (fēnjí) → Phân cấp, phân loại
-175. 鉴定 (jiàndìng) → Giám định, thẩm định; Bản giám định, bản nhận xét
-176. 上市 (shàngshì) → Bán ra thị trường, ra mắt; niêm yết (trên sàn chứng khoán)
-177. 师父 (shīfu) → Sư phụ, thầy
-178. 推行 (tuīxíng) → Thực hiện, thi hành; phổ biến, mở rộng
-179. 转账 (zhuǎnzhàng) → chuyển khoản
-180. 客流 (kèliú) → lượng khách
-181. 轮子 (lúnzi) → Bánh xe
-182. 监督 (jiāndū) → Giám sát, đôn đốc
-183. 追究 (zhuījiū) → Truy cứu, điều tra
-184. 层次 (céngcì) → Tầng lớp, cấp độ, thứ bậc; trình tự (ý)
-185. 倒闭 (dǎobì) → Phá sản, đóng cửa
-186. 用人 (yòngrén) → Dùng người, tuyển người, sử dụng nhân tài
-187. 担保 (dānbǎo) → bảo lãnh
-188. 品质 (pǐnzhì) → chất lượng
-189. 转 (zhuàn) → Quay, xoay, vòng quanh
-190. 查询 (cháxún) → Tra cứu, tra hỏi
-191. 储存 (chǔcún) → Dự trữ, lưu trữ, cất giữ
-192. 钻研 (zuānyán) → nghiên cứu sâu
-193. 测量 (cèliáng) → Đo lường, đo đạc
-194. 旷课 (kuàngkè) → trốn học
-195. 定时 (dìngshí) → Hẹn giờ, định giờ; Thời gian cố định
-196. 破产 (pòchǎn) → Phá sản
-197. 畅销 (chàngxiāo) → Bán chạy
-198. 炒股 (chǎogǔ) → Chơi chứng khoán, đầu cơ cổ phiếu
-199. 总裁 (zǒngcái) → Tổng giám đốc, chủ tịch (công ty)
-200. 时速 (shísù) → Tốc độ theo giờ, vận tốc mỗi giờ
-201. 采集 (cǎijí) → Thu thập, hái lượm
-202. 职务 (zhíwù) → Chức vụ, nhiệm vụ
-203. 户 (hù) → Hộ (dùng để đếm hộ gia đình)
-204. 中旬 (zhōngxún) → Trung tuần (mười ngày giữa tháng)
-205. 前提 (qiántí) → Tiền đề, điều kiện tiên quyết
-206. 年终 (niánzhōng) → Cuối năm
-207. 撤销 (chèxiāo) → Hủy bỏ, thu hồi; hoàn tác (máy tính)
-208. 收取 (shōuqǔ) → Thu, nhận (tiền, phí)
-209. 支票 (zhīpiào) → séc
-210. 打卡 (dǎkǎ) → Chấm công; check-in (địa điểm)
-211. 评选 (píngxuǎn) → Bình chọn, bầu chọn
-212. 要点 (yàodiǎn) → Điểm chính, điểm cốt yếu
-213. 创建 (chuàngjiàn) → Sáng lập, thành lập, xây dựng
-214. 富裕 (fùyù) → Giàu có, sung túc; Làm cho giàu có
-215. 转移 (zhuǎnyí) → Chuyển, di chuyển, dời; đánh lạc (sự chú ý)
-216. 性价比 (xìngjiàbǐ) → Tỉ lệ giá cả/chất lượng, đáng đồng tiền
-217. 质检 (zhìjiǎn) → kiểm tra chất lượng
-218. 债券 (zhàiquàn) → trái phiếu
-219. 示范 (shìfàn) → Làm mẫu, thị phạm
-220. 排放 (páifàng) → Thải ra, xả thải; sắp xếp theo thứ tự
-221. 事后 (shìhòu) → Sau sự việc, sau đó
-222. 多亏 (duōkuī) → Nhờ có, may mà
-223. 率先 (shuàixiān) → Đi đầu, dẫn đầu
-224. 专利 (zhuānlì) → Bằng sáng chế, độc quyền
-225. 招待 (zhāodài) → Tiếp đãi, chiêu đãi
-226. 备用 (bèiyòng) → Dự phòng, dùng dự trữ
-227. 用功 (yònggōng) → Chăm chỉ học tập, dốc sức; Chăm chỉ, siêng năng
-228. 录用 (lùyòng) → Tuyển dụng, nhận vào làm; chọn đăng (bài)
-229. 公益 (gōngyì) → Công ích, lợi ích công cộng
-230. 涨幅 (zhǎngfú) → mức tăng
-231. 金额 (jīn'é) → Số tiền, khoản tiền
-232. 截至 (jiézhì) → Tính đến (thời điểm)
-233. 题材 (tícái) → Đề tài, chủ đề
-234. 检测 (jiǎncè) → Kiểm tra, xét nghiệm, đo kiểm
-235. 转换 (zhuǎnhuàn) → Chuyển đổi, thay đổi
-236. 事务 (shìwù) → Công việc, sự vụ
-237. 理 (lǐ) → Lý, lẽ phải, đạo lý; vân, thớ; Sắp xếp, chỉnh lý; quản lý; để ý, quan tâm (不理他)
-238. 评论 (pínglùn) → Bình luận, nhận xét; Lời bình luận, bài bình luận
-239. 事项 (shìxiàng) → Hạng mục, điều khoản, vấn đề (cần lưu ý)
-240. 利息 (lìxī) → Tiền lãi, lãi suất
-241. 通缩 (tōngsuō) → giảm phát
-242. 校规 (xiàoguī) → nội quy trường
-243. 发行 (fāxíng) → Phát hành
-244. 专注 (zhuānzhù) → Chuyên tâm, tập trung
-245. 转身 (zhuǎnshēn) → Quay người, xoay người
-246. 教务 (jiàowù) → công tác giáo vụ
-247. 课外 (kèwài) → ngoại khóa
-248. 论坛 (lùntán) → Diễn đàn
-249. 投票 (tóupiào) → Bỏ phiếu
-250. 钻 (zuān) → Khoan, đục; chui vào, luồn vào; nghiên cứu sâu
-251. 考研 (kǎoyán) → thi cao học
-252. 枪 (qiāng) → Súng; giáo, thương
-253. 寒冬 (hándōng) → Mùa đông giá rét
-254. 业 (yè) → Ngành, nghề, nghiệp (vd 服务业 ngành dịch vụ)
-255. 董事 (dǒngshì) → thành viên hội đồng quản trị
-256. 等级 (děngjí) → Đẳng cấp, cấp bậc
-257. 扩展 (kuòzhǎn) → Mở rộng, phát triển
-258. 学问 (xuéwen) → Học vấn, kiến thức; môn học, sự hiểu biết chuyên sâu
-259. 学历 (xuélì) → trình độ học vấn
-260. 通用 (tōngyòng) → Dùng chung, thông dụng
-261. 亏损 (kuīsǔn) → Thua lỗ, lỗ vốn
-262. 人事 (rénshì) → Nhân sự; chuyện đời, việc đời
-263. 百货 (bǎihuò) → Bách hóa, hàng bách hóa
-264. 仓库 (cāngkù) → Nhà kho, kho hàng
-265. 推测 (tuīcè) → Suy đoán, phỏng đoán
-266. 遗产 (yíchǎn) → Di sản, tài sản thừa kế
-267. 辅导 (fǔdǎo) → Phụ đạo, hướng dẫn, kèm cặp
-268. 兼职 (jiānzhí) → Kiêm nhiệm, làm thêm; Công việc làm thêm, việc bán thời gian
-269. 履约 (lǚyuē) → thực hiện hợp đồng
-270. 当代 (dāngdài) → Đương đại
-271. 历年 (lìnián) → Các năm qua, những năm trước
-272. 启示 (qǐshì) → Gợi mở, chỉ dẫn, khai sáng; Bài học, sự gợi mở
-273. 离职 (lízhí) → nghỉ việc
-274. 材质 (cáizhì) → Chất liệu
-275. 求职 (qiúzhí) → Tìm việc, xin việc
-276. 值班 (zhíbān) → Trực ban, trực ca
-277. 理财 (lǐcái) → Quản lý tài chính, quản lý tiền bạc
-278. 权力 (quánlì) → Quyền lực
-279. 物流 (wùliú) → logistics
-280. 当今 (dāngjīn) → Ngày nay, hiện nay
-281. 汇率 (huìlǜ) → tỷ giá hối đoái
-282. 冲击 (chōngjī) → Va đập, đánh vào; tác động, ảnh hưởng mạnh
-283. 划分 (huàfēn) → Phân chia, phân định
-284. 收益 (shōuyì) → Thu nhập, lợi nhuận
-285. 出货 (chūhuò) → xuất hàng
-286. 层面 (céngmiàn) → Phương diện, cấp độ
-287. 比重 (bǐzhòng) → Tỷ trọng
-288. 教案 (jiàoàn) → giáo án
-289. 考核 (kǎohé) → Sát hạch, kiểm tra đánh giá
-290. 优先 (yōuxiān) → Ưu tiên
-291. 外汇 (wàihuì) → ngoại hối
-292. 策划 (cèhuà) → Lên kế hoạch, trù tính
-293. 输送 (shūsòng) → Vận chuyển, chuyên chở, cung cấp
-294. 贵重 (guìzhòng) → Quý giá, quý báu
-295. 金钱 (jīnqián) → Tiền bạc, tiền tài
-296. 推销 (tuīxiāo) → Chào hàng, tiếp thị, bán hàng
-297. 集团 (jítuán) → Tập đoàn, nhóm, khối
-298. 日后 (rìhòu) → Sau này, mai sau
-299. 教训 (jiàoxùn) → Dạy bảo, răn dạy, giáo huấn; Bài học (kinh nghiệm)
-300. 买家 (mǎijiā) → người mua
-301. 收购 (shōugòu) → Thu mua; thâu tóm, mua lại (công ty)
-302. 名额 (míng'é) → Chỉ tiêu, số suất
-303. 必修 (bìxiū) → Bắt buộc (môn học)
-304. 系列 (xìliè) → Loạt, chuỗi, dãy; bộ (sản phẩm)
-305. 益处 (yìchù) → Lợi ích, chỗ tốt
-306. 违约 (wéiyuē) → vi phạm hợp đồng
-307. 单纯 (dānchún) → Đơn thuần, ngây thơ
-308. 抵押 (dǐyā) → thế chấp
-309. 履行 (lǚxíng) → Thực hiện, thi hành (nghĩa vụ, hợp đồng)
-310. 委托 (wěituō) → Ủy thác, nhờ cậy
-311. 售后 (shòuhòu) → hậu mãi
-312. 损伤 (sǔnshāng) → Tổn thương, làm hại; tổn hại
-313. 家家户户 (jiājiāhùhù) → Nhà nhà, mọi gia đình
-314. 研讨 (yántǎo) → Thảo luận, nghiên cứu thảo luận
-315. 工地 (gōngdì) → Công trường
-316. 岗位 (gǎngwèi) → Vị trí công việc, cương vị
-317. 至关重要 (zhìguānzhòngyào) → Vô cùng quan trọng, then chốt
-318. 余额 (yú'é) → Số dư (tài khoản)
-319. 订购 (dìnggòu) → đặt mua
-320. 日益 (rìyì) → Ngày càng, càng ngày càng
-321. 谈论 (tánlùn) → Bàn luận, bàn tán, nói về
-322. 条款 (tiáokuǎn) → điều khoản
-323. 升职 (shēngzhí) → thăng chức
-324. 职责 (zhízé) → Chức trách, trách nhiệm
-325. 来往 (láiwǎng) → Qua lại, đi lại; giao thiệp, có quan hệ
-326. 水稻 (shuǐdào) → Lúa nước
-327. 换货 (huànhuò) → đổi hàng
-328. 赋予 (fùyǔ) → Giao cho, trao cho, ban cho
-329. 纳税 (nàshuì) → nộp thuế
-330. 商标 (shāngbiāo) → Nhãn hiệu, thương hiệu
-331. 赔偿 (péicháng) → Bồi thường, đền bù
-332. 分期 (fēnqī) → Chia đợt, theo từng giai đoạn; trả góp
-333. 突破 (tūpò) → Đột phá, vượt qua
-334. 监测 (jiāncè) → Giám sát, theo dõi
-335. 升 (shēng) → Lít
-336. 扣 (kòu) → Cài, gài (khuy); khấu trừ, trừ (tiền); tạm giữ; úp; Cúc áo, khuy; nút thắt
-337. 转让 (zhuǎnràng) → Chuyển nhượng
-338. 跌幅 (diēfú) → mức giảm
-339. 核算 (hésuàn) → hạch toán
-340. 猎头 (liètóu) → săn đầu người
-341. 对接 (duìjiē) → Kết nối, ghép nối
-342. 主办 (zhǔbàn) → Chủ trì, đăng cai, tổ chức
-343. 赤字 (chìzì) → thâm hụt
-344. 配送 (pèisòng) → giao hàng
-345. 校友 (xiàoyǒu) → cựu sinh viên
-346. 百分点 (bǎifēndiǎn) → Điểm phần trăm
-347. 助学金 (zhùxuéjīn) → trợ cấp học tập
-348. 发票 (fāpiào) → Hóa đơn
-349. 退税 (tuìshuì) → Hoàn thuế
-350. 分工 (fēngōng) → Phân công
-351. 率 (lǜ) → Tỉ lệ, suất (vd 效率, 出生率)
-352. 金牌 (jīnpái) → Huy chương vàng
-353. 折 (zhé) → Gãy, bẻ gãy; gấp, gập; chiết khấu, giảm giá; quy đổi
-354. 款 (kuǎn) → Khoản tiền; điều khoản; Mẫu, kiểu (sản phẩm)
-355. 助理 (zhùlǐ) → Phụ tá, trợ lý (vd 助理工程师); Trợ lý
-356. 配备 (pèibèi) → Trang bị, phân phối, bố trí; Trang thiết bị
-357. 兑换 (duìhuàn) → đổi (tiền)
-358. 检验 (jiǎnyàn) → Kiểm nghiệm, kiểm tra
-359. 加薪 (jiāxīn) → tăng lương
-360. 淘汰 (táotài) → Đào thải, loại bỏ
-361. 合并 (hébìng) → Hợp nhất, sáp nhập, gộp lại
-362. 借鉴 (jièjiàn) → Tham khảo, học hỏi (kinh nghiệm người khác)
-363. 定价 (dìngjià) → Định giá, đặt giá; Giá quy định, giá niêm yết
-364. 用餐 (yòngcān) → Dùng bữa, ăn cơm
-365. 丰收 (fēngshōu) → Được mùa, bội thu
-366. 补偿 (bǔcháng) → Bồi thường, đền bù
-367. 贸易 (màoyì) → Mậu dịch, thương mại
-368. 理科 (lǐkē) → Khối khoa học tự nhiên, ban tự nhiên
-369. 招标 (zhāobiāo) → mời thầu
-370. 基金 (jījīn) → Quỹ (tài chính)
-371. 股票 (gǔpiào) → Cổ phiếu
-372. 退款 (tuìkuǎn) → hoàn tiền
-373. 流入 (liúrù) → Chảy vào, đổ vào
-374. 徒弟 (túdì) → Đồ đệ, học trò
-375. 协会 (xiéhuì) → Hiệp hội, hội
-376. 课件 (kèjiàn) → bài giảng điện tử
-377. 辅助 (fǔzhù) → Hỗ trợ, giúp đỡ; Phụ trợ, bổ trợ
-378. 支出 (zhīchū) → Chi, chi tiêu; Khoản chi, chi phí
-379. 许可 (xǔkě) → Cho phép, chấp thuận
-380. 空闲 (kòngxián) → Rảnh rỗi, nhàn rỗi; bỏ trống; Thời gian rảnh
-381. 工序 (gōngxù) → Công đoạn, quy trình (sản xuất)
-382. 毛利 (máolì) → lợi nhuận gộp
-383. 规矩 (guīju) → Quy tắc, phép tắc, nề nếp; Đứng đắn, ngay ngắn, có nề nếp
-384. 投资 (tóuzī) → Đầu tư; Vốn đầu tư, khoản đầu tư
-385. 容量 (róngliàng) → Dung lượng, sức chứa
-386. 存折 (cúnzhé) → sổ tiết kiệm
-387. 学籍 (xuéjí) → học bạ, tư cách sinh viên
-388. 现货 (xiànhuò) → Hàng có sẵn, hàng hiện có
-389. 厂家 (chǎngjiā) → Nhà sản xuất, nhà máy
-390. 商家 (shāngjiā) → nhà buôn, cửa hàng
-391. 下旬 (xiàxún) → Hạ tuần (mười ngày cuối tháng)
-392. 总监 (zǒngjiān) → giám đốc (bộ phận)
-393. 添加 (tiānjiā) → Thêm vào, bổ sung
-394. 银牌 (yínpái) → Huy chương bạc
-395. 顾问 (gùwèn) → Cố vấn
-396. 注释 (zhùshì) → chú thích
-397. 营业额 (yíngyèé) → doanh thu
-398. 挂科 (guàkē) → trượt môn
-399. 科目 (kēmù) → Môn học, môn thi
-400. 新款 (xīnkuǎn) → Mẫu mới, kiểu mới
-401. 就业率 (jiùyèlǜ) → tỷ lệ có việc làm
-402. 失业率 (shīyèlǜ) → tỷ lệ thất nghiệp
-403. 取款 (qǔkuǎn) → rút tiền
-404. 上级 (shàngjí) → Cấp trên
-405. 方位 (fāngwèi) → Phương vị, phương hướng
-406. 治理 (zhìlǐ) → Quản lý, cai trị; xử lý, cải tạo (ô nhiễm, sông ngòi...)
-407. 实惠 (shíhuì) → Lợi ích thiết thực; Thiết thực; rẻ, hời
-408. 毁约 (huǐyuē) → hủy hợp đồng
-409. 储蓄 (chǔxù) → Tiết kiệm, gửi tiết kiệm; Tiền tiết kiệm
-410. 专科 (zhuānkē) → Chuyên khoa; trường cao đẳng (chuyên ngành)
-411. 继承 (jìchéng) → Thừa kế, kế thừa
-412. 往后 (wǎnghòu) → Sau này, về sau
-413. 税务 (shuìwù) → công tác thuế
-414. 中标 (zhòngbiāo) → trúng thầu
-415. 退货 (tuìhuò) → trả hàng
-416. 选课 (xuǎnkè) → chọn môn học
-417. 学分 (xuéfēn) → tín chỉ
-418. 开题 (kāití) → bảo vệ đề cương
-419. 净 (jìng) → Sạch, sạch sẽ; (giá trị) ròng, tịnh; Chỉ, toàn (là)
-420. 就读 (jiùdú) → Theo học, học tại
-421. 打造 (dǎzào) → Rèn đúc; xây dựng, tạo dựng
-422. 落后 (luòhòu) → Tụt hậu, rớt lại phía sau; Lạc hậu
-423. 理赔 (lǐpéi) → giải quyết bồi thường bảo hiểm
-424. 专用 (zhuānyòng) → Chuyên dùng, dành riêng
-425. 贷款 (dàikuǎn) → Cho vay, vay tiền; Khoản vay
-426. 选题 (xuǎntí) → chọn đề tài
-427. 预料 (yùliào) → Dự đoán, dự liệu; Điều dự đoán
-428. 盈利 (yínglì) → có lãi
-429. 输出 (shūchū) → Xuất ra, đầu ra; xuất khẩu
-430. 卖家 (màijiā) → người bán
-431. 实质 (shízhì) → Thực chất, bản chất
-432. 好客 (hàokè) → Hiếu khách
-433. 总理 (zǒnglǐ) → Thủ tướng
-434. 现存 (xiàncún) → Hiện còn, còn tồn tại
-435. 会计 (kuàijì) → Kế toán; kế toán viên
-436. 单调 (dāndiào) → Đơn điệu, nhàm chán
-437. 信贷 (xìndài) → tín dụng
-438. 批发 (pīfā) → bán buôn
-439. 仓储 (cāngchǔ) → lưu kho
-440. 选修 (xuǎnxiū) → Học tự chọn, chọn học (môn tự chọn)
-441. 修订 (xiūdìng) → Sửa đổi, hiệu đính
-442. 彩票 (cǎipiào) → Vé số, xổ số
-443. 捐款 (juānkuǎn) → Quyên góp tiền; Tiền quyên góp
-444. 差异 (chāyì) → Sự khác biệt, chênh lệch
-445. 就算 (jiùsuàn) → Cho dù, dù cho
-446. 持有 (chíyǒu) → Nắm giữ, sở hữu
-447. 保研 (bǎoyán) → được tuyển thẳng cao học
-448. 原理 (yuánlǐ) → Nguyên lý
-449. 吸取 (xīqǔ) → Hấp thụ, tiếp thu; rút ra (bài học, kinh nghiệm)
-450. 排练 (páiliàn) → Diễn tập, tập dượt
-451. 附件 (fùjiàn) → Tệp đính kèm, phụ lục; phụ kiện
-452. 规划 (guīhuà) → Quy hoạch, kế hoạch; Quy hoạch, lập kế hoạch
-453. 标书 (biāoshū) → hồ sơ thầu
-454. 违规 (wéiguī) → Vi phạm quy định
-455. 昂贵 (ángguì) → Đắt đỏ, đắt tiền
-456. 当下 (dāngxià) → Hiện tại, lúc này; Ngay lập tức, ngay lúc đó
-457. 高等 (gāoděng) → Cao cấp, bậc cao (高等教育: giáo dục đại học)
-458. 秘书 (mìshū) → thư ký
-459. 预定 (yùdìng) → Đặt trước, định trước
-460. 起点 (qǐdiǎn) → Điểm xuất phát, khởi điểm
-461. 采购 (cǎigòu) → Thu mua, mua sắm; Nhân viên thu mua, việc thu mua
-462. 投标 (tóubiāo) → dự thầu
-463. 入门 (rùmén) → Nhập môn, nắm được kiến thức cơ bản; Sách nhập môn, phần nhập môn
-464. 混合 (hùnhé) → Hỗn hợp, trộn lẫn, pha trộn
-465. 一系列 (yíxìliè) → Một loạt, hàng loạt
-466. 夏令营 (xiàlìngyíng) → Trại hè
+1. 市值 (shìzhí) → giá trị thị trường
+2. 净 (jìng) → Sạch, sạch sẽ; (giá trị) ròng, tịnh; Chỉ, toàn (là)
+3. 零售 (língshòu) → bán lẻ
+4. 银牌 (yínpái) → Huy chương bạc
+5. 转移 (zhuǎnyí) → Chuyển, di chuyển, dời; đánh lạc (sự chú ý)
+6. 备用 (bèiyòng) → Dự phòng, dùng dự trữ
+7. 徒弟 (túdì) → Đồ đệ, học trò
+8. 离职 (lízhí) → nghỉ việc
+9. 专题 (zhuāntí) → Chuyên đề
+10. 选题 (xuǎntí) → chọn đề tài
+11. 创立 (chuànglì) → Sáng lập, thành lập
+12. 往年 (wǎngnián) → Những năm trước, các năm trước
+13. 现货 (xiànhuò) → Hàng có sẵn, hàng hiện có
+14. 收益 (shōuyì) → Thu nhập, lợi nhuận
+15. 摘要 (zhāiyào) → tóm tắt
+16. 财务 (cáiwù) → Tài vụ, tài chính
+17. 事后 (shìhòu) → Sau sự việc, sau đó
+18. 售后 (shòuhòu) → hậu mãi
+19. 业 (yè) → Ngành, nghề, nghiệp (vd 服务业 ngành dịch vụ)
+20. 混合 (hùnhé) → Hỗn hợp, trộn lẫn, pha trộn
+21. 提示 (tíshì) → Nhắc nhở, gợi ý
+22. 家家户户 (jiājiāhùhù) → Nhà nhà, mọi gia đình
+23. 现存 (xiàncún) → Hiện còn, còn tồn tại
+24. 赋予 (fùyǔ) → Giao cho, trao cho, ban cho
+25. 提取 (tíqǔ) → Rút (tiền); nhận (hành lý); chiết xuất, trích xuất
+26. 职责 (zhízé) → Chức trách, trách nhiệm
+27. 实惠 (shíhuì) → Lợi ích thiết thực; Thiết thực; rẻ, hời
+28. 转账 (zhuǎnzhàng) → chuyển khoản
+29. 货币 (huòbì) → Tiền tệ
+30. 划 (huà) → Vạch, phân định; chuyển (khoản tiền); trù tính
+31. 学籍 (xuéjí) → học bạ, tư cách sinh viên
+32. 益处 (yìchù) → Lợi ích, chỗ tốt
+33. 粽子 (zòngzi) → Bánh ú, bánh chưng (bánh gạo nếp gói lá, ăn dịp Tết Đoan Ngọ)
+34. 折 (zhé) → Gãy, bẻ gãy; gấp, gập; chiết khấu, giảm giá; quy đổi
+35. 指示 (zhǐshì) → Chỉ thị, chỉ ra; Chỉ thị
+36. 兼职 (jiānzhí) → Kiêm nhiệm, làm thêm; Công việc làm thêm, việc bán thời gian
+37. 转让 (zhuǎnràng) → Chuyển nhượng
+38. 贵重 (guìzhòng) → Quý giá, quý báu
+39. 枪 (qiāng) → Súng; giáo, thương
+40. 下旬 (xiàxún) → Hạ tuần (mười ngày cuối tháng)
+41. 评选 (píngxuǎn) → Bình chọn, bầu chọn
+42. 下单 (xiàdān) → Đặt hàng, lên đơn
+43. 亏本 (kuīběn) → lỗ vốn
+44. 总理 (zǒnglǐ) → Thủ tướng
+45. 财富 (cáifù) → Của cải, tài sản
+46. 率先 (shuàixiān) → Đi đầu, dẫn đầu
+47. 结算 (jiésuàn) → quyết toán, thanh toán
+48. 预料 (yùliào) → Dự đoán, dự liệu; Điều dự đoán
+49. 退货 (tuìhuò) → trả hàng
+50. 丰收 (fēngshōu) → Được mùa, bội thu
+51. 占比 (zhànbǐ) → Tỉ lệ, tỉ trọng
+52. 损伤 (sǔnshāng) → Tổn thương, làm hại; tổn hại
+53. 总算 (zǒngsuàn) → Rốt cuộc, cuối cùng cũng
+54. 一系列 (yíxìliè) → Một loạt, hàng loạt
+55. 求助 (qiúzhù) → Nhờ giúp đỡ, cầu viện
+56. 补考 (bǔkǎo) → thi lại
+57. 股东 (gǔdōng) → cổ đông
+58. 利率 (lìlǜ) → lãi suất
+59. 违约 (wéiyuē) → vi phạm hợp đồng
+60. 研讨 (yántǎo) → Thảo luận, nghiên cứu thảo luận
+61. 电商 (diànshāng) → thương mại điện tử
+62. 排放 (páifàng) → Thải ra, xả thải; sắp xếp theo thứ tự
+63. 盈利 (yínglì) → có lãi
+64. 占有 (zhànyǒu) → Chiếm hữu, sở hữu; chiếm (tỉ lệ)
+65. 创办 (chuàngbàn) → Sáng lập, thành lập
+66. 上旬 (shàngxún) → Thượng tuần, mười ngày đầu tháng
+67. 汇款 (huìkuǎn) → Chuyển tiền, gửi tiền; Khoản tiền chuyển
+68. 材质 (cáizhì) → Chất liệu
+69. 客流 (kèliú) → lượng khách
+70. 突破 (tūpò) → Đột phá, vượt qua
+71. 福利 (fúlì) → Phúc lợi; Mang lại phúc lợi, làm lợi cho
+72. 定时 (dìngshí) → Hẹn giờ, định giờ; Thời gian cố định
+73. 税率 (shuìlǜ) → thuế suất
+74. 工地 (gōngdì) → Công trường
+75. 追究 (zhuījiū) → Truy cứu, điều tra
+76. 选修 (xuǎnxiū) → Học tự chọn, chọn học (môn tự chọn)
+77. 解约 (jiěyuē) → hủy hợp đồng
+78. 补贴 (bǔtiē) → Trợ cấp, bù đắp; Tiền trợ cấp, phụ cấp
+79. 主管 (zhǔguǎn) → Phụ trách, quản lý; Người phụ trách, quản lý
+80. 涨幅 (zhǎngfú) → mức tăng
+81. 淘汰 (táotài) → Đào thải, loại bỏ
+82. 宴会 (yànhuì) → Tiệc, yến tiệc
+83. 寒冬 (hándōng) → Mùa đông giá rét
+84. 配套 (pèitào) → Đồng bộ, hoàn chỉnh; đi kèm, phối hợp thành bộ
+85. 装备 (zhuāngbèi) → Trang bị; Trang thiết bị
+86. 招 (zhāo) → Tuyển, chiêu mộ; vẫy tay gọi; chuốc lấy, gây ra
+87. 学位 (xuéwèi) → Học vị
+88. 进货 (jìnhuò) → nhập hàng
+89. 当代 (dāngdài) → Đương đại
+90. 理赔 (lǐpéi) → giải quyết bồi thường bảo hiểm
+91. 金融 (jīnróng) → Tài chính, tiền tệ
+92. 经商 (jīngshāng) → Kinh doanh, buôn bán
+93. 户 (hù) → Hộ (dùng để đếm hộ gia đình)
+94. 分期 (fēnqī) → Chia đợt, theo từng giai đoạn; trả góp
+95. 除 (chú) → Bỏ, loại trừ, trừ bỏ; chia (toán học); Ngoài, trừ
+96. 选课 (xuǎnkè) → chọn môn học
+97. 鉴定 (jiàndìng) → Giám định, thẩm định; Bản giám định, bản nhận xét
+98. 配送 (pèisòng) → giao hàng
+99. 商标 (shāngbiāo) → Nhãn hiệu, thương hiệu
+100. 主办 (zhǔbàn) → Chủ trì, đăng cai, tổ chức
+101. 免税 (miǎnshuì) → Miễn thuế
+102. 钻 (zuān) → Khoan, đục; chui vào, luồn vào; nghiên cứu sâu
+103. 标书 (biāoshū) → hồ sơ thầu
+104. 算是 (suànshì) → Được coi là, xem như là; Cuối cùng thì
+105. 场合 (chǎnghé) → Trường hợp, dịp, hoàn cảnh
+106. 日益 (rìyì) → Ngày càng, càng ngày càng
+107. 年终 (niánzhōng) → Cuối năm
+108. 纳税 (nàshuì) → nộp thuế
+109. 理 (lǐ) → Lý, lẽ phải, đạo lý; vân, thớ; Sắp xếp, chỉnh lý; quản lý; để ý, quan tâm (不理他)
+110. 毛利 (máolì) → lợi nhuận gộp
+111. 称作 (chēngzuò) → Gọi là, được gọi là
+112. 探讨 (tàntǎo) → Thảo luận, nghiên cứu, tìm hiểu
+113. 会计 (kuàijì) → Kế toán; kế toán viên
+114. 加薪 (jiāxīn) → tăng lương
+115. 投诉 (tóusù) → Khiếu nại, tố cáo
+116. 治理 (zhìlǐ) → Quản lý, cai trị; xử lý, cải tạo (ô nhiễm, sông ngòi...)
+117. 代价 (dàijià) → Cái giá, giá phải trả
+118. 产出 (chǎnchū) → Sản xuất ra; đầu ra, sản lượng
+119. 违规 (wéiguī) → Vi phạm quy định
+120. 策划 (cèhuà) → Lên kế hoạch, trù tính
+121. 收购 (shōugòu) → Thu mua; thâu tóm, mua lại (công ty)
+122. 容量 (róngliàng) → Dung lượng, sức chứa
+123. 亏损 (kuīsǔn) → Thua lỗ, lỗ vốn
+124. 收取 (shōuqǔ) → Thu, nhận (tiền, phí)
+125. 秘书 (mìshū) → thư ký
+126. 钻研 (zuānyán) → nghiên cứu sâu
+127. 出货 (chūhuò) → xuất hàng
+128. 上市 (shàngshì) → Bán ra thị trường, ra mắt; niêm yết (trên sàn chứng khoán)
+129. 许可 (xǔkě) → Cho phép, chấp thuận
+130. 订单 (dìngdān) → Đơn đặt hàng
+131. 发放 (fāfàng) → Phát, cấp phát
+132. 库房 (kùfáng) → nhà kho
+133. 质检 (zhìjiǎn) → kiểm tra chất lượng
+134. 验证 (yànzhèng) → Kiểm chứng, xác minh, xác thực
+135. 考研 (kǎoyán) → thi cao học
+136. 对接 (duìjiē) → Kết nối, ghép nối
+137. 必修 (bìxiū) → Bắt buộc (môn học)
+138. 招收 (zhāoshōu) → Tuyển, thu nhận (người)
+139. 融合 (rónghé) → Dung hợp, hòa nhập, hòa quyện
+140. 借鉴 (jièjiàn) → Tham khảo, học hỏi (kinh nghiệm người khác)
+141. 要素 (yàosù) → Yếu tố, nhân tố cốt yếu
+142. 理财 (lǐcái) → Quản lý tài chính, quản lý tiền bạc
+143. 评估 (pínggū) → Đánh giá, thẩm định
+144. 撤销 (chèxiāo) → Hủy bỏ, thu hồi; hoàn tác (máy tính)
+145. 事务 (shìwù) → Công việc, sự vụ
+146. 担保 (dānbǎo) → bảo lãnh
+147. 顾问 (gùwèn) → Cố vấn
+148. 至关重要 (zhìguānzhòngyào) → Vô cùng quan trọng, then chốt
+149. 时速 (shísù) → Tốc độ theo giờ, vận tốc mỗi giờ
+150. 用功 (yònggōng) → Chăm chỉ học tập, dốc sức; Chăm chỉ, siêng năng
+151. 定价 (dìngjià) → Định giá, đặt giá; Giá quy định, giá niêm yết
+152. 概率 (gàilǜ) → Xác suất
+153. 汇率 (huìlǜ) → tỷ giá hối đoái
+154. 排练 (páiliàn) → Diễn tập, tập dượt
+155. 人事 (rénshì) → Nhân sự; chuyện đời, việc đời
+156. 求救 (qiújiù) → Cầu cứu, kêu cứu
+157. 通胀 (tōngzhàng) → lạm phát
+158. 会见 (huìjiàn) → Hội kiến, gặp mặt, tiếp kiến
+159. 单纯 (dānchún) → Đơn thuần, ngây thơ
+160. 资产 (zīchǎn) → Tài sản
+161. 扣 (kòu) → Cài, gài (khuy); khấu trừ, trừ (tiền); tạm giữ; úp; Cúc áo, khuy; nút thắt
+162. 卖家 (màijiā) → người bán
+163. 低碳 (dītàn) → Ít các-bon, carbon thấp
+164. 新款 (xīnkuǎn) → Mẫu mới, kiểu mới
+165. 余额 (yú'é) → Số dư (tài khoản)
+166. 教训 (jiàoxùn) → Dạy bảo, răn dạy, giáo huấn; Bài học (kinh nghiệm)
+167. 冲击 (chōngjī) → Va đập, đánh vào; tác động, ảnh hưởng mạnh
+168. 系列 (xìliè) → Loạt, chuỗi, dãy; bộ (sản phẩm)
+169. 畅销 (chàngxiāo) → Bán chạy
+170. 赤字 (chìzì) → thâm hụt
+171. 扩展 (kuòzhǎn) → Mở rộng, phát triển
+172. 金牌 (jīnpái) → Huy chương vàng
+173. 破产 (pòchǎn) → Phá sản
+174. 资本 (zīběn) → Tư bản, vốn
+175. 代理 (dàilǐ) → Đại lý; thay mặt, quyền (chức vụ)
+176. 退款 (tuìkuǎn) → hoàn tiền
+177. 名额 (míng'é) → Chỉ tiêu, số suất
+178. 投资 (tóuzī) → Đầu tư; Vốn đầu tư, khoản đầu tư
+179. 学会 (xuéhuì) → Học hội, hội học thuật, hiệp hội khoa học
+180. 就算 (jiùsuàn) → Cho dù, dù cho
+181. 百货 (bǎihuò) → Bách hóa, hàng bách hóa
+182. 损坏 (sǔnhuài) → Hư hại, làm hỏng
+183. 秩序 (zhìxù) → Trật tự
+184. 就业率 (jiùyèlǜ) → tỷ lệ có việc làm
+185. 好客 (hàokè) → Hiếu khách
+186. 金属 (jīnshǔ) → Kim loại
+187. 属 (shǔ) → Thuộc về, trực thuộc; cầm tinh (con giáp)
+188. 外汇 (wàihuì) → ngoại hối
+189. 炒股 (chǎogǔ) → Chơi chứng khoán, đầu cơ cổ phiếu
+190. 房价 (fángjià) → Giá nhà
+191. 通用 (tōngyòng) → Dùng chung, thông dụng
+192. 严寒 (yánhán) → Giá rét, rét buốt
+193. 兑换 (duìhuàn) → đổi (tiền)
+194. 订货 (dìnghuò) → đặt hàng
+195. 升职 (shēngzhí) → thăng chức
+196. 实习生 (shíxíshēng) → thực tập sinh
+197. 协调 (xiétiáo) → Hài hoà, cân đối; Điều phối, phối hợp, điều hoà
+198. 十足 (shízú) → Đầy đủ, hoàn toàn, mười phân vẹn mười
+199. 比方 (bǐfang) → Ví như, lấy ví dụ, so sánh
+200. 商家 (shāngjiā) → nhà buôn, cửa hàng
+201. 预定 (yùdìng) → Đặt trước, định trước
+202. 创建 (chuàngjiàn) → Sáng lập, thành lập, xây dựng
+203. 金额 (jīn'é) → Số tiền, khoản tiền
+204. 毁约 (huǐyuē) → hủy hợp đồng
+205. 捐款 (juānkuǎn) → Quyên góp tiền; Tiền quyên góp
+206. 周期 (zhōuqī) → Chu kỳ
+207. 职务 (zhíwù) → Chức vụ, nhiệm vụ
+208. 产地 (chǎndì) → Nơi sản xuất, xuất xứ
+209. 投票 (tóupiào) → Bỏ phiếu
+210. 日后 (rìhòu) → Sau này, mai sau
+211. 证券 (zhèngquàn) → chứng khoán
+212. 终点 (zhōngdiǎn) → Điểm cuối, đích, chỗ kết thúc
+213. 共计 (gòngjì) → Tổng cộng
+214. 落后 (luòhòu) → Tụt hậu, rớt lại phía sau; Lạc hậu
+215. 升 (shēng) → Lít
+216. 公益 (gōngyì) → Công ích, lợi ích công cộng
+217. 遗产 (yíchǎn) → Di sản, tài sản thừa kế
+218. 用餐 (yòngcān) → Dùng bữa, ăn cơm
+219. 取代 (qǔdài) → Thay thế, thế chỗ
+220. 官员 (guānyuán) → Quan chức, viên chức
+221. 持有 (chíyǒu) → Nắm giữ, sở hữu
+222. 账户 (zhànghù) → tài khoản
+223. 录用 (lùyòng) → Tuyển dụng, nhận vào làm; chọn đăng (bài)
+224. 职员 (zhíyuán) → Nhân viên, viên chức
+225. 测量 (cèliáng) → Đo lường, đo đạc
+226. 打卡 (dǎkǎ) → Chấm công; check-in (địa điểm)
+227. 简介 (jiǎnjiè) → Giới thiệu vắn tắt; Bản giới thiệu tóm tắt
+228. 支票 (zhīpiào) → séc
+229. 职位 (zhíwèi) → Chức vị, vị trí công việc
+230. 批发 (pīfā) → bán buôn
+231. 好学 (hàoxué) → Ham học, hiếu học
+232. 工序 (gōngxù) → Công đoạn, quy trình (sản xuất)
+233. 多亏 (duōkuī) → Nhờ có, may mà
+234. 议论 (yìlùn) → Bàn tán, bàn luận; Lời bàn tán, ý kiến
+235. 乘 (chéng) → Nhân (phép nhân trong toán học)
+236. 校友 (xiàoyǒu) → cựu sinh viên
+237. 升学 (shēngxué) → Lên lớp, học lên (cấp trên)
+238. 入职 (rùzhí) → nhận việc
+239. 教案 (jiàoàn) → giáo án
+240. 合并 (hébìng) → Hợp nhất, sáp nhập, gộp lại
+241. 分工 (fēngōng) → Phân công
+242. 区分 (qūfēn) → Phân biệt, phân loại
+243. 考察 (kǎochá) → Khảo sát, thị sát
+244. 岗位 (gǎngwèi) → Vị trí công việc, cương vị
+245. 换货 (huànhuò) → đổi hàng
+246. 水稻 (shuǐdào) → Lúa nước
+247. 转换 (zhuǎnhuàn) → Chuyển đổi, thay đổi
+248. 贸易 (màoyì) → Mậu dịch, thương mại
+249. 监督 (jiāndū) → Giám sát, đôn đốc
+250. 彩票 (cǎipiào) → Vé số, xổ số
+251. 保研 (bǎoyán) → được tuyển thẳng cao học
+252. 引导 (yǐndǎo) → Hướng dẫn, dẫn dắt
+253. 通缩 (tōngsuō) → giảm phát
+254. 品质 (pǐnzhì) → chất lượng
+255. 启示 (qǐshì) → Gợi mở, chỉ dẫn, khai sáng; Bài học, sự gợi mở
+256. 支 (zhī) → Chống, đỡ; chi (tiền), rút (tiền); điều đi
+257. 财物 (cáiwù) → Tài sản, của cải, đồ đạc
+258. 前提 (qiántí) → Tiền đề, điều kiện tiên quyết
+259. 新兴 (xīnxīng) → Mới nổi, đang lên
+260. 评论 (pínglùn) → Bình luận, nhận xét; Lời bình luận, bài bình luận
+261. 仓库 (cāngkù) → Nhà kho, kho hàng
+262. 供给 (gōngjǐ) → Cung cấp, cung ứng
+263. 科 (kē) → Khoa, ngành; phòng, ban; họ (phân loại sinh học)
+264. 专利 (zhuānlì) → Bằng sáng chế, độc quyền
+265. 昂贵 (ángguì) → Đắt đỏ, đắt tiền
+266. 基金 (jījīn) → Quỹ (tài chính)
+267. 中断 (zhōngduàn) → Gián đoạn, cắt đứt
+268. 布置 (bùzhì) → Bố trí, sắp đặt; giao (nhiệm vụ, bài tập)
+269. 供货 (gōnghuò) → cung cấp hàng
+270. 订购 (dìnggòu) → đặt mua
+271. 董事 (dǒngshì) → thành viên hội đồng quản trị
+272. 物流 (wùliú) → logistics
+273. 博览会 (bólǎnhuì) → Hội chợ triển lãm
+274. 科目 (kēmù) → Môn học, môn thi
+275. 支出 (zhīchū) → Chi, chi tiêu; Khoản chi, chi phí
+276. 示范 (shìfàn) → Làm mẫu, thị phạm
+277. 辅导 (fǔdǎo) → Phụ đạo, hướng dẫn, kèm cặp
+278. 专用 (zhuānyòng) → Chuyên dùng, dành riêng
+279. 富裕 (fùyù) → Giàu có, sung túc; Làm cho giàu có
+280. 流入 (liúrù) → Chảy vào, đổ vào
+281. 值班 (zhíbān) → Trực ban, trực ca
+282. 衡量 (héngliáng) → Cân nhắc, đánh giá, đo lường
+283. 科普 (kēpǔ) → Phổ biến khoa học; giải thích dễ hiểu
+284. 债券 (zhàiquàn) → trái phiếu
+285. 学问 (xuéwen) → Học vấn, kiến thức; môn học, sự hiểu biết chuyên sâu
+286. 金钱 (jīnqián) → Tiền bạc, tiền tài
+287. 协会 (xiéhuì) → Hiệp hội, hội
+288. 发行 (fāxíng) → Phát hành
+289. 拖延 (tuōyán) → Trì hoãn, kéo dài, dây dưa
+290. 检验 (jiǎnyàn) → Kiểm nghiệm, kiểm tra
+291. 继承 (jìchéng) → Thừa kế, kế thừa
+292. 跌幅 (diēfú) → mức giảm
+293. 及格 (jígé) → đạt, qua môn
+294. 存折 (cúnzhé) → sổ tiết kiệm
+295. 起点 (qǐdiǎn) → Điểm xuất phát, khởi điểm
+296. 学分 (xuéfēn) → tín chỉ
+297. 规范 (guīfàn) → Quy phạm, tiêu chuẩn; Chuẩn mực, đúng quy chuẩn; Quy chuẩn hóa, quy định
+298. 运营 (yùnyíng) → Vận hành kinh doanh, khai thác; đi vào hoạt động
+299. 效应 (xiàoyìng) → Hiệu ứng
+300. 审计 (shěnjì) → kiểm toán
+301. 助学金 (zhùxuéjīn) → trợ cấp học tập
+302. 入门 (rùmén) → Nhập môn, nắm được kiến thức cơ bản; Sách nhập môn, phần nhập môn
+303. 历年 (lìnián) → Các năm qua, những năm trước
+304. 助理 (zhùlǐ) → Phụ tá, trợ lý (vd 助理工程师); Trợ lý
+305. 投标 (tóubiāo) → dự thầu
+306. 委托 (wěituō) → Ủy thác, nhờ cậy
+307. 履行 (lǚxíng) → Thực hiện, thi hành (nghĩa vụ, hợp đồng)
+308. 薪水 (xīnshui) → Tiền lương
+309. 中标 (zhòngbiāo) → trúng thầu
+310. 推行 (tuīxíng) → Thực hiện, thi hành; phổ biến, mở rộng
+311. 校规 (xiàoguī) → nội quy trường
+312. 性价比 (xìngjiàbǐ) → Tỉ lệ giá cả/chất lượng, đáng đồng tiền
+313. 求职 (qiúzhí) → Tìm việc, xin việc
+314. 取款 (qǔkuǎn) → rút tiền
+315. 期货 (qīhuò) → hợp đồng tương lai
+316. 轮子 (lúnzi) → Bánh xe
+317. 销售额 (xiāoshòué) → doanh số
+318. 当今 (dāngjīn) → Ngày nay, hiện nay
+319. 求 (qiú) → Cầu xin, nhờ; tìm kiếm, theo đuổi; yêu cầu
+320. 股市 (gǔshì) → Thị trường chứng khoán
+321. 推测 (tuīcè) → Suy đoán, phỏng đoán
+322. 来往 (láiwǎng) → Qua lại, đi lại; giao thiệp, có quan hệ
+323. 转 (zhuàn) → Quay, xoay, vòng quanh
+324. 采购 (cǎigòu) → Thu mua, mua sắm; Nhân viên thu mua, việc thu mua
+325. 降薪 (jiàngxīn) → giảm lương
+326. 添加 (tiānjiā) → Thêm vào, bổ sung
+327. 金子 (jīnzi) → Vàng
+328. 倒闭 (dǎobì) → Phá sản, đóng cửa
+329. 税务 (shuìwù) → công tác thuế
+330. 配备 (pèibèi) → Trang bị, phân phối, bố trí; Trang thiết bị
+331. 旷课 (kuàngkè) → trốn học
+332. 从未 (cóngwèi) → Chưa bao giờ, chưa từng
+333. 规矩 (guīju) → Quy tắc, phép tắc, nề nếp; Đứng đắn, ngay ngắn, có nề nếp
+334. 汇 (huì) → Chuyển (tiền), gửi (tiền); hội tụ, tập hợp
+335. 国产 (guóchǎn) → Sản xuất trong nước, hàng nội địa
+336. 注释 (zhùshì) → chú thích
+337. 财产 (cáichǎn) → Tài sản
+338. 层次 (céngcì) → Tầng lớp, cấp độ, thứ bậc; trình tự (ý)
+339. 输送 (shūsòng) → Vận chuyển, chuyên chở, cung cấp
+340. 农产品 (nóngchǎnpǐn) → Nông sản
+341. 用人 (yòngrén) → Dùng người, tuyển người, sử dụng nhân tài
+342. 考验 (kǎoyàn) → Thử thách
+343. 转身 (zhuǎnshēn) → Quay người, xoay người
+344. 差异 (chāyì) → Sự khác biệt, chênh lệch
+345. 分级 (fēnjí) → Phân cấp, phân loại
+346. 尺寸 (chǐcùn) → Kích thước, kích cỡ
+347. 优先 (yōuxiān) → Ưu tiên
+348. 导师 (dǎoshī) → Người hướng dẫn, giáo viên hướng dẫn
+349. 进展 (jìnzhǎn) → Tiến triển, có tiến bộ
+350. 营业额 (yíngyèé) → doanh thu
+351. 猎头 (liètóu) → săn đầu người
+352. 课外 (kèwài) → ngoại khóa
+353. 发票 (fāpiào) → Hóa đơn
+354. 招标 (zhāobiāo) → mời thầu
+355. 清理 (qīnglǐ) → Dọn dẹp, thanh lý, xử lý
+356. 考核 (kǎohé) → Sát hạch, kiểm tra đánh giá
+357. 董事长 (dǒngshìzhǎng) → chủ tịch hội đồng quản trị
+358. 招生 (zhāoshēng) → Tuyển sinh
+359. 学历 (xuélì) → trình độ học vấn
+360. 中旬 (zhōngxún) → Trung tuần (mười ngày giữa tháng)
+361. 率 (lǜ) → Tỉ lệ, suất (vd 效率, 出生率)
+362. 辅助 (fǔzhù) → Hỗ trợ, giúp đỡ; Phụ trợ, bổ trợ
+363. 抵押 (dǐyā) → thế chấp
+364. 率领 (shuàilǐng) → Dẫn dắt, chỉ huy, thống lĩnh
+365. 千家万户 (qiānjiāwànhù) → Muôn nhà, mọi gia đình
+366. 论坛 (lùntán) → Diễn đàn
+367. 盈余 (yíngyú) → thặng dư
+368. 条款 (tiáokuǎn) → điều khoản
+369. 谈论 (tánlùn) → Bàn luận, bàn tán, nói về
+370. 征求 (zhēngqiú) → Trưng cầu, xin (ý kiến)
+371. 前期 (qiánqī) → Giai đoạn đầu, thời kỳ trước
+372. 学员 (xuéyuán) → Học viên
+373. 开创 (kāichuàng) → Mở ra, khai sáng, sáng lập
+374. 次品 (cìpǐn) → hàng kém chất lượng
+375. 确立 (quèlì) → Xác lập, thiết lập
+376. 输出 (shūchū) → Xuất ra, đầu ra; xuất khẩu
+377. 总计 (zǒngjì) → Tổng cộng
+378. 查询 (cháxún) → Tra cứu, tra hỏi
+379. 要点 (yàodiǎn) → Điểm chính, điểm cốt yếu
+380. 截至 (jiézhì) → Tính đến (thời điểm)
+381. 维权 (wéiquán) → bảo vệ quyền lợi
+382. 打造 (dǎzào) → Rèn đúc; xây dựng, tạo dựng
+383. 上级 (shàngjí) → Cấp trên
+384. 裁员 (cáiyuán) → cắt giảm nhân sự
+385. 修订 (xiūdìng) → Sửa đổi, hiệu đính
+386. 附件 (fùjiàn) → Tệp đính kèm, phụ lục; phụ kiện
+387. 买家 (mǎijiā) → người mua
+388. 工夫 (gōngfu) → Thời gian, khoảng thời gian; công sức
+389. 开题 (kāití) → bảo vệ đề cương
+390. 难点 (nándiǎn) → Điểm khó, chỗ khó
+391. 划分 (huàfēn) → Phân chia, phân định
+392. 信贷 (xìndài) → tín dụng
+393. 实质 (shízhì) → Thực chất, bản chất
+394. 改造 (gǎizào) → Cải tạo, cải tổ, cải biến
+395. 退税 (tuìshuì) → Hoàn thuế
+396. 权力 (quánlì) → Quyền lực
+397. 事项 (shìxiàng) → Hạng mục, điều khoản, vấn đề (cần lưu ý)
+398. 副 (fù) → Phó (chức vụ); phụ, thứ yếu
+399. 款 (kuǎn) → Khoản tiền; điều khoản; Mẫu, kiểu (sản phẩm)
+400. 厂家 (chǎngjiā) → Nhà sản xuất, nhà máy
+401. 毫升 (háoshēng) → Mililít (ml)
+402. 招待 (zhāodài) → Tiếp đãi, chiêu đãi
+403. 原理 (yuánlǐ) → Nguyên lý
+404. 储存 (chǔcún) → Dự trữ, lưu trữ, cất giữ
+405. 银 (yín) → Bạc (kim loại); màu bạc
+406. 题材 (tícái) → Đề tài, chủ đề
+407. 当下 (dāngxià) → Hiện tại, lúc này; Ngay lập tức, ngay lúc đó
+408. 层面 (céngmiàn) → Phương diện, cấp độ
+409. 高等 (gāoděng) → Cao cấp, bậc cao (高等教育: giáo dục đại học)
+410. 贷款 (dàikuǎn) → Cho vay, vay tiền; Khoản vay
+411. 推销 (tuīxiāo) → Chào hàng, tiếp thị, bán hàng
+412. 比重 (bǐzhòng) → Tỷ trọng
+413. 店铺 (diànpù) → Cửa hàng, cửa tiệm
+414. 监测 (jiāncè) → Giám sát, theo dõi
+415. 承办 (chéngbàn) → Đảm nhận tổ chức, đứng ra tổ chức
+416. 集团 (jítuán) → Tập đoàn, nhóm, khối
+417. 空闲 (kòngxián) → Rảnh rỗi, nhàn rỗi; bỏ trống; Thời gian rảnh
+418. 用处 (yòngchù) → Công dụng, tác dụng, chỗ dùng
+419. 算了 (suànle) → Thôi, bỏ qua, cho qua; Thôi đi, thôi vậy (cuối câu)
+420. 师父 (shīfu) → Sư phụ, thầy
+421. 挂科 (guàkē) → trượt môn
+422. 厂商 (chǎngshāng) → Nhà sản xuất, hãng
+423. 检测 (jiǎncè) → Kiểm tra, xét nghiệm, đo kiểm
+424. 储蓄 (chǔxù) → Tiết kiệm, gửi tiết kiệm; Tiền tiết kiệm
+425. 补课 (bǔkè) → Học bù, dạy bù
+426. 供应 (gōngyìng) → Cung ứng, cung cấp
+427. 方位 (fāngwèi) → Phương vị, phương hướng
+428. 失业率 (shīyèlǜ) → tỷ lệ thất nghiệp
+429. 履约 (lǚyuē) → thực hiện hợp đồng
+430. 参展 (cānzhǎn) → Tham gia triển lãm
+431. 夏令营 (xiàlìngyíng) → Trại hè
+432. 账单 (zhàngdān) → Hoá đơn
+433. 专注 (zhuānzhù) → Chuyên tâm, tập trung
+434. 股票 (gǔpiào) → Cổ phiếu
+435. 对账 (duìzhàng) → đối chiếu sổ sách
+436. 从业 (cóngyè) → Làm nghề, hành nghề
+437. 开设 (kāishè) → Mở (cửa hàng, khóa học), thành lập
+438. 仓储 (cāngchǔ) → lưu kho
+439. 就读 (jiùdú) → Theo học, học tại
+440. 全职 (quánzhí) → toàn thời gian
+441. 总监 (zǒngjiān) → giám đốc (bộ phận)
+442. 课题 (kètí) → Đề tài, vấn đề (nghiên cứu)
+443. 课件 (kèjiàn) → bài giảng điện tử
+444. 单调 (dāndiào) → Đơn điệu, nhàm chán
+445. 赔偿 (péicháng) → Bồi thường, đền bù
+446. 往后 (wǎnghòu) → Sau này, về sau
+447. 搜集 (sōují) → Thu thập, sưu tầm
+448. 总裁 (zǒngcái) → Tổng giám đốc, chủ tịch (công ty)
+449. 收藏 (shōucáng) → Sưu tầm, cất giữ; lưu (vào mục yêu thích)
+450. 大师 (dàshī) → Đại sư, bậc thầy
+451. 规划 (guīhuà) → Quy hoạch, kế hoạch; Quy hoạch, lập kế hoạch
+452. 利息 (lìxī) → Tiền lãi, lãi suất
+453. 引用 (yǐnyòng) → trích dẫn
+454. 吸取 (xīqǔ) → Hấp thụ, tiếp thu; rút ra (bài học, kinh nghiệm)
+455. 核算 (hésuàn) → hạch toán
+456. 等级 (děngjí) → Đẳng cấp, cấp bậc
+457. 补偿 (bǔcháng) → Bồi thường, đền bù
+458. 预期 (yùqī) → Dự kiến, mong đợi, kỳ vọng
+459. 步骤 (bùzhòu) → Bước, trình tự, các bước
+460. 关税 (guānshuì) → thuế quan
+461. 百分点 (bǎifēndiǎn) → Điểm phần trăm
+462. 专科 (zhuānkē) → Chuyên khoa; trường cao đẳng (chuyên ngành)
+463. 采集 (cǎijí) → Thu thập, hái lượm
+464. 实证 (shízhèng) → thực chứng
+465. 理科 (lǐkē) → Khối khoa học tự nhiên, ban tự nhiên
+466. 教务 (jiàowù) → công tác giáo vụ
 467. 续约 (xùyuē) → gia hạn hợp đồng
-468. 官员 (guānyuán) → Quan chức, viên chức
-469. 伤员 (shāngyuán) → Người bị thương, thương binh
-470. 科 (kē) → Khoa, ngành; phòng, ban; họ (phân loại sinh học)
+468. 指定 (zhǐdìng) → Chỉ định
+469. 寻求 (xúnqiú) → Tìm kiếm, mưu cầu
+470. 伤员 (shāngyuán) → Người bị thương, thương binh
 
 ## Bài 5. Viết chữ Hán và pinyin cho các từ có nghĩa sau.
 
-1. Dạy bảo, răn dạy → 教训 (jiàoxùn)
-2. Trang bị, phân phối → 配备 (pèibèi)
-3. Thu mua → 收购 (shōugòu)
-4. Quý giá, quý báu → 贵重 (guìzhòng)
-5. Đơn điệu, nhàm chán → 单调 (dāndiào)
-6. Thực chất, bản chất → 实质 (shízhì)
-7. Tổng cộng (động từ) → 共计 (gòngjì) / 总计 (zǒngjì)
-8. Gián đoạn, cắt đứt → 中断 (zhōngduàn)
-9. Cầu xin, nhờ → 求 (qiú)
-10. thực chứng → 实证 (shízhèng)
-11. Ham học, hiếu học → 好学 (hàoxué)
-12. thi cao học → 考研 (kǎoyán)
-13. Nhãn hiệu, thương hiệu → 商标 (shāngbiāo)
-14. mời thầu → 招标 (zhāobiāo)
-15. Diễn đàn → 论坛 (lùntán)
-16. Lợi ích thiết thực → 实惠 (shíhuì)
-17. Cuối năm → 年终 (niánzhōng)
-18. Cải tạo, cải tổ → 改造 (gǎizào)
-19. Ví như, lấy ví dụ → 比方 (bǐfang)
-20. tóm tắt → 摘要 (zhāiyào)
-21. Tư bản, vốn → 资本 (zīběn)
-22. kiểm tra chất lượng → 质检 (zhìjiǎn)
-23. Thảo luận, nghiên cứu → 探讨 (tàntǎo)
-24. có lãi → 盈利 (yínglì)
-25. đổi → 兑换 (duìhuàn)
-26. Huy chương bạc → 银牌 (yínpái)
-27. Lên kế hoạch, trù tính → 策划 (cèhuà)
-28. thành viên hội đồng quản trị → 董事 (dǒngshì)
-29. Chức vị, vị trí công việc → 职位 (zhíwèi)
-30. Ưu tiên → 优先 (yōuxiān)
-31. Làm nghề, hành nghề → 从业 (cóngyè)
-32. Lít → 升 (shēng)
-33. Định giá, đặt giá → 定价 (dìngjià)
-34. Vàng → 金子 (jīnzi)
-35. Nhân sự → 人事 (rénshì)
-36. giải quyết bồi thường bảo hiểm → 理赔 (lǐpéi)
-37. Sửa đổi, hiệu đính → 修订 (xiūdìng)
-38. Hỗn hợp, trộn lẫn → 混合 (hùnhé)
-39. Dự đoán, dự liệu → 预料 (yùliào)
-40. sổ tiết kiệm → 存折 (cúnzhé)
-41. Công việc, sự vụ → 事务 (shìwù)
-42. Giá nhà → 房价 (fángjià)
-43. Hộ → 户 (hù)
-44. Sạch, sạch sẽ → 净 (jìng)
-45. Phương vị, phương hướng → 方位 (fāngwèi)
-46. Những năm trước, các năm trước → 往年 (wǎngnián)
-47. Thải ra, xả thải → 排放 (páifàng)
-48. Rút → 提取 (tíqǔ)
-49. Đơn thuần, ngây thơ → 单纯 (dānchún)
-50. Đại lý → 代理 (dàilǐ)
-51. Bán ra thị trường, ra mắt → 上市 (shàngshì)
-52. Quản lý tài chính, quản lý tiền bạc → 理财 (lǐcái)
-53. Bạc → 银 (yín)
-54. Mở, thành lập → 开设 (kāishè)
-55. lợi nhuận gộp → 毛利 (máolì)
-56. Bằng sáng chế, độc quyền → 专利 (zhuānlì)
-57. Thua lỗ, lỗ vốn → 亏损 (kuīsǔn)
-58. Cố vấn → 顾问 (gùwèn)
-59. thặng dư → 盈余 (yíngyú)
-60. nội quy trường → 校规 (xiàoguī)
-61. Thay thế, thế chỗ → 取代 (qǔdài)
-62. thư ký → 秘书 (mìshū)
-63. Phát, cấp phát → 发放 (fāfàng)
-64. Đảm nhận tổ chức, đứng ra tổ chức → 承办 (chéngbàn)
-65. gia hạn hợp đồng → 续约 (xùyuē)
-66. Quay, xoay → 转 (zhuàn)
-67. Trường hợp, dịp → 场合 (chǎnghé)
-68. Hướng dẫn, dẫn dắt → 引导 (yǐndǎo)
-69. Gọi là, được gọi là → 称作 (chēngzuò)
-70. Hư hại, làm hỏng → 损坏 (sǔnhuài)
-71. Dự kiến, mong đợi → 预期 (yùqī)
-72. Vé số, xổ số → 彩票 (cǎipiào)
-73. Bàn tán, bàn luận → 议论 (yìlùn)
-74. Sáng lập, thành lập (động từ) → 创办 (chuàngbàn) / 创建 (chuàngjiàn) / 创立 (chuànglì)
-75. ngoại hối → 外汇 (wàihuì)
-76. Khoan, đục → 钻 (zuān)
-77. Chủ trì, đăng cai → 主办 (zhǔbàn)
-78. đặt hàng → 订货 (dìnghuò)
-79. giao hàng → 配送 (pèisòng)
-80. Chức vụ, nhiệm vụ → 职务 (zhíwù)
-81. Va đập, đánh vào → 冲击 (chōngjī)
-82. Cửa hàng, cửa tiệm → 店铺 (diànpù)
-83. Sau này, mai sau → 日后 (rìhòu)
-84. Đề tài, vấn đề → 课题 (kètí)
-85. Tổng cộng (động từ) → 共计 (gòngjì) / 总计 (zǒngjì)
-86. Ít các-bon, carbon thấp → 低碳 (dītàn)
-87. Đẳng cấp, cấp bậc → 等级 (děngjí)
-88. Bán chạy → 畅销 (chàngxiāo)
-89. Bàn luận, bàn tán → 谈论 (tánlùn)
-90. Bình chọn, bầu chọn → 评选 (píngxuǎn)
-91. hủy hợp đồng (động từ) → 毁约 (huǐyuē) / 解约 (jiěyuē)
-92. Học tự chọn, chọn học → 选修 (xuǎnxiū)
-93. Phá sản → 破产 (pòchǎn)
-94. Tài sản (danh từ) → 财产 (cáichǎn) / 资产 (zīchǎn)
-95. Phúc lợi → 福利 (fúlì)
-96. Yếu tố, nhân tố cốt yếu → 要素 (yàosù)
-97. Gợi mở, chỉ dẫn → 启示 (qǐshì)
-98. Giám sát, đôn đốc → 监督 (jiāndū)
-99. Quyên góp tiền → 捐款 (juānkuǎn)
-100. bảo lãnh → 担保 (dānbǎo)
-101. lãi suất → 利率 (lìlǜ)
-102. Vị trí công việc, cương vị → 岗位 (gǎngwèi)
-103. đổi hàng → 换货 (huànhuò)
-104. Chỉ định → 指定 (zhǐdìng)
-105. Dung lượng, sức chứa → 容量 (róngliàng)
-106. Dùng chung, thông dụng → 通用 (tōngyòng)
-107. Chi, chi tiêu → 支出 (zhīchū)
-108. Bắt buộc → 必修 (bìxiū)
-109. Suy đoán, phỏng đoán → 推测 (tuīcè)
-110. Người hướng dẫn, giáo viên hướng dẫn → 导师 (dǎoshī)
-111. Cài, gài → 扣 (kòu)
-112. Khảo sát, thị sát → 考察 (kǎochá)
-113. Chuyên dùng, dành riêng → 专用 (zhuānyòng)
-114. Mẫu mới, kiểu mới → 新款 (xīnkuǎn)
-115. Cao cấp, bậc cao → 高等 (gāoděng)
-116. Nhắc nhở, gợi ý → 提示 (tíshì)
-117. giáo án → 教案 (jiàoàn)
-118. Cầu cứu, kêu cứu → 求救 (qiújiù)
-119. Trang bị → 装备 (zhuāngbèi)
-120. thuế suất → 税率 (shuìlǜ)
-121. xuất hàng → 出货 (chūhuò)
-122. Thu, nhận → 收取 (shōuqǔ)
-123. Bỏ phiếu → 投票 (tóupiào)
-124. chọn môn học → 选课 (xuǎnkè)
-125. Tổng giám đốc, chủ tịch → 总裁 (zǒngcái)
-126. Công ích, lợi ích công cộng → 公益 (gōngyì)
-127. Khoản tiền → 款 (kuǎn)
-128. Chu kỳ → 周期 (zhōuqī)
-129. Nhờ có, may mà → 多亏 (duōkuī)
-130. Tiền lãi, lãi suất → 利息 (lìxī)
-131. Chức trách, trách nhiệm → 职责 (zhízé)
-132. Thu nhập, lợi nhuận → 收益 (shōuyì)
-133. Rảnh rỗi, nhàn rỗi → 空闲 (kòngxián)
-134. thăng chức → 升职 (shēngzhí)
-135. Vô cùng quan trọng, then chốt → 至关重要 (zhìguānzhòngyào)
-136. Rèn đúc → 打造 (dǎzào)
-137. giảm lương → 降薪 (jiàngxīn)
-138. nhà kho → 库房 (kùfáng)
-139. Điểm phần trăm → 百分点 (bǎifēndiǎn)
-140. rút tiền → 取款 (qǔkuǎn)
-141. Tập đoàn, nhóm → 集团 (jítuán)
-142. Tụt hậu, rớt lại phía sau → 落后 (luòhòu)
-143. Điểm chính, điểm cốt yếu → 要点 (yàodiǎn)
-144. Trưng cầu, xin → 征求 (zhēngqiú)
-145. Người bị thương, thương binh → 伤员 (shāngyuán)
-146. Tuyển, thu nhận → 招收 (zhāoshōu)
-147. trượt môn → 挂科 (guàkē)
-148. Chỉ thị, chỉ ra → 指示 (zhǐshì)
-149. Gãy, bẻ gãy → 折 (zhé)
-150. Khối khoa học tự nhiên, ban tự nhiên → 理科 (lǐkē)
-151. Thủ tướng → 总理 (zǒnglǐ)
-152. Mở rộng, phát triển → 扩展 (kuòzhǎn)
-153. Nơi sản xuất, xuất xứ → 产地 (chǎndì)
-154. Hiếu khách → 好客 (hàokè)
-155. Tra cứu, tra hỏi → 查询 (cháxún)
-156. Tiền tệ → 货币 (huòbì)
-157. Giao cho, trao cho → 赋予 (fùyǔ)
-158. Tiếp đãi, chiêu đãi → 招待 (zhāodài)
-159. Thu thập, hái lượm → 采集 (cǎijí)
-160. lưu kho → 仓储 (cāngchǔ)
-161. Tiệc, yến tiệc → 宴会 (yànhuì)
-162. chứng khoán → 证券 (zhèngquàn)
-163. Nhờ giúp đỡ, cầu viện → 求助 (qiúzhù)
-164. Cung ứng, cung cấp → 供应 (gōngyìng)
-165. Sáng lập, thành lập (động từ) → 创办 (chuàngbàn) / 创建 (chuàngjiàn) / 创立 (chuànglì)
-166. Một loạt, hàng loạt → 一系列 (yíxìliè)
-167. Tỉ lệ, suất → 率 (lǜ)
-168. Tham khảo, học hỏi → 借鉴 (jièjiàn)
-169. hủy hợp đồng (động từ) → 毁约 (huǐyuē) / 解约 (jiěyuē)
-170. được tuyển thẳng cao học → 保研 (bǎoyán)
-171. Trung tuần → 中旬 (zhōngxún)
-172. Bỏ, loại trừ → 除 (chú)
-173. Đi đầu, dẫn đầu → 率先 (shuàixiān)
-174. Điểm khó, chỗ khó → 难点 (nándiǎn)
-175. bảo vệ quyền lợi → 维权 (wéiquán)
-176. Thôi, bỏ qua → 算了 (suànle)
-177. Bách hóa, hàng bách hóa → 百货 (bǎihuò)
-178. quyết toán, thanh toán → 结算 (jiésuàn)
-179. thực hiện hợp đồng → 履约 (lǚyuē)
-180. Lợi ích, chỗ tốt → 益处 (yìchù)
-181. Bồi thường, đền bù (động từ) → 补偿 (bǔcháng) / 赔偿 (péicháng)
-182. Dự trữ, lưu trữ → 储存 (chǔcún)
+1. Hỗn hợp, trộn lẫn → 混合 (hùnhé)
+2. doanh thu → 营业额 (yíngyèé)
+3. Bồi thường, đền bù (động từ) → 补偿 (bǔcháng) / 赔偿 (péicháng)
+4. Dùng bữa, ăn cơm → 用餐 (yòngcān)
+5. gia hạn hợp đồng → 续约 (xùyuē)
+6. Đơn điệu, nhàm chán → 单调 (dāndiào)
+7. tỷ giá hối đoái → 汇率 (huìlǜ)
+8. Quan chức, viên chức → 官员 (guānyuán)
+9. nghiên cứu sâu → 钻研 (zuānyán)
+10. nhận việc → 入职 (rùzhí)
+11. Công đoạn, quy trình → 工序 (gōngxù)
+12. Quỹ → 基金 (jījīn)
+13. Tài vụ, tài chính → 财务 (cáiwù)
+14. Chuyển tiền, gửi tiền → 汇款 (huìkuǎn)
+15. Vận hành kinh doanh, khai thác → 运营 (yùnyíng)
+16. Thu thập, hái lượm → 采集 (cǎijí)
+17. Diễn tập, tập dượt → 排练 (páiliàn)
+18. Xuất ra, đầu ra → 输出 (shūchū)
+19. Giá rét, rét buốt → 严寒 (yánhán)
+20. Một loạt, hàng loạt → 一系列 (yíxìliè)
+21. Tham gia triển lãm → 参展 (cānzhǎn)
+22. thuế quan → 关税 (guānshuì)
+23. tăng lương → 加薪 (jiāxīn)
+24. Thu nhập, lợi nhuận → 收益 (shōuyì)
+25. Chỉ định → 指定 (zhǐdìng)
+26. Cân nhắc, đánh giá → 衡量 (héngliáng)
+27. nhà kho → 库房 (kùfáng)
+28. công tác thuế → 税务 (shuìwù)
+29. Di sản, tài sản thừa kế → 遗产 (yíchǎn)
+30. thực chứng → 实证 (shízhèng)
+31. Hoá đơn → 账单 (zhàngdān)
+32. Người bị thương, thương binh → 伤员 (shāngyuán)
+33. mời thầu → 招标 (zhāobiāo)
+34. Số dư → 余额 (yú'é)
+35. Dọn dẹp, thanh lý → 清理 (qīnglǐ)
+36. Nhân sự → 人事 (rénshì)
+37. Thu thập, sưu tầm → 搜集 (sōují)
+38. nghỉ việc → 离职 (lízhí)
+39. Đánh giá, thẩm định → 评估 (pínggū)
+40. Khối khoa học tự nhiên, ban tự nhiên → 理科 (lǐkē)
+41. Tài chính, tiền tệ → 金融 (jīnróng)
+42. đối chiếu sổ sách → 对账 (duìzhàng)
+43. Dung lượng, sức chứa → 容量 (róngliàng)
+44. Cho phép, chấp thuận → 许可 (xǔkě)
+45. tín dụng → 信贷 (xìndài)
+46. Truy cứu, điều tra → 追究 (zhuījiū)
+47. nhập hàng → 进货 (jìnhuò)
+48. Các năm qua, những năm trước → 历年 (lìnián)
+49. Khoản tiền → 款 (kuǎn)
+50. người mua → 买家 (mǎijiā)
+51. Tổng cộng (động từ) → 共计 (gòngjì) / 总计 (zǒngjì)
+52. Phát hành → 发行 (fāxíng)
+53. Đại sư, bậc thầy → 大师 (dàshī)
+54. Thừa kế, kế thừa → 继承 (jìchéng)
+55. Đầu tư → 投资 (tóuzī)
+56. Đầy đủ, hoàn toàn → 十足 (shízú)
+57. Quyền lực → 权力 (quánlì)
+58. Phụ đạo, hướng dẫn → 辅导 (fǔdǎo)
+59. thi lại → 补考 (bǔkǎo)
+60. Vi phạm quy định → 违规 (wéiguī)
+61. Lúa nước → 水稻 (shuǐdào)
+62. Hỗ trợ, giúp đỡ → 辅助 (fǔzhù)
+63. Tuyển sinh → 招生 (zhāoshēng)
+64. Bỏ phiếu → 投票 (tóupiào)
+65. Thay thế, thế chỗ → 取代 (qǔdài)
+66. Sự khác biệt, chênh lệch → 差异 (chāyì)
+67. công tác giáo vụ → 教务 (jiàowù)
+68. Chống, đỡ → 支 (zhī)
+69. Điểm cuối, đích → 终点 (zhōngdiǎn)
+70. Hẹn giờ, định giờ → 定时 (dìngshí)
+71. Trại hè → 夏令营 (xiàlìngyíng)
+72. Điểm khó, chỗ khó → 难点 (nándiǎn)
+73. Chức vị, vị trí công việc → 职位 (zhíwèi)
+74. Chuyên khoa → 专科 (zhuānkē)
+75. Rảnh rỗi, nhàn rỗi → 空闲 (kòngxián)
+76. Định giá, đặt giá → 定价 (dìngjià)
+77. Chưa bao giờ, chưa từng → 从未 (cóngwèi)
+78. Quy tắc, phép tắc → 规矩 (guīju)
+79. tỷ lệ có việc làm → 就业率 (jiùyèlǜ)
+80. tài khoản → 账户 (zhànghù)
+81. Ví như, lấy ví dụ → 比方 (bǐfang)
+82. Gãy, bẻ gãy → 折 (zhé)
+83. Chỉ thị, chỉ ra → 指示 (zhǐshì)
+84. Học bù, dạy bù → 补课 (bǔkè)
+85. Hướng dẫn, dẫn dắt → 引导 (yǐndǎo)
+86. Xác suất → 概率 (gàilǜ)
+87. trích dẫn → 引用 (yǐnyòng)
+88. Quý giá, quý báu → 贵重 (guìzhòng)
+89. bảo lãnh → 担保 (dānbǎo)
+90. Bàn tán, bàn luận → 议论 (yìlùn)
+91. trả hàng → 退货 (tuìhuò)
+92. Chỉ tiêu, số suất → 名额 (míng'é)
+93. rút tiền → 取款 (qǔkuǎn)
+94. Trì hoãn, kéo dài → 拖延 (tuōyán)
+95. Hóa đơn → 发票 (fāpiào)
+96. Học vị → 学位 (xuéwèi)
+97. Sưu tầm, cất giữ → 收藏 (shōucáng)
+98. ngoại khóa → 课外 (kèwài)
+99. Chăm chỉ học tập, dốc sức → 用功 (yònggōng)
+100. Bạc → 银 (yín)
+101. Giai đoạn đầu, thời kỳ trước → 前期 (qiánqī)
+102. Đào thải, loại bỏ → 淘汰 (táotài)
+103. Loạt, chuỗi → 系列 (xìliè)
+104. Dự kiến, mong đợi → 预期 (yùqī)
+105. Lợi ích thiết thực → 实惠 (shíhuì)
+106. Quay người, xoay người → 转身 (zhuǎnshēn)
+107. Nhân viên, viên chức → 职员 (zhíyuán)
+108. Vận chuyển, chuyên chở → 输送 (shūsòng)
+109. Cài, gài → 扣 (kòu)
+110. Miễn thuế → 免税 (miǎnshuì)
+111. Kế toán → 会计 (kuàijì)
+112. Trật tự → 秩序 (zhìxù)
+113. Đắt đỏ, đắt tiền → 昂贵 (ángguì)
+114. Nhà nhà, mọi gia đình → 家家户户 (jiājiāhùhù)
+115. thương mại điện tử → 电商 (diànshāng)
+116. Đại lý → 代理 (dàilǐ)
+117. Bỏ, loại trừ → 除 (chú)
+118. Sửa đổi, hiệu đính → 修订 (xiūdìng)
+119. Thu, nhận → 收取 (shōuqǔ)
+120. hồ sơ thầu → 标书 (biāoshū)
+121. Phá sản → 破产 (pòchǎn)
+122. Nông sản → 农产品 (nóngchǎnpǐn)
+123. Rốt cuộc, cuối cùng cũng → 总算 (zǒngsuàn)
+124. thư ký → 秘书 (mìshū)
+125. Chuyển đổi, thay đổi → 转换 (zhuǎnhuàn)
+126. Giới thiệu vắn tắt → 简介 (jiǎnjiè)
+127. chất lượng → 品质 (pǐnzhì)
+128. Thủ tướng → 总理 (zǒnglǐ)
+129. cổ đông → 股东 (gǔdōng)
+130. Khảo sát, thị sát → 考察 (kǎochá)
+131. Mẫu mới, kiểu mới → 新款 (xīnkuǎn)
+132. Tiền đề, điều kiện tiên quyết → 前提 (qiántí)
+133. logistics → 物流 (wùliú)
+134. giảm lương → 降薪 (jiàngxīn)
+135. Vị trí công việc, cương vị → 岗位 (gǎngwèi)
+136. kiểm toán → 审计 (shěnjì)
+137. Mùa đông giá rét → 寒冬 (hándōng)
+138. Cải tạo, cải tổ → 改造 (gǎizào)
+139. Làm mẫu, thị phạm → 示范 (shìfàn)
+140. Muôn nhà, mọi gia đình → 千家万户 (qiānjiāwànhù)
+141. đặt mua → 订购 (dìnggòu)
+142. Cuối năm → 年终 (niánzhōng)
+143. Phân công → 分工 (fēngōng)
+144. Phúc lợi → 福利 (fúlì)
+145. Giám sát, đôn đốc → 监督 (jiāndū)
+146. Tài sản (danh từ) → 财产 (cáichǎn) / 资产 (zīchǎn)
+147. Dự đoán, dự liệu → 预料 (yùliào)
+148. đổi → 兑换 (duìhuàn)
+149. Chơi chứng khoán, đầu cơ cổ phiếu → 炒股 (chǎogǔ)
+150. Thua lỗ, lỗ vốn → 亏损 (kuīsǔn)
+151. Hàng có sẵn, hàng hiện có → 现货 (xiànhuò)
+152. Dẫn dắt, chỉ huy → 率领 (shuàilǐng)
+153. Hiện tại, lúc này → 当下 (dāngxià)
+154. Gián đoạn, cắt đứt → 中断 (zhōngduàn)
+155. Cho vay, vay tiền → 贷款 (dàikuǎn)
+156. Cầu cứu, kêu cứu → 求救 (qiújiù)
+157. Chu kỳ → 周期 (zhōuqī)
+158. Điểm chính, điểm cốt yếu → 要点 (yàodiǎn)
+159. Phụ tá, trợ lý → 助理 (zhùlǐ)
+160. thế chấp → 抵押 (dǐyā)
+161. Lên lớp, học lên → 升学 (shēngxué)
+162. Tìm kiếm, mưu cầu → 寻求 (xúnqiú)
+163. Khoa, ngành → 科 (kē)
+164. cựu sinh viên → 校友 (xiàoyǒu)
+165. Huy chương bạc → 银牌 (yínpái)
+166. Chiếm hữu, sở hữu → 占有 (zhànyǒu)
+167. Giao cho, trao cho → 赋予 (fùyǔ)
+168. Chất liệu → 材质 (cáizhì)
+169. Tổng giám đốc, chủ tịch → 总裁 (zǒngcái)
+170. Tốc độ theo giờ, vận tốc mỗi giờ → 时速 (shísù)
+171. Thử thách → 考验 (kǎoyàn)
+172. Chấm công → 打卡 (dǎkǎ)
+173. trình độ học vấn → 学历 (xuélì)
+174. Điểm xuất phát, khởi điểm → 起点 (qǐdiǎn)
+175. Công dụng, tác dụng → 用处 (yòngchù)
+176. Ham học, hiếu học → 好学 (hàoxué)
+177. Thực hiện, thi hành (động từ) → 履行 (lǚxíng) / 推行 (tuīxíng)
+178. Đơn thuần, ngây thơ → 单纯 (dānchún)
+179. chọn đề tài → 选题 (xuǎntí)
+180. Phó → 副 (fù)
+181. Cấp trên → 上级 (shàngjí)
+182. Vàng → 金子 (jīnzi)
 183. Tiến triển, có tiến bộ → 进展 (jìnzhǎn)
-184. Dung hợp, hòa nhập → 融合 (rónghé)
-185. Đương đại → 当代 (dāngdài)
-186. Trực ban, trực ca → 值班 (zhíbān)
-187. Được coi là, xem như là → 算是 (suànshì)
-188. Sưu tầm, cất giữ → 收藏 (shōucáng)
-189. Sản xuất ra → 产出 (chǎnchū)
-190. Quản lý, cai trị → 治理 (zhìlǐ)
-191. Chào hàng, tiếp thị → 推销 (tuīxiāo)
-192. Nhà nhà, mọi gia đình → 家家户户 (jiājiāhùhù)
-193. Quy tắc, phép tắc → 规矩 (guīju)
-194. bảo vệ đề cương → 开题 (kāití)
-195. mức giảm → 跌幅 (diēfú)
-196. Huy chương vàng → 金牌 (jīnpái)
-197. Mililít → 毫升 (háoshēng)
-198. điều khoản → 条款 (tiáokuǎn)
-199. Điểm cuối, đích → 终点 (zhōngdiǎn)
-200. Quy hoạch, kế hoạch → 规划 (guīhuà)
-201. Đồ đệ, học trò → 徒弟 (túdì)
-202. Hội kiến, gặp mặt → 会见 (huìjiàn)
-203. Thời gian, khoảng thời gian → 工夫 (gōngfu)
-204. Thượng tuần, mười ngày đầu tháng → 上旬 (shàngxún)
-205. Sáng lập, thành lập (động từ) → 创办 (chuàngbàn) / 创建 (chuàngjiàn) / 创立 (chuànglì)
-206. Chơi chứng khoán, đầu cơ cổ phiếu → 炒股 (chǎogǔ)
-207. dự thầu → 投标 (tóubiāo)
-208. tài khoản → 账户 (zhànghù)
-209. Công dụng, tác dụng → 用处 (yòngchù)
-210. tỷ lệ có việc làm → 就业率 (jiùyèlǜ)
-211. Của cải, tài sản → 财富 (cáifù)
-212. Đầu tư → 投资 (tóuzī)
-213. Tài chính, tiền tệ → 金融 (jīnróng)
-214. Dùng người, tuyển người → 用人 (yòngrén)
-215. Cái giá, giá phải trả → 代价 (dàijià)
-216. đạt, qua môn → 及格 (jígé)
-217. Nhân → 乘 (chéng)
-218. Thị trường chứng khoán → 股市 (gǔshì)
-219. Xác suất → 概率 (gàilǜ)
-220. Tham gia triển lãm → 参展 (cānzhǎn)
-221. Trật tự → 秩序 (zhìxù)
-222. cung cấp hàng → 供货 (gōnghuò)
-223. hồ sơ thầu → 标书 (biāoshū)
-224. Số dư → 余额 (yú'é)
-225. Bồi thường, đền bù (động từ) → 补偿 (bǔcháng) / 赔偿 (péicháng)
-226. Chuyên tâm, tập trung → 专注 (zhuānzhù)
-227. Vận chuyển, chuyên chở → 输送 (shūsòng)
-228. thuế quan → 关税 (guānshuì)
-229. giảm phát → 通缩 (tōngsuō)
-230. Nhân viên, viên chức → 职员 (zhíyuán)
-231. săn đầu người → 猎头 (liètóu)
-232. Khiếu nại, tố cáo → 投诉 (tóusù)
-233. Hoá đơn → 账单 (zhàngdān)
-234. Đồng bộ, hoàn chỉnh → 配套 (pèitào)
-235. Tuyển dụng, nhận vào làm → 录用 (lùyòng)
-236. Tầng lớp, cấp độ → 层次 (céngcì)
-237. Chuyển tiền, gửi tiền → 汇款 (huìkuǎn)
-238. Tuyển sinh → 招生 (zhāoshēng)
-239. cắt giảm nhân sự → 裁员 (cáiyuán)
-240. Tìm kiếm, mưu cầu → 寻求 (xúnqiú)
-241. công tác thuế → 税务 (shuìwù)
-242. Kế toán → 会计 (kuàijì)
-243. người mua → 买家 (mǎijiā)
-244. lượng khách → 客流 (kèliú)
-245. trái phiếu → 债券 (zhàiquàn)
-246. Hỗ trợ, giúp đỡ → 辅助 (fǔzhù)
-247. Giá rét, rét buốt → 严寒 (yánhán)
-248. Quyền lực → 权力 (quánlì)
-249. Chấm công → 打卡 (dǎkǎ)
-250. thế chấp → 抵押 (dǐyā)
-251. Nhà sản xuất, hãng → 厂商 (chǎngshāng)
-252. nhận việc → 入职 (rùzhí)
-253. Tổn thương, làm hại → 损伤 (sǔnshāng)
-254. đối chiếu sổ sách → 对账 (duìzhàng)
-255. Phá sản, đóng cửa → 倒闭 (dǎobì)
-256. doanh thu → 营业额 (yíngyèé)
-257. Trợ cấp, bù đắp → 补贴 (bǔtiē)
-258. Thảo luận, nghiên cứu thảo luận → 研讨 (yántǎo)
-259. chọn đề tài → 选题 (xuǎntí)
-260. ngoại khóa → 课外 (kèwài)
-261. Mùa đông giá rét → 寒冬 (hándōng)
-262. Súng → 枪 (qiāng)
-263. Sư phụ, thầy → 师父 (shīfu)
-264. Chuyển, gửi → 汇 (huì)
-265. bán lẻ → 零售 (língshòu)
-266. Công trường → 工地 (gōngdì)
-267. chủ tịch hội đồng quản trị → 董事长 (dǒngshìzhǎng)
-268. Đo lường, đo đạc → 测量 (cèliáng)
-269. Mậu dịch, thương mại → 贸易 (màoyì)
-270. chuyển khoản → 转账 (zhuǎnzhàng)
-271. Hủy bỏ, thu hồi → 撤销 (chèxiāo)
-272. Vi phạm quy định → 违规 (wéiguī)
-273. Tính đến → 截至 (jiézhì)
-274. Theo học, học tại → 就读 (jiùdú)
-275. Tài vụ, tài chính → 财务 (cáiwù)
-276. Đề tài, chủ đề → 题材 (tícái)
-277. Thêm vào, bổ sung → 添加 (tiānjiā)
-278. Chất liệu → 材质 (cáizhì)
-279. Kim loại → 金属 (jīnshǔ)
-280. công tác giáo vụ → 教务 (jiàowù)
-281. Phụ trách, quản lý → 主管 (zhǔguǎn)
-282. Quay người, xoay người → 转身 (zhuǎnshēn)
-283. Hiện còn, còn tồn tại → 现存 (xiàncún)
-284. Đào thải, loại bỏ → 淘汰 (táotài)
-285. Loạt, chuỗi → 系列 (xìliè)
-286. Hạ tuần → 下旬 (xiàxún)
-287. Hóa đơn → 发票 (fāpiào)
-288. Sau này, về sau → 往后 (wǎnghòu)
-289. trả hàng → 退货 (tuìhuò)
-290. Phân biệt, phân loại → 区分 (qūfēn)
-291. Ngày càng, càng ngày càng → 日益 (rìyì)
-292. nghiên cứu sâu → 钻研 (zuānyán)
-293. Chuyên đề → 专题 (zhuāntí)
-294. Số tiền, khoản tiền → 金额 (jīn'é)
-295. Chỉ tiêu, số suất → 名额 (míng'é)
-296. hoàn tiền → 退款 (tuìkuǎn)
-297. lạm phát → 通胀 (tōngzhàng)
-298. Chuyển nhượng → 转让 (zhuǎnràng)
-299. Phụ tá, trợ lý → 助理 (zhùlǐ)
-300. Thuộc về, trực thuộc → 属 (shǔ)
-301. Lúa nước → 水稻 (shuǐdào)
-302. Vạch, phân định → 划 (huà)
-303. Hoàn thuế → 退税 (tuìshuì)
-304. Giám định, thẩm định → 鉴定 (jiàndìng)
-305. Giới thiệu vắn tắt → 简介 (jiǎnjiè)
-306. logistics → 物流 (wùliú)
-307. Tỉ lệ, tỉ trọng → 占比 (zhànbǐ)
-308. Đặt hàng, lên đơn → 下单 (xiàdān)
-309. hậu mãi → 售后 (shòuhòu)
-310. Cấp trên → 上级 (shàngjí)
-311. Hẹn giờ, định giờ → 定时 (dìngshí)
-312. Miễn thuế → 免税 (miǎnshuì)
-313. Hài hoà, cân đối → 协调 (xiétiáo)
-314. séc → 支票 (zhīpiào)
-315. Cho dù, dù cho → 就算 (jiùsuàn)
-316. Hợp nhất, sáp nhập → 合并 (hébìng)
-317. Sau sự việc, sau đó → 事后 (shìhòu)
-318. Vận hành kinh doanh, khai thác → 运营 (yùnyíng)
-319. Phân cấp, phân loại → 分级 (fēnjí)
-320. Nguyên lý → 原理 (yuánlǐ)
-321. Ngành, nghề → 业 (yè)
-322. Tỷ trọng → 比重 (bǐzhòng)
-323. trúng thầu → 中标 (zhòngbiāo)
-324. tín chỉ → 学分 (xuéfēn)
-325. Tốc độ theo giờ, vận tốc mỗi giờ → 时速 (shísù)
-326. Cho phép, chấp thuận → 许可 (xǔkě)
-327. kiểm toán → 审计 (shěnjì)
-328. Trại hè → 夏令营 (xiàlìngyíng)
-329. Kết nối, ghép nối → 对接 (duìjiē)
-330. tăng lương → 加薪 (jiāxīn)
-331. Kiêm nhiệm, làm thêm → 兼职 (jiānzhí)
-332. Mở ra, khai sáng → 开创 (kāichuàng)
-333. giám đốc → 总监 (zǒngjiān)
-334. Lên lớp, học lên → 升学 (shēngxué)
-335. Kiểm chứng, xác minh → 验证 (yànzhèng)
-336. Đại sư, bậc thầy → 大师 (dàshī)
-337. tỷ lệ thất nghiệp → 失业率 (shīyèlǜ)
-338. Học hội, hội học thuật → 学会 (xuéhuì)
-339. thi lại → 补考 (bǔkǎo)
-340. đặt mua → 订购 (dìnggòu)
-341. Lý, lẽ phải → 理 (lǐ)
-342. Công đoạn, quy trình → 工序 (gōngxù)
-343. mức tăng → 涨幅 (zhǎngfú)
-344. học bạ, tư cách sinh viên → 学籍 (xuéjí)
-345. Di sản, tài sản thừa kế → 遗产 (yíchǎn)
-346. Phương diện, cấp độ → 层面 (céngmiàn)
-347. Nắm giữ, sở hữu → 持有 (chíyǒu)
-348. Ngày nay, hiện nay → 当今 (dāngjīn)
-349. trợ cấp học tập → 助学金 (zhùxuéjīn)
-350. Đánh giá, thẩm định → 评估 (pínggū)
-351. Dẫn dắt, chỉ huy → 率领 (shuàilǐng)
-352. Dọn dẹp, thanh lý → 清理 (qīnglǐ)
-353. Truy cứu, điều tra → 追究 (zhuījiū)
-354. Muôn nhà, mọi gia đình → 千家万户 (qiānjiāwànhù)
-355. Xác lập, thiết lập → 确立 (quèlì)
-356. Được mùa, bội thu → 丰收 (fēngshōu)
-357. hàng kém chất lượng → 次品 (cìpǐn)
-358. Học vị → 学位 (xuéwèi)
-359. Chưa bao giờ, chưa từng → 从未 (cóngwèi)
-360. Quan chức, viên chức → 官员 (guānyuán)
-361. vi phạm hợp đồng → 违约 (wéiyuē)
-362. Đơn đặt hàng → 订单 (dìngdān)
-363. Chiếm hữu, sở hữu → 占有 (zhànyǒu)
-364. Diễn tập, tập dượt → 排练 (páiliàn)
-365. Đầy đủ, hoàn toàn → 十足 (shízú)
-366. thực tập sinh → 实习生 (shíxíshēng)
-367. Kinh doanh, buôn bán → 经商 (jīngshāng)
-368. trích dẫn → 引用 (yǐnyòng)
-369. Phân công → 分工 (fēngōng)
-370. Cho vay, vay tiền → 贷款 (dàikuǎn)
-371. nộp thuế → 纳税 (nàshuì)
-372. Dự phòng, dùng dự trữ → 备用 (bèiyòng)
-373. thương mại điện tử → 电商 (diànshāng)
-374. bán buôn → 批发 (pīfā)
-375. Dùng bữa, ăn cơm → 用餐 (yòngcān)
-376. trốn học → 旷课 (kuàngkè)
-377. nhà buôn, cửa hàng → 商家 (shāngjiā)
-378. Tài sản (danh từ) → 财产 (cáichǎn) / 资产 (zīchǎn)
-379. Đột phá, vượt qua → 突破 (tūpò)
-380. Kích thước, kích cỡ → 尺寸 (chǐcùn)
-381. Kiểm tra, xét nghiệm → 检测 (jiǎncè)
-382. Mới nổi, đang lên → 新兴 (xīnxīng)
-383. Chia đợt, theo từng giai đoạn → 分期 (fēnqī)
-384. Qua lại, đi lại → 来往 (láiwǎng)
-385. toàn thời gian → 全职 (quánzhí)
-386. Rốt cuộc, cuối cùng cũng → 总算 (zǒngsuàn)
-387. Tài sản, của cải → 财物 (cáiwù)
-388. Tiền đề, điều kiện tiên quyết → 前提 (qiántí)
-389. người bán → 卖家 (màijiā)
-390. nghỉ việc → 离职 (lízhí)
-391. Bình luận, nhận xét → 评论 (pínglùn)
-392. Nhà kho, kho hàng → 仓库 (cāngkù)
-393. Cung cấp, cung ứng → 供给 (gōngjǐ)
-394. Khoa, ngành → 科 (kē)
-395. Thử thách → 考验 (kǎoyàn)
-396. Đắt đỏ, đắt tiền → 昂贵 (ángguì)
-397. Quỹ → 基金 (jījīn)
-398. Tuyển, chiêu mộ → 招 (zhāo)
-399. Sản xuất trong nước, hàng nội địa → 国产 (guóchǎn)
-400. Bố trí, sắp đặt → 布置 (bùzhì)
-401. chú thích → 注释 (zhùshì)
-402. Nhà sản xuất, nhà máy → 厂家 (chǎngjiā)
-403. Cổ phiếu → 股票 (gǔpiào)
-404. Hàng có sẵn, hàng hiện có → 现货 (xiànhuò)
-405. Hiện tại, lúc này → 当下 (dāngxià)
-406. doanh số → 销售额 (xiāoshòué)
-407. trình độ học vấn → 学历 (xuélì)
-408. Hội chợ triển lãm → 博览会 (bólǎnhuì)
-409. Môn học, môn thi → 科目 (kēmù)
-410. Hạng mục, điều khoản → 事项 (shìxiàng)
-411. Làm mẫu, thị phạm → 示范 (shìfàn)
-412. Phụ đạo, hướng dẫn → 辅导 (fǔdǎo)
-413. Sự khác biệt, chênh lệch → 差异 (chāyì)
-414. Giàu có, sung túc → 富裕 (fùyù)
-415. Bánh ú, bánh chưng → 粽子 (zòngzi)
-416. Chảy vào, đổ vào → 流入 (liúrù)
-417. Chuyên khoa → 专科 (zhuānkē)
-418. Thu mua, mua sắm → 采购 (cǎigòu)
-419. Cân nhắc, đánh giá → 衡量 (héngliáng)
-420. Phổ biến khoa học → 科普 (kēpǔ)
-421. Tệp đính kèm, phụ lục → 附件 (fùjiàn)
-422. Học vấn, kiến thức → 学问 (xuéwen)
-423. Tiền bạc, tiền tài → 金钱 (jīnqián)
-424. Hiệp hội, hội → 协会 (xiéhuì)
-425. tỷ giá hối đoái → 汇率 (huìlǜ)
-426. Phát hành → 发行 (fāxíng)
-427. Trì hoãn, kéo dài → 拖延 (tuōyán)
-428. Chăm chỉ học tập, dốc sức → 用功 (yònggōng)
-429. Kiểm nghiệm, kiểm tra → 检验 (jiǎnyàn)
-430. Thừa kế, kế thừa → 继承 (jìchéng)
-431. hạch toán → 核算 (hésuàn)
-432. Phân chia, phân định → 划分 (huàfēn)
-433. lỗ vốn → 亏本 (kuīběn)
-434. nhập hàng → 进货 (jìnhuò)
-435. Hấp thụ, tiếp thu → 吸取 (xīqǔ)
-436. Xuất ra, đầu ra → 输出 (shūchū)
-437. cổ đông → 股东 (gǔdōng)
-438. Điểm xuất phát, khởi điểm → 起点 (qǐdiǎn)
-439. Đặt trước, định trước → 预定 (yùdìng)
-440. Thu thập, sưu tầm → 搜集 (sōují)
-441. thâm hụt → 赤字 (chìzì)
-442. Quy phạm, tiêu chuẩn → 规范 (guīfàn)
-443. bài giảng điện tử → 课件 (kèjiàn)
-444. Hiệu ứng → 效应 (xiàoyìng)
-445. Giai đoạn đầu, thời kỳ trước → 前期 (qiánqī)
-446. Học viên → 学员 (xuéyuán)
-447. Nhập môn, nắm được kiến thức cơ bản → 入门 (rùmén)
-448. Các năm qua, những năm trước → 历年 (lìnián)
-449. chất lượng → 品质 (pǐnzhì)
-450. Chuyển đổi, thay đổi → 转换 (zhuǎnhuàn)
-451. Nông sản → 农产品 (nóngchǎnpǐn)
-452. Học bù, dạy bù → 补课 (bǔkè)
-453. Ủy thác, nhờ cậy → 委托 (wěituō)
-454. Thực hiện, thi hành (động từ) → 履行 (lǚxíng) / 推行 (tuīxíng)
-455. Tiền lương → 薪水 (xīnshui)
-456. tín dụng → 信贷 (xìndài)
-457. Tiết kiệm, gửi tiết kiệm → 储蓄 (chǔxù)
-458. Thực hiện, thi hành (động từ) → 履行 (lǚxíng) / 推行 (tuīxíng)
-459. cựu sinh viên → 校友 (xiàoyǒu)
-460. Bước, trình tự → 步骤 (bùzhòu)
-461. hợp đồng tương lai → 期货 (qīhuò)
-462. Tỉ lệ giá cả/chất lượng, đáng đồng tiền → 性价比 (xìngjiàbǐ)
-463. Tìm việc, xin việc → 求职 (qiúzhí)
-464. Chống, đỡ → 支 (zhī)
-465. Sát hạch, kiểm tra đánh giá → 考核 (kǎohé)
-466. Giám sát, theo dõi → 监测 (jiāncè)
-467. Bánh xe → 轮子 (lúnzi)
-468. Phó → 副 (fù)
-469. Chuyển, di chuyển → 转移 (zhuǎnyí)
-470. giá trị thị trường → 市值 (shìzhí)
+184. Dùng người, tuyển người → 用人 (yòngrén)
+185. Trung tuần → 中旬 (zhōngxún)
+186. Tụt hậu, rớt lại phía sau → 落后 (luòhòu)
+187. Công ích, lợi ích công cộng → 公益 (gōngyì)
+188. Công trường → 工地 (gōngdì)
+189. Vô cùng quan trọng, then chốt → 至关重要 (zhìguānzhòngyào)
+190. giải quyết bồi thường bảo hiểm → 理赔 (lǐpéi)
+191. Thôi, bỏ qua → 算了 (suànle)
+192. Hiếu khách → 好客 (hàokè)
+193. thặng dư → 盈余 (yíngyú)
+194. thực tập sinh → 实习生 (shíxíshēng)
+195. Lít → 升 (shēng)
+196. Vạch, phân định → 划 (huà)
+197. học bạ, tư cách sinh viên → 学籍 (xuéjí)
+198. bảo vệ quyền lợi → 维权 (wéiquán)
+199. Quy phạm, tiêu chuẩn → 规范 (guīfàn)
+200. Kiểm chứng, xác minh → 验证 (yànzhèng)
+201. Tỉ lệ giá cả/chất lượng, đáng đồng tiền → 性价比 (xìngjiàbǐ)
+202. Trang bị, phân phối → 配备 (pèibèi)
+203. Môn học, môn thi → 科目 (kēmù)
+204. Mở, thành lập → 开设 (kāishè)
+205. Lợi ích, chỗ tốt → 益处 (yìchù)
+206. Đặt hàng, lên đơn → 下单 (xiàdān)
+207. săn đầu người → 猎头 (liètóu)
+208. Cung ứng, cung cấp → 供应 (gōngyìng)
+209. Chuyên dùng, dành riêng → 专用 (zhuānyòng)
+210. chứng khoán → 证券 (zhèngquàn)
+211. thăng chức → 升职 (shēngzhí)
+212. Nhà sản xuất, hãng → 厂商 (chǎngshāng)
+213. lợi nhuận gộp → 毛利 (máolì)
+214. Hoàn thuế → 退税 (tuìshuì)
+215. Cung cấp, cung ứng → 供给 (gōngjǐ)
+216. giảm phát → 通缩 (tōngsuō)
+217. Sau này, về sau → 往后 (wǎnghòu)
+218. Tài sản (danh từ) → 财产 (cáichǎn) / 资产 (zīchǎn)
+219. Vé số, xổ số → 彩票 (cǎipiào)
+220. Yếu tố, nhân tố cốt yếu → 要素 (yàosù)
+221. Sau sự việc, sau đó → 事后 (shìhòu)
+222. Phụ trách, quản lý → 主管 (zhǔguǎn)
+223. cung cấp hàng → 供货 (gōnghuò)
+224. giá trị thị trường → 市值 (shìzhí)
+225. Tiếp đãi, chiêu đãi → 招待 (zhāodài)
+226. Trường hợp, dịp → 场合 (chǎnghé)
+227. Dự trữ, lưu trữ → 储存 (chǔcún)
+228. Hư hại, làm hỏng → 损坏 (sǔnhuài)
+229. Thảo luận, nghiên cứu thảo luận → 研讨 (yántǎo)
+230. Hiệu ứng → 效应 (xiàoyìng)
+231. Súng → 枪 (qiāng)
+232. trúng thầu → 中标 (zhòngbiāo)
+233. Ngành, nghề → 业 (yè)
+234. Hộ → 户 (hù)
+235. lãi suất → 利率 (lìlǜ)
+236. vi phạm hợp đồng → 违约 (wéiyuē)
+237. Theo học, học tại → 就读 (jiùdú)
+238. Bình luận, nhận xét → 评论 (pínglùn)
+239. Cố vấn → 顾问 (gùwèn)
+240. Ngày nay, hiện nay → 当今 (dāngjīn)
+241. Bố trí, sắp đặt → 布置 (bùzhì)
+242. Thải ra, xả thải → 排放 (páifàng)
+243. Thực hiện, thi hành (động từ) → 履行 (lǚxíng) / 推行 (tuīxíng)
+244. chủ tịch hội đồng quản trị → 董事长 (dǒngshìzhǎng)
+245. Thu mua, mua sắm → 采购 (cǎigòu)
+246. tín chỉ → 学分 (xuéfēn)
+247. doanh số → 销售额 (xiāoshòué)
+248. Chuyển nhượng → 转让 (zhuǎnràng)
+249. điều khoản → 条款 (tiáokuǎn)
+250. Tra cứu, tra hỏi → 查询 (cháxún)
+251. trốn học → 旷课 (kuàngkè)
+252. Cho dù, dù cho → 就算 (jiùsuàn)
+253. được tuyển thẳng cao học → 保研 (bǎoyán)
+254. quyết toán, thanh toán → 结算 (jiésuàn)
+255. Nhờ có, may mà → 多亏 (duōkuī)
+256. ngoại hối → 外汇 (wàihuì)
+257. Phân biệt, phân loại → 区分 (qūfēn)
+258. bán buôn → 批发 (pīfā)
+259. Đo lường, đo đạc → 测量 (cèliáng)
+260. Phân chia, phân định → 划分 (huàfēn)
+261. Trợ cấp, bù đắp → 补贴 (bǔtiē)
+262. lỗ vốn → 亏本 (kuīběn)
+263. Sản xuất ra → 产出 (chǎnchū)
+264. Bằng sáng chế, độc quyền → 专利 (zhuānlì)
+265. Thời gian, khoảng thời gian → 工夫 (gōngfu)
+266. Hiệp hội, hội → 协会 (xiéhuì)
+267. Thêm vào, bổ sung → 添加 (tiānjiā)
+268. Điểm phần trăm → 百分点 (bǎifēndiǎn)
+269. Nhân → 乘 (chéng)
+270. Tiền tệ → 货币 (huòbì)
+271. Sáng lập, thành lập (động từ) → 创办 (chuàngbàn) / 创建 (chuàngjiàn) / 创立 (chuànglì)
+272. Khiếu nại, tố cáo → 投诉 (tóusù)
+273. Cái giá, giá phải trả → 代价 (dàijià)
+274. bán lẻ → 零售 (língshòu)
+275. Bình chọn, bầu chọn → 评选 (píngxuǎn)
+276. Nhập môn, nắm được kiến thức cơ bản → 入门 (rùmén)
+277. Kiểm nghiệm, kiểm tra → 检验 (jiǎnyàn)
+278. Ít các-bon, carbon thấp → 低碳 (dītàn)
+279. tóm tắt → 摘要 (zhāiyào)
+280. Bán ra thị trường, ra mắt → 上市 (shàngshì)
+281. Phổ biến khoa học → 科普 (kēpǔ)
+282. Chủ trì, đăng cai → 主办 (zhǔbàn)
+283. Diễn đàn → 论坛 (lùntán)
+284. Học hội, hội học thuật → 学会 (xuéhuì)
+285. Khoan, đục → 钻 (zuān)
+286. Sát hạch, kiểm tra đánh giá → 考核 (kǎohé)
+287. Sáng lập, thành lập (động từ) → 创办 (chuàngbàn) / 创建 (chuàngjiàn) / 创立 (chuànglì)
+288. Dùng chung, thông dụng → 通用 (tōngyòng)
+289. Mililít → 毫升 (háoshēng)
+290. hàng kém chất lượng → 次品 (cìpǐn)
+291. Tiết kiệm, gửi tiết kiệm → 储蓄 (chǔxù)
+292. nội quy trường → 校规 (xiàoguī)
+293. Tổng cộng (động từ) → 共计 (gòngjì) / 总计 (zǒngjì)
+294. Tệp đính kèm, phụ lục → 附件 (fùjiàn)
+295. thực hiện hợp đồng → 履约 (lǚyuē)
+296. Nhà sản xuất, nhà máy → 厂家 (chǎngjiā)
+297. Chuyên đề → 专题 (zhuāntí)
+298. Đi đầu, dẫn đầu → 率先 (shuàixiān)
+299. Cầu xin, nhờ → 求 (qiú)
+300. xuất hàng → 出货 (chūhuò)
+301. Công việc, sự vụ → 事务 (shìwù)
+302. toàn thời gian → 全职 (quánzhí)
+303. đổi hàng → 换货 (huànhuò)
+304. Bắt buộc → 必修 (bìxiū)
+305. Bánh ú, bánh chưng → 粽子 (zòngzi)
+306. giao hàng → 配送 (pèisòng)
+307. cắt giảm nhân sự → 裁员 (cáiyuán)
+308. Đẳng cấp, cấp bậc → 等级 (děngjí)
+309. trợ cấp học tập → 助学金 (zhùxuéjīn)
+310. Gọi là, được gọi là → 称作 (chēngzuò)
+311. Cổ phiếu → 股票 (gǔpiào)
+312. Phương vị, phương hướng → 方位 (fāngwèi)
+313. Thuộc về, trực thuộc → 属 (shǔ)
+314. Chuyển, di chuyển → 转移 (zhuǎnyí)
+315. Nhãn hiệu, thương hiệu → 商标 (shāngbiāo)
+316. Người hướng dẫn, giáo viên hướng dẫn → 导师 (dǎoshī)
+317. Thu mua → 收购 (shōugòu)
+318. Mậu dịch, thương mại → 贸易 (màoyì)
+319. Thảo luận, nghiên cứu → 探讨 (tàntǎo)
+320. Đồ đệ, học trò → 徒弟 (túdì)
+321. thâm hụt → 赤字 (chìzì)
+322. Trưng cầu, xin → 征求 (zhēngqiú)
+323. Tìm việc, xin việc → 求职 (qiúzhí)
+324. Bồi thường, đền bù (động từ) → 补偿 (bǔcháng) / 赔偿 (péicháng)
+325. Kết nối, ghép nối → 对接 (duìjiē)
+326. Được coi là, xem như là → 算是 (suànshì)
+327. Đặt trước, định trước → 预定 (yùdìng)
+328. lưu kho → 仓储 (cāngchǔ)
+329. đặt hàng → 订货 (dìnghuò)
+330. Tiền lãi, lãi suất → 利息 (lìxī)
+331. nhà buôn, cửa hàng → 商家 (shāngjiā)
+332. trái phiếu → 债券 (zhàiquàn)
+333. Làm nghề, hành nghề → 从业 (cóngyè)
+334. Của cải, tài sản → 财富 (cáifù)
+335. chuyển khoản → 转账 (zhuǎnzhàng)
+336. bài giảng điện tử → 课件 (kèjiàn)
+337. thành viên hội đồng quản trị → 董事 (dǒngshì)
+338. Thượng tuần, mười ngày đầu tháng → 上旬 (shàngxún)
+339. Chức vụ, nhiệm vụ → 职务 (zhíwù)
+340. Hài hoà, cân đối → 协调 (xiétiáo)
+341. Suy đoán, phỏng đoán → 推测 (tuīcè)
+342. Trực ban, trực ca → 值班 (zhíbān)
+343. chọn môn học → 选课 (xuǎnkè)
+344. Số tiền, khoản tiền → 金额 (jīn'é)
+345. Hạng mục, điều khoản → 事项 (shìxiàng)
+346. Sáng lập, thành lập (động từ) → 创办 (chuàngbàn) / 创建 (chuàngjiàn) / 创立 (chuànglì)
+347. Hủy bỏ, thu hồi → 撤销 (chèxiāo)
+348. bảo vệ đề cương → 开题 (kāití)
+349. Chuyển, gửi → 汇 (huì)
+350. Kiểm tra, xét nghiệm → 检测 (jiǎncè)
+351. đạt, qua môn → 及格 (jígé)
+352. mức tăng → 涨幅 (zhǎngfú)
+353. giám đốc → 总监 (zǒngjiān)
+354. Hợp nhất, sáp nhập → 合并 (hébìng)
+355. Giàu có, sung túc → 富裕 (fùyù)
+356. séc → 支票 (zhīpiào)
+357. Mở rộng, phát triển → 扩展 (kuòzhǎn)
+358. Tiệc, yến tiệc → 宴会 (yànhuì)
+359. Ưu tiên → 优先 (yōuxiān)
+360. Tài sản, của cải → 财物 (cáiwù)
+361. Kích thước, kích cỡ → 尺寸 (chǐcùn)
+362. Chảy vào, đổ vào → 流入 (liúrù)
+363. Thực chất, bản chất → 实质 (shízhì)
+364. Dạy bảo, răn dạy → 教训 (jiàoxùn)
+365. hạch toán → 核算 (hésuàn)
+366. Chuyên tâm, tập trung → 专注 (zhuānzhù)
+367. dự thầu → 投标 (tóubiāo)
+368. Cao cấp, bậc cao → 高等 (gāoděng)
+369. Hội chợ triển lãm → 博览会 (bólǎnhuì)
+370. Dự phòng, dùng dự trữ → 备用 (bèiyòng)
+371. có lãi → 盈利 (yínglì)
+372. chú thích → 注释 (zhùshì)
+373. Kiêm nhiệm, làm thêm → 兼职 (jiānzhí)
+374. Nhắc nhở, gợi ý → 提示 (tíshì)
+375. Nhờ giúp đỡ, cầu viện → 求助 (qiúzhù)
+376. Nguyên lý → 原理 (yuánlǐ)
+377. Tổn thương, làm hại → 损伤 (sǔnshāng)
+378. Chi, chi tiêu → 支出 (zhīchū)
+379. Đề tài, vấn đề → 课题 (kètí)
+380. Bước, trình tự → 步骤 (bùzhòu)
+381. Nắm giữ, sở hữu → 持有 (chíyǒu)
+382. Giám sát, theo dõi → 监测 (jiāncè)
+383. Bán chạy → 畅销 (chàngxiāo)
+384. Mở ra, khai sáng → 开创 (kāichuàng)
+385. Nơi sản xuất, xuất xứ → 产地 (chǎndì)
+386. Quay, xoay → 转 (zhuàn)
+387. Sư phụ, thầy → 师父 (shīfu)
+388. Được mùa, bội thu → 丰收 (fēngshōu)
+389. Qua lại, đi lại → 来往 (láiwǎng)
+390. Gợi mở, chỉ dẫn → 启示 (qǐshì)
+391. người bán → 卖家 (màijiā)
+392. Lý, lẽ phải → 理 (lǐ)
+393. hậu mãi → 售后 (shòuhòu)
+394. Sạch, sạch sẽ → 净 (jìng)
+395. Chia đợt, theo từng giai đoạn → 分期 (fēnqī)
+396. Dung hợp, hòa nhập → 融合 (rónghé)
+397. Đảm nhận tổ chức, đứng ra tổ chức → 承办 (chéngbàn)
+398. Tuyển dụng, nhận vào làm → 录用 (lùyòng)
+399. Hấp thụ, tiếp thu → 吸取 (xīqǔ)
+400. Quản lý, cai trị → 治理 (zhìlǐ)
+401. Xác lập, thiết lập → 确立 (quèlì)
+402. Huy chương vàng → 金牌 (jīnpái)
+403. Phân cấp, phân loại → 分级 (fēnjí)
+404. Những năm trước, các năm trước → 往年 (wǎngnián)
+405. thi cao học → 考研 (kǎoyán)
+406. Tiền bạc, tiền tài → 金钱 (jīnqián)
+407. Tầng lớp, cấp độ → 层次 (céngcì)
+408. Mới nổi, đang lên → 新兴 (xīnxīng)
+409. Đơn đặt hàng → 订单 (dìngdān)
+410. Bàn luận, bàn tán → 谈论 (tánlùn)
+411. Phát, cấp phát → 发放 (fāfàng)
+412. Rèn đúc → 打造 (dǎzào)
+413. Chức trách, trách nhiệm → 职责 (zhízé)
+414. Học vấn, kiến thức → 学问 (xuéwen)
+415. Tính đến → 截至 (jiézhì)
+416. Hiện còn, còn tồn tại → 现存 (xiàncún)
+417. trượt môn → 挂科 (guàkē)
+418. mức giảm → 跌幅 (diēfú)
+419. Phá sản, đóng cửa → 倒闭 (dǎobì)
+420. tỷ lệ thất nghiệp → 失业率 (shīyèlǜ)
+421. Lên kế hoạch, trù tính → 策划 (cèhuà)
+422. Học tự chọn, chọn học → 选修 (xuǎnxiū)
+423. Đương đại → 当代 (dāngdài)
+424. Giám định, thẩm định → 鉴定 (jiàndìng)
+425. Tuyển, chiêu mộ → 招 (zhāo)
+426. Phương diện, cấp độ → 层面 (céngmiàn)
+427. Va đập, đánh vào → 冲击 (chōngjī)
+428. Đột phá, vượt qua → 突破 (tūpò)
+429. Giá nhà → 房价 (fángjià)
+430. Đồng bộ, hoàn chỉnh → 配套 (pèitào)
+431. Ngày càng, càng ngày càng → 日益 (rìyì)
+432. thuế suất → 税率 (shuìlǜ)
+433. giáo án → 教案 (jiàoàn)
+434. Cửa hàng, cửa tiệm → 店铺 (diànpù)
+435. hoàn tiền → 退款 (tuìkuǎn)
+436. Thị trường chứng khoán → 股市 (gǔshì)
+437. kiểm tra chất lượng → 质检 (zhìjiǎn)
+438. Nhà kho, kho hàng → 仓库 (cāngkù)
+439. Hội kiến, gặp mặt → 会见 (huìjiàn)
+440. Sản xuất trong nước, hàng nội địa → 国产 (guóchǎn)
+441. Kim loại → 金属 (jīnshǔ)
+442. hợp đồng tương lai → 期货 (qīhuò)
+443. sổ tiết kiệm → 存折 (cúnzhé)
+444. Tham khảo, học hỏi → 借鉴 (jièjiàn)
+445. Hạ tuần → 下旬 (xiàxún)
+446. Tiền lương → 薪水 (xīnshui)
+447. Kinh doanh, buôn bán → 经商 (jīngshāng)
+448. nộp thuế → 纳税 (nàshuì)
+449. Tỉ lệ, suất → 率 (lǜ)
+450. Tỷ trọng → 比重 (bǐzhòng)
+451. lượng khách → 客流 (kèliú)
+452. Bánh xe → 轮子 (lúnzi)
+453. hủy hợp đồng (động từ) → 毁约 (huǐyuē) / 解约 (jiěyuē)
+454. Ủy thác, nhờ cậy → 委托 (wěituō)
+455. Đề tài, chủ đề → 题材 (tícái)
+456. Tỉ lệ, tỉ trọng → 占比 (zhànbǐ)
+457. Chào hàng, tiếp thị → 推销 (tuīxiāo)
+458. Quy hoạch, kế hoạch → 规划 (guīhuà)
+459. Học viên → 学员 (xuéyuán)
+460. hủy hợp đồng (động từ) → 毁约 (huǐyuē) / 解约 (jiěyuē)
+461. Sau này, mai sau → 日后 (rìhòu)
+462. Tư bản, vốn → 资本 (zīběn)
+463. Trang bị → 装备 (zhuāngbèi)
+464. Tập đoàn, nhóm → 集团 (jítuán)
+465. Bách hóa, hàng bách hóa → 百货 (bǎihuò)
+466. Quản lý tài chính, quản lý tiền bạc → 理财 (lǐcái)
+467. lạm phát → 通胀 (tōngzhàng)
+468. Rút → 提取 (tíqǔ)
+469. Tuyển, thu nhận → 招收 (zhāoshōu)
+470. Quyên góp tiền → 捐款 (juānkuǎn)
 
 ## Bài 6. Đánh dấu thanh điệu cho pinyin (chú ý biến điệu của 一 và 不 khi cần).
 
-1. shenji → shěnjì (审计)
-2. hesuan → hésuàn (核算)
-3. qidian → qǐdiǎn (起点)
-4. tianjia → tiānjiā (添加)
-5. ditan → dītàn (低碳)
-6. shouyi → shōuyì (收益)
-7. jituan → jítuán (集团)
-8. tupo → tūpò (突破)
-9. zongli → zǒnglǐ (总理)
-10. fengong → fēngōng (分工)
-11. xiaogui → xiàoguī (校规)
-12. guanyuan → guānyuán (官员)
-13. chengzuo → chēngzuò (称作)
-14. zhipiao → zhīpiào (支票)
-15. xilie → xìliè (系列)
-16. dianpu → diànpù (店铺)
-17. juankuan → juānkuǎn (捐款)
-18. bixiu → bìxiū (必修)
-19. peichang → péicháng (赔偿)
-20. jicheng → jìchéng (继承)
-21. ticai → tícái (题材)
-22. lizhi → lízhí (离职)
-23. xuehui → xuéhuì (学会)
-24. shangxun → shàngxún (上旬)
-25. kuangke → kuàngkè (旷课)
-26. tuice → tuīcè (推测)
-27. bizhong → bǐzhòng (比重)
-28. changjia → chǎngjiā (厂家)
-29. xietiao → xiétiáo (协调)
-30. gaizao → gǎizào (改造)
-31. zhaiyao → zhāiyào (摘要)
-32. zhiyuan → zhíyuán (职员)
-33. jiaxin → jiāxīn (加薪)
-34. guwen → gùwèn (顾问)
-35. xindai → xìndài (信贷)
-36. lipei → lǐpéi (理赔)
-37. yuliao → yùliào (预料)
-38. chuangjian → chuàngjiàn (创建)
-39. fenji → fēnjí (分级)
-40. zhuanzhang → zhuǎnzhàng (转账)
-41. zhouqi → zhōuqī (周期)
-42. hebing → hébìng (合并)
-43. xiancun → xiàncún (现存)
-44. congye → cóngyè (从业)
-45. laiwang → láiwǎng (来往)
-46. tiaokuan → tiáokuǎn (条款)
-47. caiwu → cáiwù (财物)
-48. kufang → kùfáng (库房)
-49. yongren → yòngrén (用人)
-50. zhuban → zhǔbàn (主办)
-51. zhili → zhìlǐ (治理)
-52. xuyue → xùyuē (续约)
-53. pingxuan → píngxuǎn (评选)
-54. shuaixian → shuàixiān (率先)
-55. lixi → lìxī (利息)
-56. shuailing → shuàilǐng (率领)
-57. nianzhong → niánzhōng (年终)
-58. yunying → yùnyíng (运营)
-59. dingdan → dìngdān (订单)
-60. jinrong → jīnróng (金融)
+1. chicun → chǐcùn (尺寸)
+2. shuiwu → shuìwù (税务)
+3. jiudu → jiùdú (就读)
+4. lingshou → língshòu (零售)
+5. cehua → cèhuà (策划)
+6. zhaoshou → zhāoshōu (招收)
+7. gupiao → gǔpiào (股票)
+8. pinglun → pínglùn (评论)
+9. gaizao → gǎizào (改造)
+10. chandi → chǎndì (产地)
+11. qiuzhu → qiúzhù (求助)
+12. caiwu → cáiwù (财务)
+13. tousu → tóusù (投诉)
+14. guifan → guīfàn (规范)
+15. pochan → pòchǎn (破产)
+16. zhili → zhìlǐ (治理)
+17. shisu → shísù (时速)
+18. gongji → gòngjì (共计)
+19. xilie → xìliè (系列)
+20. hesuan → hésuàn (核算)
+21. rongliang → róngliàng (容量)
+22. chuxu → chǔxù (储蓄)
+23. mishu → mìshū (秘书)
+24. zhuanli → zhuānlì (专利)
+25. bifang → bǐfang (比方)
+26. fengong → fēngōng (分工)
+27. buzhi → bùzhì (布置)
+28. tuixiao → tuīxiāo (推销)
+29. xueyuan → xuéyuán (学员)
+30. huikuan → huìkuǎn (汇款)
+31. zhengqiu → zhēngqiú (征求)
+32. zhanyou → zhànyǒu (占有)
+33. zhixu → zhìxù (秩序)
+34. cangchu → cāngchǔ (仓储)
+35. yongcan → yòngcān (用餐)
+36. changxiao → chàngxiāo (畅销)
+37. shizhi → shìzhí (市值)
+38. weiquan → wéiquán (维权)
+39. jiaxin → jiāxīn (加薪)
+40. qiuzhi → qiúzhí (求职)
+41. jiejian → jièjiàn (借鉴)
+42. caizhi → cáizhì (材质)
+43. gongdi → gōngdì (工地)
+44. daka → dǎkǎ (打卡)
+45. jicheng → jìchéng (继承)
+46. chexiao → chèxiāo (撤销)
+47. sunhuai → sǔnhuài (损坏)
+48. qudai → qǔdài (取代)
+49. gongxu → gōngxù (工序)
+50. tongyong → tōngyòng (通用)
+51. maijia → mǎijiā (买家)
+52. jinzi → jīnzi (金子)
+53. caiwu → cáiwù (财物)
+54. zhichu → zhīchū (支出)
+55. dashi → dàshī (大师)
+56. jianding → jiàndìng (鉴定)
+57. pailian → páiliàn (排练)
+58. shiwu → shìwù (事务)
+59. fenji → fēnjí (分级)
+60. zhiding → zhǐdìng (指定)
 
 ## Bài 7. Nối từ ở cột trái với nghĩa đúng ở cột phải (viết chữ cái tương ứng).
 
-**Nhóm 1:** 1 → G · 2 → F · 3 → E · 4 → A · 5 → H · 6 → J · 7 → C · 8 → D · 9 → B · 10 → I
+**Nhóm 1:** 1 → D · 2 → J · 3 → C · 4 → B · 5 → A · 6 → F · 7 → E · 8 → H · 9 → G · 10 → I
 
-**Nhóm 2:** 1 → J · 2 → C · 3 → H · 4 → E · 5 → G · 6 → A · 7 → I · 8 → D · 9 → B · 10 → F
+**Nhóm 2:** 1 → B · 2 → I · 3 → H · 4 → E · 5 → D · 6 → F · 7 → J · 8 → C · 9 → A · 10 → G
 
-**Nhóm 3:** 1 → H · 2 → E · 3 → I · 4 → F · 5 → A · 6 → G · 7 → B · 8 → D · 9 → C · 10 → J
+**Nhóm 3:** 1 → F · 2 → A · 3 → I · 4 → G · 5 → H · 6 → D · 7 → J · 8 → C · 9 → B · 10 → E
 
-**Nhóm 4:** 1 → I · 2 → D · 3 → E · 4 → C · 5 → F · 6 → B · 7 → G · 8 → A · 9 → J · 10 → H
+**Nhóm 4:** 1 → D · 2 → B · 3 → H · 4 → C · 5 → I · 6 → F · 7 → J · 8 → G · 9 → A · 10 → E
 
-**Nhóm 5:** 1 → G · 2 → I · 3 → F · 4 → C · 5 → J · 6 → H · 7 → B · 8 → A · 9 → D · 10 → E
+**Nhóm 5:** 1 → C · 2 → J · 3 → B · 4 → I · 5 → E · 6 → F · 7 → A · 8 → D · 9 → H · 10 → G
 
-**Nhóm 6:** 1 → A · 2 → B · 3 → C · 4 → E · 5 → I · 6 → D · 7 → H · 8 → J · 9 → F · 10 → G
+**Nhóm 6:** 1 → E · 2 → A · 3 → H · 4 → F · 5 → C · 6 → B · 7 → J · 8 → D · 9 → G · 10 → I
 
-**Nhóm 7:** 1 → D · 2 → C · 3 → B · 4 → J · 5 → A · 6 → E · 7 → F · 8 → G · 9 → H · 10 → I
+**Nhóm 7:** 1 → J · 2 → E · 3 → C · 4 → D · 5 → I · 6 → B · 7 → A · 8 → H · 9 → G · 10 → F
 
-**Nhóm 8:** 1 → A · 2 → C · 3 → D · 4 → B · 5 → E · 6 → J · 7 → I · 8 → G · 9 → F · 10 → H
+**Nhóm 8:** 1 → E · 2 → I · 3 → B · 4 → D · 5 → J · 6 → G · 7 → A · 8 → H · 9 → F · 10 → C
 
-**Nhóm 9:** 1 → B · 2 → I · 3 → F · 4 → C · 5 → J · 6 → A · 7 → H · 8 → D · 9 → G · 10 → E
+**Nhóm 9:** 1 → I · 2 → D · 3 → H · 4 → F · 5 → G · 6 → J · 7 → B · 8 → E · 9 → C · 10 → A
 
-**Nhóm 10:** 1 → F · 2 → I · 3 → D · 4 → A · 5 → H · 6 → G · 7 → J · 8 → C · 9 → E · 10 → B
+**Nhóm 10:** 1 → F · 2 → G · 3 → J · 4 → H · 5 → E · 6 → I · 7 → A · 8 → D · 9 → C · 10 → B
 
-**Nhóm 11:** 1 → H · 2 → I · 3 → A · 4 → G · 5 → F · 6 → J · 7 → B · 8 → D · 9 → C · 10 → E
+**Nhóm 11:** 1 → H · 2 → G · 3 → A · 4 → E · 5 → I · 6 → C · 7 → B · 8 → D · 9 → J · 10 → F
 
-**Nhóm 12:** 1 → I · 2 → E · 3 → D · 4 → A · 5 → B · 6 → G · 7 → F · 8 → H · 9 → J · 10 → C
+**Nhóm 12:** 1 → H · 2 → D · 3 → B · 4 → F · 5 → C · 6 → E · 7 → I · 8 → G · 9 → A · 10 → J
 
-**Nhóm 13:** 1 → H · 2 → I · 3 → D · 4 → A · 5 → G · 6 → B · 7 → C · 8 → F · 9 → E · 10 → J
+**Nhóm 13:** 1 → B · 2 → C · 3 → H · 4 → G · 5 → J · 6 → F · 7 → E · 8 → A · 9 → I · 10 → D
 
-**Nhóm 14:** 1 → H · 2 → G · 3 → B · 4 → I · 5 → J · 6 → E · 7 → D · 8 → C · 9 → F · 10 → A
+**Nhóm 14:** 1 → H · 2 → E · 3 → I · 4 → B · 5 → G · 6 → J · 7 → A · 8 → C · 9 → F · 10 → D
 
-**Nhóm 15:** 1 → G · 2 → B · 3 → H · 4 → D · 5 → A · 6 → C · 7 → E · 8 → J · 9 → F · 10 → I
+**Nhóm 15:** 1 → I · 2 → H · 3 → A · 4 → J · 5 → C · 6 → B · 7 → G · 8 → E · 9 → D · 10 → F
 
-**Nhóm 16:** 1 → H · 2 → E · 3 → I · 4 → D · 5 → B · 6 → G · 7 → F · 8 → A · 9 → C · 10 → J
+**Nhóm 16:** 1 → G · 2 → H · 3 → E · 4 → F · 5 → J · 6 → D · 7 → C · 8 → I · 9 → B · 10 → A
 
-**Nhóm 17:** 1 → D · 2 → C · 3 → H · 4 → B · 5 → I · 6 → J · 7 → E · 8 → G · 9 → A · 10 → F
+**Nhóm 17:** 1 → C · 2 → E · 3 → J · 4 → A · 5 → F · 6 → H · 7 → D · 8 → I · 9 → B · 10 → G
 
-**Nhóm 18:** 1 → I · 2 → G · 3 → B · 4 → F · 5 → H · 6 → A · 7 → C · 8 → D · 9 → E · 10 → J
+**Nhóm 18:** 1 → B · 2 → I · 3 → C · 4 → A · 5 → E · 6 → J · 7 → D · 8 → H · 9 → F · 10 → G
 
-**Nhóm 19:** 1 → I · 2 → B · 3 → F · 4 → G · 5 → A · 6 → J · 7 → D · 8 → C · 9 → E · 10 → H
+**Nhóm 19:** 1 → A · 2 → C · 3 → G · 4 → F · 5 → H · 6 → J · 7 → E · 8 → B · 9 → I · 10 → D
 
-**Nhóm 20:** 1 → F · 2 → C · 3 → J · 4 → G · 5 → D · 6 → B · 7 → A · 8 → E · 9 → H · 10 → I
+**Nhóm 20:** 1 → A · 2 → G · 3 → D · 4 → J · 5 → B · 6 → F · 7 → C · 8 → H · 9 → I · 10 → E
 
-**Nhóm 21:** 1 → C · 2 → J · 3 → I · 4 → F · 5 → G · 6 → H · 7 → E · 8 → D · 9 → A · 10 → B
+**Nhóm 21:** 1 → H · 2 → A · 3 → B · 4 → E · 5 → D · 6 → J · 7 → I · 8 → C · 9 → F · 10 → G
 
-**Nhóm 22:** 1 → I · 2 → H · 3 → B · 4 → G · 5 → A · 6 → J · 7 → F · 8 → C · 9 → E · 10 → D
+**Nhóm 22:** 1 → B · 2 → F · 3 → C · 4 → J · 5 → G · 6 → A · 7 → E · 8 → H · 9 → D · 10 → I
 
-**Nhóm 23:** 1 → I · 2 → G · 3 → J · 4 → F · 5 → H · 6 → A · 7 → C · 8 → B · 9 → E · 10 → D
+**Nhóm 23:** 1 → E · 2 → J · 3 → G · 4 → A · 5 → H · 6 → B · 7 → I · 8 → D · 9 → F · 10 → C
 
-**Nhóm 24:** 1 → E · 2 → A · 3 → B · 4 → G · 5 → H · 6 → D · 7 → F · 8 → I · 9 → C · 10 → J
+**Nhóm 24:** 1 → E · 2 → G · 3 → H · 4 → F · 5 → A · 6 → D · 7 → I · 8 → B · 9 → J · 10 → C
 
 ## Bài 8. Chọn từ khác loại với các từ còn lại (khoanh tròn), giải thích ngắn gọn.
 
-1. **D** (层面) — 层面 là danh từ, ba từ còn lại là động từ
-2. **A** (副) — 副 là tính từ, ba từ còn lại là danh từ
-3. **A** (订单) — 订单 là danh từ, ba từ còn lại là tính từ
-4. **B** (昂贵) — 昂贵 là tính từ, ba từ còn lại là danh từ
-5. **A** (借鉴) — 借鉴 là động từ, ba từ còn lại là tính từ
-6. **C** (余额) — 余额 là danh từ, ba từ còn lại là tính từ
-7. **A** (国产) — 国产 là tính từ, ba từ còn lại là động từ
-8. **A** (高等) — 高等 là tính từ, ba từ còn lại là danh từ
-9. **B** (发票) — 发票 là danh từ, ba từ còn lại là động từ
-10. **A** (大师) — 大师 là danh từ, ba từ còn lại là tính từ
-11. **B** (论坛) — 论坛 là danh từ, ba từ còn lại là động từ
-12. **D** (层次) — 层次 là danh từ, ba từ còn lại là tính từ
-13. **A** (分级) — 分级 là động từ, ba từ còn lại là danh từ
-14. **A** (要点) — 要点 là danh từ, ba từ còn lại là tính từ
-15. **A** (代理) — 代理 là động từ, ba từ còn lại là danh từ
-16. **C** (率领) — 率领 là động từ, ba từ còn lại là danh từ
-17. **D** (扩展) — 扩展 là động từ, ba từ còn lại là danh từ
-18. **B** (支) — 支 là động từ, ba từ còn lại là tính từ
-19. **C** (淘汰) — 淘汰 là động từ, ba từ còn lại là tính từ
-20. **A** (农产品) — 农产品 là danh từ, ba từ còn lại là động từ
-21. **D** (代理) — 代理 là động từ, ba từ còn lại là tính từ
-22. **B** (补偿) — 补偿 là động từ, ba từ còn lại là danh từ
-23. **C** (探讨) — 探讨 là động từ, ba từ còn lại là danh từ
-24. **A** (损坏) — 损坏 là động từ, ba từ còn lại là danh từ
-25. **A** (副) — 副 là tính từ, ba từ còn lại là động từ
-26. **A** (必修) — 必修 là tính từ, ba từ còn lại là động từ
-27. **D** (求职) — 求职 là động từ, ba từ còn lại là danh từ
-28. **A** (划分) — 划分 là động từ, ba từ còn lại là tính từ
-29. **A** (金融) — 金融 là danh từ, ba từ còn lại là tính từ
-30. **A** (严寒) — 严寒 là tính từ, ba từ còn lại là danh từ
+1. **A** (预定) — 预定 là động từ, ba từ còn lại là tính từ
+2. **D** (总裁) — 总裁 là danh từ, ba từ còn lại là tính từ
+3. **C** (上旬) — 上旬 là danh từ, ba từ còn lại là động từ
+4. **C** (比重) — 比重 là danh từ, ba từ còn lại là động từ
+5. **C** (就读) — 就读 là động từ, ba từ còn lại là tính từ
+6. **C** (银) — 银 là danh từ, ba từ còn lại là động từ
+7. **D** (汇) — 汇 là động từ, ba từ còn lại là danh từ
+8. **A** (征求) — 征求 là động từ, ba từ còn lại là tính từ
+9. **C** (概率) — 概率 là danh từ, ba từ còn lại là tính từ
+10. **A** (委托) — 委托 là động từ, ba từ còn lại là tính từ
+11. **C** (资产) — 资产 là danh từ, ba từ còn lại là tính từ
+12. **A** (严寒) — 严寒 là tính từ, ba từ còn lại là động từ
+13. **D** (专注) — 专注 là tính từ, ba từ còn lại là danh từ
+14. **C** (赔偿) — 赔偿 là động từ, ba từ còn lại là danh từ
+15. **B** (学位) — 学位 là danh từ, ba từ còn lại là động từ
+16. **C** (免税) — 免税 là động từ, ba từ còn lại là danh từ
+17. **B** (水稻) — 水稻 là danh từ, ba từ còn lại là động từ
+18. **C** (配套) — 配套 là động từ, ba từ còn lại là tính từ
+19. **C** (布置) — 布置 là động từ, ba từ còn lại là danh từ
+20. **D** (师父) — 师父 là danh từ, ba từ còn lại là tính từ
+21. **D** (博览会) — 博览会 là danh từ, ba từ còn lại là tính từ
+22. **C** (履行) — 履行 là động từ, ba từ còn lại là tính từ
+23. **A** (供应) — 供应 là động từ, ba từ còn lại là danh từ
+24. **C** (财务) — 财务 là danh từ, ba từ còn lại là tính từ
+25. **D** (严寒) — 严寒 là tính từ, ba từ còn lại là động từ
+26. **B** (储存) — 储存 là động từ, ba từ còn lại là danh từ
+27. **D** (昂贵) — 昂贵 là tính từ, ba từ còn lại là danh từ
+28. **B** (考察) — 考察 là động từ, ba từ còn lại là tính từ
+29. **A** (宴会) — 宴会 là danh từ, ba từ còn lại là động từ
+30. **B** (对接) — 对接 là động từ, ba từ còn lại là tính từ
 
 ## Bài 9. Xếp các từ sau vào đúng cột từ loại (danh từ / động từ / tính từ / phó từ – từ khác).
 
 **Danh sách 1**
-- **Danh từ:** 益处、轮子、协会、卖家、题材、课件、实证、选题
-- **Động từ:** 及格、策划、输出、示范、区分、质检、加薪、配送
-- **Tính từ:** 十足、单纯、贵重、高等、昂贵
-- **Phó từ / khác:** 就算、总算、业
+- **Danh từ:** 官员、关税、寒冬、学员、前提、教务、存折、事务
+- **Động từ:** 补偿、投票、冲击、占有、降薪、发放、退款、开创
+- **Tính từ:** 严寒、低碳、副、单调、十足
+- **Phó từ / khác:** 千家万户、户、毫升
 
 **Danh sách 2**
-- **Danh từ:** 专题、厂商、股市、秘书、专科、专利、原理、夏令营
-- **Động từ:** 治理、丰收、补偿、预定、零售、炒股、混合、取款
-- **Tính từ:** 严寒、一系列、必修、高等、贵重
-- **Phó từ / khác:** 至关重要、率先、毫升
+- **Danh từ:** 周期、起点、专利、博览会、金属、助学金、店铺、职员
+- **Động từ:** 中断、引导、排放、收藏、赔偿、用餐、共计、亏损
+- **Tính từ:** 贵重、低碳、新兴、严寒、单纯
+- **Phó từ / khác:** 千家万户、率、率先
 
 **Danh sách 3**
-- **Danh từ:** 科目、利息、卖家、当今、集团、概率、董事、现货
-- **Động từ:** 改造、划、招收、储存、订购、突破、值班、钻研
-- **Tính từ:** 新兴、单纯、高等、好客、低碳
-- **Phó từ / khác:** 业、率、千家万户
+- **Danh từ:** 实质、徒弟、关税、会计、客流、营业额、商标、权力
+- **Động từ:** 转身、解约、赔偿、通用、就读、冲击、属、优先
+- **Tính từ:** 必修、国产、副、贵重、一系列
+- **Phó từ / khác:** 业、千家万户、率
 
 # PHẦN C2. ÔN TẬP TỪ VỰNG HSK 1 – HSK 5 – LỜI GIẢI
 
 ## Bài 10. Viết pinyin và nghĩa tiếng Việt của các từ HSK 1 sau.
 
-1. 洗手间 → xǐshǒujiān — nhà vệ sinh
-2. 电视 → diànshì — ti vi, vô tuyến
-3. 常 → cháng — thường, thường xuyên
-4. 干净 → gānjìng — sạch sẽ, gọn gàng
-5. 日 → rì — ngày
-6. 桌子 → zhuōzi — bàn
-7. 累 → lèi — mệt
-8. 关上 → guānshang — đóng lại, tắt
-9. 回到 → huídào — trở về, quay lại
-10. 忙 → máng — bận
-11. 上网 → shàngwǎng — lên mạng, lướt mạng
-12. 今年 → jīnnián — năm nay
-13. 后天 → hòutiān — ngày kia
-14. 马上 → mǎshàng — ngay lập tức
-15. 门 → mén — cửa, cánh cửa
+1. 床 → chuáng — giường
+2. 下次 → xiàcì — lần sau, lần tới
+3. 时候 → shíhou — lúc, khi
+4. 再 → zài — lại, nữa
+5. 月 → yuè — tháng
+6. 午饭 → wǔfàn — bữa trưa
+7. 洗手间 → xǐshǒujiān — nhà vệ sinh
+8. 放假 → fàngjià — nghỉ, nghỉ định kỳ
+9. 时间 → shíjiān — thời gian
+10. 就 → jiù — thì, liền
+11. 后天 → hòutiān — ngày kia
+12. 打电话 → dǎdiànhuà — gọi điện thoại
+13. 半 → bàn — một nửa
+14. 星期 → xīngqī — tuần lễ, thứ
+15. 干净 → gānjìng — sạch sẽ, gọn gàng
 16. 电脑 → diànnǎo — máy tính
-17. 星期日 → xīngqīrì — chủ nhật
-18. 电话 → diànhuà — điện thoại, cuộc điện thoại
-19. 晚上 → wǎnshang — buổi tối
-20. 事 → shì — việc, chuyện
-21. 在家 → zàijiā — ở nhà
-22. 下午 → xiàwǔ — buổi chiều
-23. 差 → chà — thiếu, kém
-24. 干什么 → gànshénme — làm gì, tại sao
-25. 下班 → xiàbān — tan làm
-26. 号 → hào — số thứ tự, số ngày
-27. 房间 → fángjiān — căn phòng, buồng
-28. 睡觉 → shuìjiào — ngủ, đi ngủ
-29. 床 → chuáng — giường
-30. 半 → bàn — một nửa
+17. 昨天 → zuótiān — hôm qua
+18. 早饭 → zǎofàn — bữa sáng
+19. 一会儿 → yíhuìr — một lúc, lát nữa
+20. 下班 → xiàbān — tan làm
+21. 电 → diàn — điện, pin
+22. 干什么 → gànshénme — làm gì, tại sao
+23. 上网 → shàngwǎng — lên mạng, lướt mạng
+24. 了 → le — đã, rồi
+25. 常常 → chángcháng — thường, thường thường
+26. 分 → fēn — phân số
+27. 回 → huí — quay về, trở về
+28. 关上 → guānshang — đóng lại, tắt
+29. 网上 → wǎngshang — trực tuyến, trên mạng
+30. 晚上 → wǎnshang — buổi tối
 
 ## Bài 11. Viết pinyin và nghĩa tiếng Việt của các từ HSK 2 sau.
 
-1. 英语 → yīngyǔ — tiếng Anh
-2. 例子 → lìzi — ví dụ
-3. 教学 → jiàoxué — việc giảng dạy / giảng dạy, dạy học
-4. 事情 → shìqing — sự việc
-5. 成为 → chéngwéi — trở thành
-6. 懂 → dǒng — hiểu
-7. 老是 → lǎoshì — luôn luôn
-8. 实际 → shíjì — thực tế, tình hình thực tế / thực tế
-9. 刚刚 → gānggāng — vừa mới, mới xong
-10. 方法 → fāngfǎ — phương pháp
-11. 同时 → tóngshí — đồng thời, cùng lúc / cùng lúc
-12. 结果 → jiéguǒ — kết quả / kết quả là
-13. 人数 → rénshù — số người
-14. 举 → jǔ — giơ lên
-15. 清楚 → qīngchu — rõ ràng
-16. 作用 → zuòyòng — tác dụng
-17. 报纸 → bàozhǐ — báo giấy
-18. 词 → cí — từ
-19. 同事 → tóngshì — đồng nghiệp
-20. 名称 → míngchēng — tên gọi
-21. 办公室 → bàngōngshì — văn phòng
-22. 笔 → bǐ — cái bút / khoản, món
-23. 叫作 → jiàozuò — gọi là
-24. 安静 → ānjìng — yên tĩnh, yên lặng / im lặng lại
-25. 流利 → liúlì — trôi chảy
-26. 打工 → dǎgōng — làm thuê, làm thêm
-27. 理想 → lǐxiǎng — lý tưởng
-28. 晚报 → wǎnbào — báo buổi tối
-29. 比如说 → bǐrúshuō — ví dụ như
-30. 例如 → lìrú — ví dụ
-31. 组 → zǔ — tổ chức, lập nhóm / nhóm
-32. 角度 → jiǎodù — góc độ
-33. 信息 → xìnxī — thông tin
-34. 练习 → liànxí — luyện tập, thực hành / bài tập
-35. 意见 → yìjiàn — ý kiến
-36. 方面 → fāngmiàn — phương diện
-37. 选 → xuǎn — chọn
-38. 少数 → shǎoshù — thiểu số
-39. 刚 → gāng — vừa, mới
-40. 大多数 → dàduōshù — đa số
+1. 讨论 → tǎolùn — thảo luận
+2. 背 → bèi — ghi nhớ, học thuộc / cõng
+3. 提 → tí — xách, cầm
+4. 讲 → jiǎng — nói
+5. 能够 → nénggòu — có thể
+6. 纸 → zhǐ — giấy
+7. 作用 → zuòyòng — tác dụng
+8. 黑板 → hēibǎn — bảng đen
+9. 留学生 → liúxuéshēng — du học sinh
+10. 打印 → dǎyìn — in
+11. 意见 → yìjiàn — ý kiến
+12. 句子 → jùzi — câu văn
+13. 完 → wán — xong
+14. 举手 → jǔshǒu — giơ tay
+15. 教学 → jiàoxué — việc giảng dạy / giảng dạy, dạy học
+16. 年级 → niánjí — khối lớp
+17. 例子 → lìzi — ví dụ
+18. 高中 → gāozhōng — trung học phổ thông
+19. 关机 → guānjī — tắt máy, tắt nguồn
+20. 结果 → jiéguǒ — kết quả / kết quả là
+21. 人数 → rénshù — số người
+22. 小组 → xiǎozǔ — nhóm
+23. 高级 → gāojí — cao cấp
+24. 可以 → kěyǐ — có thể
+25. 大部分 → dàbùfen — phần lớn
+26. 复习 → fùxí — ôn tập
+27. 组长 → zǔzhǎng — tổ trưởng
+28. 大多数 → dàduōshù — đa số
+29. 办 → bàn — làm, xử lý
+30. 方面 → fāngmiàn — phương diện
+31. 做法 → zuòfǎ — cách làm
+32. 安静 → ānjìng — yên tĩnh, yên lặng / im lặng lại
+33. 叫作 → jiàozuò — gọi là
+34. 清楚 → qīngchu — rõ ràng
+35. 篇 → piān — bài, mẩu
+36. 报名 → bàomíng — đăng ký
+37. 水平 → shuǐpíng — trình độ
+38. 封 → fēng — lá
+39. 说明 → shuōmíng — giải thích, trình bày
+40. 打工 → dǎgōng — làm thuê, làm thêm
 
 ## Bài 12. Viết pinyin và nghĩa tiếng Việt của các từ HSK 3 sau.
 
-1. 错误 → cuòwù — sai lầm, nhầm lẫn
-2. 进步 → jìnbù — tiến bộ
-3. 解决 → jiějué — giải quyết
-4. 调 → diào — điều chỉnh
-5. 发言 → fāyán — phát biểu
-6. 能力 → nénglì — năng lực, khả năng
-7. 带领 → dàilǐng — dẫn dắt, lãnh đạo
-8. 派 → pài — phái, cử
-9. 概念 → gàiniàn — khái niệm
-10. 初级 → chūjí — sơ cấp
-11. 争取 → zhēngqǔ — cố gắng / tranh đấu
+1. 课程 → kèchéng — chương trình học
+2. 部门 → bùmén — bộ phận
+3. 工资 → gōngzī — tiền lương
+4. 过程 → guòchéng — quá trình
+5. 行 → háng — hàng, dòng
+6. 风险 → fēngxiǎn — rủi ro
+7. 集中 → jízhōng — tập trung, gom lại
+8. 提问 → tíwèn — đặt câu hỏi
+9. 老板 → lǎobǎn — ông chủ
+10. 预习 → yùxí — chuẩn bị trước
+11. 进展 → jìnzhǎn — tiến triển
 12. 继续 → jìxù — tiếp tục
-13. 结合 → jiéhé — kết hợp
-14. 商业 → shāngyè — thương mại, thương nghiệp
-15. 修改 → xiūgǎi — sửa chữa, thay đổi
-16. 请教 → qǐngjiào — chỉ dạy, chỉ bảo
-17. 邮件 → yóujiàn — bưu kiện / email
-18. 专门 → zhuānmén — chuyên, chuyên biệt
-19. 计算 → jìsuàn — tính toán
-20. 期 → qī — kỳ, kỳ hạn
-21. 按照 → ànzhào — theo, căn cứ theo
-22. 班级 → bānjí — lớp học, khối lớp
-23. 初中 → chūzhōng — trung học cơ sở
-24. 分配 → fēnpèi — phân phối, phân bổ
-25. 背 → bèi — lưng
-26. 念 → niàn — đọc / nhớ / suy nghĩ
-27. 负责 → fùzé — phụ trách, chịu trách nhiệm
-28. 邮箱 → yóuxiāng — hộp thư
-29. 专业 → zhuānyè — môn, chuyên ngành
-30. 数量 → shùliàng — số lượng
-31. 简单 → jiǎndān — đơn giản
-32. 突出 → tūchū — nổi bật, xuất sắc
-33. 困难 → kùnnan — sự khó khăn
-34. 资金 → zījīn — vốn
-35. 复印 → fùyìn — photo, sao chép
-36. 确定 → quèdìng — xác định, chắc chắn
-37. 必要 → bìyào — cần thiết, tất yếu
-38. 报到 → bàodào — báo danh
-39. 把握 → bǎwò — nắm vững, nắm chắc
-40. 能不能 → néngbunéng — có thể hay không
+13. 目标 → mùbiāo — mục tiêu
+14. 不得不 → bùdébù — buộc phải, chỉ đành
+15. 学费 → xuéfèi — học phí / chi phí
+16. 分配 → fēnpèi — phân phối, phân bổ
+17. 发送 → fāsòng — gửi đi, phát đi
+18. 为了 → wèile — để, vì
+19. 认可 → rènkě — công nhận / đồng ý
+20. 主任 → zhǔrèn — chủ nhiệm, trưởng phòng
+21. 正式 → zhèngshì — chính thức / chỉn chu
+22. 成立 → chénglì — thành lập, lập nên
+23. 复印 → fùyìn — photo, sao chép
+24. 只有 → zhǐyǒu — chỉ có, chỉ khi
+25. 抓住 → zhuāzhù — bắt được / nắm bắt
+26. 厂 → chǎng — nhà máy, nhà xưởng / bãi
+27. 所长 → suǒzhǎng — sở trưởng, đồn trưởng
+28. 初步 → chūbù — bước đầu
+29. 容易 → róngyì — dễ dàng, dễ
+30. 指出 → zhǐchū — chỉ ra, chỉ rõ
+31. 长期 → chángqī — trường kỳ, dài hạn
+32. 职工 → zhígōng — công nhân viên
+33. 表格 → biǎogé — bảng biểu, biểu mẫu
+34. 经验 → jīngyàn — kinh nghiệm
+35. 办理 → bànlǐ — giải quyết, thực hiện
+36. 理论 → lǐlùn — lý luận, lý thuyết
+37. 情况 → qíngkuàng — tình hình / hoàn cảnh
+38. 合格 → hégé — đạt tiêu chuẩn, hợp cách
+39. 职业 → zhíyè — nghề nghiệp
+40. 题目 → tímù — nhan đề, đề bài
 
 ## Bài 13. Viết pinyin và nghĩa tiếng Việt của các từ HSK 4 sau.
 
-1. 管理 → guǎnlǐ — Quản lý
-2. 存 → cún — Lưu trữ, tồn tại
-3. 本科 → běnkē — Chương trình đại học
-4. 教学 → jiàoxué — Giảng dạy
-5. 定 → dìng — Xác định, ấn định
-6. 办理 → bànlǐ — Làm, giải quyết
-7. 缺 → quē — Thiếu, khuyết
-8. 作为 → zuòwéi — Làm, coi như
-9. 学院 → xuéyuàn — Học viện, khoa
-10. 小组 → xiǎozǔ — Nhóm nhỏ, tổ
-11. 人员 → rényuán — Nhân viên, cán bộ
-12. 错误 → cuòwù — Sai
-13. 竞争 → jìngzhēng — Cạnh tranh
-14. 正确 → zhèngquè — Đúng, chính xác
-15. 估计 → gūjì — Ước tính, đoán
-16. 准 → zhǔn — Chính xác
-17. 能够 → nénggòu — Có thể
-18. 标准 → biāozhǔn — Tiêu chuẩn
-19. 等到 → děngdào — Cho đến khi
-20. 秒 → miǎo — Giây
-21. 打印机 → dǎyìnjī — Máy in
-22. 优秀 → yōuxiù — Xuất sắc
-23. 费 → fèi — Phí
-24. 按照 → ànzhào — Theo, dựa theo
-25. 自习 → zìxí — Tự học
-26. 奖学金 → jiǎngxuéjīn — Học bổng
-27. 查找 → cházhǎo — Tìm kiếm
-28. 失败 → shībài — Thất bại
-29. 加班 → jiābān — Làm thêm giờ
-30. 保证 → bǎozhèng — Đảm bảo, cam kết
-31. 工厂 → gōngchǎng — Nhà máy
-32. 取得 → qǔdé — Đạt được
+1. 实际上 → shíjìshàng — Thực ra, trên thực tế
+2. 小组 → xiǎozǔ — Nhóm nhỏ, tổ
+3. 能够 → nénggòu — Có thể
+4. 打印机 → dǎyìnjī — Máy in
+5. 基本上 → jīběnshàng — Về cơ bản
+6. 房租 → fángzū — Tiền thuê nhà
+7. 准 → zhǔn — Chính xác
+8. 秒 → miǎo — Giây
+9. 竞争 → jìngzhēng — Cạnh tranh
+10. 做法 → zuòfǎ — Cách làm
+11. 压力 → yālì — Áp lực
+12. 课堂 → kètáng — Lớp học
+13. 毕业 → bìyè — Tốt nghiệp
+14. 专门 → zhuānmén — Chuyên môn, đặc biệt
+15. 忽然 → hūrán — Bỗng nhiên, đột nhiên
+16. 教师 → jiàoshī — Giáo viên
+17. 工资 → gōngzī — Lương, tiền lương
+18. 算 → suàn — Tính toán
+19. 学费 → xuéfèi — Học phí
+20. 定 → dìng — Xác định, ấn định
+21. 表 → biǎo — Đồng hồ, bảng biểu
+22. 继续 → jìxù — Tiếp tục
+23. 办理 → bànlǐ — Làm, giải quyết
+24. 单位 → dānwèi — Đơn vị, cơ quan
+25. 目的 → mùdì — Mục đích
+26. 已 → yǐ — Đã
+27. 基本 → jīběn — Cơ bản
+28. 提出 → tíchū — Đề xuất
+29. 时间表 → shíjiānbiǎo — Lịch trình, thời gian biểu
+30. 教育 → jiàoyù — Giáo dục
+31. 招聘 → zhāopìn — Tuyển dụng
+32. 复印 → fùyìn — Photocopy, sao chép
 33. 功课 → gōngkè — Bài tập, bài vở
-34. 毕业 → bìyè — Tốt nghiệp
-35. 招聘 → zhāopìn — Tuyển dụng
-36. 重视 → zhòngshì — Coi trọng, chú trọng
-37. 通过 → tōngguò — Thông qua
-38. 基础 → jīchǔ — Nền tảng, cơ sở
-39. 严格 → yángé — Nghiêm khắc
-40. 教育 → jiàoyù — Giáo dục
+34. 辛苦 → xīnkǔ — Vất vả, gian khổ
+35. 按时 → ànshí — Đúng giờ, đúng hạn
+36. 寒假 → hánjià — Kỳ nghỉ đông
+37. 取消 → qǔxiāo — Hủy bỏ
+38. 数量 → shùliàng — Số lượng
+39. 赶紧 → gǎnjǐn — Nhanh chóng, lập tức
+40. 年底 → niándǐ — Cuối năm
 
 ## Bài 14. Viết pinyin và nghĩa tiếng Việt của các từ HSK 5 sau.
 
-1. 推行 → tuīxíng — Thực thi, thúc đẩy
-2. 丰收 → fēngshōu — Mùa màng bội thu
-3. 也好 → yěhǎo — Cũng được, thôi thì
-4. 现有 → xiànyǒu — Hiện có
-5. 增多 → zēngduō — Tăng nhiều
-6. 因而 → yīn'ér — Do đó, vì vậy
-7. 突破 → tūpò — Đột phá
-8. 健全 → jiànquán — Hoàn thiện, lành mạnh
-9. 周期 → zhōuqī — Chu kỳ
-10. 变动 → biàndòng — Thay đổi, biến động
-11. 掌握 → zhǎngwò — Nắm vững
-12. 超越 → chāoyuè — Vượt qua, vượt trội
-13. 规划 → guīhuà — Quy hoạch, kế hoạch
-14. 此时 → cǐshí — Lúc này, giờ này
-15. 相等 → xiāngděng — Bằng nhau
-16. 达成 → dáchéng — Đạt thành, đạt được
-17. 修建 → xiūjiàn — Xây dựng
-18. 分析 → fēnxī — Phân tích
-19. 今日 → jīnrì — Hôm nay
-20. 增产 → zēngchǎn — Tăng sản lượng
-21. 举动 → jǔdòng — Hành động, cử chỉ
-22. 起到 → qǐdào — Đóng vai trò, phát huy
-23. 为主 → wéizhǔ — Lấy... làm chính
-24. 用不着 → yòngbuzháo — Không cần
-25. 成效 → chéngxiào — Hiệu quả, thành tích
-26. 搞 → gǎo — Làm, xử lý
-27. 挣钱 → zhèngqián — Kiếm tiền
-28. 围绕 → wéirào — Vây quanh, xoay quanh
-29. 如下 → rúxià — Như sau
-30. 或是 → huòshì — Hoặc là
-31. 为止 → wéizhǐ — Đến... làm giới hạn
-32. 欠 → qiàn — Nợ, thiếu
-33. 害 → hài — Hại, làm tổn thương
-34. 委托 → wěituō — Ủy thác, giao phó
-35. 困扰 → kùnrǎo — Làm phiền, quấy rầy
-36. 证实 → zhèngshí — Chứng thực, xác nhận
-37. 合并 → hébìng — Sáp nhập, hợp nhất
-38. 划分 → huàfēn — Phân chia, phân định
-39. 为期 → wéiqī — Trong thời hạn
-40. 延伸 → yánshēn — Kéo dài, mở rộng
+1. 频繁 → pínfán — Thường xuyên, liên tục
+2. 尝试 → chángshì — Thử, cố gắng
+3. 总数 → zǒngshù — Tổng số
+4. 带有 → dàiyǒu — Mang theo, có chứa
+5. 证实 → zhèngshí — Chứng thực, xác nhận
+6. 年前 → niánqián — Trước đây
+7. 对立 → duìlì — Đối lập, xung đột
+8. 拥有 → yōngyǒu — Sở hữu
+9. 延伸 → yánshēn — Kéo dài, mở rộng
+10. 献 → xiàn — Dâng, hiến
+11. 前提 → qiántí — Tiền đề, điều kiện tiên quyết
+12. 困扰 → kùnrǎo — Làm phiền, quấy rầy
+13. 分类 → fēnlèi — Phân loại
+14. 预备 → yùbèi — Chuẩn bị
+15. 令 → lìng — Làm cho, khiến
+16. 差距 → chājù — Khoảng cách, sự chênh lệch
+17. 围绕 → wéirào — Vây quanh, xoay quanh
+18. 物质 → wùzhì — Vật chất
+19. 伸 → shēn — Duỗi, vươn
+20. 消极 → xiāojí — Tiêu cực
+21. 交代 → jiāodài — Giao phó, dặn dò
+22. 广 → guǎng — Rộng, mênh mông
+23. 预期 → yùqī — Dự kiến, mong đợi
+24. 出于 → chūyú — Vì, do
+25. 为止 → wéizhǐ — Đến... làm giới hạn
+26. 损失 → sǔnshī — Tổn thất
+27. 接触 → jiēchù — Tiếp xúc
+28. 或是 → huòshì — Hoặc là
+29. 消除 → xiāochú — Loại bỏ, xóa bỏ
+30. 依据 → yījù — Căn cứ
+31. 鼓 → gǔ — Trống
+32. 占有 → zhànyǒu — Chiếm hữu
+33. 寻求 → xúnqiú — Tìm kiếm
+34. 客户 → kèhù — Khách hàng
+35. 动手 → dòngshǒu — Ra tay làm, tự tay làm
+36. 在内 → zàinèi — Bao gồm cả
+37. 加上 → jiāshàng — Cộng thêm, thêm vào
+38. 收购 → shōugòu — Thu mua, thâu tóm
+39. 原始 → yuánshǐ — Nguyên thủy
+40. 合并 → hébìng — Sáp nhập, hợp nhất
 
 # PHẦN D. BÀI TẬP NGỮ PHÁP – LỜI GIẢI
 
 ## Bài 15. Chọn đáp án đúng điền vào chỗ trống.
 
-1. **D** (之所以) — Công ty này sở dĩ phát triển nhanh như vậy là vì coi trọng nhân tài.
+1. **C** (之所以) — Công ty này sở dĩ phát triển nhanh như vậy là vì coi trọng nhân tài.
 2. **B** (之所以) — Anh ấy sở dĩ có thành tựu hôm nay là do nhiều năm kiên trì không ngừng nỗ lực.
-3. **B** (之所以) — Chúng tôi sở dĩ chọn phương án này là vì nó có chi phí thấp nhất.
+3. **A** (之所以) — Chúng tôi sở dĩ chọn phương án này là vì nó có chi phí thấp nhất.
 4. **D** (之所以) — Thành tích học sinh sa sút, sở dĩ như vậy chủ yếu là do phương pháp học không đúng.
-5. **A** (一旦) — Dữ liệu một khi đã mất thì rất khó khôi phục.
-6. **D** (一旦) — Một khi bỏ lỡ cơ hội lần này, bạn sẽ không còn cơ hội nữa.
+5. **B** (一旦) — Dữ liệu một khi đã mất thì rất khó khôi phục.
+6. **C** (一旦) — Một khi bỏ lỡ cơ hội lần này, bạn sẽ không còn cơ hội nữa.
 7. **A** (一旦) — Hợp đồng một khi đã ký, hai bên phải tuân thủ.
-8. **A** (一旦) — Công ty một khi đứt gãy dòng tiền thì có thể đối mặt phá sản.
-9. **C** (与其) — Thay vì phàn nàn môi trường không tốt, chi bằng thay đổi chính mình.
-10. **C** (与其) — Thay vì ở nhà chờ tin, chi bằng tự đến công ty hỏi.
-11. **A** (与其) — Thay vì tiêu tiền mua đồ hiệu, chi bằng dùng tiền vào việc học.
+8. **D** (一旦) — Công ty một khi đứt gãy dòng tiền thì có thể đối mặt phá sản.
+9. **A** (与其) — Thay vì phàn nàn môi trường không tốt, chi bằng thay đổi chính mình.
+10. **D** (与其) — Thay vì ở nhà chờ tin, chi bằng tự đến công ty hỏi.
+11. **C** (与其) — Thay vì tiêu tiền mua đồ hiệu, chi bằng dùng tiền vào việc học.
 12. **B** (与其) — Thay vì nước đến chân mới nhảy, chi bằng ngày thường bỏ nhiều công sức.
-13. **B** (以便) — Mời mọi người đến hội trường trước mười phút để cuộc họp bắt đầu đúng giờ.
-14. **B** (以免) — Xin hãy sao lưu tài liệu quan trọng để tránh mất dữ liệu.
-15. **D** (以便) — Anh ghi số điện thoại vào sổ để tiện liên lạc bất cứ lúc nào.
-16. **D** (以免) — Trước khi ra khỏi nhà kiểm tra lại một lần, kẻo quên mang đồ.
-17. **C** (倘若) — Nếu không có sự giúp đỡ của mọi người, tôi không thể hoàn thành nhiệm vụ này.
-18. **B** (倘若) — Nếu ngày mai mưa, chúng ta sẽ hủy hoạt động lần này.
-19. **A** (倘若) — Nếu bạn có cách tốt hơn, xin hãy nêu ra.
-20. **C** (倘若) — Nếu doanh nghiệp chỉ chạy theo lợi nhuận, sẽ mất đi lòng tin của khách hàng.
-21. **C** (除非) — Trừ phi bạn đích thân đi xin lỗi, nếu không anh ấy sẽ không tha thứ cho bạn.
+13. **D** (以便) — Mời mọi người đến hội trường trước mười phút để cuộc họp bắt đầu đúng giờ.
+14. **C** (以免) — Xin hãy sao lưu tài liệu quan trọng để tránh mất dữ liệu.
+15. **A** (以便) — Anh ghi số điện thoại vào sổ để tiện liên lạc bất cứ lúc nào.
+16. **B** (以免) — Trước khi ra khỏi nhà kiểm tra lại một lần, kẻo quên mang đồ.
+17. **B** (倘若) — Nếu không có sự giúp đỡ của mọi người, tôi không thể hoàn thành nhiệm vụ này.
+18. **A** (倘若) — Nếu ngày mai mưa, chúng ta sẽ hủy hoạt động lần này.
+19. **C** (倘若) — Nếu bạn có cách tốt hơn, xin hãy nêu ra.
+20. **D** (倘若) — Nếu doanh nghiệp chỉ chạy theo lợi nhuận, sẽ mất đi lòng tin của khách hàng.
+21. **D** (除非) — Trừ phi bạn đích thân đi xin lỗi, nếu không anh ấy sẽ không tha thứ cho bạn.
 22. **A** (除非) — Trừ phi giám đốc đồng ý, kế hoạch này mới có thể thực hiện.
 23. **B** (除非) — Trừ phi thời tiết thật tệ, nếu không chuyến bay thường không bị hủy.
 24. **C** (除非) — Trừ phi đặt trước, nếu không rất khó đặt được chỗ tốt.
-25. **A** (凡是) — Phàm là người ký tên trong hợp đồng đều phải tuân thủ quy định bên trong.
-26. **D** (凡是) — Hễ là khách từng đến nhà hàng này đều hết lời khen dịch vụ ở đây.
+25. **B** (凡是) — Phàm là người ký tên trong hợp đồng đều phải tuân thủ quy định bên trong.
+26. **C** (凡是) — Hễ là khách từng đến nhà hàng này đều hết lời khen dịch vụ ở đây.
 27. **A** (凡是) — Phàm là tài liệu liên quan bí mật công ty đều không được mang ra khỏi văn phòng.
-28. **B** (凡是) — Hễ là việc anh ấy đã hứa thì nhất định sẽ làm được.
-29. **C** (就算) — Cho dù cả thế giới phản đối, tôi cũng kiên trì lựa chọn của mình.
-30. **A** (即便) — Dù công việc bận đến đâu, anh ấy cũng kiên trì tập luyện mỗi ngày một tiếng.
+28. **D** (凡是) — Hễ là việc anh ấy đã hứa thì nhất định sẽ làm được.
+29. **A** (就算) — Cho dù cả thế giới phản đối, tôi cũng kiên trì lựa chọn của mình.
+30. **C** (即便) — Dù công việc bận đến đâu, anh ấy cũng kiên trì tập luyện mỗi ngày một tiếng.
 31. **D** (就算) — Cho dù giá có rẻ đến đâu, đồ chất lượng kém tôi cũng không mua.
 32. **B** (即便) — Dù gặp khó khăn lớn đến đâu, chúng ta cũng không thể bỏ cuộc.
-33. **A** (乃至) — Công nghệ này sẽ thay đổi công việc, cuộc sống thậm chí cả cách tư duy của con người.
-34. **A** (乃至) — Sản phẩm của doanh nghiệp này bán sang châu Á, châu Âu thậm chí cả thế giới.
-35. **B** (乃至) — Vấn đề này ảnh hưởng đến nhà trường, gia đình thậm chí cả xã hội.
-36. **D** (乃至) — Tác phẩm của anh được đánh giá cao trong nước và thậm chí cả quốc tế.
+33. **B** (乃至) — Công nghệ này sẽ thay đổi công việc, cuộc sống thậm chí cả cách tư duy của con người.
+34. **D** (乃至) — Sản phẩm của doanh nghiệp này bán sang châu Á, châu Âu thậm chí cả thế giới.
+35. **A** (乃至) — Vấn đề này ảnh hưởng đến nhà trường, gia đình thậm chí cả xã hội.
+36. **C** (乃至) — Tác phẩm của anh được đánh giá cao trong nước và thậm chí cả quốc tế.
 37. **D** (进而) — Trước tiên tìm hiểu nhu cầu thị trường, rồi từ đó lập kế hoạch bán hàng hợp lý.
 38. **B** (进而) — Đợt đào tạo này giúp nhân viên nắm được kỹ năng cơ bản, từ đó nâng cao hiệu suất chung.
-39. **A** (进而) — Các nhà nghiên cứu trước hết phân tích dữ liệu, rồi tiến tới đề xuất lý thuyết mới.
-40. **C** (进而) — Chúng ta nên giải quyết vấn đề ăn no mặc ấm trước, rồi tiến tới theo đuổi chất lượng sống cao hơn.
-41. **C** (以致) — Anh làm việc quá tập trung, đến nỗi quên cả ăn cơm.
-42. **A** (以致) — Do thiếu giao tiếp, đến nỗi hai bên sinh hiểu lầm.
-43. **A** (以至于) — Thành phố phát triển quá nhanh, đến mức cơ sở hạ tầng không theo kịp.
+39. **C** (进而) — Các nhà nghiên cứu trước hết phân tích dữ liệu, rồi tiến tới đề xuất lý thuyết mới.
+40. **A** (进而) — Chúng ta nên giải quyết vấn đề ăn no mặc ấm trước, rồi tiến tới theo đuổi chất lượng sống cao hơn.
+41. **A** (以致) — Anh làm việc quá tập trung, đến nỗi quên cả ăn cơm.
+42. **D** (以致) — Do thiếu giao tiếp, đến nỗi hai bên sinh hiểu lầm.
+43. **B** (以至于) — Thành phố phát triển quá nhanh, đến mức cơ sở hạ tầng không theo kịp.
 44. **C** (以至于) — Anh ấy quá hứng thú với toán, đến nỗi mỗi tối đều làm bài đến mười hai giờ.
-45. **D** (鉴于) — Xét thấy tình hình thị trường hiện nay, công ty quyết định hoãn ra mắt sản phẩm mới.
-46. **A** (鉴于) — Xét thấy lý do thời tiết, trận đấu dự định chuyển sang tuần sau.
-47. **C** (鉴于) — Xét thấy biểu hiện nổi bật trong công việc, công ty quyết định thăng anh làm trưởng phòng.
-48. **C** (鉴于) — Xét thấy các lý do trên, chúng tôi buộc phải hủy hợp tác lần này.
-49. **D** (借助) — Nhờ Internet, con người có thể dễ dàng nắm tin tức khắp thế giới.
+45. **B** (鉴于) — Xét thấy tình hình thị trường hiện nay, công ty quyết định hoãn ra mắt sản phẩm mới.
+46. **C** (鉴于) — Xét thấy lý do thời tiết, trận đấu dự định chuyển sang tuần sau.
+47. **A** (鉴于) — Xét thấy biểu hiện nổi bật trong công việc, công ty quyết định thăng anh làm trưởng phòng.
+48. **D** (鉴于) — Xét thấy các lý do trên, chúng tôi buộc phải hủy hợp tác lần này.
+49. **A** (借助) — Nhờ Internet, con người có thể dễ dàng nắm tin tức khắp thế giới.
 50. **B** (借助) — Anh ấy nhờ từ điển mà đọc hiểu bài viết này.
 51. **C** (借助) — Nhờ thiết bị tiên tiến, bác sĩ đã tìm đúng nguyên nhân bệnh.
 52. **D** (借助) — Công ty nhờ nền tảng thương mại điện tử mà bán sản phẩm ra nước ngoài.
-53. **B** (针对) — Nhằm vào vấn đề này, công ty đưa ra ba phương án giải quyết.
+53. **D** (针对) — Nhằm vào vấn đề này, công ty đưa ra ba phương án giải quyết.
 54. **C** (针对) — Nhà trường dựa vào đặc điểm học sinh mà mở các khóa học khác nhau.
-55. **A** (针对) — Bác sĩ nhắm vào bệnh tình của anh mà lập kế hoạch điều trị chi tiết.
-56. **C** (针对) — Chính phủ nhằm vào tình trạng giá nhà quá cao đã ban hành một loạt chính sách mới.
-57. **B** (而言) — Đối với đa số học sinh, điểm thi quan trọng hơn sở thích.
-58. **C** (而言) — Đối với công ty, giữ chân nhân tài có lợi hơn tuyển người mới.
-59. **C** (来说) — Đối với sinh viên mới tốt nghiệp, tích lũy kinh nghiệm là quan trọng nhất.
+55. **B** (针对) — Bác sĩ nhắm vào bệnh tình của anh mà lập kế hoạch điều trị chi tiết.
+56. **A** (针对) — Chính phủ nhằm vào tình trạng giá nhà quá cao đã ban hành một loạt chính sách mới.
+57. **C** (而言) — Đối với đa số học sinh, điểm thi quan trọng hơn sở thích.
+58. **A** (而言) — Đối với công ty, giữ chân nhân tài có lợi hơn tuyển người mới.
+59. **D** (来说) — Đối với sinh viên mới tốt nghiệp, tích lũy kinh nghiệm là quan trọng nhất.
 60. **B** (而言) — Đối với anh, công việc này không chỉ là kế sinh nhai mà còn là một sự theo đuổi.
-61. **A** (加以) — Đối với những vấn đề này, chúng ta phải nhanh chóng tiến hành giải quyết.
+61. **D** (加以) — Đối với những vấn đề này, chúng ta phải nhanh chóng tiến hành giải quyết.
 62. **C** (加以) — Ý kiến của nhân viên cần được xem xét nghiêm túc.
-63. **B** (加以) — Xin bạn giải thích cách dùng của từ này.
-64. **C** (加以) — Đối với hành vi vi phạm quy định, công ty sẽ xử phạt.
+63. **A** (加以) — Xin bạn giải thích cách dùng của từ này.
+64. **B** (加以) — Đối với hành vi vi phạm quy định, công ty sẽ xử phạt.
 
 ## Bài 17. Sắp xếp các từ sau thành câu hoàn chỉnh.
 
@@ -2428,46 +2428,46 @@
 
 ## Bài 19. Chọn từ vựng HSK 6 thích hợp điền vào chỗ trống.
 
-1. **A** (不得) — Không được, không thể
-2. **D** (上述) — Nói trên, kể trên
-3. **B** (薪水) — Tiền lương
-4. **B** (求职) — Tìm việc, xin việc
-5. **A** (可行) — Khả thi
-6. **B** (股票) — Cổ phiếu
-7. **B** (破产) — Phá sản
-8. **C** (借助) — Nhờ vào, dựa vào
-9. **A** (处罚) — Xử phạt, trừng phạt
-10. **C** (潜力) — Tiềm năng, tiềm lực
-11. **B** (切实) — Thiết thực, thực tế; nghiêm túc, chu đáo
-12. **B** (档案) — Hồ sơ, tư liệu lưu trữ
-13. **C** (开设) — Mở (cửa hàng, khóa học), thành lập
-14. **C** (文献) — Văn kiện, tài liệu, tư liệu tham khảo
-15. **C** (理财) — Quản lý tài chính, quản lý tiền bạc
-16. **C** (岗位) — Vị trí công việc, cương vị
-17. **D** (人事) — Nhân sự; chuyện đời, việc đời
-18. **A** (系列) — Loạt, chuỗi, dãy; bộ (sản phẩm)
-19. **D** (眼光) — Ánh mắt; tầm nhìn, con mắt (nhận định)
-20. **A** (导师) — Người hướng dẫn, giáo viên hướng dẫn
-21. **A** (涉及) — Liên quan, đề cập đến, động chạm đến
-22. **A** (天下) — Thiên hạ, cả thế giới
-23. **C** (突发) — Bất ngờ xảy ra, đột ngột phát sinh
-24. **C** (分工) — Phân công
-25. **B** (冒险) — Mạo hiểm, phiêu lưu
-26. **A** (才能) — Tài năng, năng lực
-27. **B** (联网) — Kết nối mạng
-28. **A** (当初) — Ban đầu, lúc đầu, hồi đó
-29. **C** (挫折) — Làm nản lòng, cản trở; (cũng dùng như danh từ) Thất bại, trắc trở
-30. **B** (看重) — Coi trọng, xem trọng
-31. **C** (基金) — Quỹ (tài chính)
-32. **B** (亏损) — Thua lỗ, lỗ vốn
-33. **C** (年终) — Cuối năm
-34. **B** (一系列) — Một loạt, hàng loạt
-35. **A** (混乱) — Hỗn loạn, lộn xộn
-36. **C** (新颖) — Mới mẻ, độc đáo, mới lạ
-37. **A** (学会) — Học hội, hội học thuật, hiệp hội khoa học
-38. **C** (验证) — Kiểm chứng, xác minh, xác thực
-39. **A** (踏实) — Vững vàng, chắc chắn; yên tâm, yên lòng
-40. **D** (谈判) — Đàm phán, thương lượng
+1. **A** (借助) — Nhờ vào, dựa vào
+2. **D** (踏实) — Vững vàng, chắc chắn; yên tâm, yên lòng
+3. **B** (不得) — Không được, không thể
+4. **C** (联网) — Kết nối mạng
+5. **A** (房价) — Giá nhà
+6. **D** (年终) — Cuối năm
+7. **B** (分工) — Phân công
+8. **C** (策略) — Sách lược, chiến lược
+9. **D** (看重) — Coi trọng, xem trọng
+10. **A** (岗位) — Vị trí công việc, cương vị
+11. **C** (挫折) — Làm nản lòng, cản trở; (cũng dùng như danh từ) Thất bại, trắc trở
+12. **B** (处罚) — Xử phạt, trừng phạt
+13. **B** (亏损) — Thua lỗ, lỗ vốn
+14. **C** (潜力) — Tiềm năng, tiềm lực
+15. **A** (可行) — Khả thi
+16. **D** (冒险) — Mạo hiểm, phiêu lưu
+17. **B** (切实) — Thiết thực, thực tế; nghiêm túc, chu đáo
+18. **C** (当初) — Ban đầu, lúc đầu, hồi đó
+19. **D** (文献) — Văn kiện, tài liệu, tư liệu tham khảo
+20. **A** (验证) — Kiểm chứng, xác minh, xác thực
+21. **D** (学会) — Học hội, hội học thuật, hiệp hội khoa học
+22. **C** (求职) — Tìm việc, xin việc
+23. **A** (涉及) — Liên quan, đề cập đến, động chạm đến
+24. **B** (薪水) — Tiền lương
+25. **A** (导师) — Người hướng dẫn, giáo viên hướng dẫn
+26. **B** (新颖) — Mới mẻ, độc đáo, mới lạ
+27. **C** (理财) — Quản lý tài chính, quản lý tiền bạc
+28. **D** (天下) — Thiên hạ, cả thế giới
+29. **B** (才能) — Tài năng, năng lực
+30. **C** (考核) — Sát hạch, kiểm tra đánh giá
+31. **A** (上述) — Nói trên, kể trên
+32. **D** (一系列) — Một loạt, hàng loạt
+33. **B** (系列) — Loạt, chuỗi, dãy; bộ (sản phẩm)
+34. **A** (眼光) — Ánh mắt; tầm nhìn, con mắt (nhận định)
+35. **C** (突发) — Bất ngờ xảy ra, đột ngột phát sinh
+36. **D** (有机) — Hữu cơ
+37. **B** (人事) — Nhân sự; chuyện đời, việc đời
+38. **A** (生成) — Tạo thành, sinh ra, hình thành
+39. **C** (混乱) — Hỗn loạn, lộn xộn
+40. **D** (股票) — Cổ phiếu
 
 ## Bài 20. Ôn ngữ pháp HSK 5 và HSK 1 – HSK 4: chọn đáp án đúng.
 
@@ -2564,19 +2564,19 @@
 
 ## Bài 24. Chọn từ trong khung điền vào chỗ trống (mỗi từ dùng một lần, có từ thừa).
 
-**Khung 1:** 1. 之所以 · 2. 针对 · 3. 除非 · 4. 即便 · 5. 凡是 · 6. 以免 · 7. 乃至 · 8. 加以（thừa: 以至于、进而）
+**Khung 1:** 1. 就算 · 2. 乃至 · 3. 与其 · 4. 针对 · 5. 凡是 · 6. 以至于 · 7. 加以 · 8. 倘若（thừa: 来说、而言）
 
-**Khung 2:** 1. 加以 · 2. 除非 · 3. 与其 · 4. 凡是 · 5. 进而 · 6. 借助 · 7. 来说 · 8. 乃至（thừa: 以免、就算）
+**Khung 2:** 1. 而言 · 2. 借助 · 3. 进而 · 4. 加以 · 5. 以致 · 6. 就算 · 7. 之所以 · 8. 一旦（thừa: 乃至、来说）
 
-**Khung 3:** 1. 针对 · 2. 以便 · 3. 就算 · 4. 一旦 · 5. 来说 · 6. 以致 · 7. 乃至 · 8. 进而（thừa: 而言、凡是）
+**Khung 3:** 1. 与其 · 2. 而言 · 3. 凡是 · 4. 一旦 · 5. 借助 · 6. 以至于 · 7. 加以 · 8. 就算（thừa: 以便、以免）
 
 ## Bài 25. Nối vế câu ở cột trái với vế phù hợp ở cột phải.
 
-**Nhóm 1:** 1 → B · 2 → D · 3 → A · 4 → C · 5 → H · 6 → E · 7 → F · 8 → G
+**Nhóm 1:** 1 → B · 2 → C · 3 → G · 4 → D · 5 → F · 6 → H · 7 → A · 8 → E
 
-**Nhóm 2:** 1 → F · 2 → D · 3 → C · 4 → B · 5 → H · 6 → A · 7 → G · 8 → E
+**Nhóm 2:** 1 → G · 2 → H · 3 → F · 4 → B · 5 → D · 6 → A · 7 → E · 8 → C
 
-**Nhóm 3:** 1 → B · 2 → H · 3 → F · 4 → E · 5 → D · 6 → C · 7 → G · 8 → A
+**Nhóm 3:** 1 → B · 2 → C · 3 → H · 4 → D · 5 → G · 6 → A · 7 → F · 8 → E
 
 ## Bài 26. Đọc bảng "三家公司招聘对比" rồi trả lời câu hỏi.
 
@@ -2600,9 +2600,9 @@
 
 ## Bài 28. Chọn câu trả lời (A–F) phù hợp với mỗi câu hỏi (1–6).
 
-**Bảng 1:** 1 → A · 2 → D · 3 → C · 4 → E · 5 → F · 6 → B
+**Bảng 1:** 1 → B · 2 → C · 3 → E · 4 → D · 5 → A · 6 → F
 
-**Bảng 2:** 1 → B · 2 → D · 3 → C · 4 → A · 5 → E · 6 → F
+**Bảng 2:** 1 → A · 2 → B · 3 → E · 4 → D · 5 → C · 6 → F
 
 ## Bài 29. Đọc bài sau và làm bài tập. Bài đọc 1：求职与面试
 
@@ -2776,84 +2776,84 @@
 
 ## Bài 35. Dịch các câu sau sang tiếng Việt.
 
-1. Thành tích học sinh sa sút, sở dĩ như vậy chủ yếu là do phương pháp học không đúng.
-2. Mời mọi người đến hội trường trước mười phút để cuộc họp bắt đầu đúng giờ.
-3. Công ty một khi đứt gãy dòng tiền thì có thể đối mặt phá sản.
-4. Công ty lập hồ sơ khách hàng để cung cấp dịch vụ tốt hơn.
-5. Thay vì phàn nàn môi trường không tốt, chi bằng thay đổi chính mình.
-6. Anh ấy nhờ từ điển mà đọc hiểu bài viết này.
-7. Xét thấy thiếu vốn, dự án tạm dừng.
-8. Anh ghi số điện thoại vào sổ để tiện liên lạc bất cứ lúc nào.
-9. Trừ phi giám đốc đồng ý, kế hoạch này mới có thể thực hiện.
-10. Vấn đề này ảnh hưởng đến nhà trường, gia đình thậm chí cả xã hội.
-11. Quản lý hỗn loạn, dẫn đến công ty lỗ ba năm liên tiếp.
-12. Hợp đồng một khi đã ký, hai bên phải tuân thủ.
-13. Đối với doanh nghiệp, đổi mới là then chốt của sự sinh tồn.
-14. Trừ phi thời tiết thật tệ, nếu không chuyến bay thường không bị hủy.
-15. Thay vì ở nhà chờ tin, chi bằng tự đến công ty hỏi.
-16. Đối với anh, công việc này không chỉ là kế sinh nhai mà còn là một sự theo đuổi.
-17. Trừ phi đặt trước, nếu không rất khó đặt được chỗ tốt.
-18. Xét thấy các lý do trên, chúng tôi buộc phải hủy hợp tác lần này.
-19. Trừ phi bạn đích thân đi xin lỗi, nếu không anh ấy sẽ không tha thứ cho bạn.
-20. Nếu không có sự giúp đỡ của mọi người, tôi không thể hoàn thành nhiệm vụ này.
-21. Đối với đa số học sinh, điểm thi quan trọng hơn sở thích.
-22. Chính phủ nhằm vào tình trạng giá nhà quá cao đã ban hành một loạt chính sách mới.
-23. Xin hãy sao lưu tài liệu quan trọng để tránh mất dữ liệu.
-24. Xét thấy lý do thời tiết, trận đấu dự định chuyển sang tuần sau.
-25. Phàm là tài liệu liên quan bí mật công ty đều không được mang ra khỏi văn phòng.
-26. Anh ấy quá hứng thú với toán, đến nỗi mỗi tối đều làm bài đến mười hai giờ.
-27. Thay vì cả hai người đều mệt, chi bằng chia việc hợp tác.
-28. Nhờ Internet, con người có thể dễ dàng nắm tin tức khắp thế giới.
-29. Phàm là biện pháp có lợi cho bảo vệ môi trường, chúng ta đều nên ủng hộ.
-30. Công ty này sở dĩ phát triển nhanh như vậy là vì coi trọng nhân tài.
-31. Anh ấy tổng kết kiến thức đã học rồi viết thành cuốn sách.
-32. Sản phẩm của doanh nghiệp này bán sang châu Á, châu Âu thậm chí cả thế giới.
-33. Đối với công ty, giữ chân nhân tài có lợi hơn tuyển người mới.
-34. Xét thấy tình hình thị trường hiện nay, công ty quyết định hoãn ra mắt sản phẩm mới.
-35. Bác sĩ nhắm vào bệnh tình của anh mà lập kế hoạch điều trị chi tiết.
-36. Trừ phi có tình huống đặc biệt, nếu không nhân viên không được đi muộn về sớm.
-37. Nhờ phần mềm dịch, chúng tôi đã hoàn thành cuộc đàm phán suôn sẻ.
-38. Chúng ta nên giải quyết vấn đề ăn no mặc ấm trước, rồi tiến tới theo đuổi chất lượng sống cao hơn.
-39. Cho dù bạn không đồng ý, anh ấy cũng vẫn sẽ làm như vậy.
-40. Cho dù cả thế giới phản đối, tôi cũng kiên trì lựa chọn của mình.
-41. Dù công việc bận đến đâu, anh ấy cũng kiên trì tập luyện mỗi ngày một tiếng.
-42. Trước khi ra khỏi nhà kiểm tra lại một lần, kẻo quên mang đồ.
-43. Anh làm việc quá tập trung, đến nỗi quên cả ăn cơm.
+1. Xét thấy lý do thời tiết, trận đấu dự định chuyển sang tuần sau.
+2. Thay vì phàn nàn môi trường không tốt, chi bằng thay đổi chính mình.
+3. Vấn đề này ảnh hưởng đến nhà trường, gia đình thậm chí cả xã hội.
+4. Báo cáo này được viết nhằm vào nhu cầu của người tiêu dùng.
+5. Do thiếu giao tiếp, đến nỗi hai bên sinh hiểu lầm.
+6. Đối với những vấn đề này, chúng ta phải nhanh chóng tiến hành giải quyết.
+7. Xét thấy các lý do trên, chúng tôi buộc phải hủy hợp tác lần này.
+8. Anh làm việc quá tập trung, đến nỗi quên cả ăn cơm.
+9. Đối với sinh viên mới tốt nghiệp, tích lũy kinh nghiệm là quan trọng nhất.
+10. Công ty một khi đứt gãy dòng tiền thì có thể đối mặt phá sản.
+11. Trừ phi thời tiết thật tệ, nếu không chuyến bay thường không bị hủy.
+12. Anh ấy tổng kết kiến thức đã học rồi viết thành cuốn sách.
+13. Dữ liệu một khi đã mất thì rất khó khôi phục.
+14. Xét thấy tình hình thị trường hiện nay, công ty quyết định hoãn ra mắt sản phẩm mới.
+15. Trừ phi có tình huống đặc biệt, nếu không nhân viên không được đi muộn về sớm.
+16. Công ty nhờ nền tảng thương mại điện tử mà bán sản phẩm ra nước ngoài.
+17. Đối với công ty, giữ chân nhân tài có lợi hơn tuyển người mới.
+18. Nhà trường dựa vào đặc điểm học sinh mà mở các khóa học khác nhau.
+19. Thay vì cả hai người đều mệt, chi bằng chia việc hợp tác.
+20. Thay vì ở nhà chờ tin, chi bằng tự đến công ty hỏi.
+21. Nhằm vào vấn đề này, công ty đưa ra ba phương án giải quyết.
+22. Tác phẩm của anh được đánh giá cao trong nước và thậm chí cả quốc tế.
+23. Đối với anh, công việc này không chỉ là kế sinh nhai mà còn là một sự theo đuổi.
+24. Một khi bỏ lỡ cơ hội lần này, bạn sẽ không còn cơ hội nữa.
+25. Công ty lập hồ sơ khách hàng để cung cấp dịch vụ tốt hơn.
+26. Phàm là biện pháp có lợi cho bảo vệ môi trường, chúng ta đều nên ủng hộ.
+27. Nâng cao chất lượng sản phẩm liên quan đến thành bại của doanh nghiệp, thậm chí sự sống còn.
+28. Chính phủ nhằm vào tình trạng giá nhà quá cao đã ban hành một loạt chính sách mới.
+29. Nếu bạn có cách tốt hơn, xin hãy nêu ra.
+30. Nếu hồi đó nghe lời khuyên của anh ấy, đã không có rắc rối hôm nay.
+31. Thành phố phát triển quá nhanh, đến mức cơ sở hạ tầng không theo kịp.
+32. Nếu ngày mai mưa, chúng ta sẽ hủy hoạt động lần này.
+33. Thay vì tiêu tiền mua đồ hiệu, chi bằng dùng tiền vào việc học.
+34. Sản phẩm của doanh nghiệp này bán sang châu Á, châu Âu thậm chí cả thế giới.
+35. Cho dù bạn không đồng ý, anh ấy cũng vẫn sẽ làm như vậy.
+36. Anh ấy nhờ từ điển mà đọc hiểu bài viết này.
+37. Mời mọi người đến hội trường trước mười phút để cuộc họp bắt đầu đúng giờ.
+38. Trừ phi đặt trước, nếu không rất khó đặt được chỗ tốt.
+39. Đối với doanh nghiệp, đổi mới là then chốt của sự sinh tồn.
+40. Đối với đa số học sinh, điểm thi quan trọng hơn sở thích.
+41. Nhờ thiết bị tiên tiến, bác sĩ đã tìm đúng nguyên nhân bệnh.
+42. Công ty này sở dĩ phát triển nhanh như vậy là vì coi trọng nhân tài.
+43. Thành tích học sinh sa sút, sở dĩ như vậy chủ yếu là do phương pháp học không đúng.
 44. Ý kiến của nhân viên cần được xem xét nghiêm túc.
-45. Hễ là việc anh ấy đã hứa thì nhất định sẽ làm được.
-46. Một khi bỏ lỡ cơ hội lần này, bạn sẽ không còn cơ hội nữa.
-47. Nhằm vào vấn đề này, công ty đưa ra ba phương án giải quyết.
-48. Nếu ngày mai mưa, chúng ta sẽ hủy hoạt động lần này.
-49. Báo cáo này được viết nhằm vào nhu cầu của người tiêu dùng.
-50. Nếu hồi đó nghe lời khuyên của anh ấy, đã không có rắc rối hôm nay.
-51. Xin bạn giải thích cách dùng của từ này.
-52. Nếu doanh nghiệp chỉ chạy theo lợi nhuận, sẽ mất đi lòng tin của khách hàng.
-53. Hễ là khách từng đến nhà hàng này đều hết lời khen dịch vụ ở đây.
-54. Nếu bạn có cách tốt hơn, xin hãy nêu ra.
-55. Trẻ một khi đã hình thành thói quen xấu thì rất khó sửa.
-56. Đợt đào tạo này giúp nhân viên nắm được kỹ năng cơ bản, từ đó nâng cao hiệu suất chung.
-57. Công ty nhờ nền tảng thương mại điện tử mà bán sản phẩm ra nước ngoài.
-58. Chúng tôi sở dĩ chọn phương án này là vì nó có chi phí thấp nhất.
-59. Tác phẩm của anh được đánh giá cao trong nước và thậm chí cả quốc tế.
-60. Dữ liệu một khi đã mất thì rất khó khôi phục.
-61. Đối với sinh viên mới tốt nghiệp, tích lũy kinh nghiệm là quan trọng nhất.
-62. Do thiếu giao tiếp, đến nỗi hai bên sinh hiểu lầm.
-63. Thay vì tiêu tiền mua đồ hiệu, chi bằng dùng tiền vào việc học.
-64. Nâng cao chất lượng sản phẩm liên quan đến thành bại của doanh nghiệp, thậm chí sự sống còn.
-65. Thành phố phát triển quá nhanh, đến mức cơ sở hạ tầng không theo kịp.
-66. Trước tiên tìm hiểu nhu cầu thị trường, rồi từ đó lập kế hoạch bán hàng hợp lý.
-67. Nhà trường dựa vào đặc điểm học sinh mà mở các khóa học khác nhau.
-68. Thay vì nước đến chân mới nhảy, chi bằng ngày thường bỏ nhiều công sức.
-69. Đối với những vấn đề này, chúng ta phải nhanh chóng tiến hành giải quyết.
-70. Công nghệ này sẽ thay đổi công việc, cuộc sống thậm chí cả cách tư duy của con người.
-71. Đối với hành vi vi phạm quy định, công ty sẽ xử phạt.
-72. Sản phẩm này sở dĩ bán chạy là vì giá phải chăng, chất lượng đáng tin.
-73. Anh ấy sở dĩ có thành tựu hôm nay là do nhiều năm kiên trì không ngừng nỗ lực.
-74. Qua đọc sách, anh mở rộng tầm nhìn, rồi từ đó thay đổi nhân sinh quan.
-75. Dù gặp khó khăn lớn đến đâu, chúng ta cũng không thể bỏ cuộc.
-76. Phàm là người ký tên trong hợp đồng đều phải tuân thủ quy định bên trong.
-77. Cho dù giá có rẻ đến đâu, đồ chất lượng kém tôi cũng không mua.
-78. Các nhà nghiên cứu trước hết phân tích dữ liệu, rồi tiến tới đề xuất lý thuyết mới.
-79. Xét thấy biểu hiện nổi bật trong công việc, công ty quyết định thăng anh làm trưởng phòng.
-80. Nhờ thiết bị tiên tiến, bác sĩ đã tìm đúng nguyên nhân bệnh.
+45. Cho dù cả thế giới phản đối, tôi cũng kiên trì lựa chọn của mình.
+46. Thay vì nước đến chân mới nhảy, chi bằng ngày thường bỏ nhiều công sức.
+47. Hợp đồng một khi đã ký, hai bên phải tuân thủ.
+48. Đợt đào tạo này giúp nhân viên nắm được kỹ năng cơ bản, từ đó nâng cao hiệu suất chung.
+49. Dù gặp khó khăn lớn đến đâu, chúng ta cũng không thể bỏ cuộc.
+50. Bác sĩ nhắm vào bệnh tình của anh mà lập kế hoạch điều trị chi tiết.
+51. Nhờ Internet, con người có thể dễ dàng nắm tin tức khắp thế giới.
+52. Sản phẩm này sở dĩ bán chạy là vì giá phải chăng, chất lượng đáng tin.
+53. Cho dù giá có rẻ đến đâu, đồ chất lượng kém tôi cũng không mua.
+54. Hễ là khách từng đến nhà hàng này đều hết lời khen dịch vụ ở đây.
+55. Trừ phi bạn đích thân đi xin lỗi, nếu không anh ấy sẽ không tha thứ cho bạn.
+56. Phàm là người ký tên trong hợp đồng đều phải tuân thủ quy định bên trong.
+57. Các nhà nghiên cứu trước hết phân tích dữ liệu, rồi tiến tới đề xuất lý thuyết mới.
+58. Qua đọc sách, anh mở rộng tầm nhìn, rồi từ đó thay đổi nhân sinh quan.
+59. Chúng tôi sở dĩ chọn phương án này là vì nó có chi phí thấp nhất.
+60. Xét thấy thiếu vốn, dự án tạm dừng.
+61. Trước khi ra khỏi nhà kiểm tra lại một lần, kẻo quên mang đồ.
+62. Anh ấy sở dĩ có thành tựu hôm nay là do nhiều năm kiên trì không ngừng nỗ lực.
+63. Công nghệ này sẽ thay đổi công việc, cuộc sống thậm chí cả cách tư duy của con người.
+64. Chúng ta nên giải quyết vấn đề ăn no mặc ấm trước, rồi tiến tới theo đuổi chất lượng sống cao hơn.
+65. Đối với hành vi vi phạm quy định, công ty sẽ xử phạt.
+66. Trẻ một khi đã hình thành thói quen xấu thì rất khó sửa.
+67. Xin bạn giải thích cách dùng của từ này.
+68. Nếu không có sự giúp đỡ của mọi người, tôi không thể hoàn thành nhiệm vụ này.
+69. Anh ấy quá hứng thú với toán, đến nỗi mỗi tối đều làm bài đến mười hai giờ.
+70. Xin hãy sao lưu tài liệu quan trọng để tránh mất dữ liệu.
+71. Phàm là tài liệu liên quan bí mật công ty đều không được mang ra khỏi văn phòng.
+72. Nhờ phần mềm dịch, chúng tôi đã hoàn thành cuộc đàm phán suôn sẻ.
+73. Nếu doanh nghiệp chỉ chạy theo lợi nhuận, sẽ mất đi lòng tin của khách hàng.
+74. Anh ghi số điện thoại vào sổ để tiện liên lạc bất cứ lúc nào.
+75. Trước tiên tìm hiểu nhu cầu thị trường, rồi từ đó lập kế hoạch bán hàng hợp lý.
+76. Quản lý hỗn loạn, dẫn đến công ty lỗ ba năm liên tiếp.
+77. Xét thấy biểu hiện nổi bật trong công việc, công ty quyết định thăng anh làm trưởng phòng.
+78. Hễ là việc anh ấy đã hứa thì nhất định sẽ làm được.
+79. Dù công việc bận đến đâu, anh ấy cũng kiên trì tập luyện mỗi ngày một tiếng.
+80. Trừ phi giám đốc đồng ý, kế hoạch này mới có thể thực hiện.
 

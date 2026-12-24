@@ -1829,3 +1829,667 @@ A. The amounts of trips and number of fuel both fell.
 B. The number of trip and the amount of fuels both fell.
 C. The amount of trips and the number of fuel both fell.
 D. The number of trips and the amount of fuel both fell.
+
+## Bài 16. Kết hợp từ (phần 1)
+
+Câu 1: The idea never really took ___ with older users.
+A. up to
+B. over
+C. out
+D. off
+
+Câu 2: Staff need training to ___ the most of the software.
+A. do
+B. get
+C. take
+D. make
+
+Câu 3: The site was taken ___ for repairs.
+A. off-limit
+B. outline
+C. offshore
+D. offline
+
+Câu 4: Do not click ___ unknown links.
+A. on
+B. in to
+C. at
+D. to
+
+Câu 5: Please ___ the file to your email.
+A. attach
+B. stick
+C. fix on to
+D. join up
+
+Câu 6: The new tool gives us access ___ live figures.
+A. to
+B. for
+C. at
+D. on
+
+Câu 7: You should ___ your password regularly.
+A. exchange
+B. turn
+C. change
+D. switch up to
+
+Câu 8: Hackers managed to ___ into the system.
+A. burst out
+B. break
+C. crack up
+D. split
+
+Câu 9: Press here to ___ the alarm.
+A. fix up
+B. set
+C. put
+D. lay
+
+Câu 10: Advances in technology have had an effect ___ shopping.
+A. at
+B. on
+C. for
+D. to
+
+Câu 11: Older machines were gradually phased ___.
+A. off
+B. down of
+C. away
+D. out
+
+Câu 12: The company will ___ a new app next month.
+A. lunch
+B. lash
+C. launch
+D. lance
+
+Câu 13: Scientists have ___ great progress in battery design.
+A. had up
+B. made
+C. done
+D. taken
+
+Câu 14: We need to keep pace ___ change.
+A. to
+B. with
+C. of
+D. on
+
+Câu 15: The update is not compatible ___ older models.
+A. to
+B. at
+C. with
+D. for
+
+Câu 16: My phone is running ___ of battery.
+A. out
+B. off
+C. over
+D. away
+
+Câu 17: I need to ___ my phone before we leave.
+A. load
+B. power on to
+C. fill
+D. charge
+
+Câu 18: Technology has brought ___ huge changes.
+A. off
+B. in to
+C. over to
+D. about
+
+Câu 19: Turn ___ the volume, please.
+A. off with
+B. under
+C. below
+D. down
+
+Câu 20: The law aims to ___ users' personal data.
+A. safeguard
+B. safety
+C. secure of
+D. save up
+
+Câu 21: The screen suddenly went ___.
+A. blank
+B. hollow
+C. empty
+D. vacant
+
+Câu 22: Many people are addicted ___ their screens.
+A. on
+B. at
+C. to
+D. with
+
+Câu 23: Please ___ the charger into the socket.
+A. push up
+B. pin
+C. stick on
+D. plug
+
+Câu 24: We are having problems ___ the network.
+A. with
+B. on to
+C. of
+D. at
+
+Câu 25: The system was designed to ___ the needs of small shops.
+A. arrive
+B. touch
+C. meet
+D. reach
+
+## Bài 17. Dạng từ (phần 1)
+
+Câu 1: The handover between systems was ___.
+A. seam
+B. seamlessly
+C. seamless
+D. seamed of
+
+Câu 2: The phone is easily ___.
+A. recharging of
+B. charger
+C. rechargeable
+D. recharge
+
+Câu 3: The door opens ___.
+A. automation
+B. automatic
+C. automatically
+D. automate
+
+Câu 4: The app will ___ you when the parcel arrives.
+A. notable
+B. notification
+C. notify
+D. notice of
+
+Câu 5: The firm invests in ___ development.
+A. technologist
+B. technological
+C. technology's of
+D. technologically
+
+Câu 6: The game is highly ___.
+A. addiction
+B. addictive
+C. addict
+D. addicted
+
+Câu 7: The app is remarkably ___.
+A. innovative
+B. innovation
+C. innovatively
+D. innovate
+
+Câu 8: Users are worried about the ___ of their data.
+A. secured
+B. securely
+C. security
+D. secure
+
+Câu 9: The design should be ___ simple.
+A. deceptive
+B. deceptively
+C. deception
+D. deceive
+
+Câu 10: The ___ of the software takes a minute.
+A. installed
+B. install
+C. installation
+D. instalment
+
+Câu 11: Our ___ on electricity is total.
+A. rely
+B. reliance
+C. reliably
+D. reliable
+
+Câu 12: The change was truly ___.
+A. revolutionise
+B. revolutionarily
+C. revolutionary
+D. revolution
+
+Câu 13: Online banking has improved ___.
+A. accessibly
+B. accessing to
+C. accessible
+D. accessibility
+
+Câu 14: The new scanner is more ___ than the old one.
+A. efficiency
+B. effect
+C. efficiently
+D. efficient
+
+Câu 15: Robots can ___ dangerous tasks.
+A. automation
+B. automatically
+C. automatic
+D. automate
+
+Câu 16: An ___ costs less than a new machine.
+A. upgrading of
+B. upgraded
+C. upgradable
+D. upgrade
+
+Câu 17: The internet connection is not very ___.
+A. reliable
+B. reliant
+C. rely
+D. reliance
+
+Câu 18: Video calls make ___ far easier.
+A. communicable
+B. communicative
+C. communication
+D. communicate
+
+Câu 19: Warehouses now use ___ arms.
+A. robotically
+B. robotic
+C. robot's of
+D. robotics
+
+Câu 20: The ___ of the system caused long delays.
+A. failure
+B. fail
+C. failing of
+D. failed
+
+Câu 21: Phones can be very ___ during class.
+A. distracting
+B. distract
+C. distraction
+D. distracted
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+Câu 1: Which word means the gap between those with and without internet access?
+A. data breach
+B. digital divide
+C. screen time
+D. skills shortage
+
+Câu 2: Which word means unwanted bulk email?
+A. stream
+B. spam
+C. scam call
+D. server
+
+Câu 3: Which word describes someone who understands technology well?
+A. tech-dependent
+B. tech-free
+C. tech-shy
+D. tech-savvy
+
+Câu 4: Which word means a small flying machine with no pilot on board?
+A. satellite
+B. probe
+C. drone
+D. glider with crew
+
+Câu 5: Which word means smooth, with no breaks or problems?
+A. shameless
+B. seamless
+C. aimless
+D. seemly
+
+Câu 6: Which word means a fake message designed to steal your details?
+A. fishing trip
+B. streaming
+C. encryption
+D. phishing
+
+Câu 7: Which word means close watching of people, often by cameras?
+A. maintenance
+B. assistance
+C. performance
+D. surveillance
+
+Câu 8: Which word means discarded phones and computers?
+A. e-commerce
+B. malware
+C. spam
+D. e-waste
+
+Câu 9: Which word means software built to damage or spy?
+A. freeware
+B. shareware
+C. malware
+D. hardware
+
+Câu 10: Which word means a tool or machine used in the home?
+A. appliance
+B. applicant
+C. apparatus of state
+D. application form
+
+Câu 11: Which word means very large sets of data analysed for patterns?
+A. bandwidth
+B. cloud storage
+C. hardware
+D. big data
+
+Câu 12: Which word means to stop working suddenly, as a program does?
+A. crush
+B. crash
+C. clash
+D. clutch
+
+Câu 13: Which word means to copy files so they are not lost?
+A. back up
+B. log in
+C. stream
+D. scroll
+
+Câu 14: Which word describes a product that is out of date because better ones exist?
+A. absolute
+B. obstinate
+C. obsolete
+D. obscure
+
+Câu 15: Which word means to be the first to develop something?
+A. pioneer
+B. imitate
+C. adopt late
+D. patent troll
+
+Câu 16: Which word means a small fault that stops something working properly?
+A. stitch
+B. glitch
+C. switch
+D. patch
+
+Câu 17: Which word means small and easy to carry?
+A. durable
+B. potable
+C. portable
+D. stationary
+
+Câu 18: Which word means a file sent with an email?
+A. notification
+B. attachment
+C. enclosure by post
+D. appendix of a book
+
+Câu 19: Which word means able to work together with another system?
+A. competent
+B. compact
+C. compatible
+D. comparable
+
+Câu 20: Which word means turning data into code so only intended people can read it?
+A. encryption
+B. installation
+C. compression
+D. digitalisation
+
+Câu 21: Which word means medical care given over a video link?
+A. telemedicine
+B. television
+C. telecommuting
+D. telemarketing
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+Câu 1: Which keeps the meaning of "We cannot do without phones"?
+A. We are heavily distracted from phones.
+B. We are heavily independent of phones.
+C. Phones are heavily dependent on us.
+D. We are heavily dependent on phones.
+
+Câu 2: Which keeps the meaning of "Online shops changed retail completely"?
+A. Retail revolutionised e-commerce.
+B. E-commerce revolutionised retail.
+C. E-commerce revolved retail.
+D. E-commerce resisted retail.
+
+Câu 3: Which keeps the meaning of "The site has a small technical problem"?
+A. There is a breakthrough on the site.
+B. There is a data breach on the site.
+C. There is a glitch on the site.
+D. There is a gadget on the site.
+
+Câu 4: Which keeps the meaning of "Machines now do the job people did"?
+A. The process has been archived.
+B. The process has been animated.
+C. The process has been outsourced abroad.
+D. The process has been automated.
+
+Câu 5: Which keeps the meaning of "It is hard to stay up to date"?
+A. Keeping up with change is difficult.
+B. Catching up change is difficult.
+C. Keeping down change is difficult.
+D. Holding up with change is difficult.
+
+Câu 6: Which keeps the meaning of "Customer details were leaked"?
+A. The firm installed a database.
+B. The firm suffered a data boost.
+C. The firm suffered a data breach.
+D. The firm encrypted the data.
+
+Câu 7: Which keeps the meaning of "almost all"?
+A. virtual all
+B. virtually all
+C. visually all
+D. virtuously all
+
+Câu 8: Which keeps the meaning of "Fax machines are hardly used now"?
+A. Fax machines are largely obsolete.
+B. Fax machines are largely innovative.
+C. Fax machines are largely compatible.
+D. Fax machines are largely portable.
+
+Câu 9: Which keeps the meaning of "The program is easy to use"?
+A. The software is user-friendly.
+B. The software is friendly to use it.
+C. The software is useful only.
+D. The software is user-dependent.
+
+Câu 10: Which keeps the meaning of "Alerts stop me concentrating"?
+A. Notifications disrupt the phone.
+B. Notifications distract me.
+C. Notifications extract me.
+D. Notifications attract my focus well.
+
+Câu 11: Which keeps the meaning of "Rural people now get online more easily"?
+A. Rural isolation has deepened.
+B. Rural connectivity has improved.
+C. Rural collectivity has improved.
+D. Rural productivity has declined.
+
+Câu 12: Which keeps the meaning of "improve to a newer version"?
+A. upgrade
+B. update the hardware shop
+C. uplift
+D. uphold
+
+Câu 13: Which keeps the meaning of "The battery lasts a long time"?
+A. It charges for a long time.
+B. It has a large battery price.
+C. It has a long battery live.
+D. It has a long battery life.
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
+
+Câu 1: Each dev___ needs charging.
+
+Câu 2: He buys every new gad___.
+
+Câu 3: A washing machine is a useful app___.
+
+Câu 4: The fault is in the har___.
+
+Câu 5: The sof___ tracks each parcel.
+
+Câu 6: The shop sells on a sharing pla___.
+
+Câu 7: The int___ is easy to learn.
+
+Câu 8: The school net___ was slow.
+
+Câu 9: Video calls need more ban___.
+
+Câu 10: The photos are stored on a ser___.
+
+Câu 11: The dat___ holds customer records.
+
+Câu 12: Clo___ sto___ keeps files safe if a laptop breaks.
+
+Câu 13: A sen___ checks the container temperature.
+
+Câu 14: A wea___ counts my steps.
+
+Câu 15: You can dow___ the form.
+
+Câu 16: Please upl___ your receipt.
+
+Câu 17: Remember to upd___ your phone.
+
+Câu 18: It takes a minute to ins___ the app.
+
+Câu 19: Villagers can now acc___ online courses.
+
+Câu 20: I bro___ news on the bus.
+
+Câu 21: We str___ music at work.
+
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
+
+Câu 1: I scr___ for hours without noticing.
+
+Câu 2: The website may cra___ on sale day.
+
+Câu 3: Always ba___ up___ your files.
+
+Câu 4: Staff lo___ in___ with a code.
+
+Câu 5: A technician can tro___ the printer.
+
+Câu 6: Inn___ can cut waste.
+
+Câu 7: The battery bre___ extended range.
+
+Câu 8: Aut___ reduced repetitive lifting.
+
+Câu 9: Art___ int___ can forecast demand.
+
+Câu 10: Rob___ is changing warehouses.
+
+Câu 11: Dig___ removed paper forms.
+
+Câu 12: Disc players are almost obs___.
+
+Câu 13: The port uses cut___ cranes.
+
+Câu 14: Elderly people need use___ design.
+
+Câu 15: A por___ scanner saves time.
+
+Câu 16: The cable is not com___ with my phone.
+
+Câu 17: The new pump is more eff___.
+
+Câu 18: Containers helped rev___ shipping.
+
+Câu 19: The firm aims to pio___ drone delivery.
+
+Câu 20: Cameras raise concerns about pri___.
+
+Câu 21: Street sur___ has expanded.
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+Câu 1: A da___ bre___ exposed addresses.
+
+Câu 2: A hac___ stole the passwords.
+
+Câu 3: The link installs mal___.
+
+Câu 4: A phi___ message asked for my code.
+
+Câu 5: Enc___ protects messages in transit.
+
+Câu 6: Small firms often neglect cyb___.
+
+Câu 7: Game add___ can disturb sleep.
+
+Câu 8: Parents try to limit scr___ ti___.
+
+Câu 9: Cheap internet narrows the dig___ div___.
+
+Câu 10: Old phones add to e-w___.
+
+Câu 11: Videos can spread mis___ fast.
+
+Câu 12: People pay by phone for con___.
+
+Câu 13: Better con___ helps island schools.
+
+Câu 14: Our dep___ on phones is growing.
+
+Câu 15: Alerts are a constant dis___.
+
+Câu 16: Online life can deepen iso___.
+
+Câu 17: E-c___ increased parcel volumes.
+
+Câu 18: Tel___ helps patients in remote areas.
+
+Câu 19: E-l___ lets me study at night.
+
+Câu 20: The café accepts con___ cards.
+
+Câu 21: We held a vir___ tour of the port.
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+Câu 1: Drivers re___ on___ digital maps.
+
+Câu 2: Older workers may struggle to ke___ up___ wi___ updates.
+
+Câu 3: New apps can dis___ taxi firms.
+
+Câu 4: The ap___ shows bus times.
+
+Câu 5: The school web___ lists fees.
+
+Câu 6: A sea___ eng___ ranks pages.
+
+Câu 7: Never share your pas___.
+
+Câu 8: The att___ contains the invoice.
+
+Câu 9: A not___ popped up.
+
+Câu 10: I forgot my cha___.
+
+Câu 11: The new phone has poor bat___ li___.
+
+Câu 12: Order on the tou___.
+
+Câu 13: A dro___ checked the stacks.
+
+Câu 14: The rob___ lifts pallets.
+
+Câu 15: 3D___ pri___ makes spare parts quickly.
+
+Câu 16: Bi___ da___ helps predict demand.
+
+Câu 17: Dig___ lit___ is needed at work.
+
+Câu 18: Young staff are usually tec___.
+
+Câu 19: Payment should be sea___.
+
+Câu 20: A gli___ delayed the orders.
+
+Câu 21: We will upg___ the scanners.

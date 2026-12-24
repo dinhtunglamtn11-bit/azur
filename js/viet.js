@@ -406,6 +406,19 @@ function shapePad(box, char, { guide, blind, onPass }) {
 
 export function closePad() { document.getElementById('viet-pop')?.remove(); }
 
+// Viết ngay trong câu hỏi: lần lượt từng chữ, không hiện chữ mẫu. xong(dung) gọi khi viết hết.
+export function writeIn(slot, chars, xong) {
+  const got = [];
+  const open = () => pad(slot, chars[got.length], {
+    blind: true,
+    onPass: (ok) => {
+      got.push(ok);
+      setTimeout(() => { if (!slot.isConnected) return; if (got.length === chars.length) xong(got.every(Boolean)); else open(); }, CHO);
+    },
+  });
+  open();
+}
+
 // Viết tay để trả lời: lần lượt từng chữ, không hiện chữ mẫu. got giữ kết quả từng chữ nên đóng mở lại vẫn viết tiếp.
 export function answerPad(chars, got, onDone) {
   closePad();

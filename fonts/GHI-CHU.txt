@@ -1,0 +1,2 @@
+pacifico-ocaso.ttf: phông Pacifico (chỉ các chữ O, C, A, S), tải từ Google Fonts.
+Giấy phép SIL Open Font License 1.1: https://openfontlicense.org

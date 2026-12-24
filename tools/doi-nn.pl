@@ -53,7 +53,7 @@ for my $lang (qw(ko ja fr)) {
   my $dir = "$out/$MUC{$lang}";
   mkdir path($dir);
   for my $stage (0, 1) {
-    for my $lesson (1 .. 30) {
+    for my $lesson (1 .. 35) {
       my $src = sprintf '%s/%s/stage-%d/lesson-%02d', $in, $lang, $stage, $lesson;
       next unless -d path($src);
       my $tag = sprintf 'S%d_L%02d', $stage, $lesson;

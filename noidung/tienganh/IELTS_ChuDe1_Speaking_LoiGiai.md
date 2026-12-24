@@ -2,19 +2,19 @@
 
 ## Bài 1. Chọn câu trả lời tự nhiên nhất (Part 1)
 
-1. Đáp án: B – It answers directly and adds one natural detail. · Trọng tâm: answer + extend
-2. Đáp án: B – Direct, with a personal reason. · Trọng tâm: give a reason
-3. Đáp án: A – A concrete memory sounds natural. · Trọng tâm: specific detail
-4. Đáp án: B – It gives a preference plus an exception. · Trọng tâm: 'mostly… though'
-5. Đáp án: C – Natural hedging and an idiomatic phrase. · Trọng tâm: 'can't get enough of'
-6. Đáp án: D – Informal phrasal verb and honest comment. · Trọng tâm: 'pick up'
-7. Đáp án: A – Personal and idiomatic. · Trọng tâm: 'it sticks'
-8. Đáp án: C – A contrast with a colloquial idiom. · Trọng tâm: 'go out of my head'
-9. Đáp án: C – Honest, specific and relaxed. · Trọng tâm: 'these days'
-10. Đáp án: D – Vivid detail in everyday words. · Trọng tâm: 'nothing fancy'
-11. Đáp án: C – Clear answer with a candid reason. · Trọng tâm: 'I doubt it'
-12. Đáp án: D – Balanced and concrete. · Trọng tâm: 'in some ways'
-13. Đáp án: C – Correct 'since' and natural 'get serious about'. · Trọng tâm: since + point in time
+1. Đáp án: B – It answers directly and adds one natural detail. Traps: A – grammar or collocation slip; C – answers a different question; D – register too formal. · Trọng tâm: answer + extend
+2. Đáp án: B – Direct, with a personal reason. Traps: A – answers a different question; C – register too formal; D – grammar or collocation slip. · Trọng tâm: give a reason
+3. Đáp án: A – A concrete memory sounds natural. Traps: B – register too formal; C – grammar or collocation slip; D – answers a different question. · Trọng tâm: specific detail
+4. Đáp án: B – It gives a preference plus an exception. Traps: A – register too formal; C – answers a different question; D – grammar or collocation slip. · Trọng tâm: 'mostly… though'
+5. Đáp án: C – Natural hedging and an idiomatic phrase. Traps: A – register too formal; B – grammar or collocation slip; D – answers a different question. · Trọng tâm: 'can't get enough of'
+6. Đáp án: D – Informal phrasal verb and honest comment. Traps: A – answers a different question; B – grammar or collocation slip; C – register too formal. · Trọng tâm: 'pick up'
+7. Đáp án: A – Personal and idiomatic. Traps: B – grammar or collocation slip; C – register too formal; D – answers a different question. · Trọng tâm: 'it sticks'
+8. Đáp án: C – A contrast with a colloquial idiom. Traps: A – register too formal; B – grammar or collocation slip; D – answers a different question. · Trọng tâm: 'go out of my head'
+9. Đáp án: C – Honest, specific and relaxed. Traps: A – grammar or collocation slip; B – answers a different question; D – register too formal. · Trọng tâm: 'these days'
+10. Đáp án: D – Vivid detail in everyday words. Traps: A – grammar or collocation slip; B – register too formal; C – answers a different question. · Trọng tâm: 'nothing fancy'
+11. Đáp án: C – Clear answer with a candid reason. Traps: A – register too formal; B – grammar or collocation slip; D – answers a different question. · Trọng tâm: 'I doubt it'
+12. Đáp án: D – Balanced and concrete. Traps: A – register too formal; B – answers a different question; C – grammar or collocation slip. · Trọng tâm: 'in some ways'
+13. Đáp án: C – Correct 'since' and natural 'get serious about'. Traps: A – answers a different question; B – grammar or collocation slip; D – register too formal. · Trọng tâm: since + point in time
 
 ## Bài 2. Chọn cụm từ khẩu ngữ
 
@@ -66,19 +66,19 @@
 
 ## Bài 5. Chọn cách triển khai ý (Part 3)
 
-1. Đáp án: A – A reason developed with an illustration, not a list or a personal aside. · Trọng tâm: develop one reason
-2. Đáp án: B – It gives a benefit and a limit; the others are circular or merely personal. · Trọng tâm: qualified opinion
-3. Đáp án: D – A change plus its consequence for a person. · Trọng tâm: consequence, not list
-4. Đáp án: C – One quality explained through its effect. · Trọng tâm: depth over lists
-5. Đáp án: B – It distinguishes cases with an example. · Trọng tâm: distinguish cases
-6. Đáp án: B – Cause and consequence; the anecdote alone does not explain why. · Trọng tâm: answer the why
-7. Đáp án: A – A position with a proposal and a reason. · Trọng tâm: proposal + reason
-8. Đáp án: C – It explains the motive. · Trọng tâm: motive
-9. Đáp án: C – A specific measure with a reason, rather than a description of the problem. · Trọng tâm: solution, not description
-10. Đáp án: A – A prediction with a real reason. · Trọng tâm: reasoned prediction
-11. Đáp án: D – A condition and a remedy. · Trọng tâm: condition + remedy
-12. Đáp án: B – It answers and justifies with a case. · Trọng tâm: 'it depends' + reason
-13. Đáp án: B – A motive with a plausible case. · Trọng tâm: 'someone might'
+1. Đáp án: A – A reason developed with an illustration, not a list or a personal aside. Traps: B – the reason or example pulls the opposite way or does not fit; C – circular: repeats the point as its own reason; D – the example or addition does not support the point. · Trọng tâm: develop one reason
+2. Đáp án: B – It gives a benefit and a limit; the others are circular or merely personal. Traps: A – circular: repeats the point as its own reason; C – the example or addition does not support the point; D – the reason or example pulls the opposite way or does not fit. · Trọng tâm: qualified opinion
+3. Đáp án: D – A change plus its consequence for a person. Traps: A – the example or addition does not support the point; B – circular: repeats the point as its own reason; C – the reason or example pulls the opposite way or does not fit. · Trọng tâm: consequence, not list
+4. Đáp án: C – One quality explained through its effect. Traps: A – circular: repeats the point as its own reason; B – the example or addition does not support the point; D – the reason or example pulls the opposite way or does not fit. · Trọng tâm: depth over lists
+5. Đáp án: B – It distinguishes cases with an example. Traps: A – the reason or example pulls the opposite way or does not fit; C – the example or addition does not support the point; D – circular: repeats the point as its own reason. · Trọng tâm: distinguish cases
+6. Đáp án: B – Cause and consequence; the anecdote alone does not explain why. Traps: A – the reason or example pulls the opposite way or does not fit; C – circular: repeats the point as its own reason; D – the example or addition does not support the point. · Trọng tâm: answer the why
+7. Đáp án: A – A position with a proposal and a reason. Traps: B – circular: repeats the point as its own reason; C – the example or addition does not support the point; D – the reason or example pulls the opposite way or does not fit. · Trọng tâm: proposal + reason
+8. Đáp án: C – It explains the motive. Traps: A – the example or addition does not support the point; B – circular: repeats the point as its own reason; D – the reason or example pulls the opposite way or does not fit. · Trọng tâm: motive
+9. Đáp án: C – A specific measure with a reason, rather than a description of the problem. Traps: A – circular: repeats the point as its own reason; B – the example or addition does not support the point; D – the reason or example pulls the opposite way or does not fit. · Trọng tâm: solution, not description
+10. Đáp án: A – A prediction with a real reason. Traps: B – circular: repeats the point as its own reason; C – the reason or example pulls the opposite way or does not fit; D – the example or addition does not support the point. · Trọng tâm: reasoned prediction
+11. Đáp án: D – A condition and a remedy. Traps: A – the example or addition does not support the point; B – the reason or example pulls the opposite way or does not fit; C – circular: repeats the point as its own reason. · Trọng tâm: condition + remedy
+12. Đáp án: B – It answers and justifies with a case. Traps: A – the reason or example pulls the opposite way or does not fit; C – the example or addition does not support the point; D – circular: repeats the point as its own reason. · Trọng tâm: 'it depends' + reason
+13. Đáp án: B – A motive with a plausible case. Traps: A – the example or addition does not support the point; C – circular: repeats the point as its own reason; D – the reason or example pulls the opposite way or does not fit. · Trọng tâm: 'someone might'
 
 ## Bài 6. Chọn mẫu câu nêu ý kiến
 
@@ -98,19 +98,19 @@
 
 ## Bài 7. Chọn câu phản biện ý kiến
 
-1. Đáp án: D – Acknowledges, then raises a relevant problem. · Trọng tâm: concede + question
-2. Đáp án: A – Polite disagreement with a reason. · Trọng tâm: 'push back'
-3. Đáp án: C – Challenges the absolute and offers an explanation. · Trọng tâm: challenge 'always'
-4. Đáp án: A – Concedes a part and marks the limit. · Trọng tâm: partial concession
-5. Đáp án: B – Softens and counters with evidence. · Trọng tâm: 'I wouldn't go that far'
-6. Đáp án: B – Accepts merit, then raises a concern. · Trọng tâm: 'there's something in that'
-7. Đáp án: A – Gives an alternative route for creativity. · Trọng tâm: alternative explanation
-8. Đáp án: D – Concedes and limits. · Trọng tâm: 'of course… but'
-9. Đáp án: C – Rejects the generalisation. · Trọng tâm: 'it depends on'
-10. Đáp án: C – Offers another explanation without insult. · Trọng tâm: question the premise
-11. Đáp án: B – Acknowledges, then gives a deeper reason. · Trọng tâm: 'up to a point'
-12. Đáp án: A – Clear, courteous counter-view. · Trọng tâm: 'I see it differently'
-13. Đáp án: D – Identifies an unintended effect. · Trọng tâm: unintended consequences
+1. Đáp án: D – Acknowledges, then raises a relevant problem. Traps: A – swaps one overstatement for another; B – ends up supporting the claim; C – gives a reason about something else, not this claim. · Trọng tâm: concede + question
+2. Đáp án: A – Polite disagreement with a reason. Traps: B – ends up supporting the claim; C – gives a reason about something else, not this claim; D – swaps one overstatement for another. · Trọng tâm: 'push back'
+3. Đáp án: C – Challenges the absolute and offers an explanation. Traps: A – gives a reason about something else, not this claim; B – ends up supporting the claim; D – swaps one overstatement for another. · Trọng tâm: challenge 'always'
+4. Đáp án: A – Concedes a part and marks the limit. Traps: B – gives a reason about something else, not this claim; C – ends up supporting the claim; D – swaps one overstatement for another. · Trọng tâm: partial concession
+5. Đáp án: B – Softens and counters with evidence. Traps: A – swaps one overstatement for another; C – gives a reason about something else, not this claim; D – ends up supporting the claim. · Trọng tâm: 'I wouldn't go that far'
+6. Đáp án: B – Accepts merit, then raises a concern. Traps: A – ends up supporting the claim; C – gives a reason about something else, not this claim; D – swaps one overstatement for another. · Trọng tâm: 'there's something in that'
+7. Đáp án: A – Gives an alternative route for creativity. Traps: B – gives a reason about something else, not this claim; C – swaps one overstatement for another; D – ends up supporting the claim. · Trọng tâm: alternative explanation
+8. Đáp án: D – Concedes and limits. Traps: A – ends up supporting the claim; B – swaps one overstatement for another; C – gives a reason about something else, not this claim. · Trọng tâm: 'of course… but'
+9. Đáp án: C – Rejects the generalisation. Traps: A – swaps one overstatement for another; B – gives a reason about something else, not this claim; D – ends up supporting the claim. · Trọng tâm: 'it depends on'
+10. Đáp án: C – Offers another explanation without insult. Traps: A – ends up supporting the claim; B – swaps one overstatement for another; D – gives a reason about something else, not this claim. · Trọng tâm: question the premise
+11. Đáp án: B – Acknowledges, then gives a deeper reason. Traps: A – ends up supporting the claim; C – gives a reason about something else, not this claim; D – swaps one overstatement for another. · Trọng tâm: 'up to a point'
+12. Đáp án: A – Clear, courteous counter-view. Traps: B – swaps one overstatement for another; C – gives a reason about something else, not this claim; D – ends up supporting the claim. · Trọng tâm: 'I see it differently'
+13. Đáp án: D – Identifies an unintended effect. Traps: A – gives a reason about something else, not this claim; B – ends up supporting the claim; C – swaps one overstatement for another. · Trọng tâm: unintended consequences
 
 ## Bài 8. Tìm lỗi trong câu nói
 

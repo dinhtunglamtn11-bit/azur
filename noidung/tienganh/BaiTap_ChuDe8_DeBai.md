@@ -1830,7 +1830,495 @@ B. a clerk correcting a spelling error in a draft
 C. most members voting to accept a proposal
 D. one permanent member blocking a resolution alone
 
-## Bài 16. Điền từ theo chữ cái đầu (phần 1)
+## Bài 16. Kết hợp từ (phần 1)
+
+Câu 1: The state should ___ measures against flooding.
+A. hold
+B. take
+C. do
+D. make
+
+Câu 2: The tax is levied ___ luxury goods.
+A. for
+B. to
+C. at
+D. on
+
+Câu 3: Firms must comply ___ the standards.
+A. to
+B. with
+C. by
+D. on
+
+Câu 4: They called ___ an inquiry.
+A. for
+B. at
+C. on to of
+D. to
+
+Câu 5: The mayor ran ___ election again.
+A. to
+B. for
+C. at
+D. on
+
+Câu 6: The government is committed ___ reducing waste.
+A. on
+B. at
+C. to
+D. for
+
+Câu 7: The plan was met ___ strong opposition.
+A. in
+B. with
+C. by to
+D. at
+
+Câu 8: The state spends billions ___ defence.
+A. on
+B. to
+C. for to
+D. at
+
+Câu 9: The two countries ___ a treaty.
+A. marked
+B. signed
+C. drew
+D. wrote up
+
+Câu 10: The new rules come into ___ next year.
+A. strength
+B. work up
+C. force
+D. power of
+
+Câu 11: The firm was taken ___ court.
+A. for
+B. to
+C. at
+D. into the
+
+Câu 12: Citizens ___ their votes on Sunday.
+A. pitch
+B. launch
+C. cast
+D. throw up
+
+Câu 13: Residents decided to ___ a petition.
+A. found
+B. make out
+C. start
+D. open up
+
+Câu 14: Police are there to maintain law and ___.
+A. order
+B. command
+C. rule
+D. peace of it
+
+Câu 15: Officials were held ___ for the delay.
+A. accountable
+B. accounting
+C. countable
+D. accounted
+
+Câu 16: The scheme was rolled ___ nationwide.
+A. over
+B. out
+C. off
+D. up
+
+Câu 17: The party came to ___ in 2020.
+A. control of
+B. power
+C. force
+D. strength
+
+Câu 18: The government will ___ a new law on noise.
+A. go
+B. past
+C. cross
+D. pass
+
+Câu 19: The ban applies ___ all vehicles.
+A. at
+B. for to
+C. to
+D. on to
+
+Câu 20: The minister is ___ to resign.
+A. in pressure of
+B. below pressure
+C. under pressure
+D. at pressing
+
+Câu 21: The city should ___ priority to drainage.
+A. put up
+B. give
+C. do
+D. make
+
+Câu 22: The proposal is open ___ public comment.
+A. to
+B. for of
+C. with
+D. at
+
+Câu 23: The council must ___ a decision by Friday.
+A. come
+B. arrive
+C. get to on
+D. reach
+
+Câu 24: The government has ___ a ban on the chemical.
+A. implied
+B. imposed
+C. implanted
+D. imported
+
+Câu 25: The minister will ___ office in June.
+A. take
+B. get to
+C. hold up
+D. catch
+
+## Bài 17. Dạng từ (phần 1)
+
+Câu 1: The court's action was ___.
+A. constitutionally
+B. constitute
+C. constitution
+D. constitutional
+
+Câu 2: The judges must remain ___.
+A. independent
+B. depend
+C. independence
+D. independently
+
+Câu 3: The system is slow and ___.
+A. bureaucratic
+B. bureaucratically
+C. bureaucracy
+D. bureaucrat
+
+Câu 4: ___ is needed before the road is closed.
+A. Consultant of
+B. Consult
+C. Consultative
+D. Consultation
+
+Câu 5: The agency acted ___.
+A. unlawful
+B. unlawfully
+C. unlaw
+D. lawfulness
+
+Câu 6: The party promised to ___ the fee.
+A. abolish
+B. abolition
+C. abolishing of
+D. abolished
+
+Câu 7: The new ___ come into effect soon.
+A. regulates
+B. regulatory
+C. regulating of
+D. regulations
+
+Câu 8: The body has ___ powers over banks.
+A. regulate
+B. regulator
+C. regulatory
+D. regulation of
+
+Câu 9: ___ must be fair and open.
+A. Governance
+B. Govern
+C. Governmental
+D. Governing of it
+
+Câu 10: Helmets are ___ for riders.
+A. mandatory
+B. mandate
+C. mandatorily
+D. mandating
+
+Câu 11: ___ reform has been discussed for years.
+A. Election of
+B. Electoral
+C. Electorate
+D. Elect
+
+Câu 12: The policy is ___ unpopular.
+A. politics
+B. politician
+C. politically
+D. political
+
+Câu 13: The decision was widely seen as ___.
+A. democratic
+B. democrat of
+C. democracy
+D. democratically
+
+Câu 14: The mayor is an ___ official.
+A. elective of
+B. election
+C. electoral
+D. elected
+
+Câu 15: The ___ of the policy was slow.
+A. implementing of
+B. implement
+C. implemented
+D. implementation
+
+Câu 16: The talks required ___ skill.
+A. diplomatic
+B. diplomat
+C. diplomacy
+D. diplomatically
+
+Câu 17: Local ___ have more power now.
+A. authorisations
+B. authorities
+C. authoritative
+D. authorises
+
+Câu 18: The government's ___ in the market was brief.
+A. intervene
+B. intervening to
+C. intervention
+D. interventionist of
+
+Câu 19: We need stricter ___ of traffic laws.
+A. enforce
+B. enforcement
+C. enforcing to
+D. enforceable
+
+Câu 20: The process lacks ___.
+A. transparently
+B. transparent
+C. transparency
+D. transpire
+
+Câu 21: Thousands of ___ filled the square.
+A. protesting
+B. protesters
+C. protests of people
+D. protestation
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+Câu 1: Which word means a formal written agreement between states?
+A. manifesto
+B. petition
+C. treaty
+D. decree
+
+Câu 2: Which word means a gap in a law that lets people avoid it?
+A. shortfall
+B. pitfall
+C. peephole
+D. loophole
+
+Câu 3: Which word means a proposed law not yet passed?
+A. decree already in force
+B. clause
+C. act
+D. bill
+
+Câu 4: Which word means all the people entitled to vote?
+A. cabinet
+B. election
+C. constituency office
+D. electorate
+
+Câu 5: Which word means a government official who is not elected and serves any party?
+A. politician
+B. councillor
+C. civil servant
+D. candidate
+
+Câu 6: Which word means a person who speaks officially for an organisation?
+A. chairperson of a vote
+B. civil servant
+C. spokesperson
+D. lobbyist
+
+Câu 7: Which word means to change the wording of a law?
+A. append
+B. amend
+C. emend a book only
+D. mend a road
+
+Câu 8: Which word means an official count of the population?
+A. consent
+B. consensus
+C. census
+D. sense survey
+
+Câu 9: Which word means a government formed by two or more parties?
+A. opposition
+B. federation of firms
+C. coalition
+D. monopoly
+
+Câu 10: Which word means the obligation to explain and answer for actions?
+A. accountancy
+B. affordability
+C. availability
+D. accountability
+
+Câu 11: Which word means a public vote on a single question?
+A. poll survey
+B. ballot box
+C. election of a mayor
+D. referendum
+
+Câu 12: Which word means the right given by voters to carry out a programme?
+A. mandarin
+B. manoeuvre
+C. mandate
+D. manifesto
+
+Câu 13: Which word means a written list of a party's promises before an election?
+A. manuscript
+B. mandate
+C. memorandum
+D. manifesto
+
+Câu 14: Which word means excessive official rules that slow things down?
+A. red tape
+B. red alert
+C. tape record
+D. red carpet
+
+Câu 15: Which word means a penalty for breaking a rule?
+A. subsidy
+B. sanction
+C. incentive
+D. grant
+
+Câu 16: Which word means a time after which people must stay indoors?
+A. census
+B. curfew
+C. quota
+D. tariff
+
+Câu 17: Which word means to try to influence lawmakers?
+A. lobby
+B. legislate
+C. ballot
+D. govern
+
+Câu 18: Which word means a written request signed by many people?
+A. petition
+B. partition
+C. pension
+D. position
+
+Câu 19: Which word means the area a representative is elected to serve?
+A. cabinet
+B. jurisdiction of judges
+C. constituency
+D. institution
+
+Câu 20: Which word means to cancel a law formally?
+A. repeal
+B. reveal
+C. appeal
+D. repel
+
+Câu 21: Which word means to transfer power from central to local level?
+A. evolve
+B. revolve
+C. devolve
+D. dissolve
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+Câu 1: Which keeps the meaning of "The fee was scrapped"?
+A. The charge was subsidised.
+B. The charge was imposed.
+C. The charge was raised.
+D. The charge was abolished.
+
+Câu 2: Which keeps the meaning of "The city will put the plan into action"?
+A. The city will amend the plan.
+B. The city will impose on the plan.
+C. The city will implement the plan.
+D. The city will implore the plan.
+
+Câu 3: Which keeps the meaning of "money collected by the state"?
+A. state expenditure
+B. public spending
+C. tax revenue
+D. welfare payment
+
+Câu 4: Which keeps the meaning of "while she held the post"?
+A. during her tenancy
+B. during her tender
+C. during her tension
+D. during her tenure
+
+Câu 5: Which keeps the meaning of "The parties agreed to work together"?
+A. They formed an alley.
+B. They formed an opposition.
+C. They filed a petition.
+D. They formed an alliance.
+
+Câu 6: Which keeps the meaning of "The government should deal with housing first"?
+A. Housing should be privatised.
+B. Housing should be prioritised.
+C. Housing should be publicised.
+D. Housing should be penalised.
+
+Câu 7: Which keeps the meaning of "The state pays part of the cost"?
+A. The service is subsidised.
+B. The service is privatised.
+C. The service is sanctioned.
+D. The service is levied.
+
+Câu 8: Which keeps the meaning of "The state stepped in"?
+A. The government intervened.
+B. The government interfered politely in nothing.
+C. The government interrupted itself.
+D. The government intercepted.
+
+Câu 9: Which keeps the meaning of "Officials took bribes"?
+A. There was censorship.
+B. There was correction.
+C. There was consultation.
+D. There was corruption.
+
+Câu 10: Which keeps the meaning of "Rules must be obeyed"?
+A. Completion is required.
+B. Compliment is required.
+C. Complaint is required.
+D. Compliance is required.
+
+Câu 11: Which keeps the meaning of "People marched to show they disagreed"?
+A. They staged a consultation.
+B. They staged a protest.
+C. They staged a census.
+D. They staged an election.
+
+Câu 12: Which keeps the meaning of "Residents must be asked first"?
+A. Residents should be consoled.
+B. Residents should be confronted.
+C. Residents should be consumed.
+D. Residents should be consulted.
+
+Câu 13: Which keeps the meaning of "The law began to apply in May"?
+A. The law took effect in May.
+B. The law made effect in May.
+C. The law took affect in May.
+D. The law came to force of May.
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 Câu 1: The government set out a new pol___.
 
@@ -1872,7 +2360,7 @@ Câu 19: Police are cracking do___ on fraud.
 
 Câu 20: Plastic bags will be phased o___.
 
-## Bài 17. Điền từ theo chữ cái đầu (phần 2)
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
 Câu 1: Voter turn___ was low.
 
@@ -1880,7 +2368,7 @@ Câu 2: The tax caused a public out___.
 
 Câu 3: Scandals ero___ public trust.
 
-Câu 4: Safety involves a trade-___ with freedom.
+Câu 4: Safety involves a trade-o___ with freedom.
 
 Câu 5: Most are in fav___ of the lane.
 
@@ -1913,3 +2401,173 @@ Câu 18: The president can ve___ the bill.
 Câu 19: The state decided to privat___ the railway.
 
 Câu 20: Villagers started a grassr___ movement.
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+Câu 1: The gov___ announced a new plan.
+
+Câu 2: Ask the aut___ for a permit.
+
+Câu 3: The bill goes to par___ next month.
+
+Câu 4: The min___ issued new guidance.
+
+Câu 5: The cab___ approved the budget.
+
+Câu 6: The cou___ repaired the bridge.
+
+Câu 7: A pol___ needs good data.
+
+Câu 8: A civ___ ser___ processes the forms.
+
+Câu 9: An off___ declined to comment.
+
+Câu 10: The ele___ is growing younger.
+
+Câu 11: She visits her con___ often.
+
+Câu 12: The jud___ must be free of pressure.
+
+Câu 13: The new pol___ covers free meals.
+
+Câu 14: Leg___ now protects tenants.
+
+Câu 15: The bi___ was debated for days.
+
+Câu 16: Each reg___ has a penalty.
+
+Câu 17: The ref___ simplified the forms.
+
+Câu 18: A road safety ini___ began in May.
+
+Câu 19: The sch___ helps first-time buyers.
+
+Câu 20: A speed limit is a simple mea___.
+
+Câu 21: Towns must imp___ the rules.
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+Câu 1: Police enf___ the parking ban.
+
+Câu 2: Voters asked to rep___ the tax.
+
+Câu 3: Lawmakers may ame___ the draft.
+
+Câu 4: The firm used a tax loo___.
+
+Câu 5: Re___ ta___ delays new shops.
+
+Câu 6: Higher tax___ funds free care.
+
+Câu 7: Pub___ spe___ on roads rose.
+
+Câu 8: The city will all___ money to parks.
+
+Câu 9: Taxes fu___ the libraries.
+
+Câu 10: Some states sub___ rice farmers.
+
+Câu 11: Health takes much of the bud___.
+
+Câu 12: Tolls raise rev___ for repairs.
+
+Câu 13: The wel___ system supports the elderly.
+
+Câu 14: Clean water is a basic pub___ ser___.
+
+Câu 15: Should we pri___ the railways?
+
+Câu 16: Ports are vital inf___.
+
+Câu 17: Aus___ closed several clinics.
+
+Câu 18: A free press supports dem___.
+
+Câu 19: The ele___ is in May.
+
+Câu 20: Each voter marks a bal___ in private.
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+Câu 1: A ref___ decided the question.
+
+Câu 2: The win gave them a man___ for change.
+
+Câu 3: The health cam___ targeted smokers.
+
+Câu 4: Firms lob___ for lower taxes.
+
+Câu 5: Residents spoke at the con___.
+
+Câu 6: Online budgets increase tra___.
+
+Câu 7: Audits support acc___.
+
+Câu 8: Cor___ wastes public money.
+
+Câu 9: The contract came under scr___.
+
+Câu 10: La___ enf___ stepped up patrols.
+
+Câu 11: Cameras raise worries about civ___ lib___.
+
+Câu 12: Cen___ restricts debate.
+
+Câu 13: Price int___ can distort markets.
+
+Câu 14: Councils must pri___ safety.
+
+Câu 15: The plan aims to tac___ traffic.
+
+Câu 16: The city may imp___ a curfew.
+
+Câu 17: They voted to abo___ the charge.
+
+Câu 18: Tax breaks inc___ firms to hire.
+
+Câu 19: A san___ follows any breach.
+
+Câu 20: Inspectors check com___.
+
+## Bài 25. Điền từ theo chữ cái đầu (phần 6)
+
+Câu 1: The permit process is slow and bur___.
+
+Câu 2: The plan would dev___ powers to cities.
+
+Câu 3: The con___ sets out basic rights.
+
+Câu 4: A new dec___ covers helmets.
+
+Câu 5: The case went to cou___.
+
+Câu 6: Dip___ ended the dispute.
+
+Câu 7: The two states signed a tre___.
+
+Câu 8: The parties formed an all___.
+
+Câu 9: The opp___ voted against it.
+
+Câu 10: A coa___ took office.
+
+Câu 11: Roads improved during her ten___.
+
+Câu 12: A spo___ confirmed the date.
+
+Câu 13: The cen___ counts every household.
+
+Câu 14: A quo___ limits fishing.
+
+Câu 15: The council gave a gra___ to the club.
+
+Câu 16: The fi___ for litter doubled.
+
+Câu 17: A night cur___ followed the riot.
+
+Câu 18: Farmers staged a pro___.
+
+Câu 19: Residents signed a pet___.
+
+Câu 20: Gov___ affects investor trust.

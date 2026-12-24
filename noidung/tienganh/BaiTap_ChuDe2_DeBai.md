@@ -1847,3 +1847,673 @@ A. As your tutor, I recommend more practice.
 B. Like your tutor, I recommend more practice.
 C. Likewise your tutor, I recommend practice.
 D. Such as your tutor, I recommend practice.
+
+## Bài 16. Kết hợp từ (phần 1)
+
+Câu 1: Staff can ___ their concerns at the meeting.
+A. raise
+B. arise
+C. arouse up
+D. rise
+
+Câu 2: You should hand in your ___ before leaving.
+A. note
+B. notification of
+C. notice
+D. announce
+
+Câu 3: He ___ the job because the pay was low.
+A. turned down
+B. turned off
+C. put down
+D. broke down
+
+Câu 4: We need someone to fill ___ for a sick driver.
+A. out
+B. up
+C. on
+D. in
+
+Câu 5: The office is short ___ this week.
+A. staffing to
+B. staff of
+C. employed
+D. staffed
+
+Câu 6: It is hard to strike a ___ between work and study.
+A. balance
+B. weigh
+C. balancing
+D. equal
+
+Câu 7: The firm will ___ a meeting on Friday.
+A. make
+B. hold
+C. do
+D. keep up
+
+Câu 8: He has a proven track ___ in sales.
+A. history of
+B. report
+C. record
+D. mark
+
+Câu 9: She is ___ maternity leave until May.
+A. at
+B. in
+C. on
+D. under
+
+Câu 10: After training, you will be ___ to a branch.
+A. signed
+B. resigned
+C. assigned
+D. designed to it
+
+Câu 11: The company will ___ 200 new jobs.
+A. create
+B. discover
+C. invent
+D. compose
+
+Câu 12: He is well suited ___ the role.
+A. to
+B. on
+C. at
+D. with
+
+Câu 13: The new manager will ___ over next week.
+A. take
+B. pick
+C. carry to
+D. bring
+
+Câu 14: Could you ___ the minutes today?
+A. hold
+B. do up
+C. take
+D. make
+
+Câu 15: I have to ___ a few phone calls.
+A. give out
+B. do
+C. make
+D. take up
+
+Câu 16: We ___ business with several ports.
+A. make
+B. take
+C. do
+D. play
+
+Câu 17: I want to ___ for the post of analyst.
+A. ask to
+B. enrol
+C. candidate
+D. apply
+
+Câu 18: He was asked to ___ overtime.
+A. work
+B. act
+C. make
+D. play
+
+Câu 19: She is in ___ of the night team.
+A. charge
+B. lead
+C. control of it
+D. duty
+
+Câu 20: She was offered a ___ in salary.
+A. arise
+B. rise
+C. risen
+D. raise up
+
+Câu 21: They are short ___ skilled drivers.
+A. on to
+B. from
+C. in
+D. of
+
+Câu 22: He took early ___ at fifty-five.
+A. retirement
+B. retire
+C. retiring
+D. retreat
+
+Câu 23: The work must be done ___ a tight deadline.
+A. in to
+B. to
+C. at
+D. on to
+
+Câu 24: She had to ___ a living as a tutor.
+A. earn
+B. gain up
+C. win
+D. take in
+
+Câu 25: The firm was accused ___ unfair dismissal.
+A. with
+B. about
+C. of
+D. for
+
+## Bài 17. Dạng từ (phần 1)
+
+Câu 1: The ___ process took three weeks.
+A. recruiting of
+B. recruited
+C. recruitment
+D. recruit
+
+Câu 2: Good ___ improves staff retention.
+A. supervised
+B. supervision
+C. supervise
+D. supervisory of
+
+Câu 3: He shows real ___ spirit.
+A. entrepreneur
+B. entrepreneurially
+C. entrepreneurship
+D. entrepreneurial
+
+Câu 4: The office needs to work more ___.
+A. efficient
+B. efficiencies
+C. efficiently
+D. efficiency
+
+Câu 5: The ___ with the union lasted all night.
+A. negotiable
+B. negotiators of
+C. negotiations
+D. negotiate
+
+Câu 6: Good managers treat ___ with respect.
+A. employment
+B. employable
+C. employ
+D. employees
+
+Câu 7: She has ___ experience of customs work.
+A. considerate
+B. considerable
+C. consideration
+D. considering
+
+Câu 8: Small firms are major ___ of young people.
+A. employees
+B. employments
+C. employs
+D. employers
+
+Câu 9: He faced ___ action after the incident.
+A. disciple
+B. disciplined
+C. disciplinary
+D. discipline
+
+Câu 10: Safety is our top ___.
+A. prioritise
+B. priority
+C. prioritisation of
+D. prior
+
+Câu 11: The salary is ___.
+A. negotiable
+B. negotiation
+C. negotiate
+D. negotiably
+
+Câu 12: The ___ rate has fallen.
+A. employing
+B. unemployment
+C. unemployed
+D. unemploy
+
+Câu 13: Her ___ came as a surprise.
+A. resignation
+B. resigned
+C. resign
+D. resigning of
+
+Câu 14: We aim to raise ___.
+A. productive
+B. productivity
+C. produce of
+D. productively
+
+Câu 15: We welcome ___ from all backgrounds.
+A. appliances
+B. applicable
+C. applications of people
+D. applicants
+
+Câu 16: The position offers ___ hours.
+A. flex
+B. flexible
+C. flexibly
+D. flexibility
+
+Câu 17: Workers need ___ equipment.
+A. protective
+B. protection of
+C. protectively
+D. protect
+
+Câu 18: His ___ to the firm is admired.
+A. commit
+B. committing
+C. committed
+D. commitment
+
+Câu 19: The job is very ___.
+A. demandingly
+B. demand
+C. demanded
+D. demanding
+
+Câu 20: The team is ___ on his skills.
+A. reliant
+B. reliance
+C. reliably
+D. rely
+
+Câu 21: She is highly ___ for this post.
+A. qualification
+B. qualified
+C. qualify
+D. qualifying
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+Câu 1: Which word means confidence and enthusiasm among staff?
+A. mortality
+B. moral
+C. morale
+D. morality
+
+Câu 2: Which word means an extra advantage that comes with a job?
+A. wage
+B. levy
+C. fine
+D. perk
+
+Câu 3: Which word means the list of staff and what each is paid?
+A. ledger of goods
+B. payroll
+C. invoice
+D. rota
+
+Câu 4: Which word means to learn new skills to do your job better?
+A. resign
+B. outsource
+C. downsize
+D. upskill
+
+Câu 5: Which word means a set period when a new worker is being tested?
+A. appraisal
+B. probation
+C. notice
+D. induction
+
+Câu 6: Which word means a list showing who works when?
+A. quota
+B. payroll
+C. rota
+D. agenda
+
+Câu 7: Which word means an unseen barrier that stops some groups rising?
+A. career ladder
+B. glass ceiling
+C. skills gap
+D. pay rise
+
+Câu 8: Which word describes a job that gives a feeling of worth?
+A. monotonous
+B. menial
+C. redundant
+D. rewarding
+
+Câu 9: Which word describes work that is dull and repeated?
+A. varied
+B. rewarding
+C. challenging
+D. monotonous
+
+Câu 10: Which word means being told to leave because of poor conduct?
+A. secondment
+B. retirement
+C. dismissal
+D. resignation
+
+Câu 11: Which word means the first days of training that introduce a job?
+A. promotion
+B. induction
+C. probation
+D. redundancy
+
+Câu 12: Which word means the list of items to discuss?
+A. rota
+B. agenda
+C. minutes
+D. payroll
+
+Câu 13: Which word means a temporary move to another department or firm?
+A. secondment
+B. redundancy
+C. resignation
+D. probation
+
+Câu 14: Which word means a worker who sells services to several clients?
+A. freelancer
+B. apprentice
+C. intern
+D. employee on probation
+
+Câu 15: Which word means the rate at which staff leave and are replaced?
+A. takeover
+B. overtime
+C. turnover
+D. turnout
+
+Câu 16: Which word means a regular review of how well someone works?
+A. approval form
+B. applause
+C. appraisal
+D. appointment
+
+Câu 17: Which word means losing a job because the job is no longer needed?
+A. promotion
+B. redundancy
+C. resignation
+D. retirement
+
+Câu 18: Which word means leaving a job by your own choice?
+A. dismissal
+B. layoff
+C. resignation
+D. redundancy
+
+Câu 19: Which word means the main office of a company?
+A. headquarters
+B. outlet
+C. depot
+D. branch
+
+Câu 20: Which word means giving part of your work to someone under you?
+A. dedicate
+B. delegate
+C. deliberate
+D. dictate
+
+Câu 21: Which word means the written record of a meeting?
+A. minutes
+B. agenda
+C. memo pad
+D. rota
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+Câu 1: Which keeps the meaning of "The pay is very good" formally?
+A. The remuneration is modest.
+B. The remuneration is generous.
+C. The renovation is generous.
+D. The revenue is generous.
+
+Câu 2: Which keeps the meaning of "She is building useful contacts"?
+A. She is netting profits.
+B. She is outsourcing.
+C. She is networking.
+D. She is relocating.
+
+Câu 3: Which keeps the meaning of "I work for myself"?
+A. I am self-taught.
+B. I am self-employed.
+C. I am self-sufficient.
+D. I am self-motivated.
+
+Câu 4: Which keeps the meaning of "Staff can choose when to start"?
+A. The firm offers overtime.
+B. The firm offers downtime.
+C. The firm offers part-time.
+D. The firm offers flexitime.
+
+Câu 5: Which keeps the meaning of "He is off work because he is ill"?
+A. He is on the sick list of pay.
+B. He is on sick leave.
+C. He is on notice.
+D. He is on study leave.
+
+Câu 6: Which keeps the meaning of "She manages the warehouse team"?
+A. She supervises the warehouse staff.
+B. She supports the warehouse staff only.
+C. She succeeds the warehouse staff.
+D. She surveys the warehouse staff.
+
+Câu 7: Which keeps the meaning of "Do the urgent jobs first"?
+A. Prioritise urgent tasks.
+B. Privatise urgent tasks.
+C. Delegate urgent tasks to later.
+D. Postpone urgent tasks.
+
+Câu 8: Which keeps the meaning of "People often leave this company"?
+A. Staff morale is high.
+B. Staff pay is high.
+C. Staff output is high.
+D. Staff turnover is high.
+
+Câu 9: Which keeps the meaning of "a job with no end date"?
+A. a seasonal post
+B. a temporary position
+C. a probationary period
+D. a permanent position
+
+Câu 10: Which keeps the meaning of "He was sacked"?
+A. He was delegated.
+B. He was retired.
+C. He was dismissed.
+D. He was resigned.
+
+Câu 11: Which keeps the meaning of "There aren't enough people with the right abilities"?
+A. There is a pay gap.
+B. There is a generation gap.
+C. There is a gap year.
+D. There is a skills gap.
+
+Câu 12: Which keeps the meaning of "Workers stopped work in protest"?
+A. Employees went on leave.
+B. Employees went on probation.
+C. Employees went on shift.
+D. Employees went on strike.
+
+Câu 13: Which keeps the meaning of "The company let workers go because orders fell"?
+A. The firm promoted staff.
+B. The firm took on staff.
+C. The firm appraised staff.
+D. The firm laid off staff.
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
+
+Câu 1: The firm has a vac___ in logistics.
+
+Câu 2: Each app___ sent a short letter.
+
+Câu 3: The best can___ had port experience.
+
+Câu 4: The warehouse will rec___ ten drivers.
+
+Câu 5: We need to hi___ a bookkeeper.
+
+Câu 6: A cov___ let___ explains why you fit.
+
+Câu 7: Keep your rés___ to one page.
+
+Câu 8: I have a job int___ on Friday.
+
+Câu 9: My lecturer gave me a ref___.
+
+Câu 10: New staff are on pro___ for two months.
+
+Câu 11: Ind___ taught us the safety rules.
+
+Câu 12: A second language improves jo___ pro___.
+
+Câu 13: Read the con___ before you sign.
+
+Câu 14: She has a ful___ post now.
+
+Câu 15: Many students take par___ jobs.
+
+Câu 16: He earns a living as a fre___ translator.
+
+Câu 17: The shop offers tem___ work at Tet.
+
+Câu 18: After a year she got a per___ job.
+
+Câu 19: A zer___ contract promises no shifts.
+
+Câu 20: The starting sal___ is modest.
+
+Câu 21: Waiters earn a low wa___.
+
+Câu 22: Free lunch is a nice pe___.
+
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
+
+Câu 1: Health cover is among the fri___ ben___.
+
+Câu 2: I did ove___ to clear the orders.
+
+Câu 3: Each year brings a small inc___.
+
+Câu 4: The post offers generous rem___.
+
+Câu 5: My wor___ doubled in December.
+
+Câu 6: She works the early shi___.
+
+Câu 7: Each ta___ has an owner.
+
+Câu 8: It is my du___ to answer the calls.
+
+Câu 9: The role carries more res___.
+
+Câu 10: A col___ covered my shift.
+
+Câu 11: My sup___ checks the schedule.
+
+Câu 12: A good leader listens to each sub___.
+
+Câu 13: Busy managers must del___.
+
+Câu 14: The two teams col___ on routes.
+
+Câu 15: Receptionists often mul___.
+
+Câu 16: My com___ takes an hour.
+
+Câu 17: Rem___ wor___ saves travel time.
+
+Câu 18: Fle___ lets parents start later.
+
+Câu 19: She is hoping for pro___.
+
+Câu 20: We discussed goals at my app___.
+
+Câu 21: A bonus is an inc___ to stay.
+
+Câu 22: Unpaid extra hours lowered mor___.
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+Câu 1: Helping clients gives me jo___ sat___.
+
+Câu 2: Poor pay causes high staff tur___.
+
+Câu 3: He decided to res___ in May.
+
+Câu 4: They may dis___ staff for theft.
+
+Câu 5: Forty workers were made red___.
+
+Câu 6: The plant will la___ of___ 100 people.
+
+Câu 7: My father will ret___ next year.
+
+Câu 8: I gave a month's not___.
+
+Câu 9: Write your occ___ on the form.
+
+Câu 10: Law is a demanding pro___.
+
+Câu 11: An internship may shape your car___ pa___.
+
+Câu 12: Nursing is a voc___ to her.
+
+Câu 13: The market is her liv___.
+
+Câu 14: The city needs a skilled wor___.
+
+Câu 15: Graduates face a tough lab___ mar___.
+
+Câu 16: Training can close the ski___ ga___.
+
+Câu 17: My aunt is sel___.
+
+Câu 18: The tra___ uni___ negotiated the pay.
+
+Câu 19: Drivers went on str___ over hours.
+
+Câu 20: Long weeks lead to bur___.
+
+Câu 21: Back pain is an occ___ haz___ for porters.
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+Câu 1: Her wo___ eth___ impressed the team.
+
+Câu 2: Some women still hit a gla___ cei___.
+
+Câu 3: The port is the town's largest emp___.
+
+Câu 4: Each emp___ has a badge.
+
+Câu 5: The sta___ meet every Monday.
+
+Câu 6: The hea___ is in Hanoi.
+
+Câu 7: She runs the Hai Phong bra___.
+
+Câu 8: I moved to the accounts dep___.
+
+Câu 9: Safety is first on the age___.
+
+Câu 10: Who will take the min___?
+
+Câu 11: We cannot miss this dea___.
+
+Câu 12: The sch___ leaves no gaps.
+
+Câu 13: Check the ro___ for your shifts.
+
+Câu 14: He is on si___ lea___ this week.
+
+Câu 15: She is on mat___ lea___.
+
+Câu 16: The job offers a good pen___.
+
+Câu 17: The ent___ started with one van.
+
+Câu 18: A cli___ asked for a quote.
+
+Câu 19: You may neg___ the start date.
+
+Câu 20: Learn to pri___ urgent orders.
+
+Câu 21: Fairs let you net___ with firms.
+
+Câu 22: Firms must ups___ drivers.

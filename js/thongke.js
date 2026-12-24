@@ -43,7 +43,7 @@ export function readBackup(text) {
     const rows = (list, check) => Array.isArray(list) && list.every((r) => r && typeof r === 'object' && check(r));
     if (!['OCASO', 'AZUR'].includes(d.app) || d.ban !== 1) return null;
     if (!rows(d.luot, (r) => typeof r.qid === 'string' && Number.isFinite(r.at))) return null;
-    if (!rows(d.xu, (r) => Number.isInteger(r.xu) && ['thuong', 'chuyen', 'hoan'].includes(r.type))) return null;
+    if (!rows(d.xu, (r) => Number.isInteger(r.xu) && ['thuong', 'chuyen', 'hoan', 'quay', 'ban', 'doi', 'thuongbo', 'gem'].includes(r.type))) return null;
     if (d.so && !rows(d.so, (r) => typeof r.key === 'string')) return null;
     return d;
   } catch { return null; }

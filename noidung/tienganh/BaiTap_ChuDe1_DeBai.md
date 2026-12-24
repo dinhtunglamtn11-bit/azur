@@ -1847,3 +1847,659 @@ A. Small cars are economically and may ease economy strain.
 B. Small cars are economical and may ease economic strain.
 C. Small cars are economic and may ease economical strain.
 D. Small cars are economy and may ease the economics strain.
+
+## Bài 16. Kết hợp từ (phần 1)
+
+Câu 1: Students ___ research for their dissertations.
+A. take out
+B. bring out
+C. carry on with of
+D. carry out
+
+Câu 2: She ___ full marks in the test.
+A. made
+B. got
+C. took up
+D. did
+
+Câu 3: I need to ___ notes while I listen.
+A. draw
+B. catch
+C. hold
+D. take
+
+Câu 4: We had to sit ___ a long entrance test.
+A. through
+B. over to
+C. along
+D. across
+
+Câu 5: The teacher ___ a lecture on climate.
+A. did
+B. made
+C. gave
+D. told
+
+Câu 6: The university offers places to students who ___ the entry requirements.
+A. arrive
+B. reach to
+C. meet
+D. fill out
+
+Câu 7: The lecturer asked us to ___ in our essays by Friday.
+A. put down
+B. hand
+C. give
+D. send off to
+
+Câu 8: You must ___ an exam before entering university.
+A. give in
+B. take
+C. do up
+D. make
+
+Câu 9: Good teachers ___ curiosity in their pupils.
+A. rise
+B. raise up to
+C. arouse
+D. arise
+
+Câu 10: The course places great emphasis ___ practice.
+A. for
+B. to
+C. on
+D. at
+
+Câu 11: He is good ___ maths but weak in history.
+A. with
+B. at
+C. in to
+D. on
+
+Câu 12: The child could not ___ attention to the lesson.
+A. make
+B. spend
+C. give up
+D. pay
+
+Câu 13: I have to ___ up on the lessons I missed.
+A. pick at
+B. take
+C. keep on
+D. catch
+
+Câu 14: She was expelled ___ school for fighting.
+A. of
+B. from
+C. out
+D. off
+
+Câu 15: Many boys ___ behind in reading.
+A. fall
+B. slip off
+C. go under
+D. drop down of
+
+Câu 16: Reading widely helps to ___ your vocabulary.
+A. broaden
+B. grow up
+C. enlarge up
+D. widen out of
+
+Câu 17: He learned the whole poem by ___.
+A. heart
+B. mind
+C. head
+D. brain
+
+Câu 18: Pupils should ___ their homework before playing.
+A. work
+B. make
+C. do
+D. take up
+
+Câu 19: The school should ___ pupils to read.
+A. let to
+B. make to
+C. encourage
+D. encouraging to
+
+Câu 20: She is struggling to keep ___ with the class.
+A. up
+B. off
+C. out
+D. on to
+
+Câu 21: I ___ a mistake in the last answer.
+A. made
+B. had done up
+C. took
+D. did
+
+Câu 22: He decided to ___ a course in accounting.
+A. enrol to
+B. register at to
+C. sign for up
+D. enrol on
+
+Câu 23: She hopes to ___ a degree in law.
+A. catch up
+B. obtain
+C. obtrude
+D. reach to
+
+Câu 24: Students should not be discouraged ___ asking questions.
+A. from
+B. to
+C. for
+D. of
+
+Câu 25: The school decided to ___ a ban on phones.
+A. compose
+B. propose to
+C. impose
+D. expose
+
+## Bài 17. Dạng từ (phần 1)
+
+Câu 1: Graduates who have only memorised theory often feel ___ for their first job.
+A. unplanned
+B. unexpected
+C. unprecedented
+D. unprepared
+
+Câu 2: For some pupils, exams cause such ___ that they cannot sleep the night before.
+A. caution
+B. ambition
+C. eagerness
+D. anxiety
+
+Câu 3: The test checks reading ___: candidates answer questions on what a passage means.
+A. comprehensiveness
+B. comprehension
+C. compression
+D. apprehension
+
+Câu 4: She was so ___ in the experiment that she missed the bell.
+A. absorbed
+B. absorbing
+C. attracted
+D. attached
+
+Câu 5: The policy was popular, but its ___ in classrooms was slow and uneven.
+A. imposition
+B. implantation
+C. implementation
+D. implication
+
+Câu 6: Phonics has proved ___ in raising reading scores, although it is slow and costly.
+A. effected
+B. efficient
+C. affective
+D. effective
+
+Câu 7: Reading for pleasure is ___ to children's vocabulary.
+A. benefited
+B. profitable
+C. beneficent
+D. beneficial
+
+Câu 8: The club wants to raise girls' ___ in engineering contests.
+A. attendance
+B. partnership
+C. participation
+D. participant
+
+Câu 9: Tasks must be ___ challenging to stretch pupils without defeating them.
+A. deficiently
+B. sufficiently
+C. proficiently
+D. efficiently
+
+Câu 10: The lecturer was so ___ that students stayed behind to ask more.
+A. engrossed
+B. engagement
+C. engaged
+D. engaging
+
+Câu 11: Her essays show a marked ___ on last term's work.
+A. progress
+B. improvement
+C. increase
+D. growth
+
+Câu 12: Pupils asked for an ___ of why their marks had suddenly fallen.
+A. expansion
+B. explanation
+C. expedition
+D. exclamation
+
+Câu 13: The evening course is ___ for adults who work during the day.
+A. agreeable
+B. suiting
+C. respective
+D. suitable
+
+Câu 14: Distance courses suit ___ learners, who keep studying when nobody checks on them.
+A. self-motivated
+B. self-satisfied
+C. self-centred
+D. self-conscious
+
+Câu 15: The school has earned a ___ for producing strong scientists.
+A. prestige
+B. fame
+C. reputation
+D. renown
+
+Câu 16: A ___ marked exam rewards each pupil according to the quality of the work.
+A. similarly
+B. fairly
+C. equally
+D. highly
+
+Câu 17: Grants are meant to ___ access to university for groups who rarely apply.
+A. broaden
+B. lengthen
+C. heighten
+D. thicken
+
+Câu 18: The ___ of university entry pushes many families to pay for extra classes.
+A. competitiveness
+B. compatibility
+C. competence
+D. competitor
+
+Câu 19: Digital skills are now ___ in most offices: without them, staff cannot work at all.
+A. desirable
+B. advisable
+C. preferable
+D. indispensable
+
+Câu 20: Parental ___ in homework, such as checking it each night, is linked to higher marks.
+A. inclusion
+B. insertion
+C. involvement
+D. implication
+
+Câu 21: Pupils who see the point of a lesson are usually far more ___.
+A. motive
+B. motivating
+C. motivated
+D. motivational
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+Câu 1: Many adults read well but cannot work out a discount. They lack basic ___.
+A. fluency
+B. numeracy
+C. literacy
+D. accountancy
+
+Câu 2: Tests show he is very able, yet his marks are always low. He is an ___.
+A. underachiever
+B. absentee
+C. underdog
+D. overachiever
+
+Câu 3: He can recite every formula but cannot say when to use any of them. This is typical of ___.
+A. rote learning
+B. deep learning
+C. peer teaching
+D. inquiry-based learning
+
+Câu 4: The review covers every stage of schooling and leaves little out. It is ___.
+A. compact
+B. compulsory
+C. comprehensive
+D. comprehensible
+
+Câu 5: He had never studied music, yet learned the piano unusually fast: he has a natural ___ for it.
+A. aptitude
+B. ambition
+C. altitude
+D. attitude
+
+Câu 6: Five of her subjects are fixed; she picked the sixth herself and could graduate without it. The sixth is an ___ course.
+A. intensive
+B. elective
+C. obligatory
+D. introductory
+
+Câu 7: Before applying, he compared what two universities offered by reading the ___ of each.
+A. prospectus
+B. thesis
+C. transcript
+D. syllabus
+
+Câu 8: She earns a wage while spending three years learning to be an electrician: this is an ___.
+A. induction
+B. exchange
+C. apprenticeship
+D. internship
+
+Câu 9: Because of her results, a foundation pays her fees and she repays nothing. She has won a ___.
+A. student loan
+B. refund
+C. rebate
+D. scholarship
+
+Câu 10: In her final term she has no exams, only a long study of her own choosing: her ___.
+A. dissertation
+B. transcript
+C. seminar
+D. syllabus
+
+Câu 11: A third-year student meets a newcomer monthly to advise her but never marks her work. He is her ___.
+A. principal
+B. examiner
+C. invigilator
+D. mentor
+
+Câu 12: Some pupils leave home in uniform but never arrive, and their parents do not know. The school is fighting ___.
+A. expulsion
+B. truancy
+C. dropout
+D. suspension
+
+Câu 13: He explained every technical term, so the lecture was ___ even to beginners.
+A. comprehending
+B. comprehensive
+C. comprehensible
+D. apprehensive
+
+Câu 14: You cannot take Statistics 2 without passing Statistics 1, so the first is a ___.
+A. precedent
+B. preliminary view
+C. preference
+D. prerequisite
+
+Câu 15: The academic year has two teaching blocks of about 15 weeks. Each is a ___.
+A. module
+B. seminar
+C. semester
+D. syllabus
+
+Câu 16: Six students spend an hour discussing their essays with a teacher. This is a ___.
+A. symposium
+B. assembly
+C. tutorial
+D. lecture
+
+Câu 17: An employer wants a list of every module you took and each mark. You should send your ___.
+A. reference
+B. syllabus
+C. certificate
+D. transcript
+
+Câu 18: He graduated twenty years ago and now donates to his old university. He is an ___.
+A. alumnus
+B. academic
+C. apprentice
+D. undergraduate
+
+Câu 19: The new head restored ___: lessons start on time and nobody talks over teachers.
+A. punishment
+B. compulsion
+C. disciple
+D. discipline
+
+Câu 20: Debating happens after lessons and is not assessed; it is an ___ activity.
+A. interdisciplinary
+B. extracurricular
+C. extraordinary
+D. intracurricular
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+Câu 1: Which keeps the meaning of "Poorer children find it harder"?
+A. Disadvantaged pupils face greater barriers.
+B. Privileged pupils face greater barriers.
+C. Underachieving schools face pupils.
+D. Disadvantageous pupils face no barriers.
+
+Câu 2: Which keeps the meaning of "Schools should welcome every kind of learner"?
+A. Schools should be selective.
+B. Schools should be exclusive.
+C. Schools should be elective.
+D. Schools should be inclusive.
+
+Câu 3: Which keeps the meaning of "All children must go to school"?
+A. School attendance is optional.
+B. School attendance is encouraged.
+C. School attendance is compulsory.
+D. School attendance is selective.
+
+Câu 4: Which keeps the meaning of "Marks come from work done all year"?
+A. Pupils are graded by a final exam.
+B. Pupils are graded by continuous assessment.
+C. Pupils are graded by an entrance test.
+D. Pupils are graded by attendance alone.
+
+Câu 5: Which keeps the meaning of "She does very well in art"?
+A. She excels on art.
+B. She exceeds in art.
+C. She excels at art.
+D. She accesses art.
+
+Câu 6: Which keeps the meaning of "She studies from home through the university"?
+A. She is on a gap year.
+B. She is on a distance learning course.
+C. She is on a sandwich course abroad.
+D. She is on a boarding course.
+
+Câu 7: Which keeps the meaning of "Pupils learn things by heart"?
+A. Pupils revise the curriculum.
+B. Pupils memorise the material.
+C. Pupils comprehend the material.
+D. Pupils analyse the material.
+
+Câu 8: Which keeps the meaning of "Learning never stops"?
+A. Education is a compulsory stage.
+B. Education is a full-time course.
+C. Education is a short-term process.
+D. Education is a lifelong process.
+
+Câu 9: Which keeps the meaning of "He left university before finishing"?
+A. He dropped out of university.
+B. He deferred his university place.
+C. He enrolled at university.
+D. He graduated from university.
+
+Câu 10: Which keeps the meaning of "learning by actually doing"?
+A. passive learning
+B. hands-on learning
+C. distance learning
+D. rote learning
+
+Câu 11: Which keeps the meaning of "Tutors comment on our drafts"?
+A. We receive a backlash on drafts.
+B. We receive feedback on drafts.
+C. We receive feedforward of drafts.
+D. We receive fees on drafts.
+
+Câu 12: Which keeps the meaning of "The course leads to jobs"?
+A. The course improves unemployment.
+B. The course improves employees.
+C. The course improves employability.
+D. The course improves employment law.
+
+Câu 13: Which keeps the meaning of "The idea is hard for children to understand"?
+A. Children struggle to grasp the concept.
+B. Children struggle to grab the content.
+C. Children struggle to gasp the concept.
+D. Children struggle to retain the class.
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
+
+Câu 1: Coding is now part of the cur___.
+
+Câu 2: The exam follows the syl___ closely.
+
+Câu 3: She met her best friend at kin___.
+
+Câu 4: Pri___ edu___ builds basic skills.
+
+Câu 5: He plays chess at sec___ sch___.
+
+Câu 6: Grants widen access to hig___ edu___.
+
+Câu 7: A voc___ course teaches welding.
+
+Câu 8: Sleep affects aca___ results.
+
+Câu 9: Maths is com___ until sixteen.
+
+Câu 10: I chose drama as an ele___ course.
+
+Câu 11: Children at a boa___ sch___ live on site.
+
+Câu 12: There is a library on cam___.
+
+Câu 13: You can enr___ online.
+
+Câu 14: She will gra___ in June.
+
+Câu 15: Some pupils dr___ ou___ to earn money.
+
+Câu 16: Each pup___ has a reading log.
+
+Câu 17: Every und___ writes a report.
+
+Câu 18: He is a pos___ in economics.
+
+Câu 19: The lec___ posted the slides.
+
+Câu 20: My tut___ explains my mistakes.
+
+Câu 21: A final-year men___ helps new students.
+
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
+
+Câu 1: A shy child may ask a pe___ instead.
+
+Câu 2: The pri___ banned phones in class.
+
+Câu 3: The course covers ped___ for young learners.
+
+Câu 4: English is the medium of ins___.
+
+Câu 5: Children acq___ habits by watching.
+
+Câu 6: Diagrams help learners gra___ the idea.
+
+Câu 7: Testing yourself helps you ret___ facts.
+
+Câu 8: Pupils mem___ dates for the test.
+
+Câu 9: I rev___ in short sessions.
+
+Câu 10: The test checks com___ of texts.
+
+Câu 11: Debate builds cri___ thi___.
+
+Câu 12: Ro___ lea___ rarely builds understanding.
+
+Câu 13: Young children have a short att___ sp___.
+
+Câu 14: Praise can mot___ a weak pupil.
+
+Câu 15: Experiments eng___ the whole class.
+
+Câu 16: Clear rules help keep dis___.
+
+Câu 17: Each ass___ counts towards the grade.
+
+Câu 18: Half the mark comes from cou___.
+
+Câu 19: The ass___ is due on Monday.
+
+Câu 20: Her dis___ studies port delays.
+
+Câu 21: I missed the dea___ by a day.
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+Câu 1: His gra___ rose from C to B.
+
+Câu 2: Send your tra___ with the form.
+
+Câu 3: Att___ fell during the floods.
+
+Câu 4: Software can detect pla___.
+
+Câu 5: Those who che___ learn nothing.
+
+Câu 6: You need 50 marks to pa___ the module.
+
+Câu 7: He may fa___ without more practice.
+
+Câu 8: Some pupils exc___ at practical tasks.
+
+Câu 9: Bored children often und___.
+
+Câu 10: Tui___ is free for the first year.
+
+Câu 11: A sch___ covered her fees.
+
+Câu 12: A bur___ helps students from poor homes.
+
+Câu 13: A stu___ lo___ must be paid back.
+
+Câu 14: Lit___ opens the door to other learning.
+
+Câu 15: Shop work needs num___.
+
+Câu 16: An inc___ school welcomes disabled pupils.
+
+Câu 17: Free meals help dis___ pupils.
+
+Câu 18: She worked abroad during her ga___ ye___.
+
+Câu 19: Internships raise emp___.
+
+Câu 20: The job needs a teaching qua___.
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+Câu 1: A summer int___ gave me contacts.
+
+Câu 2: An app___ combines work and study.
+
+Câu 3: Reading became a lif___ habit.
+
+Câu 4: Each student speaks in the sem___.
+
+Câu 5: Bring questions to the tut___.
+
+Câu 6: Exams end the sem___.
+
+Câu 7: I passed the statistics mod___.
+
+Câu 8: The course is worth three cre___ points.
+
+Câu 9: The fac___ added a logistics major.
+
+Câu 10: An alu___ returned to give a talk.
+
+Câu 11: Quick fee___ helps students improve.
+
+Câu 12: Read the rub___ before you write.
+
+Câu 13: She has an apt___ for languages.
+
+Câu 14: His dil___ made up for a slow start.
+
+Câu 15: Sports clubs may reduce tru___.
+
+Câu 16: Schools must act against bul___.
+
+Câu 17: Debate is my favourite ext___ club.
+
+Câu 18: Quizzes make lectures int___.
+
+Câu 19: Lab work gives han___ practice.
+
+Câu 20: Sel___ needs a clear plan.
+
+Câu 21: Dis___ lea___ suits working adults.

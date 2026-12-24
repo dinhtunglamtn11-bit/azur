@@ -13,19 +13,19 @@ Tag: HSK 6, Đề 1, Phiên âm
 
 Câu 2: Phiên âm đúng của từ 「称号」 là:
 A. chènghào
-B. chēnghǎo
-C. chēnghào
+B. chēnghào
+C. chēnghǎo
 D. chěnghào
-Đáp án: C
+Đáp án: B
 Giải thích: 称号 đọc là chēnghào.
 Tag: HSK 6, Đề 1, Phiên âm
 
 Câu 3: Phiên âm đúng của từ 「结果」 là:
 A. jiēguó
-B. jiēguǒ
-C. jiēguō
+B. jiēguō
+C. jiēguǒ
 D. qiēguǒ
-Đáp án: B
+Đáp án: C
 Giải thích: 结果 đọc là jiēguǒ.
 Tag: HSK 6, Đề 1, Phiên âm
 
@@ -40,28 +40,28 @@ Tag: HSK 6, Đề 1, Phiên âm
 
 Câu 5: Phiên âm đúng của từ 「味觉」 là:
 A. wěijué
-B. wèijuē
-C. wēijué
-D. wèijué
-Đáp án: D
+B. wèijué
+C. wèijuē
+D. wēijué
+Đáp án: B
 Giải thích: 味觉 đọc là wèijué.
 Tag: HSK 6, Đề 1, Phiên âm
 
 Câu 6: Phiên âm đúng của từ 「朝代」 là:
-A. chàodài
-B. cháodái
-C. cáodài
-D. cháodài
-Đáp án: D
+A. cháodài
+B. chàodài
+C. cháodái
+D. cáodài
+Đáp án: A
 Giải thích: 朝代 đọc là cháodài.
 Tag: HSK 6, Đề 1, Phiên âm
 
 Câu 7: Phiên âm đúng của từ 「情节」 là:
 A. qíngjiè
-B. qíngjié
-C. qíngjiē
-D. qīngjié
-Đáp án: B
+B. qíngjiē
+C. qīngjié
+D. qíngjié
+Đáp án: D
 Giải thích: 情节 đọc là qíngjié.
 Tag: HSK 6, Đề 1, Phiên âm
 
@@ -76,55 +76,55 @@ Tag: HSK 6, Đề 1, Phiên âm
 
 Câu 9: Phiên âm đúng của từ 「原先」 là:
 A. yuànxiān
-B. yuánxián
-C. yuánxiān
+B. yuánxiān
+C. yuánxián
 D. yuánxiàn
-Đáp án: C
+Đáp án: B
 Giải thích: 原先 đọc là yuánxiān.
 Tag: HSK 6, Đề 1, Phiên âm
 
 Câu 10: Phiên âm đúng của từ 「局限」 là:
-A. júxiān
-B. júxián
-C. qúxiàn
-D. júxiàn
-Đáp án: D
+A. júxiàn
+B. júxiān
+C. júxián
+D. qúxiàn
+Đáp án: A
 Giải thích: 局限 đọc là júxiàn.
 Tag: HSK 6, Đề 1, Phiên âm
 
 Câu 11: Phiên âm đúng của từ 「氛围」 là:
-A. fēnwéi
-B. fēnwēi
-C. fènwéi
-D. fēnwèi
-Đáp án: A
+A. fēnwēi
+B. fènwéi
+C. fēnwèi
+D. fēnwéi
+Đáp án: D
 Giải thích: 氛围 đọc là fēnwéi.
 Tag: HSK 6, Đề 1, Phiên âm
 
 Câu 12: Phiên âm đúng của từ 「在意」 là:
 A. zhàiyì
 B. zǎiyì
-C. zāiyì
-D. zàiyì
-Đáp án: D
+C. zàiyì
+D. zāiyì
+Đáp án: C
 Giải thích: 在意 đọc là zàiyì.
 Tag: HSK 6, Đề 1, Phiên âm
 
 Câu 13: Từ 「娃娃」 có nghĩa là gì?
 A. Điểm cuối, đích
 B. Khoang miệng, răng miệng
-C. Em bé, trẻ con
-D. Động thái, diễn biến
-Đáp án: C
+C. Động thái, diễn biến
+D. Em bé, trẻ con
+Đáp án: D
 Giải thích: 娃娃 (wáwa) = Em bé, trẻ con; búp bê.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 14: Từ 「污水」 có nghĩa là gì?
 A. Cao nguyên
-B. Tiếng đồng hồ, giờ
-C. Nước thải, nước bẩn
+B. Nước thải, nước bẩn
+C. Tiếng đồng hồ, giờ
 D. Nụ cười, vẻ mặt tươi cười
-Đáp án: C
+Đáp án: B
 Giải thích: 污水 (wūshuǐ) = Nước thải, nước bẩn.
 Tag: HSK 6, Đề 1, Từ vựng
 
@@ -138,20 +138,20 @@ Giải thích: 中旬 (zhōngxún) = Trung tuần (mười ngày giữa tháng).
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 16: Từ 「监测」 có nghĩa là gì?
-A. Giám sát, theo dõi
-B. Thương vong
-C. Sàng lọc, chọn lọc
+A. Thương vong
+B. Sàng lọc, chọn lọc
+C. Giám sát, theo dõi
 D. Qua lại, đi lại
-Đáp án: A
+Đáp án: C
 Giải thích: 监测 (jiāncè) = Giám sát, theo dõi.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 17: Từ 「公开」 có nghĩa là gì?
 A. Ngây thơ, hồn nhiên
-B. Công khai
-C. Bắt buộc
-D. Trước sau như một, nhất quán
-Đáp án: B
+B. Bắt buộc
+C. Trước sau như một, nhất quán
+D. Công khai
+Đáp án: D
 Giải thích: 公开 (gōngkāi) = Công khai; Công bố, công khai.
 Tag: HSK 6, Đề 1, Từ vựng
 
@@ -166,91 +166,91 @@ Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 19: Từ 「仪器」 có nghĩa là gì?
 A. Kim loại
-B. Máy móc, thiết bị đo
-C. Cậu
+B. Cậu
+C. Máy móc, thiết bị đo
 D. Một lát, chốc lát
-Đáp án: B
+Đáp án: C
 Giải thích: 仪器 (yíqì) = Máy móc, thiết bị đo, dụng cụ.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 20: Từ 「徒弟」 có nghĩa là gì?
 A. Kịch bản
-B. Sau này, về sau
-C. Góc
-D. Đồ đệ, học trò
-Đáp án: D
+B. Đồ đệ, học trò
+C. Sau này, về sau
+D. Góc
+Đáp án: B
 Giải thích: 徒弟 (túdì) = Đồ đệ, học trò.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 21: Từ 「特长」 có nghĩa là gì?
-A. Sở trường, điểm mạnh
-B. Tần suất, tần số
-C. Đương đại
-D. Cơ hội, thời cơ
-Đáp án: A
+A. Tần suất, tần số
+B. Đương đại
+C. Cơ hội, thời cơ
+D. Sở trường, điểm mạnh
+Đáp án: D
 Giải thích: 特长 (tècháng) = Sở trường, điểm mạnh.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 22: Từ 「提示」 có nghĩa là gì?
-A. Nhắc nhở, gợi ý
-B. Đoàn kết
+A. Đoàn kết
+B. Nhắc nhở, gợi ý
 C. Rơi vào, lâm vào
 D. Chịu, gặp phải
-Đáp án: A
+Đáp án: B
 Giải thích: 提示 (tíshì) = Nhắc nhở, gợi ý.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 23: Từ 「肥胖」 có nghĩa là gì?
-A. Sáng sủa, sáng ngời
-B. Phẫn nộ, tức giận
-C. Béo phì
+A. Béo phì
+B. Sáng sủa, sáng ngời
+C. Phẫn nộ, tức giận
 D. Kiên cố, vững chắc
-Đáp án: C
+Đáp án: A
 Giải thích: 肥胖 (féipàng) = Béo phì.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 24: Từ 「附件」 có nghĩa là gì?
 A. Tai nạn, thảm hoạ
 B. Vết thương
-C. Trước mặt, bên cạnh
-D. Tệp đính kèm, phụ lục
-Đáp án: D
+C. Tệp đính kèm, phụ lục
+D. Trước mặt, bên cạnh
+Đáp án: C
 Giải thích: 附件 (fùjiàn) = Tệp đính kèm, phụ lục; phụ kiện.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 25: Từ 「案例」 có nghĩa là gì?
 A. Cử động, hành động
-B. Khẩu hiệu
-C. Ví dụ thực tế, trường hợp điển hình
+B. Ví dụ thực tế, trường hợp điển hình
+C. Khẩu hiệu
 D. Ngọc trai, trân châu
-Đáp án: C
+Đáp án: B
 Giải thích: 案例 (ànlì) = Ví dụ thực tế, trường hợp điển hình.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 26: Từ 「采集」 có nghĩa là gì?
-A. Kéo dài trong, có thời hạn
-B. Làm cách mạng
-C. Trì hoãn, kéo dài
-D. Thu thập, hái lượm
-Đáp án: D
+A. Thu thập, hái lượm
+B. Kéo dài trong, có thời hạn
+C. Làm cách mạng
+D. Trì hoãn, kéo dài
+Đáp án: A
 Giải thích: 采集 (cǎijí) = Thu thập, hái lượm.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 27: Từ 「助手」 có nghĩa là gì?
-A. Trợ thủ, người giúp việc
-B. Trại hè
-C. Hòa bình
-D. Sư phụ, thầy
-Đáp án: A
+A. Trại hè
+B. Hòa bình
+C. Sư phụ, thầy
+D. Trợ thủ, người giúp việc
+Đáp án: D
 Giải thích: 助手 (zhùshǒu) = Trợ thủ, người giúp việc.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 28: Từ 「炎症」 có nghĩa là gì?
 A. Đường dây nóng
-B. Viêm, chứng viêm
-C. Đất trống, bãi đất trống
+B. Đất trống, bãi đất trống
+C. Viêm, chứng viêm
 D. Cử chỉ tay, ra hiệu bằng tay
-Đáp án: B
+Đáp án: C
 Giải thích: 炎症 (yánzhèng) = Viêm, chứng viêm.
 Tag: HSK 6, Đề 1, Từ vựng
 
@@ -264,11 +264,11 @@ Giải thích: 比方 (bǐfang) = Ví như, lấy ví dụ, so sánh.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 30: Từ 「青春」 có nghĩa là gì?
-A. Phong tục, tập quán
-B. Tiếng ồn
-C. Độ cao so với mực nước biển
-D. Tuổi xuân, tuổi trẻ
-Đáp án: D
+A. Tuổi xuân, tuổi trẻ
+B. Phong tục, tập quán
+C. Tiếng ồn
+D. Độ cao so với mực nước biển
+Đáp án: A
 Giải thích: 青春 (qīngchūn) = Tuổi xuân, tuổi trẻ, thanh xuân.
 Tag: HSK 6, Đề 1, Từ vựng
 
@@ -283,19 +283,19 @@ Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 32: Từ nào sau đây có nghĩa 「Bùng nổ, bộc phát」?
 A. 设想
-B. 念书
-C. 排名
-D. 爆发
-Đáp án: D
+B. 爆发
+C. 念书
+D. 排名
+Đáp án: B
 Giải thích: 爆发 (bàofā) = Bùng nổ, bộc phát.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 33: Từ nào sau đây có nghĩa 「Triệu chứng」?
-A. 概率
-B. 符号
-C. 军队
-D. 症状
-Đáp án: D
+A. 症状
+B. 概率
+C. 符号
+D. 军队
+Đáp án: A
 Giải thích: 症状 (zhèngzhuàng) = Triệu chứng.
 Tag: HSK 6, Đề 1, Từ vựng
 
@@ -346,28 +346,28 @@ Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 39: Từ nào sau đây có nghĩa 「Phiến diện, một chiều」?
 A. 适度
-B. 片面
-C. 杰出
-D. 朴素
-Đáp án: B
+B. 杰出
+C. 朴素
+D. 片面
+Đáp án: D
 Giải thích: 片面 (piànmiàn) = Phiến diện, một chiều.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 40: Từ nào sau đây có nghĩa 「Giải đáp, trả lời」?
-A. 遭遇
-B. 解答
+A. 解答
+B. 遭遇
 C. 持有
 D. 委托
-Đáp án: B
+Đáp án: A
 Giải thích: 解答 (jiědá) = Giải đáp, trả lời.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 41: Từ nào sau đây có nghĩa 「Trưng cầu, xin」?
 A. 解说
-B. 治理
-C. 节能
-D. 征求
-Đáp án: D
+B. 征求
+C. 治理
+D. 节能
+Đáp án: B
 Giải thích: 征求 (zhēngqiú) = Trưng cầu, xin (ý kiến).
 Tag: HSK 6, Đề 1, Từ vựng
 
@@ -382,31 +382,31 @@ Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 43: Chọn đáp án đúng điền vào chỗ trống:
 他不让我去，我＿＿＿要去。
-A. 偏偏
-B. 以便
-C. 幸亏
+A. 以便
+B. 幸亏
+C. 偏偏
 D. 从而
-Đáp án: A
+Đáp án: C
 Giải thích: 他不让我去，我偏偏要去。 (Anh ấy không cho tôi đi, tôi lại cứ khăng khăng muốn đi.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 44: Chọn đáp án đúng điền vào chỗ trống:
 他成功的秘诀＿＿＿坚持不懈。
-A. 在于
-B. 存在
-C. 现在
-D. 在乎
-Đáp án: A
+A. 存在
+B. 现在
+C. 在乎
+D. 在于
+Đáp án: D
 Giải thích: 他成功的秘诀在于坚持不懈。 (Bí quyết thành công của anh nằm ở sự kiên trì không ngừng.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 45: Chọn đáp án đúng điền vào chỗ trống:
 他＿＿＿就请假，老板很不满意。
-A. 动不动
-B. 不得不
-C. 总是要
+A. 不得不
+B. 总是要
+C. 动不动
 D. 不一定
-Đáp án: A
+Đáp án: C
 Giải thích: 他动不动就请假，老板很不满意。 (Anh ấy hở tí là xin nghỉ, sếp rất không hài lòng.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
@@ -414,19 +414,19 @@ Câu 46: Chọn đáp án đúng điền vào chỗ trống:
 他的工作能力高＿＿＿其他同事。
 A. 以
 B. 与
-C. 于
-D. 从
-Đáp án: C
+C. 从
+D. 于
+Đáp án: D
 Giải thích: 他的工作能力高于其他同事。 (Năng lực làm việc của anh cao hơn các đồng nghiệp khác.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 47: Chọn đáp án đúng điền vào chỗ trống:
 失败了怕什么，＿＿＿从头再来。
 A. 不得了
-B. 了不起
-C. 了不得
-D. 大不了
-Đáp án: D
+B. 大不了
+C. 了不起
+D. 了不得
+Đáp án: B
 Giải thích: 失败了怕什么，大不了从头再来。 (Thất bại thì sợ gì, cùng lắm làm lại từ đầu.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
@@ -442,31 +442,31 @@ Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 49: Chọn đáp án đúng điền vào chỗ trống:
 朋友之间闹点矛盾，＿＿＿绝交吧。
-A. 不止
-B. 不得
-C. 不至于
+A. 不至于
+B. 不止
+C. 不得
 D. 不宜
-Đáp án: C
+Đáp án: A
 Giải thích: 朋友之间闹点矛盾，不至于绝交吧。 (Bạn bè có chút mâu thuẫn, đâu đến mức tuyệt giao.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 50: Chọn đáp án đúng điền vào chỗ trống:
 合同＿＿＿签订，双方就必须遵守。
 A. 一再
-B. 一旦
-C. 一直
-D. 一向
-Đáp án: B
+B. 一直
+C. 一向
+D. 一旦
+Đáp án: D
 Giải thích: 合同一旦签订，双方就必须遵守。 (Hợp đồng một khi đã ký, hai bên phải tuân thủ.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 51: Chọn đáp án đúng điền vào chỗ trống:
 中国的京剧被＿＿＿东方艺术的瑰宝。
 A. 称赞
-B. 称为
-C. 称呼
+B. 称呼
+C. 称为
 D. 称重
-Đáp án: B
+Đáp án: C
 Giải thích: 中国的京剧被称为东方艺术的瑰宝。 (Kinh kịch Trung Quốc được gọi là báu vật của nghệ thuật phương Đông.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
@@ -482,21 +482,21 @@ Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 53: Chọn đáp án đúng điền vào chỗ trống:
 刚到一个陌生的城市，＿＿＿会想家。
-A. 未必
-B. 不必
-C. 难免
+A. 难免
+B. 未必
+C. 不必
 D. 不宜
-Đáp án: C
+Đáp án: A
 Giải thích: 刚到一个陌生的城市，难免会想家。 (Vừa đến một thành phố xa lạ, khó tránh khỏi nhớ nhà.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 54: Chọn đáp án đúng điền vào chỗ trống:
 你们都不说话，＿＿＿我说错了什么？
 A. 偏偏
-B. 何尝
-C. 莫非
+B. 莫非
+C. 何尝
 D. 何必
-Đáp án: C
+Đáp án: B
 Giải thích: 你们都不说话，莫非我说错了什么？ (Các bạn đều im lặng, chẳng lẽ tôi nói sai điều gì?)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
@@ -504,9 +504,9 @@ Câu 55: Chọn đáp án đúng điền vào chỗ trống:
 他的脾气大＿＿＿，你说话小心点儿。
 A. 着吗
 B. 着的
-C. 着呢
-D. 着了
-Đáp án: C
+C. 着了
+D. 着呢
+Đáp án: D
 Giải thích: 他的脾气大着呢，你说话小心点儿。 (Tính anh ấy nóng lắm đấy, bạn nói chuyện cẩn thận chút.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
@@ -514,9 +514,9 @@ Câu 56: Chọn đáp án đúng điền vào chỗ trống:
 这个班里，南方学生＿＿＿三分之二。
 A. 沾
 B. 战
-C. 站
-D. 占
-Đáp án: D
+C. 占
+D. 站
+Đáp án: C
 Giải thích: 这个班里，南方学生占三分之二。 (Trong lớp này, học sinh miền Nam chiếm hai phần ba.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
@@ -534,9 +534,9 @@ Câu 58: Chọn đáp án đúng điền vào chỗ trống:
 这种传统技艺已逐渐＿＿＿人们所遗忘。
 A. 对
 B. 向
-C. 为
-D. 与
-Đáp án: C
+C. 与
+D. 为
+Đáp án: D
 Giải thích: 这种传统技艺已逐渐为人们所遗忘。 (Nghề thủ công truyền thống này đã dần bị mọi người lãng quên.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
@@ -545,7 +545,7 @@ Câu 59: Chọn đáp án đúng điền vào chỗ trống:
 A. 就
 B. 至于
 C. 关于
-D. 对于
+D. 随着
 Đáp án: A
 Giải thích: 就旅游资源而言，这个地区非常丰富。 (Xét về tài nguyên du lịch, khu vực này rất phong phú.)
 Tag: HSK 6, Đề 1, Ngữ pháp
@@ -564,39 +564,39 @@ Câu 61: Chọn đáp án đúng điền vào chỗ trống:
 他一年看的书，＿＿＿别人五年的阅读量。
 A. 相同
 B. 相差
-C. 相当于
-D. 一般
-Đáp án: C
+C. 一般
+D. 相当于
+Đáp án: D
 Giải thích: 他一年看的书，相当于别人五年的阅读量。 (Số sách anh đọc trong một năm tương đương lượng đọc năm năm của người khác.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 62: Chọn đáp án đúng điền vào chỗ trống:
 ＿＿＿这个问题，公司提出了三种解决方案。
-A. 由于
-B. 鉴于
-C. 针对
-D. 至于
-Đáp án: C
+A. 针对
+B. 以便
+C. 以免
+D. 哪怕
+Đáp án: A
 Giải thích: 针对这个问题，公司提出了三种解决方案。 (Nhằm vào vấn đề này, công ty đưa ra ba phương án giải quyết.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 63: Chọn đáp án đúng điền vào chỗ trống:
 看着＿＿＿流走的河水，农民们心里很着急。
-A. 白白
-B. 专门
+A. 专门
+B. 白白
 C. 特地
 D. 马上
-Đáp án: A
+Đáp án: B
 Giải thích: 看着白白流走的河水，农民们心里很着急。 (Nhìn dòng nước chảy trôi uổng phí, nông dân trong lòng rất sốt ruột.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 64: Chọn đáp án đúng điền vào chỗ trống:
 看到灾区人民的坚强，志愿者们感动＿＿＿。
-A. 不已
-B. 不如
-C. 不曾
+A. 不如
+B. 不曾
+C. 不已
 D. 不必
-Đáp án: A
+Đáp án: C
 Giải thích: 看到灾区人民的坚强，志愿者们感动不已。 (Nhìn sự kiên cường của người dân vùng thiên tai, các tình nguyện viên cảm động mãi không thôi.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
@@ -614,29 +614,29 @@ Câu 66: Chọn đáp án đúng điền vào chỗ trống:
 随着经济的发展，人们的生活水平＿＿＿提高。
 A. 日夜
 B. 日后
-C. 日前
-D. 日益
-Đáp án: D
+C. 日益
+D. 日前
+Đáp án: C
 Giải thích: 随着经济的发展，人们的生活水平日益提高。 (Cùng với sự phát triển kinh tế, mức sống người dân ngày càng nâng cao.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 67: Chọn đáp án đúng điền vào chỗ trống:
 ＿＿＿在家里等消息，不如亲自去公司问一问。
-A. 不管
-B. 与其
+A. 与其
+B. 不管
 C. 既然
 D. 即使
-Đáp án: B
+Đáp án: A
 Giải thích: 与其在家里等消息，不如亲自去公司问一问。 (Thay vì ở nhà chờ tin, chi bằng tự đến công ty hỏi.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 68: Chọn đáp án đúng điền vào chỗ trống:
 听到父亲住院的消息，他＿＿＿马上飞回家去。
-A. 恨不得
-B. 来不及
-C. 免不了
-D. 舍不得
-Đáp án: A
+A. 来不及
+B. 免不了
+C. 舍不得
+D. 恨不得
+Đáp án: D
 Giải thích: 听到父亲住院的消息，他恨不得马上飞回家去。 (Nghe tin cha nhập viện, anh chỉ hận không thể bay ngay về nhà.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
@@ -663,10 +663,10 @@ Tag: HSK 6, Đề 1, Ngữ pháp
 Câu 71: Chọn đáp án đúng điền vào chỗ trống:
 这次活动的时间已经定了，＿＿＿地点，还在商量中。
 A. 所以
-B. 为了
-C. 至于
+B. 至于
+C. 为了
 D. 由于
-Đáp án: C
+Đáp án: B
 Giải thích: 这次活动的时间已经定了，至于地点，还在商量中。 (Thời gian hoạt động lần này đã định, còn địa điểm vẫn đang bàn.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
@@ -684,49 +684,49 @@ Câu 73: Chọn đáp án đúng điền vào chỗ trống:
 ＿＿＿来过这家餐厅的客人，都对这里的服务赞不绝口。
 A. 只有
 B. 无论
-C. 既然
-D. 凡是
-Đáp án: D
+C. 凡是
+D. 既然
+Đáp án: C
 Giải thích: 凡是来过这家餐厅的客人，都对这里的服务赞不绝口。 (Hễ là khách từng đến nhà hàng này đều hết lời khen dịch vụ ở đây.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 74: Chọn đáp án đúng điền vào chỗ trống:
 对他＿＿＿，这份工作不仅是谋生的手段，更是一种追求。
-A. 而言
-B. 所以
-C. 关于
-D. 因此
-Đáp án: A
+A. 所以
+B. 关于
+C. 因此
+D. 而言
+Đáp án: D
 Giải thích: 对他而言，这份工作不仅是谋生的手段，更是一种追求。 (Đối với anh, công việc này không chỉ là kế sinh nhai mà còn là một sự theo đuổi.)
 Tag: HSK 6, Đề 1, Ngữ pháp
 
 Câu 75: Chọn từ thích hợp điền vào chỗ trống (nghĩa của câu: 「Áp lực giao thông của thành phố ngày càng tăng.」):
 城市的交通压力＿＿＿增大。
-A. 赶忙
-B. 恰恰
-C. 极为
-D. 日益
-Đáp án: D
+A. 日益
+B. 赶忙
+C. 恰恰
+D. 极为
+Đáp án: A
 Giải thích: 城市的交通压力日益增大。 = Áp lực giao thông của thành phố ngày càng tăng.. 日益 (rìyì): Ngày càng, càng ngày càng.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 76: Chọn từ thích hợp điền vào chỗ trống (nghĩa của câu: 「May mà phát hiện sớm, nếu không hậu quả khó lường.」):
 幸亏发现得早，不然后果不堪＿＿＿。
-A. 设想
-B. 用餐
+A. 用餐
+B. 设想
 C. 筹备
 D. 打架
-Đáp án: A
+Đáp án: B
 Giải thích: 幸亏发现得早，不然后果不堪设想。 = May mà phát hiện sớm, nếu không hậu quả khó lường.. 设想 (shèxiǎng): Hình dung, tưởng tượng; dự tính, nghĩ cho.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 77: Chọn từ thích hợp điền vào chỗ trống (nghĩa của câu: 「Diện tích sân vận động này tương đương mười sân bóng đá.」):
 这个＿＿＿的面积相当于十个足球场。
 A. 金额
-B. 体育场
-C. 科幻
-D. 战斗
-Đáp án: B
+B. 科幻
+C. 战斗
+D. 体育场
+Đáp án: D
 Giải thích: 这个体育场的面积相当于十个足球场。 = Diện tích sân vận động này tương đương mười sân bóng đá.. 体育场 (tǐyùchǎng): Sân vận động.
 Tag: HSK 6, Đề 1, Từ vựng
 
@@ -734,59 +734,59 @@ Câu 78: Chọn từ thích hợp điền vào chỗ trống (nghĩa của câu:
 他的疏忽致使整个项目＿＿＿了巨大损失。
 A. 供应
 B. 散发
-C. 精通
-D. 遭受
-Đáp án: D
+C. 遭受
+D. 精通
+Đáp án: C
 Giải thích: 他的疏忽致使整个项目遭受了巨大损失。 = Sự sơ suất của anh khiến cả dự án chịu tổn thất lớn.. 遭受 (zāoshòu): Chịu, gặp phải (tổn thất, bất hạnh).
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 79: Chọn từ thích hợp điền vào chỗ trống (nghĩa của câu: 「Nhờ thiết bị tiên tiến, bác sĩ đã tìm đúng nguyên nhân bệnh.」):
 ＿＿＿先进的设备，医生准确地找到了病因。
 A. 号召
-B. 抵抗
-C. 衡量
-D. 借助
-Đáp án: D
+B. 借助
+C. 抵抗
+D. 衡量
+Đáp án: B
 Giải thích: 借助先进的设备，医生准确地找到了病因。 = Nhờ thiết bị tiên tiến, bác sĩ đã tìm đúng nguyên nhân bệnh.. 借助 (jièzhù): Nhờ vào, dựa vào.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 80: Chọn từ thích hợp điền vào chỗ trống (nghĩa của câu: 「Thiết bị dùng để lưu trữ dữ liệu này được gọi là "ổ cứng".」):
 这种用来＿＿＿数据的设备被称为"硬盘"。
-A. 称呼
-B. 储存
+A. 储存
+B. 称呼
 C. 激发
 D. 遗传
-Đáp án: B
+Đáp án: A
 Giải thích: 这种用来储存数据的设备被称为"硬盘"。 = Thiết bị dùng để lưu trữ dữ liệu này được gọi là "ổ cứng".. 储存 (chǔcún): Dự trữ, lưu trữ, cất giữ.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 81: Chọn từ thích hợp điền vào chỗ trống (nghĩa của câu: 「Vì một phút sơ suất, anh uổng phí mất một cơ hội tốt.」):
 因为一时的粗心，他＿＿＿丢掉了一次好机会。
-A. 白白
-B. 默默
+A. 默默
+B. 白白
 C. 从未
 D. 一道
-Đáp án: A
+Đáp án: B
 Giải thích: 因为一时的粗心，他白白丢掉了一次好机会。 = Vì một phút sơ suất, anh uổng phí mất một cơ hội tốt.. 白白 (báibái): Uổng công, vô ích, phí hoài.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 82: Chọn từ thích hợp điền vào chỗ trống (nghĩa của câu: 「Anh ấy dù bận thế nào cũng không đến nỗi không có thời gian ăn cơm chứ.」):
 他再怎么忙，也＿＿＿连吃饭的时间都没有吧。
-A. 不至于
-B. 数字化
-C. 无所谓
-D. 看不起
-Đáp án: A
+A. 数字化
+B. 无所谓
+C. 看不起
+D. 不至于
+Đáp án: D
 Giải thích: 他再怎么忙，也不至于连吃饭的时间都没有吧。 = Anh ấy dù bận thế nào cũng không đến nỗi không có thời gian ăn cơm chứ.. 不至于 (búzhìyú): Không đến mức, chưa đến nỗi.
 Tag: HSK 6, Đề 1, Từ vựng
 
 Câu 83: Chọn từ thích hợp điền vào chỗ trống (nghĩa của câu: 「Nhìn thấy chú chó con đáng yêu, cô con gái chỉ muốn bế nó về nhà.」):
 看到那只可爱的小狗，女儿恨＿＿＿把它抱回家。
-A. 不得
-B. 退税
-C. 互助
+A. 退税
+B. 互助
+C. 不得
 D. 回顾
-Đáp án: A
+Đáp án: C
 Giải thích: 看到那只可爱的小狗，女儿恨不得把它抱回家。 = Nhìn thấy chú chó con đáng yêu, cô con gái chỉ muốn bế nó về nhà.. 不得 (bùdé): Không được, không thể.
 Tag: HSK 6, Đề 1, Từ vựng
 
@@ -813,10 +813,10 @@ Tag: HSK 6, Đề 1, Từ vựng
 Câu 86: Chọn từ thích hợp điền vào chỗ trống (nghĩa của câu: 「Công ty lập hồ sơ khách hàng để cung cấp dịch vụ tốt hơn.」):
 公司建立了客户＿＿＿，以便为客户提供更好的服务。
 A. 天下
-B. 档案
-C. 心目
-D. 学位
-Đáp án: B
+B. 心目
+C. 学位
+D. 档案
+Đáp án: D
 Giải thích: 公司建立了客户档案，以便为客户提供更好的服务。 = Công ty lập hồ sơ khách hàng để cung cấp dịch vụ tốt hơn.. 档案 (dàng'àn): Hồ sơ, tư liệu lưu trữ.
 Tag: HSK 6, Đề 1, Từ vựng
 
@@ -833,30 +833,30 @@ Tag: HSK 6, Đề 1, Dịch câu
 Câu 88: Chọn nghĩa tiếng Việt đúng của câu:
 你这样说话，未免有点不礼貌。
 A. Chỉ một chuyện nhỏ mà đã khóc, cậu hơi dễ khóc quá rồi.
-B. Vì một cái áo mà tiêu ba nghìn tệ, thế thì hơi lãng phí quá.
-C. Chuyện cỏn con thế này mà giận dữ như vậy thì hơi làm quá lên.
-D. Cậu nói chuyện như vậy thì hơi bất lịch sự.
-Đáp án: D
+B. Cậu nói chuyện như vậy thì hơi bất lịch sự.
+C. Vì một cái áo mà tiêu ba nghìn tệ, thế thì hơi lãng phí quá.
+D. Chuyện cỏn con thế này mà giận dữ như vậy thì hơi làm quá lên.
+Đáp án: B
 Giải thích: 你这样说话，未免有点不礼貌。 = Cậu nói chuyện như vậy thì hơi bất lịch sự.
 Tag: HSK 6, Đề 1, Dịch câu
 
 Câu 89: Chọn nghĩa tiếng Việt đúng của câu:
 网络上的信息并非都是真实的。
-A. Thông tin trên mạng không phải đều là thật.
-B. Đây không phải hiện tượng cá biệt mà là vấn đề phổ biến.
-C. Anh làm vậy không phải vì ác ý, chỉ là không hiểu rõ tình hình.
-D. Thành công không phải ngẫu nhiên mà là kết quả của nỗ lực lâu dài.
-Đáp án: A
+A. Đây không phải hiện tượng cá biệt mà là vấn đề phổ biến.
+B. Anh làm vậy không phải vì ác ý, chỉ là không hiểu rõ tình hình.
+C. Thành công không phải ngẫu nhiên mà là kết quả của nỗ lực lâu dài.
+D. Thông tin trên mạng không phải đều là thật.
+Đáp án: D
 Giải thích: 网络上的信息并非都是真实的。 = Thông tin trên mạng không phải đều là thật.
 Tag: HSK 6, Đề 1, Dịch câu
 
 Câu 90: Chọn nghĩa tiếng Việt đúng của câu:
 这家工厂的年产量高达一百万件。
-A. Sản lượng hằng năm của nhà máy này lên tới một triệu sản phẩm.
-B. Con sông này dài tới hơn sáu nghìn km.
+A. Con sông này dài tới hơn sáu nghìn km.
+B. Sản lượng hằng năm của nhà máy này lên tới một triệu sản phẩm.
 C. Tình nguyện viên tham gia hoạt động lần này nhiều tới năm nghìn người.
 D. Độ cao đỉnh núi lên tới hơn ba nghìn mét.
-Đáp án: A
+Đáp án: B
 Giải thích: 这家工厂的年产量高达一百万件。 = Sản lượng hằng năm của nhà máy này lên tới một triệu sản phẩm.
 Tag: HSK 6, Đề 1, Dịch câu
 
@@ -864,9 +864,9 @@ Câu 91: Chọn nghĩa tiếng Việt đúng của câu:
 他昨天骑车时不小心，险些摔倒。
 A. Tay trượt một cái, cái cốc suýt rơi xuống đất.
 B. Vì kẹt xe, anh suýt lỡ cuộc họp quan trọng.
-C. Chạy nhanh quá, tôi suýt đâm vào người phía trước.
-D. Hôm qua anh đi xe không cẩn thận, suýt nữa thì ngã.
-Đáp án: D
+C. Hôm qua anh đi xe không cẩn thận, suýt nữa thì ngã.
+D. Chạy nhanh quá, tôi suýt đâm vào người phía trước.
+Đáp án: C
 Giải thích: 他昨天骑车时不小心，险些摔倒。 = Hôm qua anh đi xe không cẩn thận, suýt nữa thì ngã.
 Tag: HSK 6, Đề 1, Dịch câu
 
@@ -894,9 +894,9 @@ Câu 94: Chọn nghĩa tiếng Việt đúng của câu:
 成功并非偶然，而是长期努力的结果。
 A. Đây không phải hiện tượng cá biệt mà là vấn đề phổ biến.
 B. Thông tin trên mạng không phải đều là thật.
-C. Thành công không phải ngẫu nhiên mà là kết quả của nỗ lực lâu dài.
-D. Văn hóa truyền thống không phải thứ lỗi thời, nó vẫn có ý nghĩa hiện thực.
-Đáp án: C
+C. Văn hóa truyền thống không phải thứ lỗi thời, nó vẫn có ý nghĩa hiện thực.
+D. Thành công không phải ngẫu nhiên mà là kết quả của nỗ lực lâu dài.
+Đáp án: D
 Giải thích: 成功并非偶然，而是长期努力的结果。 = Thành công không phải ngẫu nhiên mà là kết quả của nỗ lực lâu dài.
 Tag: HSK 6, Đề 1, Dịch câu
 
@@ -953,30 +953,30 @@ Tag: HSK 6, Đề 1, Dịch câu
 Câu 100: Chọn nghĩa tiếng Việt đúng của câu:
 回顾这几年的经历，他不禁感叹时间过得真快。
 A. Màn biểu diễn của anh ấy quá hay, khán giả không kìm được vỗ tay.
-B. Nhìn lại trải nghiệm mấy năm qua, anh ấy không khỏi cảm thán thời gian trôi nhanh.
-C. Nhìn tuyết rơi ngoài cửa sổ, cô bất giác nhớ tới mùa đông quê nhà.
-D. Nghe tin vui này, mọi người không kìm được reo hò.
-Đáp án: B
+B. Nhìn tuyết rơi ngoài cửa sổ, cô bất giác nhớ tới mùa đông quê nhà.
+C. Nghe tin vui này, mọi người không kìm được reo hò.
+D. Nhìn lại trải nghiệm mấy năm qua, anh ấy không khỏi cảm thán thời gian trôi nhanh.
+Đáp án: D
 Giải thích: 回顾这几年的经历，他不禁感叹时间过得真快。 = Nhìn lại trải nghiệm mấy năm qua, anh ấy không khỏi cảm thán thời gian trôi nhanh.
 Tag: HSK 6, Đề 1, Dịch câu
 
 Câu 101: Chọn nghĩa tiếng Việt đúng của câu:
 她对自己的成绩一点儿也不在乎，什么都无所谓。
-A. Cô ấy hoàn toàn không để ý điểm số, cái gì cũng mặc kệ.
-B. Ăn gì tôi cũng được, các bạn quyết định đi.
+A. Ăn gì tôi cũng được, các bạn quyết định đi.
+B. Cô ấy hoàn toàn không để ý điểm số, cái gì cũng mặc kệ.
 C. Anh ấy luôn tỏ ra không để tâm đến cái nhìn của người khác.
 D. Với anh ấy, thắng thua không quan trọng, quan trọng là tham gia.
-Đáp án: A
+Đáp án: B
 Giải thích: 她对自己的成绩一点儿也不在乎，什么都无所谓。 = Cô ấy hoàn toàn không để ý điểm số, cái gì cũng mặc kệ.
 Tag: HSK 6, Đề 1, Dịch câu
 
 Câu 102: Chọn nghĩa tiếng Việt đúng của câu:
 这次旅行我们去了五个城市，其中杭州给我留下的印象最深。
-A. Chuyến du lịch này chúng tôi đi năm thành phố, trong đó Hàng Châu để lại ấn tượng sâu nhất.
-B. Quốc gia này có nhiều danh thắng, trong đó phong cảnh biển được ưa thích nhất.
-C. Tôi mua mười cuốn sách, trong đó ba cuốn là tiểu thuyết.
+A. Quốc gia này có nhiều danh thắng, trong đó phong cảnh biển được ưa thích nhất.
+B. Tôi mua mười cuốn sách, trong đó ba cuốn là tiểu thuyết.
+C. Chuyến du lịch này chúng tôi đi năm thành phố, trong đó Hàng Châu để lại ấn tượng sâu nhất.
 D. Trung Quốc có năm mươi sáu dân tộc, trong đó người Hán đông nhất.
-Đáp án: A
+Đáp án: C
 Giải thích: 这次旅行我们去了五个城市，其中杭州给我留下的印象最深。 = Chuyến du lịch này chúng tôi đi năm thành phố, trong đó Hàng Châu để lại ấn tượng sâu nhất.
 Tag: HSK 6, Đề 1, Dịch câu
 
@@ -992,11 +992,11 @@ Tag: HSK 6, Đề 1, Dịch câu
 
 Câu 104: Chọn câu tiếng Trung dịch đúng của câu:
 Sau khi chuyển vào nhà mới, mẹ hài lòng hết sức.
-A. 搬进新家以后，妈妈别提多满意了。
-B. 比赛输了以后，队员们别提多沮丧了。
-C. 爸爸看见我拿回来的奖状，别提多骄傲了。
-D. 听说自己被录取了，他别提多高兴了。
-Đáp án: A
+A. 比赛输了以后，队员们别提多沮丧了。
+B. 爸爸看见我拿回来的奖状，别提多骄傲了。
+C. 听说自己被录取了，他别提多高兴了。
+D. 搬进新家以后，妈妈别提多满意了。
+Đáp án: D
 Giải thích: 搬进新家以后，妈妈别提多满意了。 = Sau khi chuyển vào nhà mới, mẹ hài lòng hết sức.
 Tag: HSK 6, Đề 1, Dịch câu
 
@@ -1004,9 +1004,9 @@ Câu 105: Chọn câu tiếng Trung dịch đúng của câu:
 Anh nghe lời tôi nói, trầm ngâm một hồi rồi mới gật đầu.
 A. 这家公司的销量五年内翻了两番。
 B. 医生耐心地说了一番话，病人的情绪好多了。
-C. 经过几番努力，他终于通过了考试。
-D. 他听了我的话，沉思了一番才点点头。
-Đáp án: D
+C. 他听了我的话，沉思了一番才点点头。
+D. 经过几番努力，他终于通过了考试。
+Đáp án: C
 Giải thích: 他听了我的话，沉思了一番才点点头。 = Anh nghe lời tôi nói, trầm ngâm một hồi rồi mới gật đầu.
 Tag: HSK 6, Đề 1, Dịch câu
 
@@ -1022,21 +1022,21 @@ Tag: HSK 6, Đề 1, Dịch câu
 
 Câu 107: Chọn câu tiếng Trung dịch đúng của câu:
 Cậu chạy chậm chút không được à? Người ta theo không kịp mà.
-A. 做事要先为别人着想，不能只想着自己。
-B. 你跑慢点儿不行吗？人家跟不上嘛。
+A. 你跑慢点儿不行吗？人家跟不上嘛。
+B. 做事要先为别人着想，不能只想着自己。
 C. 李阳天天帮我复习功课，我要是考不上，都对不起人家了。
 D. 不要总是羡慕别人的生活，自己的生活也很精彩。
-Đáp án: B
+Đáp án: A
 Giải thích: 你跑慢点儿不行吗？人家跟不上嘛。 = Cậu chạy chậm chút không được à? Người ta theo không kịp mà.
 Tag: HSK 6, Đề 1, Dịch câu
 
 Câu 108: Chọn câu tiếng Trung dịch đúng của câu:
 Trình độ tiếng Trung của anh tương đương trình độ trung bình.
-A. 他的汉语水平相当于中等水平。
-B. 一杯咖啡的价格相当于一顿简单的午饭。
-C. 这个体育场的面积相当于十个足球场。
-D. 这份工作的月薪相当于我之前工作的两倍。
-Đáp án: A
+A. 一杯咖啡的价格相当于一顿简单的午饭。
+B. 这个体育场的面积相当于十个足球场。
+C. 这份工作的月薪相当于我之前工作的两倍。
+D. 他的汉语水平相当于中等水平。
+Đáp án: D
 Giải thích: 他的汉语水平相当于中等水平。 = Trình độ tiếng Trung của anh tương đương trình độ trung bình.
 Tag: HSK 6, Đề 1, Dịch câu
 
@@ -1063,20 +1063,20 @@ Tag: HSK 6, Đề 1, Dịch câu
 Câu 111: Chọn câu tiếng Trung dịch đúng của câu:
 Trừ phi thời tiết thật tệ, nếu không chuyến bay thường không bị hủy.
 A. 除非提前预订，否则很难订到好位置。
-B. 除非天气特别糟糕，否则航班一般不会取消。
-C. 除非经理同意，这个计划才能实施。
-D. 除非你亲自去道歉，否则他不会原谅你。
-Đáp án: B
+B. 除非经理同意，这个计划才能实施。
+C. 除非你亲自去道歉，否则他不会原谅你。
+D. 除非天气特别糟糕，否则航班一般不会取消。
+Đáp án: D
 Giải thích: 除非天气特别糟糕，否则航班一般不会取消。 = Trừ phi thời tiết thật tệ, nếu không chuyến bay thường không bị hủy.
 Tag: HSK 6, Đề 1, Dịch câu
 
 Câu 112: Chọn câu tiếng Trung dịch đúng của câu:
 Đối với sinh viên mới tốt nghiệp, tích lũy kinh nghiệm là quan trọng nhất.
 A. 对公司而言，留住人才比招聘新人更划算。
-B. 对刚毕业的学生来说，积累经验是最重要的。
-C. 对企业而言，创新是生存的关键。
+B. 对企业而言，创新是生存的关键。
+C. 对刚毕业的学生来说，积累经验是最重要的。
 D. 对他而言，这份工作不仅是谋生的手段，更是一种追求。
-Đáp án: B
+Đáp án: C
 Giải thích: 对刚毕业的学生来说，积累经验是最重要的。 = Đối với sinh viên mới tốt nghiệp, tích lũy kinh nghiệm là quan trọng nhất.
 Tag: HSK 6, Đề 1, Dịch câu
 
@@ -1084,19 +1084,19 @@ Câu 113: Chọn câu tiếng Trung dịch đúng của câu:
 Vấn đề ô nhiễm môi trường ngày càng nghiêm trọng, gây sự chú ý của xã hội.
 A. 随着经济的发展，人们的生活水平日益提高。
 B. 城市的交通压力日益增大。
-C. 环境污染问题日益严重，引起了社会的关注。
-D. 随着网络的普及，网上购物日益流行。
-Đáp án: C
+C. 随着网络的普及，网上购物日益流行。
+D. 环境污染问题日益严重，引起了社会的关注。
+Đáp án: D
 Giải thích: 环境污染问题日益严重，引起了社会的关注。 = Vấn đề ô nhiễm môi trường ngày càng nghiêm trọng, gây sự chú ý của xã hội.
 Tag: HSK 6, Đề 1, Dịch câu
 
 Câu 114: Chọn câu tiếng Trung dịch đúng của câu:
 Lần đầu phát biểu trước nhiều người như vậy, khó tránh khỏi hơi căng thẳng.
-A. 人都有犯错的时候，工作中难免出现一些失误。
-B. 孩子年纪小，淘气一些也是难免的。
-C. 听到老朋友去世的消息，他不免有些伤感。
-D. 第一次在这么多人面前发言，难免有点紧张。
-Đáp án: D
+A. 第一次在这么多人面前发言，难免有点紧张。
+B. 人都有犯错的时候，工作中难免出现一些失误。
+C. 孩子年纪小，淘气一些也是难免的。
+D. 听到老朋友去世的消息，他不免有些伤感。
+Đáp án: A
 Giải thích: 第一次在这么多人面前发言，难免有点紧张。 = Lần đầu phát biểu trước nhiều người như vậy, khó tránh khỏi hơi căng thẳng.
 Tag: HSK 6, Đề 1, Dịch câu
 
@@ -1141,6 +1141,14 @@ Tag: HSK 6, Đề 1, Dịch câu
 小李：好的，我愿意接受这个条件。
 
 Câu 117: Theo bài đọc, phát biểu sau đúng hay sai?
+小李希望月薪一万。
+A. Đúng
+B. Sai
+Đáp án: B
+Giải thích: 小李希望月薪一万。 → sai.
+Tag: HSK 6, Đề 1, Đọc hiểu
+
+Câu 118: Theo bài đọc, phát biểu sau đúng hay sai?
 试用期是六个月。
 A. Đúng
 B. Sai
@@ -1148,7 +1156,7 @@ B. Sai
 Giải thích: 试用期是六个月。 → sai.
 Tag: HSK 6, Đề 1, Đọc hiểu
 
-Câu 118: Theo bài đọc, phát biểu sau đúng hay sai?
+Câu 119: Theo bài đọc, phát biểu sau đúng hay sai?
 公司会根据业绩考核是否提前转正。
 A. Đúng
 B. Sai
@@ -1156,46 +1164,38 @@ B. Sai
 Giải thích: 公司会根据业绩考核是否提前转正。 → đúng.
 Tag: HSK 6, Đề 1, Đọc hiểu
 
-Câu 119: Theo bài đọc, phát biểu sau đúng hay sai?
-公司提供的岗位月薪是一万。
-A. Đúng
-B. Sai
-Đáp án: A
-Giải thích: 公司提供的岗位月薪是一万。 → đúng.
-Tag: HSK 6, Đề 1, Đọc hiểu
-
 Câu 120: 小李的业绩怎么样？
-A. 三个月。
-B. 一直排在前三名。
-C. 月薪一万二，另外有年终奖和社保。
-D. 要看业绩考核。
-Đáp án: B
+A. 一直排在前三名。
+B. 三个月。
+C. 要看业绩考核。
+D. 月薪一万二，另外有年终奖和社保。
+Đáp án: A
 Giải thích: 一直排在前三名。
 Tag: HSK 6, Đề 1, Đọc hiểu
 
 Câu 121: 小李希望的薪水是多少？
-A. 一直排在前三名。
-B. 月薪一万二，另外有年终奖和社保。
-C. 三个月。
-D. 要看业绩考核。
-Đáp án: B
+A. 要看业绩考核。
+B. 一直排在前三名。
+C. 月薪一万二，另外有年终奖和社保。
+D. 三个月。
+Đáp án: C
 Giải thích: 月薪一万二，另外有年终奖和社保。
 Tag: HSK 6, Đề 1, Đọc hiểu
 
 Câu 122: 公司给的试用期有多长？
 A. 要看业绩考核。
-B. 三个月。
-C. 月薪一万二，另外有年终奖和社保。
-D. 一直排在前三名。
-Đáp án: B
+B. 月薪一万二，另外有年终奖和社保。
+C. 一直排在前三名。
+D. 三个月。
+Đáp án: D
 Giải thích: 三个月。
 Tag: HSK 6, Đề 1, Đọc hiểu
 
 Câu 123: 提前转正要看什么？
 A. 要看业绩考核。
-B. 月薪一万二，另外有年终奖和社保。
-C. 三个月。
-D. 一直排在前三名。
+B. 一直排在前三名。
+C. 月薪一万二，另外有年终奖和社保。
+D. 三个月。
 Đáp án: A
 Giải thích: 要看业绩考核。
 Tag: HSK 6, Đề 1, Đọc hiểu
@@ -1207,14 +1207,6 @@ Tag: HSK 6, Đề 1, Đọc hiểu
 随着收入的增加，人们的消费观念也在发生变化。过去，大家习惯把钱存进银行，如今不少人开始关注基金、股票等投资方式。理财专家提醒，投资有风险，不能盲目跟风。他们建议，首先要把每月的收入分成三部分：日常开支、储蓄和投资。其次，要建立应急资金，以应对突发的情况。此外，还应该避免过度消费，尤其是不要被打折促销所诱惑，买一些并不需要的东西。养成记账的习惯，可以帮助我们清楚地了解自己的钱花在了哪里，从而更合理地安排支出。
 
 Câu 124: Theo bài đọc, phát biểu sau đúng hay sai?
-现在所有人都只把钱存进银行。
-A. Đúng
-B. Sai
-Đáp án: B
-Giải thích: 现在所有人都只把钱存进银行。 → sai.
-Tag: HSK 6, Đề 1, Đọc hiểu
-
-Câu 125: Theo bài đọc, phát biểu sau đúng hay sai?
 应急资金是为了应对突发情况。
 A. Đúng
 B. Sai
@@ -1222,44 +1214,52 @@ B. Sai
 Giải thích: 应急资金是为了应对突发情况。 → đúng.
 Tag: HSK 6, Đề 1, Đọc hiểu
 
-Câu 126: Theo bài đọc, phát biểu sau đúng hay sai?
-理财专家认为投资有风险。
+Câu 125: Theo bài đọc, phát biểu sau đúng hay sai?
+专家建议把每月收入分成三部分。
 A. Đúng
 B. Sai
 Đáp án: A
-Giải thích: 理财专家认为投资有风险。 → đúng.
+Giải thích: 专家建议把每月收入分成三部分。 → đúng.
+Tag: HSK 6, Đề 1, Đọc hiểu
+
+Câu 126: Theo bài đọc, phát biểu sau đúng hay sai?
+现在所有人都只把钱存进银行。
+A. Đúng
+B. Sai
+Đáp án: B
+Giải thích: 现在所有人都只把钱存进银行。 → sai.
 Tag: HSK 6, Đề 1, Đọc hiểu
 
 Câu 127: 过去人们习惯怎样处理钱？
-A. 可以清楚地了解钱花在了哪里，从而更合理地安排支出。
-B. 日常开支、储蓄和投资。
+A. 日常开支、储蓄和投资。
+B. 用来应对突发的情况。
 C. 习惯把钱存进银行。
-D. 用来应对突发的情况。
+D. 可以清楚地了解钱花在了哪里，从而更合理地安排支出。
 Đáp án: C
 Giải thích: 习惯把钱存进银行。
 Tag: HSK 6, Đề 1, Đọc hiểu
 
 Câu 128: 专家建议把收入分成哪三部分？
-A. 日常开支、储蓄和投资。
-B. 习惯把钱存进银行。
+A. 习惯把钱存进银行。
+B. 日常开支、储蓄和投资。
 C. 可以清楚地了解钱花在了哪里，从而更合理地安排支出。
 D. 用来应对突发的情况。
-Đáp án: A
+Đáp án: B
 Giải thích: 日常开支、储蓄和投资。
 Tag: HSK 6, Đề 1, Đọc hiểu
 
 Câu 129: 应急资金有什么用？
 A. 用来应对突发的情况。
-B. 日常开支、储蓄和投资。
-C. 可以清楚地了解钱花在了哪里，从而更合理地安排支出。
+B. 可以清楚地了解钱花在了哪里，从而更合理地安排支出。
+C. 日常开支、储蓄和投资。
 D. 习惯把钱存进银行。
 Đáp án: A
 Giải thích: 用来应对突发的情况。
 Tag: HSK 6, Đề 1, Đọc hiểu
 
 Câu 130: 记账的习惯有什么好处？
-A. 习惯把钱存进银行。
-B. 用来应对突发的情况。
+A. 用来应对突发的情况。
+B. 习惯把钱存进银行。
 C. 日常开支、储蓄和投资。
 D. 可以清楚地了解钱花在了哪里，从而更合理地安排支出。
 Đáp án: D

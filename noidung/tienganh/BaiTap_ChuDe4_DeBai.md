@@ -1830,7 +1830,495 @@ B. Passwords protect accounts from intruders.
 C. Passwords protect accounts to intruders.
 D. Passwords protect accounts of the intruders.
 
-## Bài 16. Điền từ theo chữ cái đầu
+## Bài 16. Kết hợp từ (phần 1)
+
+Câu 1: The oil spill ___ great damage to the coast.
+A. did up
+B. made up
+C. created up
+D. caused
+
+Câu 2: Chemicals leaked ___ the river.
+A. into
+B. onto to
+C. at
+D. on to of
+
+Câu 3: Factories must ___ their emissions.
+A. cut in
+B. cut down on
+C. cut up
+D. cut off of
+
+Câu 4: Many species are on the ___ of extinction.
+A. bank
+B. border of
+C. brink
+D. brick
+
+Câu 5: Nature will suffer unless we take ___ now.
+A. action
+B. activity
+C. acting
+D. act
+
+Câu 6: The campaign calls ___ stricter laws.
+A. at
+B. to
+C. on to
+D. for
+
+Câu 7: We are running out ___ clean water.
+A. off
+B. of
+C. from
+D. with
+
+Câu 8: The species is protected ___ law.
+A. at
+B. by
+C. from
+D. with
+
+Câu 9: The heat is taking its ___ on crops.
+A. toll
+B. fee
+C. fine
+D. tax
+
+Câu 10: Pollution poses a serious ___ to health.
+A. thread
+B. treat
+C. trait
+D. threat
+
+Câu 11: The government must take ___ to protect forests.
+A. measures
+B. manners
+C. means of it
+D. measurements
+
+Câu 12: The city plans to ___ plastic bags.
+A. bar of
+B. ban
+C. band
+D. bane
+
+Câu 13: The plan will help to ___ pollution.
+A. compel
+B. combine
+C. combat
+D. compete
+
+Câu 14: Trees provide shelter ___ wildlife.
+A. to
+B. for
+C. at
+D. of
+
+Câu 15: Forests act ___ a carbon store.
+A. for
+B. to
+C. like to
+D. as
+
+Câu 16: Wind farms ___ electricity without smoke.
+A. germinate
+B. generalise
+C. govern
+D. generate
+
+Câu 17: The dam had a severe impact ___ fish.
+A. on
+B. for
+C. to
+D. at
+
+Câu 18: We should raise ___ of water shortages.
+A. wariness
+B. notice of it
+C. awareness
+D. aware
+
+Câu 19: The company was fined ___ dumping waste.
+A. about
+B. for
+C. from
+D. of
+
+Câu 20: Forests are being cleared to ___ way for farms.
+A. make
+B. do
+C. give up
+D. take
+
+Câu 21: Glaciers are melting ___ an alarming rate.
+A. on
+B. at
+C. in
+D. by
+
+Câu 22: The scheme aims to reduce our reliance ___ oil.
+A. of
+B. to
+C. in
+D. on
+
+Câu 23: Drivers must not throw rubbish ___ of car windows.
+A. away
+B. down
+C. out
+D. off
+
+Câu 24: The factory was ordered to ___ up its waste.
+A. wipe
+B. wash away to
+C. clean
+D. clear off
+
+Câu 25: Solar panels help us ___ on coal less.
+A. trust to
+B. confide
+C. believe
+D. rely
+
+## Bài 17. Dạng từ (phần 1)
+
+Câu 1: The storm caused widespread ___.
+A. devastation
+B. devastating
+C. devastated
+D. devastate
+
+Câu 2: Glaciers are ___ fast.
+A. retreating
+B. retreats
+C. retreated to
+D. retreat
+
+Câu 3: Many ___ are working to save the tiger.
+A. conservatives
+B. conservationists
+C. conservations
+D. conserves
+
+Câu 4: The damage to the reef may be ___.
+A. reversal
+B. irreverse
+C. irreversibly
+D. irreversible
+
+Câu 5: We must use water more ___.
+A. spared
+B. sparingly
+C. sparing
+D. spare
+
+Câu 6: Air ___ has worsened.
+A. pollute
+B. pollution
+C. polluted
+D. pollutant of
+
+Câu 7: We need a ___ solution.
+A. sustainable
+B. sustain
+C. sustainability
+D. sustainably
+
+Câu 8: The reef has great ___ value.
+A. ecology
+B. ecologically
+C. ecological
+D. ecologist
+
+Câu 9: These bags are made of ___ material.
+A. recyclable
+B. recycle
+C. recycling of
+D. recyclability
+
+Câu 10: The ___ of the wetland saved many birds.
+A. preservation
+B. preserve
+C. preserved
+D. preservative
+
+Câu 11: Farmers face ___ weather.
+A. unpredictable
+B. unpredictability
+C. unpredict
+D. unpredictably
+
+Câu 12: Household ___ of electricity keeps rising.
+A. consumer
+B. consume
+C. consuming of
+D. consumption
+
+Câu 13: The turtle is in ___ of vanishing.
+A. dangerously
+B. dangerous
+C. endanger
+D. danger
+
+Câu 14: Planting trees prevents soil ___.
+A. erosive
+B. eroded
+C. erosion
+D. erode
+
+Câu 15: The plant burns coal, which is ___ harmful.
+A. environment
+B. environmentally
+C. environs
+D. environmental
+
+Câu 16: ___ is destroying bird habitats.
+A. Deforest
+B. Deforested
+C. Deforestation
+D. Deforesting of
+
+Câu 17: The country is rich in ___ resources.
+A. natural
+B. naturalist
+C. naturally
+D. nature
+
+Câu 18: The area is highly ___ to flooding.
+A. vulnerability
+B. vulner
+C. vulnerable
+D. vulnerably
+
+Câu 19: The dodo is an ___ bird.
+A. extinctive
+B. extinct
+C. extinguish
+D. extinction
+
+Câu 20: The law is difficult to ___.
+A. enforceable
+B. enforcement
+C. enforce
+D. force up
+
+Câu 21: The smoke is a ___ to health.
+A. hazy
+B. hazardously
+C. hazard
+D. hazardous
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+Câu 1: Which word means the smoke and gas from engines?
+A. compost
+B. humidity
+C. effluent
+D. exhaust fumes
+
+Câu 2: Which word means reducing the causes of climate change?
+A. mitigation
+B. adaptation
+C. meditation
+D. migration
+
+Câu 3: Which word means to make up for emissions by action elsewhere?
+A. upset
+B. outset
+C. offset
+D. onset
+
+Câu 4: Which word means the wearing away of land by water or wind?
+A. evaporation
+B. erosion
+C. emission
+D. eruption
+
+Câu 5: Which word means a long period without enough rain?
+A. monsoon
+B. draught
+C. drought
+D. flood
+
+Câu 6: Which word describes action started by ordinary local people?
+A. commercial
+B. grassroots
+C. top-down
+D. official
+
+Câu 7: Which word means producing no net carbon emissions overall?
+A. fuel free of charge
+B. fossil based
+C. carbon heavy
+D. carbon neutral
+
+Câu 8: Which word means a chemical used to kill insects?
+A. fertiliser
+B. contaminant of air
+C. herbicide
+D. pesticide
+
+Câu 9: Which word means able to be broken down naturally?
+A. durable
+B. disposable
+C. recyclable only
+D. biodegradable
+
+Câu 10: Which word means illegal hunting?
+A. grazing
+B. poaching
+C. fishing licence
+D. culling by rangers
+
+Câu 11: Which word means a large slow-moving mass of ice on land?
+A. iceberg
+B. ice cap over the sea
+C. avalanche
+D. glacier
+
+Câu 12: Which word means limited and able to run out?
+A. finite
+B. renewable
+C. abundant
+D. infinite
+
+Câu 13: Which word means to stop using something gradually?
+A. break out
+B. drop in
+C. wipe off
+D. phase out
+
+Câu 14: Which word means a place where rubbish is buried?
+A. compost bin
+B. landfill
+C. incinerator
+D. wetland
+
+Câu 15: Which word means to fill up again what has been used?
+A. deplete
+B. diminish
+C. replenish
+D. dilute
+
+Câu 16: Which word means easily harmed?
+A. resilient
+B. immune
+C. robust
+D. vulnerable
+
+Câu 17: Which word means the clearing of forests?
+A. afforestation
+B. deforestation
+C. reforestation
+D. desalination
+
+Câu 18: Which word means changing the way we live to cope with climate effects?
+A. adaptation
+B. mitigation
+C. adoption
+D. automation
+
+Câu 19: Which word means liquid waste released by a factory?
+A. fluent
+B. affluent
+C. influence
+D. effluent
+
+Câu 20: Which word means a community of living things and their surroundings?
+A. ecosystem
+B. environment law
+C. ecology degree
+D. habitat loss
+
+Câu 21: Which word means land that is covered with shallow water or very wet?
+A. highland
+B. woodland
+C. wasteland
+D. wetland
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+Câu 1: Which keeps the meaning of "Save water by using less"?
+A. contaminate water
+B. conserve water
+C. confiscate water
+D. consume water
+
+Câu 2: Which keeps the meaning of "raising the house to cope with floods"?
+A. a form of extinction
+B. a form of adaptation
+C. a form of mitigation
+D. a form of pollution
+
+Câu 3: Which keeps the meaning of "Stop using coal bit by bit"?
+A. Phase out coal.
+B. Take up coal.
+C. Rule in coal.
+D. Phase in coal.
+
+Câu 4: Which keeps the meaning of "Leaders promised to act"?
+A. Leaders pleaded to act.
+B. Leaders pledged to act.
+C. Leaders pretended to act.
+D. Leaders plotted to act.
+
+Câu 5: Which keeps the meaning of "Cut the amount of gas we release"?
+A. Curb emissions.
+B. Offset the release forever.
+C. Boost emissions.
+D. Curb omissions.
+
+Câu 6: Which keeps the meaning of "The harm cannot be undone"?
+A. The damage is avoidable.
+B. The damage is irregular.
+C. The damage is irreversible.
+D. The damage is irrelevant.
+
+Câu 7: Which keeps the meaning of "Too much wrapping is used"?
+A. There is excessive package holiday.
+B. There is excessive packing of bags.
+C. There is excessive packaging.
+D. There is excessive landfilling.
+
+Câu 8: Which keeps the meaning of "Days of unusual heat are more common"?
+A. Heatwaves are becoming less severe.
+B. Droughts of cold are frequent.
+C. Heatwaves are becoming more frequent.
+D. Heat waves are being more common times.
+
+Câu 9: Which keeps the meaning of "The variety of living things is shrinking"?
+A. Biodegradability is declining.
+B. Biology is declining.
+C. Biodiversity is declining.
+D. Biomass fuel is declining.
+
+Câu 10: Which keeps the meaning of "Oil will one day run out"?
+A. Oil is a finite resource.
+B. Oil is a renewable resource.
+C. Oil is a fine resource.
+D. Oil is a replenished resource.
+
+Câu 11: Which keeps the meaning of "Animals that may soon disappear"?
+A. domestic species
+B. invasive species
+C. endangered species
+D. extinct species
+
+Câu 12: Which keeps the meaning of "Storms badly damaged the farms"?
+A. The storms replenished farmland.
+B. The storms defended farmland.
+C. The storms deforested the storm.
+D. The storms devastated farmland.
+
+Câu 13: Which keeps the meaning of "good for the environment"?
+A. user-friendly
+B. environment-proof
+C. eco-friendly
+D. economy-friendly
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 Câu 1: Old diesel buses em___ a lot of soot.
 
@@ -1874,10 +2362,174 @@ Câu 20: De___ the new law, illegal logging continues.
 
 Câu 21: Overuse will de___ the aquifer.
 
-Câu 22: Water is sc___ in the dry season.
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
-Câu 23: Public aware___ of the problem has grown.
+Câu 1: Water is sc___ in the dry season.
 
-Câu 24: Traffic fell, con___ improving air quality.
+Câu 2: Public aware___ of the problem has grown.
 
-Câu 25: The findings su___ that trees cool streets.
+Câu 3: Traffic fell, con___ improving air quality.
+
+Câu 4: The findings su___ that trees cool streets.
+
+Câu 5: Cli___ cha___ is shifting the rains.
+
+Câu 6: Glo___ war___ melts glaciers.
+
+Câu 7: Methane is a potent gre___ ga___.
+
+Câu 8: Trees absorb car___ dio___.
+
+Câu 9: Coal is a fos___ fu___.
+
+Câu 10: A dro___ emptied the reservoir.
+
+Câu 11: The flo___ cut the main road.
+
+Câu 12: Schools closed during the hea___.
+
+Câu 13: A higher se___ lev___ threatens deltas.
+
+Câu 14: Tree roots slow ero___.
+
+Câu 15: Ext___ wea___ damages crops.
+
+Câu 16: The polar ic___ ca___ is shrinking.
+
+Câu 17: Sm___ hid the bridge.
+
+Câu 18: Cyclists breathe exh___ fum___.
+
+Câu 19: The mill released eff___ into the stream.
+
+Câu 20: Lit___ clogs the drains.
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+Câu 1: The tank held tox___ waste.
+
+Câu 2: Batteries are haz___ waste.
+
+Câu 3: Banana leaves are bio___.
+
+Câu 4: Fish can swallow mic___.
+
+Câu 5: Ban sin___ straws.
+
+Câu 6: Firms must not du___ oil at sea.
+
+Câu 7: We rec___ glass at school.
+
+Câu 8: Food scraps become com___.
+
+Câu 9: A reef is a rich eco___.
+
+Câu 10: Roads can harm wil___.
+
+Câu 11: This frog spe___ lives only here.
+
+Câu 12: The turtle is end___.
+
+Câu 13: Hunting drove it to ext___.
+
+Câu 14: Def___ destroys homes for birds.
+
+Câu 15: Ref___ restores the slopes.
+
+Câu 16: Rangers fight poa___.
+
+Câu 17: The wetland is now a nat___ res___.
+
+Câu 18: The zoo cannot replace a nat___ hab___.
+
+Câu 19: Trawlers ove___ the fish stocks.
+
+Câu 20: Corals thr___ in clean water.
+
+Câu 21: The island has few nat___ res___.
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+Câu 1: Rooftops can supply sol___ pow___.
+
+Câu 2: A wi___ tur___ spins off the coast.
+
+Câu 3: Dams provide hyd___.
+
+Câu 4: Nuc___ pow___ raises waste concerns.
+
+Câu 5: Air conditioners raise energy con___.
+
+Câu 6: Short showers con___ water.
+
+Câu 7: Rain will rep___ the wells.
+
+Câu 8: Choose ene___ appliances.
+
+Câu 9: Oil is a fin___ resource.
+
+Câu 10: The off___ cabin uses panels.
+
+Câu 11: The city missed its emi___ tar___.
+
+Câu 12: A car___ ta___ makes pollution costly.
+
+Câu 13: The firm aims to be car___ neu___.
+
+Câu 14: New leg___ limits dumping.
+
+Câu 15: Fines help enf___ the rules.
+
+Câu 16: A toll may cu___ car use.
+
+Câu 17: The plan is to pha___ ou___ old buses.
+
+Câu 18: Planting trees may off___ some carbon.
+
+Câu 19: Leaders ple___ to protect forests.
+
+Câu 20: A gra___ group cleans the canal.
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+Câu 1: Cloth bags are env___ fri___.
+
+Câu 2: Losing a species is irr___.
+
+Câu 3: Storms can dev___ coastal farms.
+
+Câu 4: Gases build up in the atm___.
+
+Câu 5: The ozo___ lay___ blocks harmful rays.
+
+Câu 6: Ac___ ra___ damaged the statues.
+
+Câu 7: A pes___ can kill bees too.
+
+Câu 8: Excess fer___ feeds algae.
+
+Câu 9: The lan___ is nearly full.
+
+Câu 10: Residents oppose the inc___.
+
+Câu 11: Cut plastic pac___.
+
+Câu 12: Wetlands hold rich bio___.
+
+Câu 13: The wet___ absorbs floodwater.
+
+Câu 14: The rai___ is home to many birds.
+
+Câu 15: Warm water harms the cor___ re___.
+
+Câu 16: The gla___ has shrunk.
+
+Câu 17: The law limits the emi___ of soot from trucks.
+
+Câu 18: The filter traps a harmful con___.
+
+Câu 19: Sus___ now guides port planning.
+
+Câu 20: Mit___ cuts the cause of warming.
+
+Câu 21: Raising houses is a form of ada___.

@@ -179,6 +179,7 @@ export const rightAnswer = (q) => ({
   order: () => (q.options ? [...q.accept[0]].join(' – ') : q.accept.join(' hoặc ')),
   match: () => q.left.map((l) => `${l.text} → ${q.right.find((r) => r.key === l.key).text}`).join('; '),
   mau: () => q.sample,
+  viet: () => q.word,
 }[q.kind]());
 
 // given: mảng chữ cái (mc), 'Đ'/'S' (tf), mảng chữ đã gõ (fill), mảng mảnh đã xếp (order)

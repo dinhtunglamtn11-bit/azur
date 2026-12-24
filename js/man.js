@@ -10,10 +10,11 @@ import { schedule, resolve } from './onlai.js';
 import { loadSaved, saveButton } from './so.js';
 import { PLAN_KEY } from './sanh.js';
 import { syncCard, bindSync, syncing, forgetSync } from './dongbo.js';
-import { balance, transfer, refund, day } from './xu.js';
+import { balance, gemBalance, avBalance, transfer, refund, day } from './xu.js';
+import { thuongGem } from './gem.js';
 import { stats, backup, readBackup } from './thongke.js';
 
-const head = (title) => `<header class="top"><a class="key" href="#/" aria-label="Quay lại">${glyph('lui')}</a><h1>${title}</h1><a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>`;
+const head = (title) => `<header class="top"><a class="key" href="#/" aria-label="Quay lại">${glyph('lui')}</a><h1 class="muc">${title}</h1><a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>`;
 const when = (at) => new Date(at).toLocaleString('vi-VN', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
 const percent = (t) => (t.n ? Math.round((t.ok / t.n) * 100) : 0);
 const KIND = { mc: 'Trắc nghiệm', tf: 'Đúng/sai', fill: 'Điền, viết', order: 'Sắp xếp', match: 'Nối', nghe: 'Nghe', viet: 'Tập viết chữ' };
@@ -74,19 +75,21 @@ export async function vocabStore(ctx) {
 }
 
 export async function coinScreen(ctx) {
+  await thuongGem().catch(() => 0);
   const ledger = await all('xu');
-  const have = balance(ledger);
-  const today = ledger.filter((r) => r.type === 'thuong' && day(r.at) === day()).reduce((n, r) => n + r.xu, 0);
+  const have = avBalance(ledger);
   const codes = ledger.filter((r) => r.type === 'chuyen').reverse();
-  const html = `${head('Xu')}
-    <section class="card score"><span class="coin big-coin" aria-hidden="true"></span><b>${have}</b>xu trong ví
-      <p class="hint">Hôm nay +${today}</p></section>
+  const dong = (lop, ten, so) => `<div><span class="quay-dong"><i class="${lop}" aria-hidden="true"></i></span><b>${so}</b><small>${ten}</small></div>`;
+  const html = `${head('Ngân Khố')}
+    <section class="card score"><div class="ba-dong">${dong('coin', 'Coin', balance(ledger))}${dong('gem', 'Gem', gemBalance(ledger))}${dong('av', 'Xu AVION', have)}</div>
+      <a class="big" href="#/the">✦ Bảo Các</a></section>
     <section class="card"><h2>Chuyển xu sang AVION</h2>
+      <p><i class="av" aria-hidden="true"></i> <b>${have}</b> Xu AVION</p><p class="hint">Chỉ có khi bán thẻ đã ghép đủ.</p>
       <input class="blank" type="number" inputmode="numeric" min="1" max="${have}" placeholder="Số xu muốn chuyển" aria-label="Số xu muốn chuyển" ${have ? '' : 'disabled'}>
       <button class="big" data-act="make" ${have ? '' : 'disabled'}>Tạo mã xu</button>
       <p class="hint">Tạo mã là trừ xu ngay.</p><p class="need" aria-live="polite"></p></section>
     ${codes.length ? '<h2 class="sub">Mã đã tạo</h2>' : ''}
-    ${codes.map((r) => `<article class="card"><p class="code-line">${esc(r.code)}</p><p class="hint">${-r.xu} xu · ${when(r.at)}${r.refunded ? ' · đã hoàn lại' : ''}</p>
+    ${codes.map((r) => `<article class="card"><p class="code-line">${esc(r.code)}</p><p class="hint">${-(r.av || r.xu)} ${r.av ? '<i class="av" role="img" aria-label="Xu AVION"></i>' : 'xu'} · ${when(r.at)}${r.refunded ? ' · đã hoàn lại' : ''}</p>
       ${r.refunded ? '' : `<div class="chips"><button class="chip" data-copy="${esc(r.code)}">⧉ Sao chép</button><button class="chip" data-refund="${r.id}">↺ Hoàn lại</button></div>`}</article>`).join('')}`;
   return {
     html,
@@ -119,7 +122,14 @@ export async function statsScreen(ctx) {
   const rows = (await all('luot')).filter((r) => ctx.inLang(r.deck, r.qid));
   const s = stats(rows, Date.now(), NGAY_DAU);
   const top = Math.max(1, ...s.recent.map((d) => d.n));
-  const table = (title, rows) => (rows.length ? `<section class="card"><h2>${title}</h2>${rows.map(([name, t]) => `<div class="row"><span>${esc(name)}</span><b>${percent(t)}% · ${t.n}</b></div><div class="prog"><b style="width:${percent(t)}%"></b></div>`).join('')}</section>` : '');
+  // danh sách dài chỉ hiện 3 dòng đầu, bấm mới hiện hết
+  const gon = (dong) => (dong.length > 3 ? `${dong.slice(0, 3).join('')}<div class="tk-an" hidden>${dong.slice(3).join('')}</div><button type="button" class="chip tk-them" aria-expanded="false">Xem tất cả ${dong.length} ▾</button>` : dong.join(''));
+  // bộ bài, dạng câu vừa làm xếp trước
+  const moi = (map, khoa) => { const luc = new Map(); for (const r of rows) { const k = khoa(r); if (!(luc.get(k) > r.at)) luc.set(k, r.at); } return [...map].sort((a, b) => luc.get(b[0]) - luc.get(a[0])); };
+  // một phần: tên bên trái, thanh ở giữa, rồi % và số lượt thẳng cột
+  const table = (title, rows) => (rows.length ? `<section class="card tk"><h2>${title}<small>đúng · lượt</small></h2>${gon(rows.map(([name, t]) => `<div class="tk-dong"><span>${esc(name)}</span><div class="prog"><b style="width:${percent(t)}%"></b></div><b>${percent(t)}%</b><small>${t.n}</small></div>`))}</section>` : '');
+  const ngay = (d) => `${Number(d.date.slice(6))}/${Number(d.date.slice(4, 6))}`;
+  const tron = `<svg viewBox="0 0 100 100" role="img" aria-label="Đúng ${percent(s)}%"><circle cx="50" cy="50" r="42" class="nen"/><circle cx="50" cy="50" r="42" class="day" pathLength="100" stroke-dasharray="${percent(s)} 100"/><text x="50" y="54">${percent(s)}%</text><text x="50" y="70" class="nho">đúng</text></svg>`;
   const byLang = new Map();
   for (const [id, t] of s.byDeck) {
     const name = ctx.lang(id) && `Tiếng ${ctx.lang(id)}`;
@@ -134,15 +144,27 @@ export async function statsScreen(ctx) {
     ...found.words.map((w) => [w.wrong, w.word.word]),
   ].sort((a, b) => b[0] - a[0]);
   const html = `${head('Thống kê')}
-    <div class="stats"><p class="card"><b>${s.n}</b>lượt trả lời</p><p class="card"><b>${percent(s)}%</b>đúng</p><p class="card"><b>${s.days}</b>ngày đã học</p><p class="card"><b>${s.streak}</b>ngày liên tiếp</p></div>
-    <section class="card"><h2>14 ngày gần đây</h2><div class="bars">${s.recent.map((d) => `<div title="${d.date.slice(6)}/${d.date.slice(4, 6)}: ${d.ok}/${d.n} đúng"><i style="height:${(d.n / top) * 100}%"><u style="height:${percent(d)}%"></u></i><small>${d.date.slice(6)}</small></div>`).join('')}</div><p class="hint">Cột cao: số lượt. Phần đậm: tỉ lệ đúng.</p></section>
+    <section class="card tk tk-tong">${tron}<dl><div><dt>Lượt trả lời</dt><dd>${s.n}</dd></div><div><dt>Ngày đã học</dt><dd>${s.days}</dd></div><div><dt>Ngày liên tiếp</dt><dd>${s.streak}</dd></div></dl></section>
+    <section class="card tk"><h2>14 ngày gần đây<small>số lượt trả lời</small></h2>
+      <div class="tk-do"><div class="tk-truc"><span>${top}</span><span>${Math.round(top / 2)}</span><span>0</span></div>
+      <div class="tk-cot">${s.recent.map((d) => `<div title="${ngay(d)}: ${d.ok}/${d.n} đúng"><i style="height:${(d.n / top) * 100}%"><u style="height:${percent(d)}%"></u></i></div>`).join('')}</div></div>
+      <div class="tk-moc"><span>${ngay(s.recent[0])}</span><span>${ngay(s.recent[7])}</span><span>Hôm nay</span></div>
+      <p class="tk-chu"><span class="dung"></span>Trả lời đúng<span class="sai"></span>Trả lời sai</p></section>
     ${byLang.size > 1 ? table('Theo ngôn ngữ', [...byLang]) : ''}
-    ${table('Theo bộ bài', [...s.byDeck].map(([id, t]) => [ctx.name(id), t]).filter(([n]) => n))}
-    ${table('Theo dạng câu', [...s.byKind].map(([k, t]) => [KIND[k] || k, t]))}
-    ${worstRows.length ? `<section class="card"><h2>Hay sai nhất</h2>${worstRows.map(([n, text]) => `<div class="row"><span class="clamp">${esc(text)}</span><b>${n} lần</b></div>`).join('')}</section>` : ''}
-    ${s.exams.length ? `<section class="card"><h2>Đề thi thử</h2>${s.exams.slice(-8).reverse().map((e) => `<div class="row"><span>${esc(ctx.group(e.deck))} · ${when(e.at)}</span><b class="${e.ok ? 'good' : 'bad'}">${esc(e.given)}</b></div>`).join('')}</section>` : ''}`;
+    ${table('Theo bộ bài', moi(s.byDeck, (r) => r.deck).map(([id, t]) => [ctx.name(id), t]).filter(([n]) => n))}
+    ${table('Theo dạng câu', moi(s.byKind, (r) => r.kind).map(([k, t]) => [KIND[k] || k, t]))}
+    ${worstRows.length ? `<section class="card tk"><h2>Hay sai nhất</h2><ol class="tk-sai">${gon(worstRows.map(([n, text]) => `<li><span class="clamp">${esc(text)}</span><b>${n} lần</b></li>`))}</ol></section>` : ''}
+    ${s.exams.length ? `<section class="card tk"><h2>Đề thi thử</h2>${gon(s.exams.slice(-8).reverse().map((e) => `<div class="row"><span>${esc(ctx.group(e.deck))} · ${when(e.at)}</span><b class="${e.ok ? 'good' : 'bad'}">${esc(e.given)}</b></div>`))}</section>` : ''}`;
   return {
     html,
+    bind(box) {
+      box.querySelectorAll('.tk-them').forEach((b) => b.addEventListener('click', () => {
+        const an = b.parentElement.querySelector('.tk-an');
+        an.hidden = !an.hidden;
+        b.setAttribute('aria-expanded', String(!an.hidden));
+        b.textContent = an.hidden ? `Xem tất cả ${b.parentElement.querySelectorAll('.tk-dong, li, .row').length} ▾` : 'Thu gọn ▴';
+      }));
+    },
   };
 }
 

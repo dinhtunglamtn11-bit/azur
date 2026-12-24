@@ -1830,7 +1830,495 @@ B. a grandfather collecting the children while parents work
 C. parents driving a grandfather to the dentist
 D. grandchildren visiting a museum with their class
 
-## Bài 16. Điền từ theo chữ cái đầu (phần 1)
+## Bài 16. Kết hợp từ (phần 1)
+
+Câu 1: He cannot bear to ___ grudges.
+A. make
+B. do
+C. take up
+D. hold
+
+Câu 2: She was married ___ a teacher for ten years.
+A. to
+B. with
+C. by
+D. of
+
+Câu 3: He is very close ___ his mother.
+A. at
+B. to
+C. by
+D. with to
+
+Câu 4: Teenagers often rebel ___ rules.
+A. to
+B. on
+C. against
+D. for
+
+Câu 5: I get ___ well with my sister.
+A. on
+B. at
+C. to
+D. in
+
+Câu 6: We should ___ our differences aside.
+A. put
+B. lay up
+C. keep on
+D. place down to
+
+Câu 7: They have been friends ___ childhood.
+A. since
+B. during
+C. for
+D. from the
+
+Câu 8: She is ___ to a doctor.
+A. wedded at
+B. engaged
+C. fiancé
+D. married with
+
+Câu 9: Friends may fall ___ over small things.
+A. off of
+B. away
+C. down
+D. out
+
+Câu 10: The boy was named ___ his grandfather.
+A. over
+B. from
+C. by
+D. after
+
+Câu 11: She is expecting her first ___.
+A. children of
+B. childhood
+C. child
+D. childish one
+
+Câu 12: The two sides managed to reach a ___.
+A. compromise
+B. promise of both
+C. comprise
+D. compromising
+
+Câu 13: My parents have a great influence ___ me.
+A. for
+B. at
+C. on
+D. to
+
+Câu 14: The couple will ___ married in June.
+A. take
+B. become to
+C. get
+D. make
+
+Câu 15: We should set a good ___ for children.
+A. instance of
+B. model up
+C. sample
+D. example
+
+Câu 16: My grandmother helped to ___ me up.
+A. bring
+B. grow
+C. take
+D. carry
+
+Câu 17: We ___ in touch through video calls.
+A. hold on
+B. save
+C. keep
+D. remain to
+
+Câu 18: They decided to ___ a family after marriage.
+A. begin up
+B. found up
+C. start
+D. open
+
+Câu 19: It is important to ___ quality time with family.
+A. waste
+B. spend
+C. pass by
+D. use up to
+
+Câu 20: I have a lot in ___ with my cousin.
+A. common
+B. same
+C. share
+D. similar
+
+Câu 21: Busy parents should ___ time for their children.
+A. do
+B. make
+C. build
+D. create up
+
+Câu 22: She has a lot of respect ___ her elders.
+A. at
+B. with
+C. for
+D. to
+
+Câu 23: She takes care ___ her younger brother.
+A. about
+B. of
+C. for
+D. to
+
+Câu 24: He takes ___ his father in temper.
+A. up
+B. off
+C. over
+D. after
+
+Câu 25: The two hit it ___ at once.
+A. off
+B. up
+C. out
+D. on
+
+## Bài 17. Dạng từ (phần 1)
+
+Câu 1: She has a ___ sense of wonder.
+A. childless
+B. childhood
+C. childish of
+D. childlike
+
+Câu 2: He is a very ___ man who never holds a grudge.
+A. forgiveness
+B. forgive
+C. forgiving
+D. forgivable
+
+Câu 3: They have been ___ for years.
+A. divorcing of
+B. divorced
+C. divorcee
+D. divorce
+
+Câu 4: He is a ___ friend who keeps secrets.
+A. trustful of
+B. trustworthy
+C. trust
+D. trusting to
+
+Câu 5: The child had been ___.
+A. neglected
+B. neglect
+C. negligible
+D. neglectful
+
+Câu 6: The ___ bond grows over time.
+A. parentally
+B. parental
+C. parenting to
+D. parent's of
+
+Câu 7: A happy ___ shapes a person.
+A. childlike
+B. childless
+C. childish
+D. childhood
+
+Câu 8: She felt ___ of her brother's success.
+A. jealous
+B. jealousness of
+C. jealousy
+D. jealously
+
+Câu 9: My parents are very ___.
+A. supportive
+B. support
+C. supporting of
+D. supportively
+
+Câu 10: The family is ___ united.
+A. close
+B. closure
+C. closeness
+D. closely
+
+Câu 11: The ___ of parents affects children.
+A. separation
+B. separated
+C. separate
+D. separately
+
+Câu 12: ___ is a difficult period.
+A. Adolescent
+B. Adolescently
+C. Adolescence
+D. Adult
+
+Câu 13: His behaviour was very ___ for a man of thirty.
+A. childhood
+B. childish
+C. childlessness
+D. childly
+
+Câu 14: The twins are ___ on each other.
+A. depend
+B. dependant
+C. dependence
+D. dependent
+
+Câu 15: Her ___ to her family is clear.
+A. devoted
+B. devotedly
+C. devote
+D. devotion
+
+Câu 16: Caring for them is ___, not a choice.
+A. obligation of
+B. obligatory
+C. obligingly
+D. oblige
+
+Câu 17: The role of fathers has changed ___.
+A. considerable
+B. considerate
+C. considerably
+D. consider
+
+Câu 18: Good ___ takes patience.
+A. parented
+B. parental
+C. parentage of
+D. parenting
+
+Câu 19: Grandparents are often very ___.
+A. affect
+B. affection
+C. affectionately
+D. affectionate
+
+Câu 20: Children need to learn to be ___.
+A. independent
+B. independence
+C. independently
+D. depend
+
+Câu 21: The two sisters bear a strong ___.
+A. resemble
+B. resembled
+C. resembling
+D. resemblance
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+Câu 1: Which word means unfairly preferring one child?
+A. favouritism
+B. feminism
+C. formalism
+D. fatalism
+
+Câu 2: Which word means competition between brothers or sisters?
+A. family loyalty
+B. peer pressure
+C. sibling rivalry
+D. sibling bond
+
+Câu 3: Which word means no longer in contact because of a quarrel?
+A. enlarged
+B. estranged
+C. estimated
+D. engaged
+
+Câu 4: Which word means a person you know but not well?
+A. confidant
+B. companion
+C. ally
+D. acquaintance
+
+Câu 5: Which word means a time you must be home by?
+A. deadline at work
+B. chore
+C. curfew
+D. allowance
+
+Câu 6: Which word means a husband or wife?
+A. spouse
+B. suitor
+C. sibling
+D. relative by blood
+
+Câu 7: Which word means a person's natural way of reacting and feeling?
+A. temperature
+B. temperament
+C. temptation
+D. tempo
+
+Câu 8: Which word means people born around the same time?
+A. generation
+B. genre
+C. genealogy
+D. gender
+
+Câu 9: Which word means a duty you feel bound to fulfil?
+A. observation
+B. obstacle
+C. option
+D. obligation
+
+Câu 10: Which word means to take a child legally as your own?
+A. adapt
+B. foster
+C. adopt
+D. adept
+
+Câu 11: Which word means becoming friends again after a quarrel?
+A. recognition
+B. recreation
+C. reconciliation
+D. recollection
+
+Câu 12: Which word means a person who relies on another for money?
+A. guardian
+B. breadwinner
+C. dependant
+D. donor
+
+Câu 13: Which word means to care for a child temporarily without becoming the legal parent?
+A. foster
+B. adopt
+C. inherit
+D. nurse a patient
+
+Câu 14: Which word means parents, children, grandparents and other relatives together?
+A. single household
+B. extended family
+C. nuclear family
+D. family tree chart
+
+Câu 15: Which word means a brother or a sister?
+A. spouse
+B. in-law
+C. cousin
+D. sibling
+
+Câu 16: Which word means a child's person in law who cares for them?
+A. chaperone for a day
+B. guardian
+C. garden
+D. guarantor of loans
+
+Câu 17: Which word means a gathering of people after being apart?
+A. reception desk
+B. rehearsal
+C. reunion
+D. union meeting
+
+Câu 18: Which word describes parents who demand obedience without discussion?
+A. authoritative
+B. authoritarian
+C. permissive
+D. lenient
+
+Câu 19: Which word means someone you tell your secrets to?
+A. confident
+B. confidant
+C. acquaintance
+D. contestant
+
+Câu 20: Which word means a small routine job at home?
+A. career
+B. chord
+C. chore
+D. choir
+
+Câu 21: Which word describes parents who give few rules?
+A. strict
+B. authoritarian
+C. permissive
+D. overprotective
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+Câu 1: Which keeps the meaning of "They are always together"?
+A. They are estranged.
+B. They are inseparable.
+C. They are insensitive.
+D. They are insecure.
+
+Câu 2: Which keeps the meaning of "They became friends immediately"?
+A. They broke it off at once.
+B. They hit it off at once.
+C. They hit back at once.
+D. They struck out at once.
+
+Câu 3: Which keeps the meaning of "He earns all the family's income"?
+A. He is the sole dependant.
+B. He is the soul breadwinner.
+C. He is the sole breadwinner.
+D. He is a single parent.
+
+Câu 4: Which keeps the meaning of "I admire my uncle and want to be like him"?
+A. I look after my uncle.
+B. I look into my uncle.
+C. I look down on my uncle.
+D. I look up to my uncle.
+
+Câu 5: Which keeps the meaning of "I look like my mum"?
+A. I take after my mother.
+B. I take over my mother.
+C. I take in my mother.
+D. I take to my mother.
+
+Câu 6: Which keeps the meaning of "a home with mother, father and children only"?
+A. a single-parent family
+B. a foster family
+C. an extended family
+D. a nuclear family
+
+Câu 7: Which keeps the meaning of "Fewer babies are being born"?
+A. The birth rate is falling.
+B. The death rate is falling.
+C. The birth date is falling.
+D. The birth rate is failing.
+
+Câu 8: Which keeps the meaning of "Each side gave up something to agree"?
+A. They reached an estrangement.
+B. They reached a compromise.
+C. They reached a quarrel.
+D. They reached a conflict.
+
+Câu 9: Which keeps the meaning of "We had a quarrel and stopped speaking"?
+A. We fell apart laughing.
+B. We fell for each other.
+C. We fell behind.
+D. We fell out.
+
+Câu 10: Which keeps the meaning of "Her parents never let her try anything risky"?
+A. Her parents are indifferent.
+B. Her parents are neglectful.
+C. Her parents are permissive.
+D. Her parents are overprotective.
+
+Câu 11: Which keeps the meaning of "They slowly became less close"?
+A. They drifted apart.
+B. They fell out suddenly.
+C. They hit it off.
+D. They made up.
+
+Câu 12: Which keeps the meaning of "Grandma gives him whatever he wants"?
+A. Grandma fosters him.
+B. Grandma adopts him.
+C. Grandma spoils him.
+D. Grandma disciplines him.
+
+Câu 13: Which keeps the meaning of "understand how someone else feels"?
+A. symbolise them
+B. empathise with them
+C. sympathise at them
+D. emphasise them
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 Câu 1: We are a nuc___ family of four.
 
@@ -1872,44 +2360,220 @@ Câu 19: Some parents are over___.
 
 Câu 20: I look u___ to my aunt.
 
-## Bài 17. Điền từ theo chữ cái đầu (phần 2)
+Câu 21: Please don't let me do___.
 
-Câu 1: Please don't let me do___.
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
-Câu 2: Talent runs in the fam___.
+Câu 1: Talent runs in the fam___.
 
-Câu 3: We don't see eye to e___.
+Câu 2: We don't see eye to e___.
 
-Câu 4: He is very sensi___ about his weight.
+Câu 3: He is very sensi___ about his weight.
 
-Câu 5: My family is tight-k___.
+Câu 4: My family is tight-k___.
 
-Câu 6: Old friends may drift ap___.
+Câu 5: Old friends may drift ap___.
 
-Câu 7: It helps to op___ up.
+Câu 6: It helps to op___ up.
 
-Câu 8: Set clear bound___.
+Câu 7: Set clear bound___.
 
-Câu 9: She is attac___ to her grandmother.
+Câu 8: She is attac___ to her grandmother.
 
-Câu 10: I apologised t___ him.
+Câu 9: I apologised t___ him.
 
-Câu 11: I am grateful t___ my parents.
+Câu 10: I am grateful t___ my parents.
 
-Câu 12: They adop___ a baby girl.
+Câu 11: They adop___ a baby girl.
 
-Câu 13: He inher___ the house.
+Câu 12: He inher___ the house.
 
-Câu 14: He propo___ to her.
+Câu 13: He propo___ to her.
 
-Câu 15: This photo re___ me of home.
+Câu 14: This photo re___ me of home.
 
-Câu 16: Can you le___ me your bike?
+Câu 15: Can you le___ me your bike?
 
-Câu 17: The birth ra___ is falling.
+Câu 16: The birth ra___ is falling.
 
-Câu 18: We need a better work-life bal___.
+Câu 17: We need a better work-life bal___.
 
-Câu 19: She takes ca___ of her brother.
+Câu 18: She takes ca___ of her brother.
 
-Câu 20: Neighbours look o___ for each other.
+Câu 19: Neighbours look o___ for each other.
+
+Câu 20: A rel___ lent us a room.
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+Câu 1: Each sib___ has a household task.
+
+Câu 2: Her spo___ works nights.
+
+Câu 3: Parents want their off___ to do well.
+
+Câu 4: A gua___ must sign the form.
+
+Câu 5: We light incense for each anc___.
+
+Câu 6: He is a des___ of a scholar.
+
+Câu 7: She gets on well with her in-___.
+
+Câu 8: An on___ chi___ may get more attention.
+
+Câu 9: A sin___ par___ often juggles two roles.
+
+Câu 10: A nuc___ fam___ has parents and children.
+
+Câu 11: The ext___ fam___ gathers at Tet.
+
+Câu 12: The average hou___ is shrinking.
+
+Câu 13: My upb___ taught me to save.
+
+Câu 14: Parents nur___ confidence.
+
+Câu 15: They rai___ three sons.
+
+Câu 16: The couple hope to ado___.
+
+Câu 17: They fos___ children for a few months.
+
+Câu 18: It is better to dis___ calmly.
+
+Câu 19: Grandparents often spo___ the baby.
+
+Câu 20: Do not pam___ him too much.
+
+Câu 21: Ove___ parents limit independence.
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+Câu 1: An aut___ style allows no debate.
+
+Câu 2: A per___ home has few rules.
+
+Câu 3: A sup___ mother listens first.
+
+Câu 4: Fathers can be a ro___ mod___.
+
+Câu 5: My cho___ is washing up.
+
+Câu 6: My cur___ was ten o'clock.
+
+Câu 7: Weekly poc___ mon___ teaches budgeting.
+
+Câu 8: Shared meals build a bo___.
+
+Câu 9: The stepfather slowly built a rap___.
+
+Câu 10: Long talks create int___.
+
+Câu 11: Some fathers rarely show aff___.
+
+Câu 12: A pet offers com___.
+
+Câu 13: Honesty helps build tru___.
+
+Câu 14: Loy___ keeps friends close.
+
+Câu 15: He is an acq___, not a friend.
+
+Câu 16: My sister is my closest con___.
+
+Câu 17: I ge___ on___ wi___ my brother now.
+
+Câu 18: Do not fa___ ou___ wi___ him over money.
+
+Câu 19: The sisters soon ma___ up___.
+
+Câu 20: Children lo___ up___ to___ older siblings.
+
+Câu 21: I ta___ aft___ my father.
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+Câu 1: Old classmates often dri___ apa___.
+
+Câu 2: She can con___ in___ her aunt.
+
+Câu 3: Their mar___ lasted fifty years.
+
+Câu 4: The eng___ was announced at Tet.
+
+Câu 5: The wed___ took place in her village.
+
+Câu 6: The div___ affected the children.
+
+Câu 7: Long sep___ strains a couple.
+
+Câu 8: I spent my chi___ by the river.
+
+Câu 9: Conflict often peaks in ado___.
+
+Câu 10: Cooking is useful in adu___.
+
+Câu 11: Children support parents in ol___ ag___.
+
+Câu 12: The bir___ ra___ has dropped in cities.
+
+Câu 13: Good chi___ helps mothers work.
+
+Câu 14: Eld___ ca___ falls on daughters in many homes.
+
+Câu 15: Each dep___ reduces my tax.
+
+Câu 16: He is the sole bre___.
+
+Câu 17: A hom___ does unpaid work.
+
+Câu 18: Gen___ ro___ ideas are changing.
+
+Câu 19: Cooking builds ind___.
+
+Câu 20: Families give emo___ sup___ in hard times.
+
+## Bài 25. Điền từ theo chữ cái đầu (phần 6)
+
+Câu 1: Each gen___ has its own habits.
+
+Câu 2: Tet is a time of reu___.
+
+Câu 3: Caring for parents is a fil___ duty.
+
+Câu 4: We have a good rel___.
+
+Câu 5: Their fri___ began at school.
+
+Câu 6: She lives with her par___.
+
+Câu 7: A rota can reduce con___.
+
+Câu 8: We found a com___ on bedtime.
+
+Câu 9: A qua___ over money lasted days.
+
+Câu 10: A letter led to rec___.
+
+Câu 11: For___ takes time.
+
+Câu 12: A new baby may cause jea___.
+
+Câu 13: Riv___ can push children to try.
+
+Câu 14: Fav___ hurts other children.
+
+Câu 15: The dog suffered from neg___.
+
+Câu 16: He sends money out of obl___.
+
+Câu 17: There is a res___ between the cousins.
+
+Câu 18: The twins differ in tem___.
+
+Câu 19: Emp___ helps parents listen.
+
+Câu 20: He is est___ from his brother.
+
+Câu 21: As children they were ins___.

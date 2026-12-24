@@ -1830,7 +1830,495 @@ B. a piece by the editors arguing for open data
 C. a table showing the results of one experiment
 D. an index of authors printed on the last page
 
-## Bài 16. Điền từ theo chữ cái đầu (phần 1)
+## Bài 16. Kết hợp từ (phần 1)
+
+Câu 1: The government moved to ___ down on fake news.
+A. split
+B. snap
+C. break
+D. crack
+
+Câu 2: Many people take everything they read at face ___.
+A. price
+B. cost
+C. value
+D. worth of
+
+Câu 3: The interview went ___ air last night.
+A. in
+B. at
+C. to
+D. on
+
+Câu 4: The paper was accused ___ bias.
+A. for
+B. with
+C. about
+D. of
+
+Câu 5: The news of the merger ___ just before midnight.
+A. broke
+B. burst
+C. cracked
+D. split
+
+Câu 6: The celebrity sued the paper ___ libel.
+A. about
+B. for
+C. with
+D. of
+
+Câu 7: The story was ___ on the front page.
+A. splashed
+B. sprayed
+C. poured
+D. spilled out
+
+Câu 8: The story was blown out of all ___.
+A. proportion
+B. portion
+C. size of
+D. measure up
+
+Câu 9: She keeps up to date ___ current affairs.
+A. to
+B. with
+C. on to
+D. of
+
+Câu 10: Adverts are aimed ___ children.
+A. on
+B. to
+C. at
+D. for to
+
+Câu 11: The photo cast the minister in a bad ___.
+A. light
+B. view
+C. lamp
+D. shade of
+
+Câu 12: The minister gave a press ___.
+A. council
+B. conference
+C. meeting of press
+D. convention of news
+
+Câu 13: The station will ___ the match live.
+A. broadcast
+B. publish on air of
+C. broadcost
+D. spread out
+
+Câu 14: Do not believe ___ you see online.
+A. everything
+B. every things
+C. all of thing
+D. every of
+
+Câu 15: The news spread like ___.
+A. flame wild
+B. fire of forest
+C. wildfire
+D. wild wind
+
+Câu 16: The issue is now in the public ___.
+A. look
+B. sight
+C. eye
+D. view of eye
+
+Câu 17: The scandal ___ the headlines for a week.
+A. took up
+B. gave
+C. did
+D. made
+
+Câu 18: The programme goes out at ___ time.
+A. top of
+B. prime
+C. first
+D. main of
+
+Câu 19: The firm refused to ___ on the report.
+A. comment
+B. compete
+C. commend
+D. commit
+
+Câu 20: The company had to ___ a statement.
+A. emit
+B. issue out of
+C. eject
+D. issue
+
+Câu 21: The film received mixed ___.
+A. previews of
+B. revisions
+C. reviews
+D. views of critic
+
+Câu 22: You can ___ to the channel for free.
+A. inscribe
+B. prescribe
+C. subscript
+D. subscribe
+
+Câu 23: The story was front-page ___.
+A. news
+B. new
+C. notice
+D. notices
+
+Câu 24: The reporter refused to ___ her source.
+A. reveal
+B. revel
+C. review
+D. reverse
+
+Câu 25: We should not jump to ___.
+A. results of it
+B. conclusions
+C. endings
+D. finishes
+
+## Bài 17. Dạng từ (phần 1)
+
+Câu 1: Stories are often ___ to sell copies.
+A. sensationalised
+B. sensational
+C. sensation
+D. sensationalism
+
+Câu 2: Comments are ___ by staff.
+A. moderation
+B. moderate
+C. moderated
+D. moderator
+
+Câu 3: The video was widely ___.
+A. publicity
+B. publication
+C. publicised
+D. public
+
+Câu 4: The actor denied the ___ claims.
+A. allege
+B. alleged
+C. allegedly
+D. allegation
+
+Câu 5: The ads are becoming more ___.
+A. intrusion
+B. intrude
+C. intrusively
+D. intrusive
+
+Câu 6: The ___ of the paper has fallen.
+A. circulation
+B. circular
+C. circulatory
+D. circulate
+
+Câu 7: The story was entirely ___.
+A. fabricated
+B. fabric
+C. fabricating
+D. fabrication
+
+Câu 8: The star complained about media ___.
+A. intruding of
+B. intrusive
+C. intrusion
+D. intrude
+
+Câu 9: The photo had been ___.
+A. manipulation
+B. manipulated
+C. manipulating
+D. manipulative
+
+Câu 10: The paper lost its ___.
+A. credible
+B. credibility
+C. credit of it
+D. credibly
+
+Câu 11: TV can be very ___.
+A. influentially
+B. influencing of
+C. influential
+D. influence
+
+Câu 12: ___ about the merger grew.
+A. Speculate
+B. Speculative
+C. Speculator of
+D. Speculation
+
+Câu 13: Readers expect ___ reporting.
+A. impartiality
+B. impartial
+C. impart
+D. impartially
+
+Câu 14: News should be reported ___.
+A. objectively
+B. objective
+C. objectivity
+D. objection
+
+Câu 15: The ___ of the figures took a day.
+A. verify
+B. verification
+C. verified
+D. verifiable
+
+Câu 16: The report was highly ___.
+A. biasing of
+B. biased
+C. biasedness
+D. bias
+
+Câu 17: The advert was deliberately ___.
+A. misleadingly
+B. misled
+C. misleading
+D. mislead
+
+Câu 18: ___ is a skill pupils need.
+A. Journalist
+B. Journal
+C. Journalism
+D. Journalistic
+
+Câu 19: The channel has 2 million ___.
+A. subscriptions of people
+B. subscribing
+C. subscribes
+D. subscribers
+
+Câu 20: She works as an ___ journalist.
+A. investigate
+B. investigative
+C. investigator
+D. investigation
+
+Câu 21: His remarks caused a ___.
+A. scandalise
+B. scandalously
+C. scandal
+D. scandalous
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+Câu 1: Which word means a writer of a regular opinion piece?
+A. censor
+B. columnist
+C. correspondent of facts
+D. anchor
+
+Câu 2: Which word means a reporter based in a particular place abroad?
+A. columnist at home
+B. respondent
+C. correspondent
+D. contestant
+
+Câu 3: Which word means a space where you only hear views like your own?
+A. echo chamber
+B. press room
+C. sound studio
+D. chat room
+
+Câu 4: Which word means one-sided information used to push a cause?
+A. journalism
+B. propaganda
+C. publicity
+D. testimony
+
+Câu 5: Which word means an article giving the paper's own opinion?
+A. press release
+B. editorial
+C. bulletin
+D. classified advert
+
+Câu 6: Which word means a story one outlet gets before others?
+A. scoop
+B. script
+C. scope
+D. scrap
+
+Câu 7: Which word means the person who presents a news programme?
+A. correspondent abroad
+B. anchor
+C. producer of goods
+D. editor
+
+Câu 8: Which word means to withdraw a published claim?
+A. extract
+B. detract
+C. contract
+D. retract
+
+Câu 9: Which word means a newspaper known for gossip and large headlines?
+A. broadsheet
+B. journal
+C. tabloid
+D. periodical of science
+
+Câu 10: Which word means the trail of data you leave online?
+A. data breach
+B. carbon footprint
+C. digital divide
+D. digital footprint
+
+Câu 11: Which word means a claim made without proof yet?
+A. confession
+B. allegation
+C. evidence
+D. verdict
+
+Câu 12: Which word means information given out by an organisation to reporters?
+A. press freedom
+B. press release
+C. editorial
+D. bulletin board
+
+Câu 13: Which word means photographers who follow famous people?
+A. paramedics
+B. parodists
+C. publicists
+D. paparazzi
+
+Câu 14: Which word means a person who exposes wrongdoing inside an organisation?
+A. influencer
+B. moderator
+C. columnist
+D. whistleblower
+
+Câu 15: Which word means paid appearance of a brand inside a film or show?
+A. product placement
+B. press coverage
+C. censorship
+D. sponsorship of a team
+
+Câu 16: Which word means the number of people who read a publication?
+A. membership
+B. readership
+C. circulation of blood
+D. leadership
+
+Câu 17: Which word means fair and not supporting either side?
+A. partial
+B. impatient
+C. impartial
+D. partisan
+
+Câu 18: Which word means a system that asks you to pay to read online?
+A. firewall
+B. payroll
+C. drywall
+D. paywall
+
+Câu 19: Which word means spoken defamation?
+A. slander
+B. scandal
+C. libel
+D. slang
+
+Câu 20: Which word means a title designed only to make you click?
+A. hashtag
+B. hyperlink
+C. bandwidth
+D. clickbait
+
+Câu 21: Which word means a written statement that damages someone's name falsely?
+A. liberty
+B. label
+C. libel
+D. liability
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+Câu 1: Which keeps the meaning of "The excitement is far greater than the product deserves"?
+A. It is mere hope.
+B. It is an editorial.
+C. It is mere hype.
+D. It is a scoop.
+
+Câu 2: Which keeps the meaning of "Photographers would not leave her alone"?
+A. She issued a press release.
+B. She sought publicity.
+C. She enjoyed media coverage.
+D. She suffered media intrusion.
+
+Câu 3: Which keeps the meaning of "The document was secretly given to reporters"?
+A. The document was launched.
+B. The document was licensed.
+C. The document was libelled.
+D. The document was leaked.
+
+Câu 4: Which keeps the meaning of "insulted and threatened online"?
+A. a victim of copyright
+B. a victim of censorship
+C. a victim of clickbait
+D. a victim of cyberbullying
+
+Câu 5: Which keeps the meaning of "a programme sent out as it happens"?
+A. a live broadcast
+B. an alive programme
+C. a recorded repeat
+D. a lively broadcast of old
+
+Câu 6: Which keeps the meaning of "The paper made up the quote"?
+A. The quote was fabricated.
+B. The quote was verified.
+C. The quote was retracted.
+D. The quote was censored.
+
+Câu 7: Which keeps the meaning of "The video spread very fast online"?
+A. The clip went virtual.
+B. The clip went live only.
+C. The clip went vital.
+D. The clip went viral.
+
+Câu 8: Which keeps the meaning of "Check it is true before sharing"?
+A. Justify sharing it first.
+B. Verify it before you share.
+C. Publicise it before you share.
+D. Versify it before you share.
+
+Câu 9: Which keeps the meaning of "The report favours one side"?
+A. The report is impartial.
+B. The report is balanced.
+C. The report is biased.
+D. The report is accurate.
+
+Câu 10: Which keeps the meaning of "Lots of media reported it"?
+A. It received widespread coverage.
+B. It received widespread readers.
+C. It received widespread cover-up.
+D. It received widespread censorship.
+
+Câu 11: Which keeps the meaning of "Many people watched the show"?
+A. The programme had high rates.
+B. The programme had a high paywall.
+C. The programme had high rankings of paper.
+D. The programme had high ratings.
+
+Câu 12: Which keeps the meaning of "Some content is blocked by officials"?
+A. The content is censured politely.
+B. The content is sensed.
+C. The content is censored.
+D. The content is sponsored.
+
+Câu 13: Which keeps the meaning of "The news shapes what people think"?
+A. The media sweep public opinion.
+B. The public sways media opinion.
+C. The media sway public opinion.
+D. The media swap public opinion.
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 Câu 1: The election got wall-to-wall cov___.
 
@@ -1872,7 +2360,7 @@ Câu 19: The clip went vi___ overnight.
 
 Câu 20: The press blew it out of pro___.
 
-## Bài 17. Điền từ theo chữ cái đầu (phần 2)
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
 Câu 1: Officials tried to cover u___ the error.
 
@@ -1912,4 +2400,168 @@ Câu 18: Girls out___ boys two to one.
 
 Câu 19: Far from be___ neutral, it took sides.
 
-Câu 20: The story damaged her repu___.
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+Câu 1: The story damaged her repu___.
+
+Câu 2: Ma___ med___ reach millions daily.
+
+Câu 3: Pri___ med___ lost many readers.
+
+Câu 4: The bro___ began at six.
+
+Câu 5: A tab___ ran the scandal on page one.
+
+Câu 6: The bro___ printed a long analysis.
+
+Câu 7: The library subscribes to each per___.
+
+Câu 8: I listen to a pod___ on the bus.
+
+Câu 9: The str___ ser___ raised its price.
+
+Câu 10: News spreads fast on soc___ med___.
+
+Câu 11: The doc___ followed fishermen.
+
+Câu 12: A jou___ checked the records.
+
+Câu 13: Our cor___ reports from Tokyo.
+
+Câu 14: The edi___ cut two paragraphs.
+
+Câu 15: The edi___ argued for cleaner air.
+
+Câu 16: The hea___ was misleading.
+
+Câu 17: The art___ quoted three experts.
+
+Câu 18: The floods received wide cov___.
+
+Câu 19: The young reporter got a sco___.
+
+Câu 20: The paper ran an exc___ on the merger.
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+Câu 1: A sou___ inside the firm confirmed it.
+
+Câu 2: The company issued a pre___ rel___.
+
+Câu 3: The storm led the news bul___.
+
+Câu 4: The screen flashed bre___ ne___.
+
+Câu 5: The show attracts a young aud___.
+
+Câu 6: The paper's rea___ is ageing.
+
+Câu 7: Each vie___ can vote by phone.
+
+Câu 8: The channel gained a million sub___ accounts.
+
+Câu 9: An inf___ praised the cream.
+
+Câu 10: Images can sway pub___ opi___.
+
+Câu 11: The leaflets were wartime pro___.
+
+Câu 12: Editors help set the news age___.
+
+Câu 13: The stunt generated free pub___.
+
+Câu 14: The film did not live up to the hy___.
+
+Câu 15: Errors damage a paper's cre___.
+
+Câu 16: Word choice can reveal bi___.
+
+Câu 17: News should remain imp___.
+
+Câu 18: Check that the figures are acc___.
+
+Câu 19: The chart was mis___.
+
+Câu 20: A sen___ story sells copies.
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+Câu 1: A reporter must never fab___ a quote.
+
+Câu 2: Always ver___ before you share.
+
+Câu 3: The paper had to ret___ the article.
+
+Câu 4: The actor sued for lib___.
+
+Câu 5: Cen___ limits what can be printed.
+
+Câu 6: Fre___ of___ th___ pre___ allows scrutiny.
+
+Câu 7: Photographers were accused of int___.
+
+Câu 8: Fa___ ne___ spreads quickly.
+
+Câu 9: The cli___ title promised a secret.
+
+Câu 10: The clip may go___ vir___ overnight.
+
+Câu 11: The alg___ shows similar videos.
+
+Câu 12: Feeds can create an ec___ cha___.
+
+Câu 13: Angry posts raise eng___.
+
+Câu 14: A con___ cre___ films recipes.
+
+Câu 15: Free apps depend on adv___.
+
+Câu 16: The video declared its spo___.
+
+Câu 17: The phone in the film is pro___ pla___.
+
+Câu 18: The com___ ran during the final.
+
+Câu 19: Med___ lit___ helps pupils spot tricks.
+
+## Bài 25. Điền từ theo chữ cái đầu (phần 6)
+
+Câu 1: Every post adds to your dig___ foo___.
+
+Câu 2: The topic began to tre___ at noon.
+
+Câu 3: The new___ worked all night.
+
+Câu 4: The anc___ read the headlines.
+
+Câu 5: The col___ writes about money.
+
+Câu 6: Pap___ waited outside.
+
+Câu 7: A whi___ leaked the memo.
+
+Câu 8: Someone may le___ the report.
+
+Câu 9: The firm denied the all___.
+
+Câu 10: The silence fuelled spe___.
+
+Câu 11: The sca___ ended his career.
+
+Câu 12: The daily's cir___ halved.
+
+Câu 13: The final drew record rat___.
+
+Câu 14: The ad ran in pri___ ti___.
+
+Câu 15: The article is behind a pay___.
+
+Câu 16: The campaign's has___ spread.
+
+Câu 17: The mod___ removed the insult.
+
+Câu 18: Cyb___ follows pupils home.
+
+Câu 19: Da___ pri___ laws limit tracking.
+
+Câu 20: Editors can man___ a photo.

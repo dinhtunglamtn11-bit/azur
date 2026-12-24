@@ -629,3 +629,347 @@
 19. Đáp án: B – a solution to. · Trọng tâm: solve / solution to
 
 20. Đáp án: D – number + countable; amount + uncountable. · Trọng tâm: amount / number
+
+## Bài 16. Kết hợp từ (phần 1)
+
+1. Đáp án: D – “Take off” = become popular. · Trọng tâm: vocabulary – off
+
+2. Đáp án: D – “Make the most of”. · Trọng tâm: vocabulary – make
+
+3. Đáp án: D – “Taken offline”. · Trọng tâm: vocabulary – offline
+
+4. Đáp án: A – “Click on”. · Trọng tâm: vocabulary – on
+
+5. Đáp án: A – “Attach a file”. · Trọng tâm: vocabulary – attach
+
+6. Đáp án: A – “Access to”. · Trọng tâm: vocabulary – to
+
+7. Đáp án: C – “Change a password”. · Trọng tâm: vocabulary – change
+
+8. Đáp án: B – “Break into”. · Trọng tâm: vocabulary – break
+
+9. Đáp án: B – “Set an alarm”. · Trọng tâm: vocabulary – set
+
+10. Đáp án: B – “Effect on”. · Trọng tâm: vocabulary – on
+
+11. Đáp án: D – “Phase out”. · Trọng tâm: vocabulary – out
+
+12. Đáp án: C – “Launch an app”. · Trọng tâm: vocabulary – launch
+
+13. Đáp án: B – “Make progress”. · Trọng tâm: vocabulary – made
+
+14. Đáp án: B – “Keep pace with”. · Trọng tâm: vocabulary – with
+
+15. Đáp án: C – “Compatible with”. · Trọng tâm: vocabulary – with
+
+16. Đáp án: A – “Run out of”. · Trọng tâm: vocabulary – out
+
+17. Đáp án: D – “Charge a phone”. · Trọng tâm: vocabulary – charge
+
+18. Đáp án: D – “Bring about” = cause. · Trọng tâm: vocabulary – about
+
+19. Đáp án: D – “Turn down” = lower. · Trọng tâm: vocabulary – down
+
+20. Đáp án: A – “Safeguard data”. · Trọng tâm: vocabulary – safeguard
+
+21. Đáp án: A – “Go blank”. · Trọng tâm: vocabulary – blank
+
+22. Đáp án: C – “Addicted to”. · Trọng tâm: vocabulary – to
+
+23. Đáp án: D – “Plug into”. · Trọng tâm: vocabulary – plug
+
+24. Đáp án: A – “Problems with”. · Trọng tâm: vocabulary – with
+
+25. Đáp án: C – “Meet needs”. · Trọng tâm: vocabulary – meet
+
+## Bài 17. Dạng từ (phần 1)
+
+1. Đáp án: C – An adjective follows “was”. · Trọng tâm: vocabulary – seamless
+
+2. Đáp án: C – An adjective follows “easily”. · Trọng tâm: vocabulary – rechargeable
+
+3. Đáp án: C – An adverb modifies “opens”. · Trọng tâm: vocabulary – automatically
+
+4. Đáp án: C – A verb follows “will”. · Trọng tâm: vocabulary – notify
+
+5. Đáp án: B – An adjective modifies “development”. · Trọng tâm: vocabulary – technological
+
+6. Đáp án: B – “Addictive” describes the thing. · Trọng tâm: vocabulary – addictive
+
+7. Đáp án: A – An adjective follows “remarkably”. · Trọng tâm: vocabulary – innovative
+
+8. Đáp án: C – A noun follows “the”. · Trọng tâm: vocabulary – security
+
+9. Đáp án: B – An adverb modifies “simple”. · Trọng tâm: vocabulary – deceptively
+
+10. Đáp án: C – “Instalment” is a payment. · Trọng tâm: vocabulary – installation
+
+11. Đáp án: B – A noun follows “our”. · Trọng tâm: vocabulary – reliance
+
+12. Đáp án: C – An adjective follows “truly”. · Trọng tâm: vocabulary – revolutionary
+
+13. Đáp án: D – A noun is the object. · Trọng tâm: vocabulary – accessibility
+
+14. Đáp án: D – An adjective follows “more”. · Trọng tâm: vocabulary – efficient
+
+15. Đáp án: D – A verb follows “can”. · Trọng tâm: vocabulary – automate
+
+16. Đáp án: D – A noun follows “an”. · Trọng tâm: vocabulary – upgrade
+
+17. Đáp án: A – “Reliable” = can be trusted. · Trọng tâm: vocabulary – reliable
+
+18. Đáp án: C – A noun is the object. · Trọng tâm: vocabulary – communication
+
+19. Đáp án: B – An adjective modifies “arms”. · Trọng tâm: vocabulary – robotic
+
+20. Đáp án: A – A noun follows “the”. · Trọng tâm: vocabulary – failure
+
+21. Đáp án: A – The phone causes it. · Trọng tâm: vocabulary – distracting
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+1. Đáp án: B – The digital divide. · Trọng tâm: vocabulary – digital divide
+
+2. Đáp án: B – Spam is junk mail. · Trọng tâm: vocabulary – spam
+
+3. Đáp án: D – Savvy = knowledgeable. · Trọng tâm: vocabulary – tech-savvy
+
+4. Đáp án: C – Drone. · Trọng tâm: vocabulary – drone
+
+5. Đáp án: B – Seamless. · Trọng tâm: vocabulary – seamless
+
+6. Đáp án: D – Phishing tricks users. · Trọng tâm: vocabulary – phishing
+
+7. Đáp án: D – Surveillance = monitoring. · Trọng tâm: vocabulary – surveillance
+
+8. Đáp án: D – E-waste is electronic rubbish. · Trọng tâm: vocabulary – e-waste
+
+9. Đáp án: C – Malware is malicious. · Trọng tâm: vocabulary – malware
+
+10. Đáp án: A – A household appliance. · Trọng tâm: vocabulary – appliance
+
+11. Đáp án: D – Big data. · Trọng tâm: vocabulary – big data
+
+12. Đáp án: B – Programs “crash”. · Trọng tâm: vocabulary – crash
+
+13. Đáp án: A – Back up = keep a copy. · Trọng tâm: vocabulary – back up
+
+14. Đáp án: C – Obsolete = outdated. · Trọng tâm: vocabulary – obsolete
+
+15. Đáp án: A – Pioneer = lead the way. · Trọng tâm: vocabulary – pioneer
+
+16. Đáp án: B – A glitch is a minor fault. · Trọng tâm: vocabulary – glitch
+
+17. Đáp án: C – “Potable” means drinkable. · Trọng tâm: vocabulary – portable
+
+18. Đáp án: B – Attachment. · Trọng tâm: vocabulary – attachment
+
+19. Đáp án: C – Compatible = works with. · Trọng tâm: vocabulary – compatible
+
+20. Đáp án: A – Encryption scrambles data. · Trọng tâm: vocabulary – encryption
+
+21. Đáp án: A – Telemedicine. · Trọng tâm: vocabulary – telemedicine
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+1. Đáp án: D – Dependent on = need. · Trọng tâm: vocabulary – precise paraphrase
+
+2. Đáp án: B – Revolutionise = transform. · Trọng tâm: vocabulary – precise paraphrase
+
+3. Đáp án: C – Glitch. · Trọng tâm: vocabulary – precise paraphrase
+
+4. Đáp án: D – Automated = done by machines. · Trọng tâm: vocabulary – precise paraphrase
+
+5. Đáp án: A – “Keep up with”. · Trọng tâm: vocabulary – precise paraphrase
+
+6. Đáp án: C – A breach is a leak. · Trọng tâm: vocabulary – precise paraphrase
+
+7. Đáp án: B – “Virtually” = nearly. · Trọng tâm: vocabulary – virtually all
+
+8. Đáp án: A – Obsolete = no longer used. · Trọng tâm: vocabulary – precise paraphrase
+
+9. Đáp án: A – User-friendly = easy. · Trọng tâm: vocabulary – precise paraphrase
+
+10. Đáp án: B – Distract = draw attention away. · Trọng tâm: vocabulary – precise paraphrase
+
+11. Đáp án: B – Connectivity = internet access. · Trọng tâm: vocabulary – precise paraphrase
+
+12. Đáp án: A – Upgrade. · Trọng tâm: vocabulary – upgrade
+
+13. Đáp án: D – Battery life. · Trọng tâm: vocabulary – precise paraphrase
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
+
+1. Đáp án: device
+
+2. Đáp án: gadget
+
+3. Đáp án: appliance
+
+4. Đáp án: hardware
+
+5. Đáp án: software
+
+6. Đáp án: platform
+
+7. Đáp án: interface
+
+8. Đáp án: network
+
+9. Đáp án: bandwidth
+
+10. Đáp án: server
+
+11. Đáp án: database
+
+12. Đáp án: Cloud storage
+
+13. Đáp án: sensor
+
+14. Đáp án: wearable
+
+15. Đáp án: download
+
+16. Đáp án: upload
+
+17. Đáp án: update
+
+18. Đáp án: install
+
+19. Đáp án: access
+
+20. Đáp án: browse
+
+21. Đáp án: stream
+
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
+
+1. Đáp án: scroll
+
+2. Đáp án: crash
+
+3. Đáp án: back up
+
+4. Đáp án: log in
+
+5. Đáp án: troubleshoot
+
+6. Đáp án: Innovation
+
+7. Đáp án: breakthrough
+
+8. Đáp án: Automation
+
+9. Đáp án: Artificial intelligence
+
+10. Đáp án: Robotics
+
+11. Đáp án: Digitalisation
+
+12. Đáp án: obsolete
+
+13. Đáp án: cutting-edge
+
+14. Đáp án: user-friendly
+
+15. Đáp án: portable
+
+16. Đáp án: compatible
+
+17. Đáp án: efficient
+
+18. Đáp án: revolutionise
+
+19. Đáp án: pioneer
+
+20. Đáp án: privacy
+
+21. Đáp án: surveillance
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+1. Đáp án: data breach
+
+2. Đáp án: hacker
+
+3. Đáp án: malware
+
+4. Đáp án: phishing
+
+5. Đáp án: Encryption
+
+6. Đáp án: cybersecurity
+
+7. Đáp án: addiction
+
+8. Đáp án: screen time
+
+9. Đáp án: digital divide
+
+10. Đáp án: e-waste
+
+11. Đáp án: misinformation
+
+12. Đáp án: convenience
+
+13. Đáp án: connectivity
+
+14. Đáp án: dependence
+
+15. Đáp án: distraction
+
+16. Đáp án: isolation
+
+17. Đáp án: E-commerce
+
+18. Đáp án: Telemedicine
+
+19. Đáp án: E-learning
+
+20. Đáp án: contactless
+
+21. Đáp án: virtual
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+1. Đáp án: rely on
+
+2. Đáp án: keep up with
+
+3. Đáp án: disrupt
+
+4. Đáp án: app
+
+5. Đáp án: website
+
+6. Đáp án: search engine
+
+7. Đáp án: password
+
+8. Đáp án: attachment
+
+9. Đáp án: notification
+
+10. Đáp án: charger
+
+11. Đáp án: battery life
+
+12. Đáp án: touchscreen
+
+13. Đáp án: drone
+
+14. Đáp án: robot
+
+15. Đáp án: 3D printing
+
+16. Đáp án: Big data
+
+17. Đáp án: Digital literacy
+
+18. Đáp án: tech-savvy
+
+19. Đáp án: seamless
+
+20. Đáp án: glitch
+
+21. Đáp án: upgrade

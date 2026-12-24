@@ -9,6 +9,15 @@ export const XU = {
   heSoThi: 3, // câu trong đề thi thử
 };
 
+// ----- Gem: kiếm theo mốc, chỉ để quay thẻ 4-5 sao -----
+export const GEM = {
+  cau: 40, // cứ đúng đủ 40 câu khác nhau trong một ngày được 'phu' Gem, không giới hạn số lần
+  lien: 10, sua: 10, mon: 15, phu: 1, // các nhiệm vụ ngày khác, mỗi cái 'phu' Gem
+  chuoi: 3, // mỗi 7 ngày học liền
+  chang: 3, // đỗ bài kiểm tra chặng (mỗi bài một lần)
+  cap: 15, // đỗ hết các đề cuối một cấp HSK
+};
+
 // ----- Đề thi thử: mỗi phần có số câu, số phút, điểm mỗi câu -----
 export const THI = {
   dat: 0.6, // đạt khi được từ 60% tổng điểm
@@ -23,7 +32,6 @@ export const THI = {
 // ----- Sảnh: các bài kiểm tra theo ngày học -----
 // khi: ngày trong tháng (dương lịch) có bài; cuoi: ra vào ngày cuối tháng; ngay: ôn mấy ngày lịch trước đó; cau: số câu; xu: hệ số xu.
 export const BAI = [
-  { id: '1', sao: 1, ten: 'Ôn hôm trước', ngay: 1, cau: 30, xu: 2, khi: Array.from({ length: 31 }, (_, i) => i + 1) },
   { id: '2', sao: 2, ten: 'Ôn 3 ngày', ngay: 3, cau: 50, xu: 3, khi: [4, 7, 10, 13, 16, 19, 22, 25, 28, 31] },
   { id: '3', sao: 3, ten: 'Ôn 7 ngày', ngay: 7, cau: 120, xu: 4, khi: [8, 15, 22, 29] },
   { id: '4', sao: 4, ten: 'Ôn 14 ngày', ngay: 14, cau: 150, xu: 5, khi: [15, 29] },

@@ -1,117 +1,119 @@
-# Chủ đề 1: Education (Giáo dục)
+# Chủ đề 1: Education
 
-> **Viết tắt (ghi đầy đủ lần đầu):** IELTS (International English Language Testing System – Hệ thống kiểm tra tiếng Anh quốc tế); LR (Lexical Resource – nguồn từ vựng); GR (Grammatical Range and Accuracy – độ đa dạng và chính xác ngữ pháp); UK (United Kingdom – Vương quốc Anh); US (United States – Hoa Kỳ); SEN (Special Educational Needs – nhu cầu giáo dục đặc biệt); n (noun – danh từ); v (verb – động từ); adj (adjective – tính từ); phr v (phrasal verb – cụm động từ).
-> **Quy ước:** tiếng Anh Anh (UK) nhất quán: *enrol, programme, instil, -ise, -centred*. Giải thích bằng tiếng Việt, ví dụ bằng tiếng Anh.
+## 1. Core vocabulary (word, meaning, collocation, example, word family)
 
----
+### Schools and stages
 
-## 1. Từ vựng (88 mục từ trong bảng + 10 idiom ở mục 3 = 98 mục)
+| Word | Nghĩa | Collocations | Example | Word family |
+|---|---|---|---|---|
+| curriculum (n) | chương trình học | a broad curriculum | Coding is now part of the curriculum. | curricular (adj), extracurricular (adj) |
+| syllabus (n) | đề cương môn học | cover the syllabus | The exam follows the syllabus closely. | – |
+| kindergarten (n) | trường mẫu giáo | attend kindergarten | She met her best friend at kindergarten. | – |
+| primary education (n) | giáo dục tiểu học | free primary education | Primary education builds basic skills. | – |
+| secondary school (n) | trường trung học | enter secondary school | He plays chess at secondary school. | – |
+| higher education (n) | giáo dục đại học | access to higher education | Grants widen access to higher education. | – |
+| vocational (adj) | thuộc dạy nghề | vocational training | A vocational course teaches welding. | vocation (n) |
+| academic (adj) | thuộc học thuật | academic performance | Sleep affects academic results. | academia (n), academically (adv) |
+| compulsory (adj) | bắt buộc | compulsory education | Maths is compulsory until sixteen. | compulsion (n) |
+| elective (adj) | tự chọn | an elective subject | I chose drama as an elective course. | elect (v) |
+| boarding school (n) | trường nội trú | go to boarding school | Children at a boarding school live on site. | – |
+| campus (n) | khuôn viên trường | on campus | There is a library on campus. | – |
+| enrol (v) | ghi danh | enrol on a course | You can enrol online. | enrolment (n) |
+| graduate (v) | tốt nghiệp | graduate from | She will graduate in June. | graduation (n), graduate (n) |
+| drop out (v) | bỏ học giữa chừng | drop out of school | Some pupils drop out to earn money. | dropout (n) |
 
-| Mục từ | Nghĩa Việt | Từ loại | Collocation | Ví dụ Writing | Ví dụ Speaking | Mức độ trang trọng | Cảnh báo |
-|---|---|---|---|---|---|---|---|
-| curriculum | chương trình giảng dạy | n | revise/reform the curriculum; national curriculum | The curriculum should place greater emphasis on practical skills. | Our curriculum was pretty exam-focused. | Trang trọng | Số nhiều: *curricula*. |
-| tuition fees | học phí (đại học) | n | abolish/raise/charge tuition fees | Abolishing tuition fees would widen access to university. | Tuition fees are really high these days. | Trung tính | Luôn số nhiều; trường phổ thông dùng *school fees*. |
-| compulsory education | giáo dục bắt buộc | n | extend/introduce compulsory education | Compulsory education ends at 16 in the UK. | School is compulsory until you're 16 here. | Trang trọng | Không nhầm với *obligatory* (ít dùng với school). |
-| academic performance | thành tích học tập | n | boost/improve/undermine academic performance | Smaller classes can boost academic performance. | My academic performance dipped in Year 10. | Trang trọng | Tránh lặp liên tục; xen *results*, *attainment*. |
-| attainment | trình độ/thành tích đạt được | n | raise educational attainment | Policies aim to raise educational attainment in poorer regions. | — | Rất trang trọng | Hiếm khi dùng khi nói. |
-| literacy | khả năng đọc viết | n | literacy rate; digital literacy | Digital literacy is now as vital as basic literacy. | Digital literacy matters a lot nowadays. | Trang trọng | Không đếm được. |
-| numeracy | khả năng tính toán cơ bản | n | basic numeracy | Basic numeracy is essential for managing money. | I was never great at numeracy. | Trang trọng | Thường đi đôi *literacy and numeracy*. |
-| vocational training | đào tạo nghề | n | offer/provide vocational training | Vocational training equips young people with practical skills. | I'd love more vocational courses at school. | Trang trọng | Không đếm được; *vocational course* đếm được. |
-| higher education | giáo dục đại học | n | access/expand higher education | Access to higher education has expanded rapidly. | — | Trang trọng | Viết thường, không viết hoa. |
-| tertiary education | giáo dục sau phổ thông | n | the tertiary education sector | The tertiary education sector has grown considerably. | — | Rất trang trọng | Chủ yếu dùng trong văn viết. |
-| peer pressure | áp lực từ bạn bè | n | succumb to/resist peer pressure | Teenagers often succumb to peer pressure. | I gave in to peer pressure and joined the club. | Trung tính | Không đếm được. |
-| rote learning | học vẹt | n | rely on rote learning | Many systems still rely on rote learning. | We did a lot of rote learning in history. | Trang trọng | Hàm ý chê; đừng dùng như từ trung tính. |
-| critical thinking | tư duy phản biện | n | foster/develop critical thinking | Schools should foster critical thinking from an early age. | — | Trang trọng | Dễ thành sáo rỗng nếu lặp trong cả bài. |
-| extracurricular activities | hoạt động ngoại khóa | n | take part in extracurricular activities | Extracurricular activities help pupils build confidence. | I did loads of extracurricular activities. | Trang trọng | Nói thường rút gọn: *after-school clubs*. |
-| private tuition | học thêm/gia sư riêng | n | pay for/receive private tuition | Families pay for private tuition to give children an edge. | My parents paid for private tuition in maths. | Trung tính | UK; US thường dùng *tutoring*. Không nhầm *tuition fees*. |
-| coursework | bài tập/đồ án tính điểm | n | submit/hand in coursework | Coursework accounts for half of the final mark. | I'm swamped with coursework this week. | Trung tính | Không đếm được: không viết *courseworks*. |
-| continuous assessment | đánh giá liên tục | n | rely on continuous assessment | Continuous assessment reduces the pressure of final exams. | — | Trang trọng | Đối lập với *final exam*. |
-| drop out (of) | bỏ học giữa chừng | phr v | drop out of university; dropout rate | Many students drop out of university in their first year. | I nearly dropped out in my second year. | Trung tính | Danh từ: *dropout* (một từ). |
-| enrol (on/in/at) | đăng ký học | v | enrol on a course; enrol at a university | Fewer adults enrol on evening courses nowadays. | I enrolled on a design course last year. | Trung tính | UK: *enrol/enrolment*; US: *enroll/enrollment*. |
-| graduate from | tốt nghiệp | v | graduate from university | She graduated from university with a first-class degree. | I graduated from university in June. | Trung tính | Không bỏ *from* trong văn UK. |
-| obtain/gain qualifications | đạt bằng cấp, chứng chỉ | v + n | obtain a degree; gain qualifications | Obtaining qualifications improves job prospects. | I want to gain a few more qualifications. | Trang trọng | Không dùng *take a degree*. |
-| pursue a degree | theo đuổi bằng cấp | v + n | pursue a degree in law | More women now pursue a degree in engineering. | I'd like to pursue a degree in design. | Trang trọng | Hàm ý có mục tiêu, nỗ lực. |
-| study for a degree | học để lấy bằng | v + n | study for a degree/master's | She is studying for a degree in economics. | I'm studying for a master's at the moment. | Trung tính | Không *learn for a degree*. |
-| skills gap | khoảng cách kỹ năng | n | address/widen the skills gap | The skills gap threatens economic growth. | — | Trang trọng | Thường đi với *employers/graduates*. |
-| bridge the skills gap | thu hẹp khoảng cách kỹ năng | v + n | bridge the gap between A and B | Internships can bridge the skills gap between graduates and employers. | — | Trang trọng | *Bridge the gap* cố định; không *cross the gap*. |
-| lifelong learning | học tập suốt đời | n | promote/encourage lifelong learning | Governments should promote lifelong learning. | I'm a big fan of lifelong learning. | Trang trọng | Không đếm được. |
-| mixed-ability | trình độ hỗn hợp | adj | mixed-ability classes | Mixed-ability classes challenge teachers. | We had mixed-ability groups in English. | Trung tính | Có gạch nối khi làm định ngữ. |
-| class size | sĩ số lớp | n | reduce/increase class sizes | Reducing class sizes can boost academic performance. | Our class sizes were huge. | Trung tính | Dạng số nhiều: *class sizes*. |
-| bullying | nạn bắt nạt | n | tackle bullying; cyberbullying | Schools must tackle bullying firmly. | I was bullied a bit at primary school. | Trung tính | Không đếm được; *a bully* mới đếm được. |
-| truancy / play truant | trốn học | n / v | persistent truancy; play truant | Persistent truancy often leads to poor attainment. | I never played truant, to be fair. | Trung tính | *Play truant* là UK. |
-| distance learning | học từ xa | n | offer/enrol on distance learning | Distance learning enables people to study without leaving home. | I did a short distance learning course. | Trung tính | Đối lập *face-to-face learning*. |
-| flexibility | tính linh hoạt | n | offer/provide flexibility | Online courses offer considerable flexibility. | I like the flexibility of online classes. | Trung tính | Không đếm được. |
-| self-discipline | tính tự giác | n | require/lack self-discipline | Distance learning requires strong self-discipline. | I lack self-discipline when I study at home. | Trung tính | Không nhầm *discipline* (kỷ luật do người khác đặt). |
-| keep up with | theo kịp | phr v | keep up with the pace/the class | Some pupils cannot keep up with the pace of lessons. | I couldn't keep up with the class. | Trung tính | Không dùng khi đã tụt lại (dùng *catch up*). |
-| fall behind | tụt lại phía sau | phr v | fall behind (their peers) | Pupils who fall behind need extra support. | I fell behind in maths. | Trung tính | Không *fall back behind*. |
-| catch up (with) | bắt kịp | phr v | catch up with classmates | Evening classes help adults catch up with their peers. | I had to catch up over the holidays. | Trung tính | Đi với *with* + người/nhóm. |
-| cram (for) | học nhồi | v | cram for an exam | Many students cram for exams at the last minute. | I always crammed the night before. | Thân mật | Hàm ý tiêu cực; ít dùng trong văn trang trọng. |
-| sit an exam | dự thi | v + n | sit/resit an exam | Candidates sit their final exams in June. | I sat my last exam on Friday. | Trung tính | UK; US dùng *take an exam*. |
-| resit | thi lại | v / n | resit an exam/module | Students who fail may resit the exam. | I had to resit my chemistry exam. | Trung tính | UK; hai dạng *resit/resat*. |
-| grade inflation | lạm phát điểm số | n | accuse of grade inflation | Grade inflation has made top degrees less distinctive. | — | Trang trọng | Không đếm được. |
-| well-rounded | toàn diện | adj | a well-rounded education/individual | A well-rounded education develops academic and social skills. | I want to be a well-rounded person. | Trung tính | Có gạch nối. |
-| hands-on | thực hành, trực tiếp | adj | hands-on experience | Employers value hands-on experience. | I prefer hands-on learning. | Trung tính | Chỉ làm định ngữ trước danh từ. |
-| broaden one's horizons | mở mang tầm nhìn | v + n | travel broadens horizons | Studying abroad broadens students' horizons. | It really broadened my horizons. | Trung tính | Luôn số nhiều *horizons*. |
-| impart knowledge | truyền đạt kiến thức | v + n | impart knowledge to pupils | Teachers impart knowledge to pupils. | — | Rất trang trọng | Dùng *to*: *impart knowledge to sb*, không *impart sb with*. |
-| instil (values) in | khắc sâu (giá trị) vào | v | instil discipline in pupils | Schools instil discipline in pupils. | My parents instilled good habits in me. | Trang trọng | UK: *instil/instils/instilled*; US: *instill*. |
-| foster | nuôi dưỡng, thúc đẩy | v | foster creativity/teamwork | Group projects foster teamwork. | — | Trang trọng | Tân ngữ là phẩm chất/khả năng, không phải người. |
-| nurture | bồi dưỡng, ươm mầm | v | nurture talent | Specialist schools nurture young talent. | — | Trang trọng | Tân ngữ thường là *talent, potential*. |
-| equip (sb) with | trang bị cho ai | v | equip students with skills | Schools should equip students with transferable skills. | — | Trang trọng | *Equip sb with sth*, không *equip sth to sb*. |
-| employability | khả năng được tuyển dụng | n | enhance/boost employability | A degree can enhance employability. | — | Trang trọng | Không đếm được. |
-| academic pressure | áp lực học tập | n | suffer from academic pressure | Academic pressure harms teenagers' mental health. | I felt a lot of academic pressure. | Trang trọng | Không đếm được. |
-| underachieve | học kém so với khả năng | v | underachieving pupils; underachievement | Bored pupils often underachieve. | I underachieved at school. | Trang trọng | Hàm ý có năng lực nhưng kết quả thấp. |
-| gifted | có năng khiếu vượt trội | adj | gifted children | Gifted children need extra challenge. | I knew a few gifted kids at school. | Trung tính | Thường đi với *children/pupils*. |
-| special educational needs | nhu cầu giáo dục đặc biệt | n | pupils with special educational needs (SEN) | Pupils with special educational needs require tailored support. | — | Trang trọng | Viết tắt SEN chỉ dùng sau khi nêu đầy đủ. |
-| state school | trường công | n | attend a state school | Most children attend a state school. | I went to a state school. | Trung tính | UK: miễn phí học phí. |
-| private school | trường tư | n | send children to a private school | Few families can afford a private school. | My cousin goes to a private school. | Trung tính | Ở UK *public school* lại là trường tư danh tiếng: dễ nhầm. |
-| boarding school | trường nội trú | n | attend a boarding school | Boarding school teaches independence. | I'd hate boarding school. | Trung tính | — |
-| co-educational | trường nam nữ học chung | adj | a co-educational school | Co-educational schools reflect society more accurately. | My school was co-educational. | Trang trọng | Đối lập *single-sex*. |
-| single-sex | trường đơn giới | adj | a single-sex school | Some argue single-sex schools boost girls' confidence. | I went to a single-sex school. | Trung tính | Có gạch nối. |
-| school-leaver | người vừa tốt nghiệp phổ thông | n | school-leavers lack skills | Many school-leavers lack practical skills. | — | Trung tính | UK; US dùng *high-school graduate*. |
-| mature student | sinh viên lớn tuổi | n | the number of mature students | The number of mature students has risen. | My dad became a mature student. | Trung tính | UK. |
-| postgraduate | sau đại học | adj / n | postgraduate study | Postgraduate study is costly. | I'm thinking of postgraduate study. | Trang trọng | Cũng dùng như danh từ. |
-| scholarship | học bổng | n | win/be awarded a scholarship | She was awarded a scholarship to study abroad. | I applied for a scholarship. | Trung tính | Không nhầm *grant* (trợ cấp). |
-| student debt | nợ sinh viên | n | graduate with student debt | Many graduates leave university with student debt. | I'll be paying off student debt for years. | Trung tính | Không đếm được. |
-| campus | khuôn viên trường | n | live on campus | First-year students often live on campus. | I lived on campus in my first year. | Trung tính | *On campus* không *in campus*. |
-| dissertation | luận văn | n | write/submit a dissertation | Final-year students must submit a dissertation. | I'm writing my dissertation now. | Trang trọng | UK; US dùng *thesis*. |
-| plagiarism | đạo văn | n | commit plagiarism | Students who commit plagiarism risk failing the course. | — | Trang trọng | Không đếm được; động từ *plagiarise* (UK). |
-| academic dishonesty | gian lận học thuật | n | a serious case of academic dishonesty | Academic dishonesty has become a serious concern. | — | Rất trang trọng | Bao gồm gian lận, đạo văn. |
-| cheat (in an exam) | gian lận | v | cheat in an exam | Pupils who cheat in exams gain an unfair advantage. | I'd never cheat in an exam. | Trung tính | *Cheat in* hoặc *cheat on*, không *cheat the exam*. |
-| pedagogy | phương pháp luận giảng dạy | n | modern pedagogy | Modern pedagogy emphasises active participation. | — | Rất trang trọng | Không đếm được trong nghĩa chung. |
-| teacher-centred | lấy giáo viên làm trung tâm | adj | teacher-centred approach | Teacher-centred classrooms foster passive learning. | — | Trang trọng | UK *-centred*; US *-centered*. |
-| student-centred | lấy học sinh làm trung tâm | adj | student-centred learning | Student-centred approaches encourage independence. | — | Trang trọng | Đối lập *teacher-centred*. |
-| standardised testing | thi chuẩn hóa | n | rely on standardised testing | Standardised testing narrows the curriculum. | — | Trang trọng | UK *-ised*; US *-ized*. |
-| league tables | bảng xếp hạng trường | n | publish league tables | Parents consult league tables when choosing schools. | We always checked the league tables. | Trung tính | UK; luôn số nhiều. |
-| academic rigour | tính chặt chẽ học thuật | n | maintain academic rigour | Universities must maintain academic rigour. | — | Rất trang trọng | UK *rigour*; US *rigor*. |
-| spoon-feed | cầm tay chỉ việc | v | spoon-feed students | Teachers should not spoon-feed students. | Our teacher spoon-fed us everything. | Trung tính | Hàm ý chê. |
-| prohibitive (cost) | đắt đến mức không thể chi trả | adj | prohibitive cost/fees | The prohibitive cost of university deters many. | It's just too expensive: the cost is prohibitive. | Trang trọng | Chỉ dùng với *cost/fees/price*. |
-| merit | xứng đáng nhận | v | merit higher pay | Teachers merit higher pay. | — | Rất trang trọng | Động từ; tân ngữ là thứ xứng đáng được hưởng. |
-| contend that | cho rằng (lập luận) | v | critics contend that… | Critics contend that exams stifle creativity. | — | Rất trang trọng | Mạnh hơn *think*; dùng khi nêu lập luận. |
-| play a vital role in | đóng vai trò thiết yếu trong | cụm | play a vital role in development | Teachers play a vital role in children's development. | — | Trang trọng | Sáo rỗng nếu lặp. |
-| extra support | hỗ trợ thêm | n | provide/need extra support | Pupils who fall behind need extra support. | I needed extra support in maths. | Trung tính | Không đếm được. |
-| have a knack for | có khiếu về | cụm | have a knack for explaining | — | She had a knack for making maths easy. | Thân mật | Dùng trong Speaking; *knack for* + V-ing/danh từ. |
-| reckon | cho rằng (nói) | v | I reckon (that)… | — | I reckon homework should be shorter. | Thân mật | Không dùng trong Writing. |
-| loads of | rất nhiều (nói) | cụm | loads of homework | — | Loads of my friends found exams tough. | Thân mật | Không dùng trong Writing. |
-| get one's head round | hiểu được (nói) | cụm | get my head round it | — | I couldn't get my head round algebra. | Thân mật | Hiểu một ý khó; UK. |
-| have mixed feelings about | có cảm xúc lẫn lộn về | cụm | have mixed feelings | — | I have mixed feelings about school. | Trung tính | *Mixed* không *mix*. |
-| tackle | xử lý, giải quyết | v | tackle bullying/truancy | Schools must tackle truancy. | — | Trang trọng | Tân ngữ là vấn đề, không phải người. |
-| boost | thúc đẩy, nâng cao | v | boost performance/confidence | Praise can boost pupils' confidence. | A good teacher boosted my confidence. | Trung tính | Tân ngữ thường là *confidence/performance/results*. |
-| raise standards | nâng chuẩn | v + n | raise standards in schools | Reforms aim to raise standards in state schools. | — | Trang trọng | *Raise* cần tân ngữ; *rise* thì không. |
+### People
 
-**Họ từ (word families) dùng trong bài tập:**
+| Word | Nghĩa | Collocations | Example | Word family |
+|---|---|---|---|---|
+| pupil (n) | học sinh (tiểu học, trung học) | a primary pupil | Each pupil has a reading log. | – |
+| undergraduate (n) | sinh viên đại học | a first-year undergraduate | Every undergraduate writes a report. | – |
+| postgraduate (n) | học viên sau đại học | a postgraduate degree | He is a postgraduate in economics. | – |
+| lecturer (n) | giảng viên | a university lecturer | The lecturer posted the slides. | lecture (n, v) |
+| tutor (n) | gia sư | a private tutor | My tutor explains my mistakes. | tutorial (n) |
+| mentor (n) | người hướng dẫn | act as a mentor | A final-year mentor helps new students. | mentoring (n) |
+| peer (n) | bạn đồng trang lứa | learn from peers | A shy child may ask a peer instead. | – |
+| principal (n) | hiệu trưởng | the school principal | The principal banned phones in class. | – |
 
-| Gốc | Các dạng |
-|---|---|
-| educate | educate (v) – education (n) – educational (adj) – educator (n) – educated (adj) |
-| achieve | achieve (v) – achievement (n) – achiever (n) – underachieve (v) |
-| employ | employ (v) – employment (n) – employer (n) – employability (n) – employable (adj) |
-| qualify | qualify (v) – qualification (n) – qualified (adj) |
-| assess | assess (v) – assessment (n) – assessor (n) |
-| motivate | motivate (v) – motivation (n) – motivated (adj) – demotivated (adj) |
-| compete | compete (v) – competition (n) – competitive (adj) – competitor (n) |
-| enrol | enrol (v) – enrolment (n) |
+### Teaching and learning
 
----
+| Word | Nghĩa | Collocations | Example | Word family |
+|---|---|---|---|---|
+| pedagogy (n) | phương pháp sư phạm | modern pedagogy | The course covers pedagogy for young learners. | pedagogical (adj) |
+| instruction (n) | sự giảng dạy | medium of instruction | English is the medium of instruction. | instruct (v), instructor (n) |
+| acquire (v) | tiếp thu, đạt được | acquire skills | Children acquire habits by watching. | acquisition (n) |
+| grasp (v) | nắm vững | grasp a concept | Diagrams help learners grasp the idea. | – |
+| retain (v) | ghi nhớ, giữ lại | retain information | Testing yourself helps you retain facts. | retention (n) |
+| memorise (v) | học thuộc lòng | memorise formulas | Pupils memorise dates for the test. | memory (n), memorable (adj) |
+| revise (v) | ôn tập | revise for an exam | I revise in short sessions. | revision (n) |
+| comprehension (n) | sự hiểu | reading comprehension | The test checks comprehension of texts. | comprehend (v), comprehensive (adj: toàn diện) |
+| critical thinking (n) | tư duy phản biện | foster critical thinking | Debate builds critical thinking. | – |
+| rote learning (n) | học vẹt | rely on rote learning | Rote learning rarely builds understanding. | – |
+| attention span (n) | khoảng tập trung | a short attention span | Young children have a short attention span. | – |
+| motivate (v) | tạo động lực | motivate learners | Praise can motivate a weak pupil. | motivation (n) |
+| engage (v) | thu hút tham gia | engage students | Experiments engage the whole class. | engagement (n), engaging (adj) |
+| discipline (n) | kỷ luật; môn học | maintain discipline | Clear rules help keep discipline. | disciplinary (adj) |
+
+### Assessment and results
+
+| Word | Nghĩa | Collocations | Example | Word family |
+|---|---|---|---|---|
+| assessment (n) | sự đánh giá | continuous assessment | Each assessment counts towards the grade. | assess (v), assessor (n) |
+| coursework (n) | bài làm tính điểm trong khóa | submit coursework | Half the mark comes from coursework. | – |
+| assignment (n) | bài được giao | hand in an assignment | The assignment is due on Monday. | assign (v) |
+| dissertation (n) | luận văn | write a dissertation | Her dissertation studies port delays. | – |
+| deadline (n) | hạn chót | meet a deadline | I missed the deadline by a day. | – |
+| grade (n) | điểm xếp loại | get a good grade | His grade rose from C to B. | grading (n) |
+| transcript (n) | bảng điểm | an official transcript | Send your transcript with the form. | – |
+| attendance (n) | sự chuyên cần | poor attendance | Attendance fell during the floods. | attend (v), attendee (n) |
+| plagiarism (n) | đạo văn | be caught for plagiarism | Software can detect plagiarism. | plagiarise (v) |
+| cheat (v) | gian lận | cheat in an exam | Those who cheat learn nothing. | cheating (n), cheat (n) |
+| pass (v) | đỗ | pass an exam | You need 50 marks to pass the module. | pass (n) |
+| fail (v) | trượt | fail a test | He may fail without more practice. | failure (n) |
+| excel (v) | xuất sắc | excel at | Some pupils excel at practical tasks. | excellence (n) |
+| underachieve (v) | học dưới sức | underachieving pupils | Bored children often underachieve. | underachiever (n) |
+
+### Money, access and policy
+
+| Word | Nghĩa | Collocations | Example | Word family |
+|---|---|---|---|---|
+| tuition (n) | học phí; sự dạy kèm | tuition fees | Tuition is free for the first year. | tutor (n) |
+| scholarship (n) | học bổng | win a scholarship | A scholarship covered her fees. | scholar (n) |
+| bursary (n) | trợ cấp học tập theo hoàn cảnh | apply for a bursary | A bursary helps students from poor homes. | – |
+| student loan (n) | vay vốn sinh viên | repay a student loan | A student loan must be paid back. | – |
+| literacy (n) | khả năng đọc viết | literacy rate | Literacy opens the door to other learning. | literate (adj), illiterate (adj) |
+| numeracy (n) | khả năng tính toán | basic numeracy | Shop work needs numeracy. | numerate (adj) |
+| inclusive (adj) | hòa nhập, không loại trừ ai | inclusive education | An inclusive school welcomes disabled pupils. | include (v), inclusion (n) |
+| disadvantaged (adj) | thiệt thòi | disadvantaged children | Free meals help disadvantaged pupils. | disadvantage (n) |
+| gap year (n) | năm nghỉ trước khi học tiếp | take a gap year | She worked abroad during her gap year. | – |
+| employability (n) | khả năng được tuyển dụng | graduate employability | Internships raise employability. | employable (adj) |
+| qualification (n) | bằng cấp | gain a qualification | The job needs a teaching qualification. | qualify (v), qualified (adj) |
+| internship (n) | kỳ thực tập | do an internship | A summer internship gave me contacts. | intern (n) |
+| apprenticeship (n) | học nghề có trả lương | serve an apprenticeship | An apprenticeship combines work and study. | apprentice (n) |
+| lifelong (adj) | suốt đời | lifelong learning | Reading became a lifelong habit. | – |
+
+### More words for learning
+
+| Word | Nghĩa | Collocations | Example | Word family |
+|---|---|---|---|---|
+| seminar (n) | buổi thảo luận chuyên đề | attend a seminar | Each student speaks in the seminar. | – |
+| tutorial (n) | buổi phụ đạo nhóm nhỏ | a weekly tutorial | Bring questions to the tutorial. | – |
+| semester (n) | học kỳ | the spring semester | Exams end the semester. | – |
+| module (n) | học phần | an optional module | I passed the statistics module. | modular (adj) |
+| credit (n) | tín chỉ | earn credits | The course is worth three credit points. | – |
+| faculty (n) | khoa; đội ngũ giảng viên | the faculty of economics | The faculty added a logistics major. | – |
+| alumnus (n) | cựu sinh viên (số nhiều: alumni) | a distinguished alumnus | An alumnus returned to give a talk. | – |
+| feedback (n) | nhận xét phản hồi | give feedback | Quick feedback helps students improve. | – |
+| rubric (n) | thang tiêu chí chấm | a marking rubric | Read the rubric before you write. | – |
+| aptitude (n) | năng khiếu | an aptitude for | She has an aptitude for languages. | apt (adj) |
+| diligence (n) | sự chăm chỉ | show diligence | His diligence made up for a slow start. | diligent (adj) |
+| truancy (n) | trốn học | reduce truancy | Sports clubs may reduce truancy. | truant (n) |
+| bullying (n) | bắt nạt | tackle bullying | Schools must act against bullying. | bully (v, n) |
+| extracurricular (adj) | ngoại khóa | extracurricular activities | Debate is my favourite extracurricular club. | – |
+| interactive (adj) | tương tác | an interactive lesson | Quizzes make lectures interactive. | interact (v), interaction (n) |
+| hands-on (adj) | thực hành trực tiếp | hands-on experience | Lab work gives hands-on practice. | – |
+| self-study (n) | tự học | through self-study | Self-study needs a clear plan. | – |
+| distance learning (n) | đào tạo từ xa | a distance learning course | Distance learning suits working adults. | – |
 
 ## 2. Phân biệt từ gần nghĩa
 

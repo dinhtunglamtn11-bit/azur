@@ -478,1850 +478,1850 @@
 
 ## Bài 3. Viết chữ Hán cho các pinyin sau.
 
-1. júhuā → 菊花
-2. gōnglüè → 攻略
-3. tiānránqì → 天然气
-4. gǎngkǒu → 港口
-5. xiāofáng → 消防
-6. zìjià → 自驾
-7. yízhèn → 一阵
-8. zhèngcè → 政策
-9. běijí → 北极
-10. diē → 跌顶
-11. dāngchū → 当初
-12. húdié → 蝴蝶
-13. tèdì → 特地
-14. shānfēng → 山峰
-15. lúnchuán → 轮船
-16. rìchū → 日出
-17. piànzi → 骗子
-18. jiàngshuǐ → 降水
-19. yuēshù → 约束
-20. sàn → 散
-21. xiédài → 携带
-22. zhēngchǎo → 争吵
-23. chūrùjìng → 出入境
-24. yōngjǐ → 拥挤
-25. fēngguāng → 风光
-26. mínshēng → 民生
-27. qiǎngjié → 抢劫
-28. pángdà → 庞大
-29. rùxuǎn → 入选
-30. fǎguī → 法规
-31. yánqī → 延期
-32. sīfǎ → 司法
-33. hǎiyù → 海域
-34. chūshì → 出示
-35. dǐng → 顶
-36. gōngzhòng → 公众
-37. qīngtíng → 蜻蜓
-38. huányuán → 还原
-39. zāoshòu → 遭受
-40. kōngqìwūrǎn → 空气污染
-41. àn → 岸
-42. lánhuā → 兰花
-43. shāchē → 刹车
-44. línlǐ → 邻里
-45. zhū → 株
-46. běntǔ → 本土
-47. shíyóu → 石油
-48. lùkuàng → 路况
-49. tànzhōnghé → 碳中和
-50. gōu → 沟
-51. kànzhòng → 看重
-52. jìnlái → 近来
-53. méiyǔ → 梅雨
-54. wéiqī → 为期
-55. dǐdá → 抵达
-56. dǎléi → 打雷
-57. gètǐ → 个体
-58. zhànshèng → 战胜
-59. ěrhuán → 耳环
-60. míngshèng → 名胜
-61. huǒchái → 火柴
-62. kǒngquè → 孔雀
-63. guān → 官
-64. tòu → 透
-65. Běiměizhōu → 北美洲
-66. shīzi → 狮子
-67. dùjiàcūn → 度假村
-68. pēnfā → 喷发
-69. tiáoyuē → 条约
-70. chǎngmiàn → 场面
-71. lèibié → 类别
-72. luòdì → 落地
-73. mínzhòng → 民众
-74. fēnglì → 风力
-75. hēi'àn → 黑暗
-76. hànzāi → 旱灾
-77. fān → 番
-78. jìfēng → 季风
-79. rìluò → 日落
-80. tiānzhēn → 天真
-81. fǎdìng → 法定
-82. shìbīng → 士兵
-83. chǎngjǐng → 场景
-84. shānmài → 山脉
-85. xiāomiè → 消灭
-86. jǐngxiàng → 景象
-87. kàndeqǐ → 看得起
-88. hǎi'àn → 海岸
-89. zhúlín → 竹林
-90. bèigào → 被告
-91. tōngdào → 通道
-92. zhuǎnjiāo → 转交
-93. zhòngdì → 种地
-94. dáfù → 答复
-95. yuǎnchéng → 远程
-96. chéngfá → 惩罚
-97. hútòng → 胡同
-98. lǎolínghuà → 老龄化
-99. tānwū → 贪污
-100. guānguāng → 观光
-101. wēnhé → 温和
-102. wànwù → 万物
-103. hǎibīn → 海滨
-104. ní → 泥
-105. cǎihóng → 彩虹
-106. yuánxiān → 原先
-107. Dàyángzhōu → 大洋洲
-108. jūwěihuì → 居委会
-109. xiāngzhèn → 乡镇
-110. tōngfēng → 通风
-111. dàilǐng → 带领
-112. gēbì → 戈壁
-113. jíduān → 极端
-114. chéngzhèn → 城镇
-115. bàofā → 爆发
-116. fǎguān → 法官
-117. Liánhéguó → 联合国
-118. bàofēngxuě → 暴风雪
-119. zhà → 炸
-120. shāyú → 鲨鱼
-121. yěwài → 野外
-122. xífu → 媳妇
-123. yīliú → 一流
-124. chénzhòng → 沉重
+1. hénéng → 核能
+2. tòu → 透
+3. hútòng → 胡同
+4. zhànzhēng → 战争
+5. Běiměizhōu → 北美洲
+6. biàndì → 遍地
+7. fángzhì → 防治
+8. jǔdòng → 举动
+9. guānfāng → 官方
+10. kōngqìwūrǎn → 空气污染
+11. màikèfēng → 麦克风
+12. jìfēng → 季风
+13. wēixiǎo → 微小
+14. dàshǐ → 大使
+15. jiā → 夹
+16. huán → 环
+17. gōng → 公
+18. sàn → 散
+19. dàhuǒr → 大伙儿
+20. lùmiàn → 路面
+21. bēibāokè → 背包客
+22. dàoqiè → 盗窃
+23. gōngzhòng → 公众
+24. jìlǜ → 纪律
+25. hónglào → 洪涝
+26. wéihù → 维护
+27. dāngxuǎn → 当选
+28. yínhé → 银河
+29. hùkǒu → 户口
+30. guójiāgōngyuán → 国家公园
+31. xiǎn → 险
+32. shuǐnéng → 水能
+33. rùjìng → 入境
+34. hòuniǎo → 候鸟
+35. qízǐ → 棋子
+36. shìbīng → 士兵
+37. zhàndòu → 战斗
+38. kǒngquè → 孔雀
+39. rìluò → 日落
+40. dìzhì → 地质
+41. chǔfá → 处罚
+42. dáfù → 答复
+43. nóngtián → 农田
+44. shāchē → 刹车
+45. méihuā → 梅花
+46. yānmò → 淹没
+47. jíwéi → 极为
+48. qīng → 清
+49. yuǎnchéng → 远程
+50. tiáolì → 条例
+51. fēngyǔ → 风雨
+52. Nánměizhōu → 南美洲
+53. gāoyuán → 高原
+54. cūnzhuāng → 村庄
+55. huápō → 滑坡
+56. méitàn → 煤炭
+57. zāinàn → 灾难
+58. jiāoshuǐ → 胶水
+59. dǎochē → 倒车
+60. lǐngshìguǎn → 领事馆
+61. zhùyuàn → 祝愿
+62. bàozhà → 爆炸
+63. Dàyángzhōu → 大洋洲
+64. jǐnggào → 警告
+65. shuǐkù → 水库
+66. hénjì → 痕迹
+67. rénshānrénhǎi → 人山人海
+68. shèjí → 涉及
+69. sīfǎ → 司法
+70. guān → 官
+71. léi → 雷
+72. chūshì → 出示
+73. rèmén → 热门
+74. xiāngzhèn → 乡镇
+75. zhuǎnjiāo → 转交
+76. sànfā → 散发
+77. lìfǎ → 立法
+78. mínshēng → 民生
+79. húdié → 蝴蝶
+80. zhēngyì → 争议
+81. tànzhōnghé → 碳中和
+82. ní → 泥
+83. chūjìng → 出境
+84. yōngjǐ → 拥挤
+85. yuánshǐ → 原始
+86. shàngshù → 上述
+87. zhàpiàn → 诈骗
+88. jǐng → 井
+89. dùjiàcūn → 度假村
+90. dàdì → 大地
+91. zàishēng → 再生
+92. yīliú → 一流
+93. shuǐliú → 水流
+94. zhì → 制
+95. gāofēng → 高峰
+96. wēnhé → 温和
+97. dàngtiān → 当天
+98. hǎibá → 海拔
+99. mótuōchē → 摩托车
+100. jiàngshuǐ → 降水
+101. jídì → 极地
+102. yìfānfēngshùn → 一帆风顺
+103. qínglǎng → 晴朗
+104. zhūbǎo → 珠宝
+105. yuǎnfāng → 远方
+106. jīdì → 基地
+107. bàofēngxuě → 暴风雪
+108. gōnglüè → 攻略
+109. lājīfēnlèi → 垃圾分类
+110. dā → 搭
+111. lǎolínghuà → 老龄化
+112. zhēngchǎo → 争吵
+113. jìnlái → 近来
+114. wù → 误
+115. guóbǎo → 国宝
+116. zhèngcè → 政策
+117. rùxuǎn → 入选
+118. juānzèng → 捐赠
+119. kězàishēng → 可再生
+120. ěrhuán → 耳环
+121. huòchē → 货车
+122. chǐ → 尺
+123. lìjiāoqiáo → 立交桥
+124. pínfù → 贫富
 125. tiānxià → 天下
-126. hénéng → 核能
-127. yílǜ → 一律
-128. lóngjuǎnfēng → 龙卷风
-129. diàoyú → 钓鱼
-130. zhènyǔ → 阵雨
-131. xīngkōng → 星空
-132. jǐngguān → 景观
-133. jiēqū → 街区
-134. sànfā → 散发
-135. shè → 社 / 射
-136. jiāojì → 交际
-137. fàngdà → 放大
-138. gōng → 公
-139. hūlüè → 忽略
-140. jíshì → 集市
-141. wù → 误
-142. xúnhuán → 循环
-143. jíwéi → 极为
-144. biānjiǎn → 边检
-145. jiā → 夹
-146. huāduǒ → 花朵
-147. zhēngyì → 争议
-148. xiāngděng → 相等
-149. táifēng → 台风
-150. hǎitān → 海滩
-151. nèiwài → 内外
-152. sōngshù → 松树
-153. yǎngqì → 氧气
-154. xióngmāo → 熊猫
-155. láng → 狼
-156. fùmiàn → 负面
-157. jiāowài → 郊外
-158. rèmén → 热门
-159. shāixuǎn → 筛选
-160. rèdài → 热带
-161. chūjìng → 出境
-162. liǎngjí → 两极
-163. sīlù → 思路
-164. shèjí → 涉及
-165. cháoxī → 潮汐
-166. rèxiàn → 热线
-167. kèchē → 客车
-168. xiànyú → 限于
-169. xiànfǎ → 宪法
-170. xiūfù → 修复
-171. lājīfēnlèi → 垃圾分类
-172. jiǎncháyuàn → 检察院
-173. rèdiǎn → 热点
-174. qiānxǐ → 迁徙
-175. pínfù → 贫富
-176. yǐnsī → 隐私
-177. yān → 淹
-178. lìfǎ → 立法
-179. chǎngguǎn → 场馆
-180. dàoqiè → 盗窃
-181. zāinàn → 灾难
-182. wēixiǎo → 微小
-183. dībǎo → 低保
-184. láilín → 来临
-185. hǎitún → 海豚
-186. wàibiǎo → 外表
-187. qīngchén → 清晨
-188. shā → 杀
-189. zhùyuàn → 祝愿
-190. jǐng → 井
-191. qízǐ → 棋子
-192. jiāoshuǐ → 胶水
-193. júxiàn → 局限
-194. hégǔ → 河谷
-195. dìzhì → 地质
-196. guānfāng → 官方
-197. hòuniǎo → 候鸟
-198. guówáng → 国王
-199. dàzhì → 大致
-200. hēi → 嘿
-201. jídì → 极地
-202. yáoyuǎn → 遥远
-203. jiàngyǔ → 降雨
-204. qīxiàn → 期限
-205. dòng → 栋
-206. wàikē → 外科
-207. huòchē → 货车
-208. dǎo → 岛
-209. wūshuǐ → 污水
-210. yánhǎi → 沿海
-211. lìwài → 例外
-212. zhēngduó → 争夺
-213. yínhé → 银河
-214. yuánlín → 园林
-215. dìfāng → 地方
-216. lún → 轮
-217. páichú → 排除
-218. gōng'ān → 公安
-219. dàfú → 大幅
-220. yuánshǐ → 原始
-221. chǐ → 尺
-222. liánjié → 廉洁
-223. bùduì → 部队
-224. chǎngdì → 场地
-225. guǎngkuò → 广阔
-226. huǒzāi → 火灾
-227. dù → 渡
-228. biàndì → 遍地
-229. hándài → 寒带
-230. huápō → 滑坡
-231. Nánměizhōu → 南美洲
-232. hónglǜdēng → 红绿灯
-233. jiùyuán → 救援
-234. jūnduì → 军队
-235. jīdì → 基地
-236. bàozhà → 爆炸
-237. lùchéng → 路程
-238. jūnyún → 均匀
-239. xīliú → 溪流
-240. mótuōchē → 摩托车
-241. nóngtián → 农田
-242. kuā → 夸
-243. hóngdà → 宏大
-244. zhàpiàn → 诈骗
-245. hǎinèiwài → 海内外
-246. qiáoliáng → 桥梁
-247. xiànxíng → 限行
-248. shuǐnéng → 水能
-249. lǚtú → 旅途
-250. ránliào → 燃料
-251. chángjǐnglù → 长颈鹿
-252. yěshēngdòngwù → 野生动物
-253. jiézhǐ → 截止
-254. hǎibá → 海拔
-255. gāoduān → 高端
-256. fēngyǔ → 风雨
-257. jìlǜ → 纪律
-258. guójiāgōngyuán → 国家公园
-259. rèshuǐqì → 热水器
-260. qúnzhòng → 群众
-261. tǎ → 塔
-262. gōngkāi → 公开
-263. huāshēng → 花生
-264. lǚchéng → 旅程
-265. méitàn → 煤炭
-266. tǔrǎng → 土壤
-267. fēisù → 飞速
-268. dāngchǎng → 当场
-269. cónglín → 丛林
-270. cǎoyuán → 草原
-271. lǐngshì → 领事
-272. shàngshù → 上述
-273. qīngchūn → 青春
-274. jīlì → 激励
-275. là → 落
-276. zhì → 制
-277. liǎng'àn → 两岸
-278. shuǐliú → 水流
-279. zhī → 枝
-280. shīdì → 湿地
-281. qínglǎng → 晴朗
-282. yǔqí → 与其
-283. shāndǐng → 山顶
-284. zhuō → 捉
-285. xiàn → 限
-286. mínyì → 民意
-287. fàn → 犯
-288. gāofēng → 高峰
-289. lǐngshìguǎn → 领事馆
-290. kèzhàn → 客栈
-291. fǔbài → 腐败
-292. bàolì → 暴力
-293. páiwū → 排污
-294. lùmiàn → 路面
-295. shùlì → 树立
-296. liútōng → 流通
-297. fángzhì → 防治
-298. měiguān → 美观
-299. dàngtiān → 当天
-300. guǎi → 拐
-301. zhuāngjia → 庄稼
-302. bàolù → 暴露
-303. mìjí → 密集
-304. zāihài → 灾害
-305. chǔfá → 处罚
-306. dā → 搭
-307. bǎohùqū → 保护区
-308. màikèfēng → 麦克风
-309. yuánběn → 原本
-310. chéngshìhuà → 城市化
-311. zuì → 罪
-312. wàijiè → 外界
-313. shānpō → 山坡
-314. zhūbǎo → 珠宝
-315. zhífǎ → 执法
-316. tuōpín → 脱贫
-317. shāngǔ → 山谷
-318. guòshí → 过时
-319. gōngmín → 公民
-320. sōu → 艘
-321. mièjué → 灭绝
-322. jǔdòng → 举动
-323. pō → 坡
-324. dūshì → 都市
-325. dàchén → 大臣
-326. hài → 害
-327. tànpáifàng → 碳排放
-328. dǎochē → 倒车
-329. jībài → 击败
-330. yuángào → 原告
-331. yěshēng → 野生
-332. bēibāokè → 背包客
-333. lìjiāoqiáo → 立交桥
-334. yùnchē → 晕车
-335. kězàishēng → 可再生
-336. zhàndòu → 战斗
-337. pū → 扑
-338. zhǎnxīn → 崭新
-339. zǔguó → 祖国
-340. fánzhí → 繁殖
-341. méihuā → 梅花
-342. rèyì → 热议
-343. yúzhèn → 余震
-344. wàilái → 外来
-345. zhìyú → 至于
-346. zhèngrén → 证人
-347. hùkǒu → 户口
-348. tián → 田
-349. hùjí → 户籍
-350. bànsuí → 伴随
-351. guóqíng → 国情
-352. Nánjízhōu → 南极洲
-353. jiùzāi → 救灾
-354. lín → 淋
-355. hónglào → 洪涝
-356. kuāzhāng → 夸张
-357. shàngjìn → 上进
-358. dāngxuǎn → 当选
-359. yízài → 一再
-360. bài → 败
-361. sǎ → 撒
-362. xiāochú → 消除
-363. jīngyú → 鲸鱼
-364. jǐnggào → 警告
-365. mǔ → 母
-366. dàdū → 大都
-367. zāiqū → 灾区
-368. hóngshuǐ → 洪水
-369. yìshí → 一时
-370. yěhǎo → 也好
-371. chèhuí → 撤回
-372. wēndài → 温带
-373. yuánliào → 原料
-374. yán → 严
-375. zhēnzhū → 珍珠
-376. yúmín → 渔民
-377. wàijiāo → 外交
-378. jùjí → 聚集
-379. dàshǐ → 大使
-380. mùmín → 牧民
-381. jiànzhùwù → 建筑物
-382. jiāotán → 交谈
-383. páimíng → 排名
-384. méi → 煤
-385. juānzèng → 捐赠
-386. yuáncáiliào → 原材料
-387. zhòngsuǒzhōuzhī → 众所周知
-388. jiùzhù → 救助
-389. dìyù → 地域
-390. tiāncái → 天才
-391. bīng → 兵
-392. shuǐkù → 水库
-393. guīhuán → 归还
-394. guóqí → 国旗
-395. wéihù → 维护
-396. yuǎnfāng → 远方
-397. zhèngmiàn → 正面
-398. hénjì → 痕迹
-399. qìtǐ → 气体
-400. qīxīdì → 栖息地
-401. shàngtái → 上台
-402. sāi → 塞
-403. zāi → 灾
-404. gōngyuán → 公元
-405. zhànzhēng → 战争
-406. guógē → 国歌
-407. léi → 雷
-408. fúpín → 扶贫
-409. fēnsàn → 分散
-410. shāchén → 沙尘
-411. qiánjǐng → 前景
-412. jīdòngchē → 机动车
-413. zàishēng → 再生
-414. shāqiū → 沙丘
-415. tiáolì → 条例
-416. tiānrán → 天然
-417. yānmò → 淹没
-418. gāoyuán → 高原
-419. yìcháng → 异常
-420. hǎimiàn → 海面
-421. shǐjìn → 使劲
-422. guóbǎo → 国宝
-423. chángwēn → 常温
-424. guānshǎng → 观赏
-425. hépíng → 和平
-426. qìzhì → 气质
-427. jiāngjūn → 将军
-428. héhuā → 荷花
-429. zhīchēng → 支撑
-430. fǎnkuì → 反馈
-431. fùgài → 覆盖
-432. tōngguān → 通关
-433. wǔqì → 武器
-434. shèbǎo → 社保
-435. guòhòu → 过后
-436. xiāngshuǐ → 香水
-437. jūnrén → 军人
-438. yībǎo → 医保
-439. shòuzāi → 受灾
-440. qīng → 清
-441. xiǎn → 险
-442. kòngdì → 空地
-443. guǎiwān → 拐弯
-444. shèjī → 射击
-445. sǎn → 散
-446. yánrè → 炎热
-447. chūyóu → 出游
-448. dàdì → 大地
-449. shēngdiào → 声调
-450. chuánzhī → 船只
-451. fēngnéng → 风能
-452. dàhuǒr → 大伙儿
-453. rùjìng → 入境
-454. yídài → 一带
-455. gānhàn → 干旱
-456. yìfānfēngshùn → 一帆风顺
-457. shè → 社 / 射
-458. huán → 环
-459. mào → 冒
-460. cūnzhuāng → 村庄
-461. dìxíng → 地形
-462. shuǐmiàn → 水面
-463. wēnróu → 温柔
-464. rénshānrénhǎi → 人山人海
-465. xuǎnbá → 选拔
-466. cǎixiá → 彩霞
-467. gōngzhèng → 公正
+126. jīdòngchē → 机动车
+127. hǎinèiwài → 海内外
+128. xiāomiè → 消灭
+129. cǎoyuán → 草原
+130. yánqī → 延期
+131. chéngzhèn → 城镇
+132. yìshí → 一时
+133. yuángào → 原告
+134. qiǎngjié → 抢劫
+135. shāqiū → 沙丘
+136. xióngmāo → 熊猫
+137. mínyì → 民意
+138. zìjià → 自驾
+139. zhèngrén → 证人
+140. hūlüè → 忽略
+141. mùmín → 牧民
+142. huányuán → 还原
+143. yǔqí → 与其
+144. bèigào → 被告
+145. bàolù → 暴露
+146. shā → 杀
+147. hónglǜdēng → 红绿灯
+148. fǎdìng → 法定
+149. júhuā → 菊花
+150. xiāochú → 消除
+151. fàn → 犯
+152. bànsuí → 伴随
+153. hóngshuǐ → 洪水
+154. tiāncái → 天才
+155. hǎiyù → 海域
+156. guòhòu → 过后
+157. zuì → 罪
+158. fǎguī → 法规
+159. chūrùjìng → 出入境
+160. shàngjìn → 上进
+161. méi → 煤
+162. dǐng → 顶
+163. biānjiǎn → 边检
+164. hēi'àn → 黑暗
+165. dǎo → 岛
+166. shānmài → 山脉
+167. yuáncáiliào → 原材料
+168. dǐdá → 抵达
+169. shǐjìn → 使劲
+170. guǎiwān → 拐弯
+171. xiāofáng → 消防
+172. Liánhéguó → 联合国
+173. cháoxī → 潮汐
+174. lùchéng → 路程
+175. lóngjuǎnfēng → 龙卷风
+176. jíduān → 极端
+177. cǎihóng → 彩虹
+178. tèdì → 特地
+179. zhèngmiàn → 正面
+180. fǔbài → 腐败
+181. guóqíng → 国情
+182. fánzhí → 繁殖
+183. Nánjízhōu → 南极洲
+184. gēbì → 戈壁
+185. tōngguān → 通关
+186. mǔ → 母
+187. běijí → 北极
+188. gōngyuán → 公元
+189. fēngguāng → 风光
+190. hǎibīn → 海滨
+191. jiēqū → 街区
+192. gāoduān → 高端
+193. jiāowài → 郊外
+194. huǒchái → 火柴
+195. zhúlín → 竹林
+196. dù → 渡
+197. guòshí → 过时
+198. qiānxǐ → 迁徙
+199. dìyù → 地域
+200. bài → 败
+201. gètǐ → 个体
+202. gōngkāi → 公开
+203. mínzhòng → 民众
+204. hēi → 嘿
+205. wēndài → 温带
+206. xīngkōng → 星空
+207. lúnchuán → 轮船
+208. dàfú → 大幅
+209. lín → 淋
+210. shēngdiào → 声调
+211. lǚchéng → 旅程
+212. hǎi'àn → 海岸
+213. fēnsàn → 分散
+214. lùkuàng → 路况
+215. hándài → 寒带
+216. sōu → 艘
+217. yǎngqì → 氧气
+218. yílǜ → 一律
+219. guānshǎng → 观赏
+220. xuǎnbá → 选拔
+221. àn → 岸
+222. wéiqī → 为期
+223. dàdū → 大都
+224. zǔguó → 祖国
+225. huǒzāi → 火灾
+226. jiùzāi → 救灾
+227. yuēshù → 约束
+228. jiǎncháyuàn → 检察院
+229. bīng → 兵
+230. jūnyún → 均匀
+231. liǎng'àn → 两岸
+232. chūyóu → 出游
+233. zāiqū → 灾区
+234. chéngfá → 惩罚
+235. xiédài → 携带
+236. sōngshù → 松树
+237. wàikē → 外科
+238. hài → 害
+239. diàoyú → 钓鱼
+240. běntǔ → 本土
+241. yěwài → 野外
+242. yídài → 一带
+243. dāngchǎng → 当场
+244. kànzhòng → 看重
+245. sīlù → 思路
+246. yān → 淹
+247. guógē → 国歌
+248. rèyì → 热议
+249. gōngzhèng → 公正
+250. gōngmín → 公民
+251. shèbǎo → 社保
+252. qīngchūn → 青春
+253. wēnróu → 温柔
+254. zhuāngjia → 庄稼
+255. yībǎo → 医保
+256. yúmín → 渔民
+257. wàijiāo → 外交
+258. yánhǎi → 沿海
+259. jūnrén → 军人
+260. jiùzhù → 救助
+261. nèiwài → 内外
+262. fǎnkuì → 反馈
+263. guówáng → 国王
+264. qúnzhòng → 群众
+265. yízài → 一再
+266. fān → 番
+267. jūwěihuì → 居委会
+268. zhènyǔ → 阵雨
+269. guīhuán → 归还
+270. qìzhì → 气质
+271. shè → 社 / 射
+272. mìjí → 密集
+273. hépíng → 和平
+274. lèibié → 类别
+275. fàngdà → 放大
+276. hóngdà → 宏大
+277. sǎn → 散
+278. qīngtíng → 蜻蜓
+279. shāndǐng → 山顶
+280. yuánběn → 原本
+281. xiāngshuǐ → 香水
+282. shòuzāi → 受灾
+283. lǚtú → 旅途
+284. shèjī → 射击
+285. yěshēng → 野生
+286. láilín → 来临
+287. bǎohùqū → 保护区
+288. guóqí → 国旗
+289. dǎléi → 打雷
+290. gōu → 沟
+291. xiànxíng → 限行
+292. wǔqì → 武器
+293. xiàn → 限
+294. hégǔ → 河谷
+295. yùnchē → 晕车
+296. shāngǔ → 山谷
+297. zhífǎ → 执法
+298. zāi → 灾
+299. sāi → 塞
+300. rèdiǎn → 热点
+301. chǎngdì → 场地
+302. rèshuǐqì → 热水器
+303. pángdà → 庞大
+304. rèdài → 热带
+305. dòng → 栋
+306. páichú → 排除
+307. zāoshòu → 遭受
+308. chuánzhī → 船只
+309. jiézhǐ → 截止
+310. chǎngguǎn → 场馆
+311. shāixuǎn → 筛选
+312. wàilái → 外来
+313. qiánjǐng → 前景
+314. tānwū → 贪污
+315. sǎ → 撒
+316. kuā → 夸
+317. tiáoyuē → 条约
+318. qīngchén → 清晨
+319. jǐngguān → 景观
+320. xīliú → 溪流
+321. yuánxiān → 原先
+322. liǎngjí → 两极
+323. míngshèng → 名胜
+324. rèxiàn → 热线
+325. bàolì → 暴力
+326. qìtǐ → 气体
+327. cǎixiá → 彩霞
+328. shuǐmiàn → 水面
+329. fùmiàn → 负面
+330. gǎngkǒu → 港口
+331. méiyǔ → 梅雨
+332. tiānránqì → 天然气
+333. línlǐ → 邻里
+334. xúnhuán → 循环
+335. shānpō → 山坡
+336. bùduì → 部队
+337. rìchū → 日出
+338. là → 落
+339. kèzhàn → 客栈
+340. lǐngshì → 领事
+341. hǎitún → 海豚
+342. liútōng → 流通
+343. dàchén → 大臣
+344. zhī → 枝
+345. fǎguān → 法官
+346. yáoyuǎn → 遥远
+347. cónglín → 丛林
+348. zhǎnxīn → 崭新
+349. zhòngsuǒzhōuzhī → 众所周知
+350. huāshēng → 花生
+351. gānhàn → 干旱
+352. fēisù → 飞速
+353. zhòngdì → 种地
+354. guǎngkuò → 广阔
+355. jiàngyǔ → 降雨
+356. xiūfù → 修复
+357. yán → 严
+358. shīdì → 湿地
+359. zhìyú → 至于
+360. chǎngjǐng → 场景
+361. táifēng → 台风
+362. mào → 冒
+363. yúzhèn → 余震
+364. huāduǒ → 花朵
+365. zhīchēng → 支撑
+366. zhēngduó → 争夺
+367. shíyóu → 石油
+368. zāihài → 灾害
+369. jībài → 击败
+370. fēnglì → 风力
+371. fúpín → 扶贫
+372. tuōpín → 脱贫
+373. dàilǐng → 带领
+374. chǎngmiàn → 场面
+375. zhuō → 捉
+376. shāchén → 沙尘
+377. yěhǎo → 也好
+378. mièjué → 灭绝
+379. chénzhòng → 沉重
+380. dāngchū → 当初
+381. jǐngxiàng → 景象
+382. kèchē → 客车
+383. tànpáifàng → 碳排放
+384. jīlì → 激励
+385. jiāojì → 交际
+386. guǎi → 拐
+387. dìxíng → 地形
+388. piànzi → 骗子
+389. pū → 扑
+390. liánjié → 廉洁
+391. jiùyuán → 救援
+392. dībǎo → 低保
+393. lánhuā → 兰花
+394. diē → 跌顶
+395. shāyú → 鲨鱼
+396. chángjǐnglù → 长颈鹿
+397. tōngfēng → 通风
+398. qīxiàn → 期限
+399. xífu → 媳妇
+400. lìwài → 例外
+401. hànzāi → 旱灾
+402. zhēnzhū → 珍珠
+403. guānguāng → 观光
+404. chángwēn → 常温
+405. shùlì → 树立
+406. tiānzhēn → 天真
+407. páimíng → 排名
+408. yuánlín → 园林
+409. zhànshèng → 战胜
+410. lún → 轮
+411. gōng'ān → 公安
+412. tōngdào → 通道
+413. tǔrǎng → 土壤
+414. páiwū → 排污
+415. wàijiè → 外界
+416. hǎimiàn → 海面
+417. měiguān → 美观
+418. jūnduì → 军队
+419. jīngyú → 鲸鱼
+420. wànwù → 万物
+421. bàofā → 爆发
+422. jiāngjūn → 将军
+423. jíshì → 集市
+424. fēngnéng → 风能
+425. xiànfǎ → 宪法
+426. jiāotán → 交谈
+427. láng → 狼
+428. shàngtái → 上台
+429. ránliào → 燃料
+430. tǎ → 塔
+431. dàzhì → 大致
+432. héhuā → 荷花
+433. xiànyú → 限于
+434. hǎitān → 海滩
+435. tián → 田
+436. pō → 坡
+437. wàibiǎo → 外表
+438. shè → 社 / 射
+439. tiānrán → 天然
+440. pēnfā → 喷发
+441. kòngdì → 空地
+442. chéngshìhuà → 城市化
+443. yánrè → 炎热
+444. qiáoliáng → 桥梁
+445. shīzi → 狮子
+446. júxiàn → 局限
+447. yǐnsī → 隐私
+448. yěshēngdòngwù → 野生动物
+449. chèhuí → 撤回
+450. qīxīdì → 栖息地
+451. xiāngděng → 相等
+452. kuāzhāng → 夸张
+453. jiànzhùwù → 建筑物
+454. jùjí → 聚集
+455. yuánliào → 原料
+456. wūshuǐ → 污水
+457. fùgài → 覆盖
+458. yízhèn → 一阵
+459. dūshì → 都市
+460. dìfāng → 地方
+461. yìcháng → 异常
+462. kàndeqǐ → 看得起
+463. zhà → 炸
+464. shānfēng → 山峰
+465. zhū → 株
+466. hùjí → 户籍
+467. luòdì → 落地
 
 ## Bài 4. Viết nghĩa tiếng Việt của các từ sau.
 
-1. 外表 (wàibiǎo) → Bề ngoài, vẻ ngoài
-2. 轮船 (lúnchuán) → Tàu thủy
-3. 消除 (xiāochú) → Loại bỏ, xoá bỏ, tiêu trừ
-4. 野生 (yěshēng) → Hoang dã, mọc hoang, sống hoang
-5. 山坡 (shānpō) → Sườn núi, sườn đồi
-6. 爆炸 (bàozhà) → Nổ, phát nổ
-7. 公正 (gōngzhèng) → Công bằng, chính trực
-8. 嘿 (hēi) → Này, ê (dùng để gọi, gây chú ý)
-9. 交谈 (jiāotán) → Trò chuyện, trao đổi
-10. 货车 (huòchē) → Xe tải, xe chở hàng
-11. 降水 (jiàngshuǐ) → lượng mưa
-12. 海岸 (hǎi'àn) → Bờ biển
-13. 国情 (guóqíng) → Tình hình đất nước, đặc điểm riêng của một quốc gia
-14. 场馆 (chǎngguǎn) → Nhà thi đấu, sân vận động
-15. 通关 (tōngguān) → thông quan
-16. 观赏 (guānshǎng) → Ngắm, thưởng ngoạn, thưởng thức
-17. 温带 (wēndài) → ôn đới
-18. 飞速 (fēisù) → Cực nhanh, nhanh chóng
-19. 携带 (xiédài) → Mang theo, đem theo
-20. 众所周知 (zhòngsuǒzhōuzhī) → Ai ai cũng biết, như mọi người đều biết
-21. 远程 (yuǎnchéng) → Từ xa, đường dài, tầm xa
-22. 官方 (guānfāng) → Chính quyền, phía chính phủ; chính thức
-23. 远方 (yuǎnfāng) → Phương xa, nơi xa
-24. 喷发 (pēnfā) → phun trào
-25. 胡同 (hútòng) → ngõ nhỏ (Bắc Kinh)
-26. 看重 (kànzhòng) → Coi trọng, xem trọng
-27. 忽略 (hūlüè) → Bỏ qua, xem nhẹ, lơ là
-28. 火灾 (huǒzāi) → Hỏa hoạn, vụ cháy
-29. 泥 (ní) → Bùn, đất sét; thứ nghiền nhuyễn (土豆泥)
-30. 立法 (lìfǎ) → lập pháp
-31. 透 (tòu) → Thấm qua, xuyên qua; tiết lộ; Thấu đáo, triệt để; ướt sũng
-32. 一流 (yīliú) → Hạng nhất, hàng đầu
-33. 本土 (běntǔ) → Bản địa, trong nước, địa phương
-34. 自驾 (zìjià) → tự lái xe
-35. 城镇 (chéngzhèn) → Thị trấn, thành thị và thị trấn
-36. 银河 (yínhé) → dải ngân hà
-37. 珠宝 (zhūbǎo) → Châu báu, đồ trang sức
-38. 维护 (wéihù) → Bảo vệ, giữ gìn; bảo trì
-39. 热议 (rèyì) → Bàn luận sôi nổi, tranh luận sôi nổi
-40. 海内外 (hǎinèiwài) → Trong và ngoài nước
-41. 被告 (bèigào) → bị cáo
-42. 天然气 (tiānránqì) → Khí thiên nhiên, khí đốt
-43. 野外 (yěwài) → Dã ngoại, vùng ngoại ô, ngoài trời
-44. 耳环 (ěrhuán) → Hoa tai, bông tai
-45. 滑坡 (huápō) → sạt lở đất
-46. 限 (xiàn) → Hạn chế, giới hạn
-47. 法官 (fǎguān) → Thẩm phán, quan tòa
-48. 栋 (dòng) → Tòa, căn, ngôi (dùng cho nhà, tòa nhà)
-49. 防治 (fángzhì) → Phòng và chữa trị
-50. 领事馆 (lǐngshìguǎn) → lãnh sự quán
-51. 水流 (shuǐliú) → Dòng nước, dòng chảy
-52. 外来 (wàilái) → Từ bên ngoài, ngoại lai, nước ngoài
-53. 原材料 (yuáncáiliào) → Nguyên vật liệu
-54. 个体 (gètǐ) → Cá thể, cá nhân; hộ kinh doanh cá thể
-55. 大地 (dàdì) → Mặt đất, đất mẹ
-56. 上台 (shàngtái) → Lên sân khấu; lên nắm quyền
-57. 地域 (dìyù) → Khu vực, vùng
-58. 原始 (yuánshǐ) → Nguyên thuỷ, ban đầu; gốc (tài liệu)
-59. 干旱 (gānhàn) → Khô hạn, hạn hán
-60. 延期 (yánqī) → Hoãn lại, dời ngày; gia hạn
-61. 北极 (běijí) → Bắc Cực
-62. 清晨 (qīngchén) → Sáng sớm, tinh mơ
-63. 种地 (zhòngdì) → Làm ruộng, trồng trọt
-64. 当初 (dāngchū) → Ban đầu, lúc đầu, hồi đó
-65. 分散 (fēnsàn) → Phân tán, rải rác; Phân tán, làm tản ra
-66. 园林 (yuánlín) → Vườn cảnh, lâm viên, công viên
-67. 雷 (léi) → Sấm, sét; mìn (地雷)
-68. 沙丘 (shāqiū) → cồn cát
-69. 立交桥 (lìjiāoqiáo) → cầu vượt
-70. 骗子 (piànzi) → Kẻ lừa đảo, tên lừa bịp
-71. 塔 (tǎ) → Tháp
-72. 污水 (wūshuǐ) → Nước thải, nước bẩn
-73. 花生 (huāshēng) → Lạc, đậu phộng
-74. 救援 (jiùyuán) → Cứu viện, cứu hộ
-75. 海面 (hǎimiàn) → Mặt biển
-76. 名胜 (míngshèng) → Danh lam thắng cảnh
-77. 捉 (zhuō) → Bắt, tóm
-78. 煤 (méi) → Than đá
-79. 鲸鱼 (jīngyú) → cá voi
-80. 青春 (qīngchūn) → Tuổi xuân, tuổi trẻ, thanh xuân
-81. 大致 (dàzhì) → Đại khái, sơ lược; Đại thể, khoảng chừng
-82. 枝 (zhī) → Cành cây; Cây, cành (dùng cho vật dài như bút, hoa)
-83. 沉重 (chénzhòng) → Nặng nề, nặng trĩu; nghiêm trọng
-84. 国家公园 (guójiāgōngyuán) → vườn quốc gia
-85. 燃料 (ránliào) → Nhiên liệu
-86. 刹车 (shāchē) → Phanh, hãm phanh; dừng lại; Phanh, cái phanh
-87. 军队 (jūnduì) → Quân đội
-88. 为期 (wéiqī) → Kéo dài trong (thời hạn), có thời hạn
-89. 淋 (lín) → Dội, tưới; dầm (mưa), ướt
-90. 暴风雪 (bàofēngxuě) → bão tuyết
-91. 海滨 (hǎibīn) → bờ biển
-92. 景象 (jǐngxiàng) → Cảnh tượng, quang cảnh
-93. 盗窃 (dàoqiè) → trộm cắp
-94. 转交 (zhuǎnjiāo) → Chuyển giao, chuyển hộ
-95. 路程 (lùchéng) → Lộ trình, quãng đường
-96. 碳排放 (tànpáifàng) → khí thải carbon
-97. 误 (wù) → Lỡ, làm lỡ; làm hại; nhầm, sai
-98. 郊外 (jiāowài) → Ngoại ô, vùng ngoại thành
-99. 散发 (sànfā) → Tỏa ra, phát ra; phân phát
-100. 思路 (sīlù) → Mạch suy nghĩ, hướng suy nghĩ
-101. 修复 (xiūfù) → Khôi phục, tu sửa, phục hồi
-102. 限行 (xiànxíng) → hạn chế phương tiện
-103. 捐赠 (juānzèng) → Quyên tặng, hiến tặng
-104. 坡 (pō) → Dốc, sườn dốc; Nghiêng, dốc
-105. 棋子 (qízǐ) → Quân cờ; con cờ (người bị lợi dụng)
-106. 天下 (tiānxià) → Thiên hạ, cả thế giới
-107. 限于 (xiànyú) → Giới hạn ở, chỉ trong phạm vi
-108. 保护区 (bǎohùqū) → khu bảo tồn
-109. 麦克风 (màikèfēng) → Micro
-110. 乡镇 (xiāngzhèn) → xã, thị trấn
-111. 拐弯 (guǎiwān) → Rẽ, quẹo, ngoặt
-112. 旅程 (lǚchéng) → Hành trình, chuyến đi
-113. 气体 (qìtǐ) → Chất khí, thể khí
-114. 山峰 (shānfēng) → Ngọn núi, đỉnh núi
-115. 当天 (dàngtiān) → Ngay hôm đó, cùng ngày
-116. 公安 (gōng'ān) → Công an
-117. 爆发 (bàofā) → Bùng nổ, bộc phát
-118. 一时 (yìshí) → Một thời, nhất thời, một lúc; Tạm thời, nhất thời
-119. 空地 (kòngdì) → Đất trống, bãi đất trống, khoảng trống
-120. 彩虹 (cǎihóng) → Cầu vồng
-121. 长颈鹿 (chángjǐnglù) → hươu cao cổ
-122. 晕车 (yùnchē) → Say xe
-123. 渔民 (yúmín) → ngư dân
-124. 司法 (sīfǎ) → tư pháp
-125. 天才 (tiāncái) → Thiên tài, tài năng
-126. 诈骗 (zhàpiàn) → lừa đảo
-127. 庞大 (pángdà) → Khổng lồ, đồ sộ, to lớn
-128. 贫富 (pínfù) → giàu nghèo
-129. 也好 (yěhǎo) → Cũng được, cũng tốt; (lặp lại) dù... hay..., bất kể
-130. 外科 (wàikē) → Khoa ngoại, ngoại khoa
-131. 阵雨 (zhènyǔ) → Mưa rào
-132. 地形 (dìxíng) → Địa hình
-133. 海域 (hǎiyù) → Vùng biển, hải phận
-134. 兰花 (lánhuā) → Hoa lan
-135. 将军 (jiāngjūn) → Tướng quân, vị tướng
-136. 通道 (tōngdào) → Lối đi, đường thông; kênh (thông tin)
-137. 交际 (jiāojì) → Giao tiếp, giao thiệp
-138. 大伙儿 (dàhuǒr) → Mọi người, cả bọn
-139. 荷花 (héhuā) → hoa sen
-140. 带领 (dàilǐng) → Dẫn dắt, dẫn đầu
-141. 负面 (fùmiàn) → Tiêu cực, mặt trái
-142. 温柔 (wēnróu) → Dịu dàng, hiền dịu
-143. 处罚 (chǔfá) → Xử phạt, trừng phạt
-144. 公 (gōng) → Công, chung (thuộc về công cộng); công bằng; (con vật) đực
-145. 户口 (hùkǒu) → hộ khẩu
-146. 抢劫 (qiǎngjié) → cướp
-147. 热水器 (rèshuǐqì) → Bình nóng lạnh, máy nước nóng
-148. 政策 (zhèngcè) → Chính sách
-149. 大洋洲 (Dàyángzhōu) → Châu Đại Dương
-150. 民生 (mínshēng) → đời sống nhân dân
-151. 部队 (bùduì) → Bộ đội, quân đội
-152. 当场 (dāngchǎng) → Ngay tại chỗ, tại trận
-153. 场地 (chǎngdì) → Địa điểm, sân bãi
-154. 均匀 (jūnyún) → Đều đặn, đồng đều, cân đối
-155. 南极洲 (Nánjízhōu) → Châu Nam Cực
-156. 原料 (yuánliào) → Nguyên liệu
-157. 灾难 (zāinàn) → Tai nạn, thảm hoạ
-158. 客车 (kèchē) → Xe khách; tàu khách
-159. 灾 (zāi) → Tai hoạ, thiên tai
-160. 轮 (lún) → Bánh xe; tàu thủy; Lần lượt, thay phiên; Vòng, lượt; vầng (mặt trời, mặt trăng)
-161. 跌顶 (diē) → Ngã, té; (giá) giảm, sụt Đỉnh, chóp; Đội (trên đầu); chống, đỡ
-162. 洪涝 (hónglào) → lũ lụt
-163. 暴露 (bàolù) → Bộc lộ, phơi bày, để lộ
-164. 相等 (xiāngděng) → Bằng nhau, tương đương
-165. 田 (tián) → Ruộng, đồng ruộng
-166. 村庄 (cūnzhuāng) → Thôn làng, làng mạc
-167. 争夺 (zhēngduó) → Tranh giành, giành giật
-168. 例外 (lìwài) → Ngoại lệ, khác với lệ thường; Trường hợp ngoại lệ
-169. 路面 (lùmiàn) → Mặt đường
-170. 扑 (pū) → Lao tới, vồ, nhào tới; dốc sức; vỗ (cánh); thoa, phủ (phấn)
-171. 沿海 (yánhǎi) → Ven biển, vùng duyên hải
-172. 公开 (gōngkāi) → Công khai; Công bố, công khai
-173. 贪污 (tānwū) → tham ô
-174. 石油 (shíyóu) → Dầu mỏ
-175. 高原 (gāoyuán) → Cao nguyên
-176. 举动 (jǔdòng) → Cử động, hành động, cử chỉ
-177. 山谷 (shāngǔ) → thung lũng
-178. 夸张 (kuāzhāng) → Khoa trương, phóng đại, cường điệu
-179. 摩托车 (mótuōchē) → Xe máy, xe mô tô
-180. 两极 (liǎngjí) → Hai cực; hai đầu (đối lập)
-181. 社保 (shèbǎo) → bảo hiểm xã hội
-182. 度假村 (dùjiàcūn) → khu nghỉ dưỡng
-183. 制 (zhì) → Chế tạo, làm ra; khống chế, hạn chế
-184. 拥挤 (yōngjǐ) → Chen chúc, xô đẩy; Đông đúc, chật chội
-185. 顶 (dǐng) → Đỉnh, chóp; Đội (trên đầu); chống, đỡ; thay thế; cãi lại; Cái, chiếc (dùng cho mũ, màn, kiệu)
-186. 风能 (fēngnéng) → năng lượng gió
-187. 聚集 (jùjí) → Tập trung, tụ tập
-188. 港口 (gǎngkǒu) → Cảng, bến cảng
-189. 战胜 (zhànshèng) → Chiến thắng, đánh bại, vượt qua
-190. 农田 (nóngtián) → Ruộng đồng, đất canh tác
-191. 狮子 (shīzi) → Sư tử
-192. 截止 (jiézhǐ) → Kết thúc, hết hạn
-193. 拐 (guǎi) → Rẽ, quẹo; lừa gạt, bắt cóc
-194. 祖国 (zǔguó) → Tổ quốc
-195. 人山人海 (rénshānrénhǎi) → Biển người, đông nghịt người
-196. 过后 (guòhòu) → Sau đó, về sau
-197. 土壤 (tǔrǎng) → Đất, thổ nhưỡng
-198. 医保 (yībǎo) → bảo hiểm y tế
-199. 覆盖 (fùgài) → Bao phủ, che phủ
-200. 灭绝 (mièjué) → tuyệt chủng
-201. 争议 (zhēngyì) → Tranh cãi, tranh chấp
-202. 背包客 (bēibāokè) → khách du lịch bụi
-203. 场景 (chǎngjǐng) → Cảnh, cảnh tượng; bối cảnh
-204. 倒车 (dǎochē) → Đổi xe, chuyển xe
-205. 一再 (yízài) → Nhiều lần, hết lần này đến lần khác
-206. 大幅 (dàfú) → Mạnh, đáng kể, với biên độ lớn
-207. 出入境 (chūrùjìng) → xuất nhập cảnh
-208. 广阔 (guǎngkuò) → Rộng lớn, bao la
-209. 万物 (wànwù) → Vạn vật
-210. 北美洲 (Běiměizhōu) → Bắc Mỹ
-211. 救灾 (jiùzāi) → Cứu trợ thiên tai
-212. 岸 (àn) → Bờ (sông, biển)
-213. 搭 (dā) → Dựng, bắc; đáp, đi (xe, tàu); phối hợp, kết hợp
-214. 丛林 (cónglín) → rừng rậm
-215. 一带 (yídài) → Vùng, khu vực, dải (quanh đó)
-216. 花朵 (huāduǒ) → Bông hoa, đóa hoa
-217. 海豚 (hǎitún) → cá heo
-218. 基地 (jīdì) → Căn cứ, cơ sở
-219. 廉洁 (liánjié) → liêm khiết
-220. 灾害 (zāihài) → Thiên tai, tai hoạ
-221. 水能 (shuǐnéng) → thủy năng
-222. 邻里 (línlǐ) → hàng xóm láng giềng
-223. 领事 (lǐngshì) → lãnh sự
-224. 狼 (láng) → Sói, chó sói
-225. 溪流 (xīliú) → suối
-226. 南美洲 (Nánměizhōu) → Nam Mỹ, châu Nam Mỹ
-227. 法规 (fǎguī) → Pháp quy, luật lệ
-228. 地方 (dìfāng) → Địa phương
-229. 宪法 (xiànfǎ) → hiến pháp
-230. 环 (huán) → Vòng, khâu, mắt xích; Vòng, điểm (bắn cung, bắn súng); Bao quanh, vây quanh
-231. 空气污染 (kōngqìwūrǎn) → ô nhiễm không khí
-232. 出境 (chūjìng) → Xuất cảnh, ra nước ngoài
-233. 牧民 (mùmín) → dân chăn nuôi
-234. 公众 (gōngzhòng) → Công chúng
-235. 腐败 (fǔbài) → tham nhũng, thối nát
-236. 抵达 (dǐdá) → Đến nơi, tới
-237. 撤回 (chèhuí) → Rút về, thu hồi
-238. 尺 (chǐ) → Thước (Trung Quốc, bằng 1/3 mét); Cái thước
-239. 街区 (jiēqū) → khu phố
-240. 兵 (bīng) → Binh lính, quân đội
-241. 原先 (yuánxiān) → Ban đầu, trước kia, lúc trước
-242. 一律 (yílǜ) → Nhất loạt, đều, không có ngoại lệ
-243. 答复 (dáfù) → Trả lời, hồi đáp
-244. 松树 (sōngshù) → cây thông
-245. 炎热 (yánrè) → Nóng bức, nóng nực
-246. 风光 (fēngguāng) → Phong cảnh, cảnh sắc; vẻ vang, nở mày nở mặt
-247. 通风 (tōngfēng) → Thông gió, thoáng khí; tiết lộ tin tức
-248. 争吵 (zhēngchǎo) → Cãi nhau, tranh cãi
-249. 栖息地 (qīxīdì) → môi trường sống
-250. 声调 (shēngdiào) → Thanh điệu; giọng điệu
-251. 再生 (zàishēng) → Tái sinh, tái tạo; tái chế
-252. 艘 (sōu) → Chiếc (dùng cho tàu thuyền)
-253. 香水 (xiāngshuǐ) → Nước hoa
-254. 地质 (dìzhì) → Địa chất
-255. 落地 (luòdì) → Rơi xuống đất, chạm đất; (máy bay) hạ cánh; (kế hoạch) được triển khai thực tế
-256. 梅花 (méihuā) → Hoa mai (hoa mơ); chất nhép (bài tây)
-257. 温和 (wēnhé) → Ôn hòa, hiền hòa; ấm áp, dễ chịu
-258. 法定 (fǎdìng) → Theo luật định, hợp pháp
-259. 水面 (shuǐmiàn) → Mặt nước
-260. 湿地 (shīdì) → đất ngập nước
-261. 老龄化 (lǎolínghuà) → già hóa dân số
-262. 鲨鱼 (shāyú) → Cá mập
-263. 特地 (tèdì) → Đặc biệt, cất công, chuyên để
-264. 碳中和 (tànzhōnghé) → trung hòa carbon
-265. 官 (guān) → Quan, quan chức
-266. 热门 (rèmén) → Thịnh hành, ăn khách, được ưa chuộng
-267. 公民 (gōngmín) → Công dân
-268. 城市化 (chéngshìhuà) → đô thị hóa
-269. 脱贫 (tuōpín) → thoát nghèo
-270. 井 (jǐng) → Giếng
-271. 痕迹 (hénjì) → Dấu vết, vết tích
-272. 极为 (jíwéi) → Cực kỳ, hết sức
-273. 河谷 (hégǔ) → thung lũng sông
-274. 条例 (tiáolì) → điều lệ
-275. 高端 (gāoduān) → Cao cấp, hạng sang; Phân khúc cao cấp
-276. 美观 (měiguān) → Đẹp mắt, mỹ quan
-277. 梅雨 (méiyǔ) → mưa ngâu
-278. 煤炭 (méitàn) → than đá
-279. 局限 (júxiàn) → Hạn chế, giới hạn, bó hẹp
-280. 渡 (dù) → Qua, vượt qua (sông); trải qua
-281. 高峰 (gāofēng) → Đỉnh cao, cao điểm
-282. 入选 (rùxuǎn) → Trúng tuyển, được chọn vào
+1. 火灾 (huǒzāi) → Hỏa hoạn, vụ cháy
+2. 消灭 (xiāomiè) → Tiêu diệt, diệt trừ
+3. 彩霞 (cǎixiá) → ráng chiều
+4. 海岸 (hǎi'àn) → Bờ biển
+5. 清晨 (qīngchén) → Sáng sớm, tinh mơ
+6. 香水 (xiāngshuǐ) → Nước hoa
+7. 喷发 (pēnfā) → phun trào
+8. 杀 (shā) → Giết, sát hại; giảm bớt, làm yếu đi
+9. 限行 (xiànxíng) → hạn chế phương tiện
+10. 兵 (bīng) → Binh lính, quân đội
+11. 武器 (wǔqì) → Vũ khí
+12. 转交 (zhuǎnjiāo) → Chuyển giao, chuyển hộ
+13. 出游 (chūyóu) → Đi chơi, đi du lịch
+14. 当选 (dāngxuǎn) → Trúng cử, được bầu
+15. 淹 (yān) → Ngập, nhấn chìm; chết đuối
+16. 证人 (zhèngrén) → nhân chứng
+17. 还原 (huányuán) → Khôi phục nguyên trạng, tái hiện; (hóa học) khử
+18. 孔雀 (kǒngquè) → con công
+19. 炸 (zhà) → Nổ, làm nổ, đánh bom; (khẩu ngữ) nổi khùng
+20. 严 (yán) → Nghiêm, nghiêm khắc; chặt, kín
+21. 广阔 (guǎngkuò) → Rộng lớn, bao la
+22. 庄稼 (zhuāngjia) → Hoa màu, cây trồng
+23. 南极洲 (Nánjízhōu) → Châu Nam Cực
+24. 截止 (jiézhǐ) → Kết thúc, hết hạn
+25. 抢劫 (qiǎngjié) → cướp
+26. 氧气 (yǎngqì) → Khí oxy
+27. 爆发 (bàofā) → Bùng nổ, bộc phát
+28. 士兵 (shìbīng) → Binh sĩ, người lính
+29. 灭绝 (mièjué) → tuyệt chủng
+30. 山谷 (shāngǔ) → thung lũng
+31. 外交 (wàijiāo) → Ngoại giao
+32. 地质 (dìzhì) → Địa chất
+33. 野生动物 (yěshēngdòngwù) → động vật hoang dã
+34. 边检 (biānjiǎn) → kiểm soát biên giới
+35. 气体 (qìtǐ) → Chất khí, thể khí
+36. 维护 (wéihù) → Bảo vệ, giữ gìn; bảo trì
+37. 景象 (jǐngxiàng) → Cảnh tượng, quang cảnh
+38. 海内外 (hǎinèiwài) → Trong và ngoài nước
+39. 覆盖 (fùgài) → Bao phủ, che phủ
+40. 旅途 (lǚtú) → Chặng đường, cuộc hành trình
+41. 海面 (hǎimiàn) → Mặt biển
+42. 乡镇 (xiāngzhèn) → xã, thị trấn
+43. 误 (wù) → Lỡ, làm lỡ; làm hại; nhầm, sai
+44. 景观 (jǐngguān) → Cảnh quan
+45. 顶 (dǐng) → Đỉnh, chóp; Đội (trên đầu); chống, đỡ; thay thế; cãi lại; Cái, chiếc (dùng cho mũ, màn, kiệu)
+46. 轮 (lún) → Bánh xe; tàu thủy; Lần lượt, thay phiên; Vòng, lượt; vầng (mặt trời, mặt trăng)
+47. 原告 (yuángào) → nguyên đơn
+48. 碳中和 (tànzhōnghé) → trung hòa carbon
+49. 降水 (jiàngshuǐ) → lượng mưa
+50. 一律 (yílǜ) → Nhất loạt, đều, không có ngoại lệ
+51. 栖息地 (qīxīdì) → môi trường sống
+52. 大伙儿 (dàhuǒr) → Mọi người, cả bọn
+53. 被告 (bèigào) → bị cáo
+54. 郊外 (jiāowài) → Ngoại ô, vùng ngoại thành
+55. 检察院 (jiǎncháyuàn) → viện kiểm sát
+56. 日落 (rìluò) → hoàng hôn
+57. 天然 (tiānrán) → Thiên nhiên, tự nhiên
+58. 旅程 (lǚchéng) → Hành trình, chuyến đi
+59. 鲸鱼 (jīngyú) → cá voi
+60. 崭新 (zhǎnxīn) → Mới tinh, mới toanh
+61. 大幅 (dàfú) → Mạnh, đáng kể, với biên độ lớn
+62. 客栈 (kèzhàn) → nhà trọ
+63. 迁徙 (qiānxǐ) → di cư
+64. 星空 (xīngkōng) → bầu trời sao
+65. 户口 (hùkǒu) → hộ khẩu
+66. 大都 (dàdū) → Phần lớn, đa số
+67. 民生 (mínshēng) → đời sống nhân dân
+68. 原材料 (yuáncáiliào) → Nguyên vật liệu
+69. 井 (jǐng) → Giếng
+70. 花朵 (huāduǒ) → Bông hoa, đóa hoa
+71. 射击 (shèjī) → Bắn, xạ kích
+72. 热门 (rèmén) → Thịnh hành, ăn khách, được ưa chuộng
+73. 居委会 (jūwěihuì) → ban dân phố
+74. 微小 (wēixiǎo) → Nhỏ bé, rất nhỏ, li ti
+75. 美观 (měiguān) → Đẹp mắt, mỹ quan
+76. 激励 (jīlì) → Khích lệ, động viên, khuyến khích
+77. 原本 (yuánběn) → Vốn dĩ, ban đầu, lúc đầu
+78. 场面 (chǎngmiàn) → Cảnh tượng, quang cảnh
+79. 环 (huán) → Vòng, khâu, mắt xích; Vòng, điểm (bắn cung, bắn súng); Bao quanh, vây quanh
+80. 廉洁 (liánjié) → liêm khiết
+81. 隐私 (yǐnsī) → Sự riêng tư, chuyện riêng tư, bí mật cá nhân
+82. 筛选 (shāixuǎn) → Sàng lọc, chọn lọc
+83. 度假村 (dùjiàcūn) → khu nghỉ dưỡng
+84. 大使 (dàshǐ) → Đại sứ
+85. 自驾 (zìjià) → tự lái xe
+86. 地形 (dìxíng) → Địa hình
+87. 地方 (dìfāng) → Địa phương
+88. 看重 (kànzhòng) → Coi trọng, xem trọng
+89. 约束 (yuēshù) → Ràng buộc, hạn chế, kiềm chế
+90. 公 (gōng) → Công, chung (thuộc về công cộng); công bằng; (con vật) đực
+91. 贪污 (tānwū) → tham ô
+92. 土壤 (tǔrǎng) → Đất, thổ nhưỡng
+93. 暴力 (bàolì) → Bạo lực
+94. 救援 (jiùyuán) → Cứu viện, cứu hộ
+95. 保护区 (bǎohùqū) → khu bảo tồn
+96. 散 (sàn) → Phân tán, giải tán, tản ra; phát, phân phát; xua tan
+97. 期限 (qīxiàn) → Kỳ hạn, thời hạn
+98. 船只 (chuánzhī) → Tàu thuyền
+99. 风雨 (fēngyǔ) → Mưa gió; gian truân, sóng gió
+100. 鲨鱼 (shāyú) → Cá mập
+101. 场地 (chǎngdì) → Địa điểm, sân bãi
+102. 母 (mǔ) → (Động vật) Cái, mái
+103. 救灾 (jiùzāi) → Cứu trợ thiên tai
+104. 热带 (rèdài) → nhiệt đới
+105. 珍珠 (zhēnzhū) → Ngọc trai, trân châu
+106. 蜻蜓 (qīngtíng) → con chuồn chuồn
+107. 高原 (gāoyuán) → Cao nguyên
+108. 极为 (jíwéi) → Cực kỳ, hết sức
+109. 寒带 (hándài) → hàn đới
+110. 梅花 (méihuā) → Hoa mai (hoa mơ); chất nhép (bài tây)
+111. 流通 (liútōng) → Lưu thông
+112. 空气污染 (kōngqìwūrǎn) → ô nhiễm không khí
+113. 基地 (jīdì) → Căn cứ, cơ sở
+114. 种地 (zhòngdì) → Làm ruộng, trồng trọt
+115. 农田 (nóngtián) → Ruộng đồng, đất canh tác
+116. 洪涝 (hónglào) → lũ lụt
+117. 公正 (gōngzhèng) → Công bằng, chính trực
+118. 和平 (hépíng) → Hòa bình
+119. 灾害 (zāihài) → Thiên tai, tai hoạ
+120. 熊猫 (xióngmāo) → gấu trúc
+121. 两极 (liǎngjí) → Hai cực; hai đầu (đối lập)
+122. 上述 (shàngshù) → Nói trên, kể trên
+123. 垃圾分类 (lājīfēnlèi) → phân loại rác
+124. 制 (zhì) → Chế tạo, làm ra; khống chế, hạn chế
+125. 热线 (rèxiàn) → Đường dây nóng
+126. 上进 (shàngjìn) → Cầu tiến, tiến bộ
+127. 抵达 (dǐdá) → Đến nơi, tới
+128. 排污 (páiwū) → xả thải
+129. 场馆 (chǎngguǎn) → Nhà thi đấu, sân vận động
+130. 国家公园 (guójiāgōngyuán) → vườn quốc gia
+131. 一帆风顺 (yìfānfēngshùn) → Thuận buồm xuôi gió
+132. 均匀 (jūnyún) → Đều đặn, đồng đều, cân đối
+133. 贫富 (pínfù) → giàu nghèo
+134. 公元 (gōngyuán) → Công nguyên
+135. 温柔 (wēnróu) → Dịu dàng, hiền dịu
+136. 当初 (dāngchū) → Ban đầu, lúc đầu, hồi đó
+137. 交谈 (jiāotán) → Trò chuyện, trao đổi
+138. 摩托车 (mótuōchē) → Xe máy, xe mô tô
+139. 牧民 (mùmín) → dân chăn nuôi
+140. 远程 (yuǎnchéng) → Từ xa, đường dài, tầm xa
+141. 淹没 (yānmò) → Nhấn chìm, ngập chìm; lấn át, chìm lấp
+142. 交际 (jiāojì) → Giao tiếp, giao thiệp
+143. 官 (guān) → Quan, quan chức
+144. 极地 (jídì) → vùng cực
+145. 岸 (àn) → Bờ (sông, biển)
+146. 老龄化 (lǎolínghuà) → già hóa dân số
+147. 民意 (mínyì) → ý dân
+148. 银河 (yínhé) → dải ngân hà
+149. 天下 (tiānxià) → Thiên hạ, cả thế giới
+150. 群众 (qúnzhòng) → Quần chúng
+151. 排名 (páimíng) → Xếp hạng, xếp thứ tự
+152. 雷 (léi) → Sấm, sét; mìn (地雷)
+153. 黑暗 (hēi'àn) → Tối tăm, u tối; đen tối (xã hội)
+154. 近来 (jìnlái) → Gần đây, dạo này
+155. 射 (shè) → Bắn; phóng, phát ra
+156. 国旗 (guóqí) → Quốc kỳ
+157. 外表 (wàibiǎo) → Bề ngoài, vẻ ngoài
+158. 透 (tòu) → Thấm qua, xuyên qua; tiết lộ; Thấu đáo, triệt để; ướt sũng
+159. 当场 (dāngchǎng) → Ngay tại chỗ, tại trận
+160. 季风 (jìfēng) → gió mùa
+161. 天真 (tiānzhēn) → Ngây thơ, hồn nhiên
+162. 胶水 (jiāoshuǐ) → Keo dán, hồ dán
+163. 污水 (wūshuǐ) → Nước thải, nước bẩn
+164. 原始 (yuánshǐ) → Nguyên thuỷ, ban đầu; gốc (tài liệu)
+165. 带领 (dàilǐng) → Dẫn dắt, dẫn đầu
+166. 一带 (yídài) → Vùng, khu vực, dải (quanh đó)
+167. 蝴蝶 (húdié) → con bướm
+168. 争夺 (zhēngduó) → Tranh giành, giành giật
+169. 街区 (jiēqū) → khu phố
+170. 个体 (gètǐ) → Cá thể, cá nhân; hộ kinh doanh cá thể
+171. 争议 (zhēngyì) → Tranh cãi, tranh chấp
+172. 修复 (xiūfù) → Khôi phục, tu sửa, phục hồi
+173. 拐 (guǎi) → Rẽ, quẹo; lừa gạt, bắt cóc
+174. 惩罚 (chéngfá) → Trừng phạt, xử phạt
+175. 繁殖 (fánzhí) → Sinh sôi, sinh sản
+176. 处罚 (chǔfá) → Xử phạt, trừng phạt
+177. 冒 (mào) → Bốc lên, tỏa ra; bất chấp, đội (mưa, nguy hiểm); giả mạo
+178. 立交桥 (lìjiāoqiáo) → cầu vượt
+179. 罪 (zuì) → Tội, tội lỗi; lỗi
+180. 击败 (jībài) → Đánh bại
+181. 宪法 (xiànfǎ) → hiến pháp
+182. 过后 (guòhòu) → Sau đó, về sau
+183. 诈骗 (zhàpiàn) → lừa đảo
+184. 爆炸 (bàozhà) → Nổ, phát nổ
+185. 嘿 (hēi) → Này, ê (dùng để gọi, gây chú ý)
+186. 野外 (yěwài) → Dã ngoại, vùng ngoại ô, ngoài trời
+187. 灾区 (zāiqū) → Vùng bị thiên tai
+188. 热水器 (rèshuǐqì) → Bình nóng lạnh, máy nước nóng
+189. 相等 (xiāngděng) → Bằng nhau, tương đương
+190. 余震 (yúzhèn) → dư chấn
+191. 放大 (fàngdà) → Phóng to
+192. 国宝 (guóbǎo) → Quốc bảo, báu vật quốc gia
+193. 限 (xiàn) → Hạn chế, giới hạn
+194. 城镇 (chéngzhèn) → Thị trấn, thành thị và thị trấn
+195. 万物 (wànwù) → Vạn vật
+196. 联合国 (Liánhéguó) → Liên Hợp Quốc
+197. 极端 (jíduān) → Cực đoan, thái cực; Cực kỳ, vô cùng; Cực đoan
+198. 戈壁 (gēbì) → sa mạc Gobi
+199. 天才 (tiāncái) → Thiên tài, tài năng
+200. 外来 (wàilái) → Từ bên ngoài, ngoại lai, nước ngoài
+201. 塔 (tǎ) → Tháp
+202. 伴随 (bànsuí) → Đi kèm, kèm theo, song hành
+203. 旱灾 (hànzāi) → Nạn hạn hán
+204. 建筑物 (jiànzhùwù) → Công trình kiến trúc, tòa nhà
+205. 原料 (yuánliào) → Nguyên liệu
+206. 领事 (lǐngshì) → lãnh sự
+207. 也好 (yěhǎo) → Cũng được, cũng tốt; (lặp lại) dù... hay..., bất kể
+208. 货车 (huòchē) → Xe tải, xe chở hàng
+209. 大地 (dàdì) → Mặt đất, đất mẹ
+210. 桥梁 (qiáoliáng) → Cầu; cầu nối (nghĩa bóng)
+211. 坡 (pō) → Dốc, sườn dốc; Nghiêng, dốc
+212. 通关 (tōngguān) → thông quan
+213. 常温 (chángwēn) → Nhiệt độ thường, nhiệt độ phòng
+214. 当天 (dàngtiān) → Ngay hôm đó, cùng ngày
+215. 答复 (dáfù) → Trả lời, hồi đáp
+216. 官方 (guānfāng) → Chính quyền, phía chính phủ; chính thức
+217. 一阵 (yízhèn) → Một trận, một đợt, một lúc, một hồi
+218. 拥挤 (yōngjǐ) → Chen chúc, xô đẩy; Đông đúc, chật chội
+219. 竹林 (zhúlín) → rừng tre
+220. 忽略 (hūlüè) → Bỏ qua, xem nhẹ, lơ là
+221. 扑 (pū) → Lao tới, vồ, nhào tới; dốc sức; vỗ (cánh); thoa, phủ (phấn)
+222. 社保 (shèbǎo) → bảo hiểm xã hội
+223. 散 (sǎn) → Rời rạc, lỏng lẻo; tung ra, bung ra
+224. 险 (xiǎn) → Nguy hiểm, hiểm trở; Suýt, suýt nữa
+225. 村庄 (cūnzhuāng) → Thôn làng, làng mạc
+226. 败 (bài) → Thua, thất bại; đánh bại; tàn, héo
+227. 原先 (yuánxiān) → Ban đầu, trước kia, lúc trước
+228. 炎热 (yánrè) → Nóng bức, nóng nực
+229. 异常 (yìcháng) → Bất thường, khác thường; Vô cùng, cực kì
+230. 飞速 (fēisù) → Cực nhanh, nhanh chóng
+231. 台风 (táifēng) → Bão, cơn bão (nhiệt đới)
+232. 消防 (xiāofáng) → Phòng cháy chữa cháy
+233. 公众 (gōngzhòng) → Công chúng
+234. 海豚 (hǎitún) → cá heo
+235. 菊花 (júhuā) → Hoa cúc
+236. 日出 (rìchū) → bình minh
+237. 来临 (láilín) → Đến, sắp đến
+238. 田 (tián) → Ruộng, đồng ruộng
+239. 携带 (xiédài) → Mang theo, đem theo
+240. 国歌 (guógē) → Quốc ca
+241. 青春 (qīngchūn) → Tuổi xuân, tuổi trẻ, thanh xuân
+242. 军人 (jūnrén) → Quân nhân
+243. 海滩 (hǎitān) → bãi biển
+244. 阵雨 (zhènyǔ) → Mưa rào
+245. 声调 (shēngdiào) → Thanh điệu; giọng điệu
+246. 丛林 (cónglín) → rừng rậm
+247. 密集 (mìjí) → Tập trung, dồn lại; Dày đặc, đông đúc
+248. 循环 (xúnhuán) → Tuần hoàn, lặp lại theo vòng
+249. 受灾 (shòuzāi) → Bị thiên tai, gặp thiên tai
+250. 燃料 (ránliào) → Nhiên liệu
+251. 湿地 (shīdì) → đất ngập nước
+252. 纪律 (jìlǜ) → Kỷ luật
+253. 渔民 (yúmín) → ngư dân
+254. 看得起 (kàndeqǐ) → Coi trọng, xem trọng
+255. 立法 (lìfǎ) → lập pháp
+256. 捐赠 (juānzèng) → Quyên tặng, hiến tặng
+257. 株 (zhū) → Cây, gốc (dùng cho cây cối)
+258. 灾难 (zāinàn) → Tai nạn, thảm hoạ
+259. 入选 (rùxuǎn) → Trúng tuyển, được chọn vào
+260. 犯 (fàn) → Phạm (lỗi, tội), vi phạm; tái phát
+261. 花生 (huāshēng) → Lạc, đậu phộng
+262. 骗子 (piànzi) → Kẻ lừa đảo, tên lừa bịp
+263. 公安 (gōng'ān) → Công an
+264. 气质 (qìzhì) → Khí chất, phong thái, cốt cách
+265. 选拔 (xuǎnbá) → Tuyển chọn, chọn lựa (người giỏi)
+266. 过时 (guòshí) → Quá giờ, quá hạn; Lỗi thời, lạc hậu
+267. 出示 (chūshì) → Xuất trình, đưa ra cho xem
+268. 警告 (jǐnggào) → Cảnh cáo, cảnh báo
+269. 灾 (zāi) → Tai hoạ, thiên tai
+270. 出境 (chūjìng) → Xuất cảnh, ra nước ngoài
+271. 空地 (kòngdì) → Đất trống, bãi đất trống, khoảng trống
+272. 远方 (yuǎnfāng) → Phương xa, nơi xa
+273. 司法 (sīfǎ) → tư pháp
+274. 遥远 (yáoyuǎn) → Xa xôi, xa xăm
+275. 内外 (nèiwài) → Trong và ngoài; trong nước và nước ngoài; khoảng chừng
+276. 军队 (jūnduì) → Quân đội
+277. 大臣 (dàchén) → Đại thần
+278. 水流 (shuǐliú) → Dòng nước, dòng chảy
+279. 将军 (jiāngjūn) → Tướng quân, vị tướng
+280. 煤炭 (méitàn) → than đá
+281. 部队 (bùduì) → Bộ đội, quân đội
+282. 外科 (wàikē) → Khoa ngoại, ngoại khoa
 283. 火柴 (huǒchái) → Que diêm
-284. 条约 (tiáoyuē) → hiệp ước
-285. 树立 (shùlì) → Xây dựng, thiết lập, dựng nên
-286. 核能 (hénéng) → năng lượng hạt nhân
-287. 涉及 (shèjí) → Liên quan, đề cập đến, động chạm đến
-288. 季风 (jìfēng) → gió mùa
-289. 炸 (zhà) → Nổ, làm nổ, đánh bom; (khẩu ngữ) nổi khùng
-290. 繁殖 (fánzhí) → Sinh sôi, sinh sản
-291. 排污 (páiwū) → xả thải
-292. 船只 (chuánzhī) → Tàu thuyền
-293. 彩霞 (cǎixiá) → ráng chiều
-294. 岛 (dǎo) → Đảo, hòn đảo
-295. 与其 (yǔqí) → Thà... (còn hơn), so với... (dùng trong 与其…不如…)
-296. 战斗 (zhàndòu) → Trận chiến, chiến đấu; Chiến đấu
-297. 野生动物 (yěshēngdòngwù) → động vật hoang dã
-298. 户籍 (hùjí) → hộ tịch
-299. 胶水 (jiāoshuǐ) → Keo dán, hồ dán
-300. 大使 (dàshǐ) → Đại sứ
-301. 约束 (yuēshù) → Ràng buộc, hạn chế, kiềm chế
-302. 险 (xiǎn) → Nguy hiểm, hiểm trở; Suýt, suýt nữa
-303. 客栈 (kèzhàn) → nhà trọ
-304. 上述 (shàngshù) → Nói trên, kể trên
-305. 国歌 (guógē) → Quốc ca
-306. 使劲 (shǐjìn) → Dùng sức, gắng sức
-307. 遥远 (yáoyuǎn) → Xa xôi, xa xăm
-308. 证人 (zhèngrén) → nhân chứng
-309. 黑暗 (hēi'àn) → Tối tăm, u tối; đen tối (xã hội)
-310. 选拔 (xuǎnbá) → Tuyển chọn, chọn lựa (người giỏi)
-311. 遍地 (biàndì) → Khắp nơi, đầy mặt đất
-312. 战争 (zhànzhēng) → Chiến tranh
-313. 集市 (jíshì) → chợ phiên
-314. 海滩 (hǎitān) → bãi biển
-315. 还原 (huányuán) → Khôi phục nguyên trạng, tái hiện; (hóa học) khử
+284. 路面 (lùmiàn) → Mặt đường
+285. 珠宝 (zhūbǎo) → Châu báu, đồ trang sức
+286. 本土 (běntǔ) → Bản địa, trong nước, địa phương
+287. 媳妇 (xífu) → Vợ (khẩu ngữ); người phụ nữ trẻ đã có chồng, con dâu
+288. 祝愿 (zhùyuàn) → Chúc, cầu chúc
+289. 枝 (zhī) → Cành cây; Cây, cành (dùng cho vật dài như bút, hoa)
+290. 树立 (shùlì) → Xây dựng, thiết lập, dựng nên
+291. 海拔 (hǎibá) → Độ cao so với mực nước biển
+292. 再生 (zàishēng) → Tái sinh, tái tạo; tái chế
+293. 山坡 (shānpō) → Sườn núi, sườn đồi
+294. 狮子 (shīzi) → Sư tử
+295. 荷花 (héhuā) → hoa sen
+296. 特地 (tèdì) → Đặc biệt, cất công, chuyên để
+297. 痕迹 (hénjì) → Dấu vết, vết tích
+298. 入境 (rùjìng) → Nhập cảnh
+299. 搭 (dā) → Dựng, bắc; đáp, đi (xe, tàu); phối hợp, kết hợp
+300. 集市 (jíshì) → chợ phiên
+301. 红绿灯 (hónglǜdēng) → đèn giao thông
+302. 散发 (sànfā) → Tỏa ra, phát ra; phân phát
+303. 艘 (sōu) → Chiếc (dùng cho tàu thuyền)
+304. 正面 (zhèngmiàn) → Mặt chính, mặt phải, phía trước; Tích cực; trực tiếp
+305. 捉 (zhuō) → Bắt, tóm
+306. 可再生 (kězàishēng) → có thể tái tạo
+307. 园林 (yuánlín) → Vườn cảnh, lâm viên, công viên
+308. 山脉 (shānmài) → dãy núi
+309. 祖国 (zǔguó) → Tổ quốc
+310. 刹车 (shāchē) → Phanh, hãm phanh; dừng lại; Phanh, cái phanh
+311. 争吵 (zhēngchǎo) → Cãi nhau, tranh cãi
+312. 消除 (xiāochú) → Loại bỏ, xoá bỏ, tiêu trừ
+313. 前景 (qiánjǐng) → Triển vọng, viễn cảnh; tiền cảnh
+314. 沙尘 (shāchén) → bụi cát
+315. 沟 (gōu) → Rãnh, mương, hào
 316. 夹 (jiā) → Kẹp, gắp; kẹp giữa, xen lẫn
-317. 星空 (xīngkōng) → bầu trời sao
-318. 建筑物 (jiànzhùwù) → Công trình kiến trúc, tòa nhà
-319. 暴力 (bàolì) → Bạo lực
-320. 上进 (shàngjìn) → Cầu tiến, tiến bộ
-321. 严 (yán) → Nghiêm, nghiêm khắc; chặt, kín
-322. 热线 (rèxiàn) → Đường dây nóng
-323. 前景 (qiánjǐng) → Triển vọng, viễn cảnh; tiền cảnh
-324. 大都 (dàdū) → Phần lớn, đa số
-325. 击败 (jībài) → Đánh bại
-326. 遭受 (zāoshòu) → Chịu, gặp phải (tổn thất, bất hạnh)
-327. 山脉 (shānmài) → dãy núi
-328. 草原 (cǎoyuán) → Thảo nguyên, đồng cỏ
-329. 旱灾 (hànzāi) → Nạn hạn hán
-330. 害 (hài) → Cái hại, tai hại; Làm hại, gây hại
-331. 杀 (shā) → Giết, sát hại; giảm bớt, làm yếu đi
-332. 观光 (guānguāng) → Tham quan, du lịch
-333. 撒 (sǎ) → Rắc, rải; làm rơi vãi
-334. 民众 (mínzhòng) → Dân chúng, quần chúng
-335. 国宝 (guóbǎo) → Quốc bảo, báu vật quốc gia
-336. 候鸟 (hòuniǎo) → chim di trú
-337. 冒 (mào) → Bốc lên, tỏa ra; bất chấp, đội (mưa, nguy hiểm); giả mạo
-338. 珍珠 (zhēnzhū) → Ngọc trai, trân châu
-339. 犯 (fàn) → Phạm (lỗi, tội), vi phạm; tái phát
-340. 出示 (chūshì) → Xuất trình, đưa ra cho xem
-341. 日出 (rìchū) → bình minh
-342. 天真 (tiānzhēn) → Ngây thơ, hồn nhiên
-343. 出游 (chūyóu) → Đi chơi, đi du lịch
-344. 异常 (yìcháng) → Bất thường, khác thường; Vô cùng, cực kì
-345. 激励 (jīlì) → Khích lệ, động viên, khuyến khích
-346. 崭新 (zhǎnxīn) → Mới tinh, mới toanh
-347. 期限 (qīxiàn) → Kỳ hạn, thời hạn
-348. 极端 (jíduān) → Cực đoan, thái cực; Cực kỳ, vô cùng; Cực đoan
-349. 居委会 (jūwěihuì) → ban dân phố
-350. 支撑 (zhīchēng) → Chống đỡ, chống; gắng gượng
-351. 攻略 (gōnglüè) → cẩm nang du lịch
-352. 原告 (yuángào) → nguyên đơn
-353. 常温 (chángwēn) → Nhiệt độ thường, nhiệt độ phòng
-354. 流通 (liútōng) → Lưu thông
-355. 警告 (jǐnggào) → Cảnh cáo, cảnh báo
-356. 菊花 (júhuā) → Hoa cúc
-357. 塞 (sāi) → Nhét, nhồi, lấp kín; Nút, nút chai
-358. 看得起 (kàndeqǐ) → Coi trọng, xem trọng
-359. 武器 (wǔqì) → Vũ khí
-360. 士兵 (shìbīng) → Binh sĩ, người lính
-361. 氧气 (yǎngqì) → Khí oxy
-362. 洪水 (hóngshuǐ) → Lũ lụt, nước lũ
-363. 清 (qīng) → Trong, trong trẻo; yên tĩnh; trong sạch; rõ ràng; Thanh toán, làm sạch, dọn sạch
-364. 民意 (mínyì) → ý dân
-365. 过时 (guòshí) → Quá giờ, quá hạn; Lỗi thời, lạc hậu
-366. 伴随 (bànsuí) → Đi kèm, kèm theo, song hành
-367. 落 (là) → Bỏ sót, quên (mang theo); tụt lại phía sau
-368. 联合国 (Liánhéguó) → Liên Hợp Quốc
-369. 散 (sàn) → Phân tán, giải tán, tản ra; phát, phân phát; xua tan
-370. 蜻蜓 (qīngtíng) → con chuồn chuồn
-371. 执法 (zhífǎ) → thi hành pháp luật
-372. 低保 (dībǎo) → trợ cấp tối thiểu
-373. 风雨 (fēngyǔ) → Mưa gió; gian truân, sóng gió
-374. 至于 (zhìyú) → Đến mức, đến nỗi; Còn về, đối với
-375. 戈壁 (gēbì) → sa mạc Gobi
-376. 罪 (zuì) → Tội, tội lỗi; lỗi
-377. 晴朗 (qínglǎng) → Trời trong, quang đãng
-378. 近来 (jìnlái) → Gần đây, dạo này
-379. 竹林 (zhúlín) → rừng tre
-380. 机动车 (jīdòngchē) → Xe cơ giới
-381. 孔雀 (kǒngquè) → con công
-382. 大臣 (dàchén) → Đại thần
-383. 母 (mǔ) → (Động vật) Cái, mái
-384. 龙卷风 (lóngjuǎnfēng) → lốc xoáy
-385. 败 (bài) → Thua, thất bại; đánh bại; tàn, héo
-386. 风力 (fēnglì) → Sức gió, cấp gió; năng lượng gió
-387. 潮汐 (cháoxī) → thủy triều
-388. 水库 (shuǐkù) → Hồ chứa nước, đập nước
-389. 淹 (yān) → Ngập, nhấn chìm; chết đuối
-390. 外交 (wàijiāo) → Ngoại giao
-391. 射 (shè) → Bắn; phóng, phát ra
-392. 惩罚 (chéngfá) → Trừng phạt, xử phạt
-393. 隐私 (yǐnsī) → Sự riêng tư, chuyện riêng tư, bí mật cá nhân
-394. 可再生 (kězàishēng) → có thể tái tạo
-395. 钓鱼 (diàoyú) → Câu cá
-396. 纪律 (jìlǜ) → Kỷ luật
-397. 当选 (dāngxuǎn) → Trúng cử, được bầu
-398. 灾区 (zāiqū) → Vùng bị thiên tai
-399. 极地 (jídì) → vùng cực
-400. 蝴蝶 (húdié) → con bướm
-401. 入境 (rùjìng) → Nhập cảnh
-402. 海拔 (hǎibá) → Độ cao so với mực nước biển
-403. 场面 (chǎngmiàn) → Cảnh tượng, quang cảnh
-404. 沙尘 (shāchén) → bụi cát
-405. 媳妇 (xífu) → Vợ (khẩu ngữ); người phụ nữ trẻ đã có chồng, con dâu
-406. 公元 (gōngyuán) → Công nguyên
-407. 原本 (yuánběn) → Vốn dĩ, ban đầu, lúc đầu
-408. 降雨 (jiàngyǔ) → mưa rơi
-409. 微小 (wēixiǎo) → Nhỏ bé, rất nhỏ, li ti
-410. 排名 (páimíng) → Xếp hạng, xếp thứ tự
-411. 路况 (lùkuàng) → Tình trạng đường sá, tình hình giao thông
-412. 两岸 (liǎng'àn) → Hai bờ; hai bên (eo biển Đài Loan)
-413. 余震 (yúzhèn) → dư chấn
-414. 消防 (xiāofáng) → Phòng cháy chữa cháy
-415. 一阵 (yízhèn) → Một trận, một đợt, một lúc, một hồi
-416. 都市 (dūshì) → Đô thị, thành phố
-417. 外界 (wàijiè) → Bên ngoài, thế giới bên ngoài
-418. 迁徙 (qiānxǐ) → di cư
-419. 热点 (rèdiǎn) → Điểm nóng, vấn đề nóng
-420. 军人 (jūnrén) → Quân nhân
-421. 救助 (jiùzhù) → Cứu giúp, cứu trợ
-422. 寒带 (hándài) → hàn đới
-423. 内外 (nèiwài) → Trong và ngoài; trong nước và nước ngoài; khoảng chừng
-424. 反馈 (fǎnkuì) → Phản hồi
-425. 国王 (guówáng) → Quốc vương, vua
-426. 正面 (zhèngmiàn) → Mặt chính, mặt phải, phía trước; Tích cực; trực tiếp
-427. 群众 (qúnzhòng) → Quần chúng
-428. 筛选 (shāixuǎn) → Sàng lọc, chọn lọc
-429. 番 (fān) → Lần, phen, hồi (dùng cho hành động tốn thời gian, công sức); loại, kiểu
-430. 台风 (táifēng) → Bão, cơn bão (nhiệt đới)
-431. 一帆风顺 (yìfānfēngshùn) → Thuận buồm xuôi gió
-432. 庄稼 (zhuāngjia) → Hoa màu, cây trồng
-433. 天然 (tiānrán) → Thiên nhiên, tự nhiên
-434. 归还 (guīhuán) → Trả lại, hoàn trả
-435. 气质 (qìzhì) → Khí chất, phong thái, cốt cách
-436. 边检 (biānjiǎn) → kiểm soát biên giới
-437. 社 (shè) → Xã, hội, đoàn thể; tòa soạn, hãng (báo, thông tấn)
-438. 密集 (mìjí) → Tập trung, dồn lại; Dày đặc, đông đúc
-439. 和平 (hépíng) → Hòa bình
-440. 类别 (lèibié) → Loại, hạng mục, phân loại
-441. 放大 (fàngdà) → Phóng to
-442. 宏大 (hóngdà) → To lớn, hùng vĩ, vĩ đại
-443. 散 (sǎn) → Rời rạc, lỏng lẻo; tung ra, bung ra
-444. 日落 (rìluò) → hoàng hôn
-445. 桥梁 (qiáoliáng) → Cầu; cầu nối (nghĩa bóng)
-446. 祝愿 (zhùyuàn) → Chúc, cầu chúc
-447. 扶贫 (fúpín) → xóa đói giảm nghèo
-448. 消灭 (xiāomiè) → Tiêu diệt, diệt trừ
-449. 山顶 (shāndǐng) → Đỉnh núi
-450. 循环 (xúnhuán) → Tuần hoàn, lặp lại theo vòng
-451. 景观 (jǐngguān) → Cảnh quan
-452. 熊猫 (xióngmāo) → gấu trúc
-453. 红绿灯 (hónglǜdēng) → đèn giao thông
-454. 受灾 (shòuzāi) → Bị thiên tai, gặp thiên tai
-455. 旅途 (lǚtú) → Chặng đường, cuộc hành trình
-456. 射击 (shèjī) → Bắn, xạ kích
-457. 排除 (páichú) → Loại trừ, gạt bỏ, bài trừ
-458. 热带 (rèdài) → nhiệt đới
-459. 垃圾分类 (lājīfēnlèi) → phân loại rác
-460. 来临 (láilín) → Đến, sắp đến
-461. 株 (zhū) → Cây, gốc (dùng cho cây cối)
-462. 淹没 (yānmò) → Nhấn chìm, ngập chìm; lấn át, chìm lấp
-463. 夸 (kuā) → Khen ngợi; khoe khoang, nói quá
-464. 检察院 (jiǎncháyuàn) → viện kiểm sát
-465. 国旗 (guóqí) → Quốc kỳ
-466. 打雷 (dǎléi) → Sấm sét, có sấm
-467. 沟 (gōu) → Rãnh, mương, hào
+317. 众所周知 (zhòngsuǒzhōuzhī) → Ai ai cũng biết, như mọi người đều biết
+318. 拐弯 (guǎiwān) → Rẽ, quẹo, ngoặt
+319. 水能 (shuǐnéng) → thủy năng
+320. 轮船 (lúnchuán) → Tàu thủy
+321. 涉及 (shèjí) → Liên quan, đề cập đến, động chạm đến
+322. 岛 (dǎo) → Đảo, hòn đảo
+323. 潮汐 (cháoxī) → thủy triều
+324. 反馈 (fǎnkuì) → Phản hồi
+325. 战争 (zhànzhēng) → Chiến tranh
+326. 番 (fān) → Lần, phen, hồi (dùng cho hành động tốn thời gian, công sức); loại, kiểu
+327. 水库 (shuǐkù) → Hồ chứa nước, đập nước
+328. 路况 (lùkuàng) → Tình trạng đường sá, tình hình giao thông
+329. 观赏 (guānshǎng) → Ngắm, thưởng ngoạn, thưởng thức
+330. 归还 (guīhuán) → Trả lại, hoàn trả
+331. 泥 (ní) → Bùn, đất sét; thứ nghiền nhuyễn (土豆泥)
+332. 类别 (lèibié) → Loại, hạng mục, phân loại
+333. 限于 (xiànyú) → Giới hạn ở, chỉ trong phạm vi
+334. 观光 (guānguāng) → Tham quan, du lịch
+335. 分散 (fēnsàn) → Phân tán, rải rác; Phân tán, làm tản ra
+336. 一时 (yìshí) → Một thời, nhất thời, một lúc; Tạm thời, nhất thời
+337. 法官 (fǎguān) → Thẩm phán, quan tòa
+338. 思路 (sīlù) → Mạch suy nghĩ, hướng suy nghĩ
+339. 热点 (rèdiǎn) → Điểm nóng, vấn đề nóng
+340. 路程 (lùchéng) → Lộ trình, quãng đường
+341. 条例 (tiáolì) → điều lệ
+342. 户籍 (hùjí) → hộ tịch
+343. 大洋洲 (Dàyángzhōu) → Châu Đại Dương
+344. 场景 (chǎngjǐng) → Cảnh, cảnh tượng; bối cảnh
+345. 使劲 (shǐjìn) → Dùng sức, gắng sức
+346. 风光 (fēngguāng) → Phong cảnh, cảnh sắc; vẻ vang, nở mày nở mặt
+347. 淋 (lín) → Dội, tưới; dầm (mưa), ướt
+348. 落 (là) → Bỏ sót, quên (mang theo); tụt lại phía sau
+349. 渡 (dù) → Qua, vượt qua (sông); trải qua
+350. 夸张 (kuāzhāng) → Khoa trương, phóng đại, cường điệu
+351. 法定 (fǎdìng) → Theo luật định, hợp pháp
+352. 上台 (shàngtái) → Lên sân khấu; lên nắm quyền
+353. 一流 (yīliú) → Hạng nhất, hàng đầu
+354. 风能 (fēngnéng) → năng lượng gió
+355. 滑坡 (huápō) → sạt lở đất
+356. 低保 (dībǎo) → trợ cấp tối thiểu
+357. 兰花 (lánhuā) → Hoa lan
+358. 至于 (zhìyú) → Đến mức, đến nỗi; Còn về, đối với
+359. 局限 (júxiàn) → Hạn chế, giới hạn, bó hẹp
+360. 龙卷风 (lóngjuǎnfēng) → lốc xoáy
+361. 医保 (yībǎo) → bảo hiểm y tế
+362. 条约 (tiáoyuē) → hiệp ước
+363. 国王 (guówáng) → Quốc vương, vua
+364. 大致 (dàzhì) → Đại khái, sơ lược; Đại thể, khoảng chừng
+365. 石油 (shíyóu) → Dầu mỏ
+366. 晕车 (yùnchē) → Say xe
+367. 温带 (wēndài) → ôn đới
+368. 与其 (yǔqí) → Thà... (còn hơn), so với... (dùng trong 与其…不如…)
+369. 政策 (zhèngcè) → Chính sách
+370. 长颈鹿 (chángjǐnglù) → hươu cao cổ
+371. 倒车 (dǎochē) → Đổi xe, chuyển xe
+372. 暴风雪 (bàofēngxuě) → bão tuyết
+373. 通风 (tōngfēng) → Thông gió, thoáng khí; tiết lộ tin tức
+374. 彩虹 (cǎihóng) → Cầu vồng
+375. 野生 (yěshēng) → Hoang dã, mọc hoang, sống hoang
+376. 碳排放 (tànpáifàng) → khí thải carbon
+377. 棋子 (qízǐ) → Quân cờ; con cờ (người bị lợi dụng)
+378. 名胜 (míngshèng) → Danh lam thắng cảnh
+379. 邻里 (línlǐ) → hàng xóm láng giềng
+380. 城市化 (chéngshìhuà) → đô thị hóa
+381. 南美洲 (Nánměizhōu) → Nam Mỹ, châu Nam Mỹ
+382. 聚集 (jùjí) → Tập trung, tụ tập
+383. 晴朗 (qínglǎng) → Trời trong, quang đãng
+384. 机动车 (jīdòngchē) → Xe cơ giới
+385. 水面 (shuǐmiàn) → Mặt nước
+386. 塞 (sāi) → Nhét, nhồi, lấp kín; Nút, nút chai
+387. 法规 (fǎguī) → Pháp quy, luật lệ
+388. 脱贫 (tuōpín) → thoát nghèo
+389. 支撑 (zhīchēng) → Chống đỡ, chống; gắng gượng
+390. 排除 (páichú) → Loại trừ, gạt bỏ, bài trừ
+391. 麦克风 (màikèfēng) → Micro
+392. 战斗 (zhàndòu) → Trận chiến, chiến đấu; Chiến đấu
+393. 草原 (cǎoyuán) → Thảo nguyên, đồng cỏ
+394. 夸 (kuā) → Khen ngợi; khoe khoang, nói quá
+395. 沙丘 (shāqiū) → cồn cát
+396. 地域 (dìyù) → Khu vực, vùng
+397. 温和 (wēnhé) → Ôn hòa, hiền hòa; ấm áp, dễ chịu
+398. 都市 (dūshì) → Đô thị, thành phố
+399. 北极 (běijí) → Bắc Cực
+400. 客车 (kèchē) → Xe khách; tàu khách
+401. 北美洲 (Běiměizhōu) → Bắc Mỹ
+402. 河谷 (hégǔ) → thung lũng sông
+403. 清 (qīng) → Trong, trong trẻo; yên tĩnh; trong sạch; rõ ràng; Thanh toán, làm sạch, dọn sạch
+404. 庞大 (pángdà) → Khổng lồ, đồ sộ, to lớn
+405. 松树 (sōngshù) → cây thông
+406. 社 (shè) → Xã, hội, đoàn thể; tòa soạn, hãng (báo, thông tấn)
+407. 山顶 (shāndǐng) → Đỉnh núi
+408. 国情 (guóqíng) → Tình hình đất nước, đặc điểm riêng của một quốc gia
+409. 热议 (rèyì) → Bàn luận sôi nổi, tranh luận sôi nổi
+410. 跌顶 (diē) → Ngã, té; (giá) giảm, sụt Đỉnh, chóp; Đội (trên đầu); chống, đỡ
+411. 降雨 (jiàngyǔ) → mưa rơi
+412. 通道 (tōngdào) → Lối đi, đường thông; kênh (thông tin)
+413. 干旱 (gānhàn) → Khô hạn, hạn hán
+414. 战胜 (zhànshèng) → Chiến thắng, đánh bại, vượt qua
+415. 负面 (fùmiàn) → Tiêu cực, mặt trái
+416. 沉重 (chénzhòng) → Nặng nề, nặng trĩu; nghiêm trọng
+417. 公开 (gōngkāi) → Công khai; Công bố, công khai
+418. 举动 (jǔdòng) → Cử động, hành động, cử chỉ
+419. 延期 (yánqī) → Hoãn lại, dời ngày; gia hạn
+420. 洪水 (hóngshuǐ) → Lũ lụt, nước lũ
+421. 栋 (dòng) → Tòa, căn, ngôi (dùng cho nhà, tòa nhà)
+422. 溪流 (xīliú) → suối
+423. 狼 (láng) → Sói, chó sói
+424. 暴露 (bàolù) → Bộc lộ, phơi bày, để lộ
+425. 山峰 (shānfēng) → Ngọn núi, đỉnh núi
+426. 腐败 (fǔbài) → tham nhũng, thối nát
+427. 人山人海 (rénshānrénhǎi) → Biển người, đông nghịt người
+428. 天然气 (tiānránqì) → Khí thiên nhiên, khí đốt
+429. 高峰 (gāofēng) → Đỉnh cao, cao điểm
+430. 救助 (jiùzhù) → Cứu giúp, cứu trợ
+431. 盗窃 (dàoqiè) → trộm cắp
+432. 尺 (chǐ) → Thước (Trung Quốc, bằng 1/3 mét); Cái thước
+433. 海滨 (hǎibīn) → bờ biển
+434. 公民 (gōngmín) → Công dân
+435. 打雷 (dǎléi) → Sấm sét, có sấm
+436. 梅雨 (méiyǔ) → mưa ngâu
+437. 一再 (yízài) → Nhiều lần, hết lần này đến lần khác
+438. 出入境 (chūrùjìng) → xuất nhập cảnh
+439. 外界 (wàijiè) → Bên ngoài, thế giới bên ngoài
+440. 扶贫 (fúpín) → xóa đói giảm nghèo
+441. 为期 (wéiqī) → Kéo dài trong (thời hạn), có thời hạn
+442. 沿海 (yánhǎi) → Ven biển, vùng duyên hải
+443. 候鸟 (hòuniǎo) → chim di trú
+444. 执法 (zhífǎ) → thi hành pháp luật
+445. 遭受 (zāoshòu) → Chịu, gặp phải (tổn thất, bất hạnh)
+446. 攻略 (gōnglüè) → cẩm nang du lịch
+447. 胡同 (hútòng) → ngõ nhỏ (Bắc Kinh)
+448. 海域 (hǎiyù) → Vùng biển, hải phận
+449. 撒 (sǎ) → Rắc, rải; làm rơi vãi
+450. 民众 (mínzhòng) → Dân chúng, quần chúng
+451. 害 (hài) → Cái hại, tai hại; Làm hại, gây hại
+452. 宏大 (hóngdà) → To lớn, hùng vĩ, vĩ đại
+453. 遍地 (biàndì) → Khắp nơi, đầy mặt đất
+454. 风力 (fēnglì) → Sức gió, cấp gió; năng lượng gió
+455. 煤 (méi) → Than đá
+456. 耳环 (ěrhuán) → Hoa tai, bông tai
+457. 背包客 (bēibāokè) → khách du lịch bụi
+458. 钓鱼 (diàoyú) → Câu cá
+459. 港口 (gǎngkǒu) → Cảng, bến cảng
+460. 落地 (luòdì) → Rơi xuống đất, chạm đất; (máy bay) hạ cánh; (kế hoạch) được triển khai thực tế
+461. 撤回 (chèhuí) → Rút về, thu hồi
+462. 高端 (gāoduān) → Cao cấp, hạng sang; Phân khúc cao cấp
+463. 例外 (lìwài) → Ngoại lệ, khác với lệ thường; Trường hợp ngoại lệ
+464. 领事馆 (lǐngshìguǎn) → lãnh sự quán
+465. 核能 (hénéng) → năng lượng hạt nhân
+466. 防治 (fángzhì) → Phòng và chữa trị
+467. 两岸 (liǎng'àn) → Hai bờ; hai bên (eo biển Đài Loan)
 
 ## Bài 5. Viết chữ Hán và pinyin cho các từ có nghĩa sau.
 
-1. Sinh sôi, sinh sản → 繁殖 (fánzhí)
-2. Sáng sớm, tinh mơ → 清晨 (qīngchén)
-3. Nặng nề, nặng trĩu → 沉重 (chénzhòng)
-4. Nhập cảnh → 入境 (rùjìng)
-5. Cực đoan, thái cực → 极端 (jíduān)
-6. cá voi → 鲸鱼 (jīngyú)
-7. Đô thị, thành phố → 都市 (dūshì)
-8. Độ cao so với mực nước biển → 海拔 (hǎibá)
-9. Nạn hạn hán → 旱灾 (hànzāi)
-10. đất ngập nước → 湿地 (shīdì)
-11. Phản hồi → 反馈 (fǎnkuì)
-12. Loại, hạng mục → 类别 (lèibié)
-13. Binh lính, quân đội → 兵 (bīng)
-14. Micro → 麦克风 (màikèfēng)
-15. Coi trọng, xem trọng (động từ) → 看得起 (kàndeqǐ) / 看重 (kànzhòng)
-16. Nhỏ bé, rất nhỏ → 微小 (wēixiǎo)
-17. suối → 溪流 (xīliú)
-18. Hoa tai, bông tai → 耳环 (ěrhuán)
-19. Này, ê → 嘿 (hēi)
-20. Dốc, sườn dốc → 坡 (pō)
-21. môi trường sống → 栖息地 (qīxīdì)
-22. Ràng buộc, hạn chế → 约束 (yuēshù)
-23. bãi biển → 海滩 (hǎitān)
-24. Một thời, nhất thời → 一时 (yìshí)
-25. Khôi phục nguyên trạng, tái hiện → 还原 (huányuán)
-26. Hòa bình → 和平 (hépíng)
-27. Hoa cúc → 菊花 (júhuā)
-28. Kẹp, gắp → 夹 (jiā)
-29. Ngọn núi, đỉnh núi → 山峰 (shānfēng)
-30. Khôi phục, tu sửa → 修复 (xiūfù)
-31. Cái, mái → 母 (mǔ)
-32. Thước → 尺 (chǐ)
-33. Cảnh, cảnh tượng → 场景 (chǎngjǐng)
-34. Đỉnh, chóp → 顶 (dǐng)
-35. Cây, gốc → 株 (zhū)
-36. ô nhiễm không khí → 空气污染 (kōngqìwūrǎn)
-37. liêm khiết → 廉洁 (liánjié)
-38. Rút về, thu hồi → 撤回 (chèhuí)
-39. thông quan → 通关 (tōngguān)
-40. Hạn chế, giới hạn (động từ) → 局限 (júxiàn) / 限 (xiàn)
-41. Chế tạo, làm ra → 制 (zhì)
-42. bình minh → 日出 (rìchū)
-43. Nguyên liệu → 原料 (yuánliào)
-44. Giếng → 井 (jǐng)
-45. Quốc kỳ → 国旗 (guóqí)
-46. Trong, trong trẻo → 清 (qīng)
-47. Phòng và chữa trị → 防治 (fángzhì)
-48. ngõ nhỏ → 胡同 (hútòng)
-49. Mọi người, cả bọn → 大伙儿 (dàhuǒr)
-50. Chiến thắng, đánh bại → 战胜 (zhànshèng)
-51. Mưa gió → 风雨 (fēngyǔ)
-52. Cầu vồng → 彩虹 (cǎihóng)
-53. Bắt, tóm → 捉 (zhuō)
-54. Nhiều lần, hết lần này đến lần khác → 一再 (yízài)
-55. Ngã, té → 跌顶 (diē)
-56. Hai bờ → 两岸 (liǎng'àn)
-57. Tội, tội lỗi → 罪 (zuì)
-58. Dã ngoại, vùng ngoại ô → 野外 (yěwài)
-59. Thiên tài, tài năng → 天才 (tiāncái)
-60. Tập trung, tụ tập → 聚集 (jùjí)
-61. Bờ biển → 海岸 (hǎi'àn)
-62. hươu cao cổ → 长颈鹿 (chángjǐnglù)
-63. Mang theo, đem theo → 携带 (xiédài)
-64. Giao tiếp, giao thiệp → 交际 (jiāojì)
-65. Nhét, nhồi → 塞 (sāi)
-66. Cầu → 桥梁 (qiáoliáng)
-67. Trả lời, hồi đáp → 答复 (dáfù)
-68. ý dân → 民意 (mínyì)
-69. Mặt đường → 路面 (lùmiàn)
-70. Giới hạn ở, chỉ trong phạm vi → 限于 (xiànyú)
-71. Tiêu diệt, diệt trừ → 消灭 (xiāomiè)
-72. Chặng đường, cuộc hành trình → 旅途 (lǚtú)
-73. Chuyển giao, chuyển hộ → 转交 (zhuǎnjiāo)
-74. Liên quan, đề cập đến → 涉及 (shèjí)
-75. Đổi xe, chuyển xe → 倒车 (dǎochē)
-76. Cái hại, tai hại → 害 (hài)
-77. Dầu mỏ → 石油 (shíyóu)
-78. Bắc Cực → 北极 (běijí)
-79. hộ tịch → 户籍 (hùjí)
-80. Thảo nguyên, đồng cỏ → 草原 (cǎoyuán)
-81. Câu cá → 钓鱼 (diàoyú)
-82. Trúng cử, được bầu → 当选 (dāngxuǎn)
-83. Đến nơi, tới → 抵达 (dǐdá)
-84. Chất khí, thể khí → 气体 (qìtǐ)
-85. bảo hiểm y tế → 医保 (yībǎo)
-86. Bánh xe → 轮 (lún)
-87. Nhất loạt, đều → 一律 (yílǜ)
-88. Khí thiên nhiên, khí đốt → 天然气 (tiānránqì)
-89. Dịu dàng, hiền dịu → 温柔 (wēnróu)
-90. lãnh sự quán → 领事馆 (lǐngshìguǎn)
-91. Nổ, làm nổ → 炸 (zhà)
-92. Tỏa ra, phát ra → 散发 (sànfā)
-93. Rời rạc, lỏng lẻo → 散 (sǎn)
-94. Tuổi xuân, tuổi trẻ → 青春 (qīngchūn)
-95. Mặt đất, đất mẹ → 大地 (dàdì)
-96. Tuyển chọn, chọn lựa → 选拔 (xuǎnbá)
-97. Cử động, hành động → 举动 (jǔdòng)
-98. Xử phạt, trừng phạt → 处罚 (chǔfá)
-99. Nghiêm, nghiêm khắc → 严 (yán)
-100. Bắn, xạ kích → 射击 (shèjī)
-101. chim di trú → 候鸟 (hòuniǎo)
-102. Cầu tiến, tiến bộ → 上进 (shàngjìn)
-103. Chen chúc, xô đẩy → 拥挤 (yōngjǐ)
-104. Thuận buồm xuôi gió → 一帆风顺 (yìfānfēngshùn)
-105. Dấu vết, vết tích → 痕迹 (hénjì)
-106. Bộc lộ, phơi bày → 暴露 (bàolù)
-107. Đi kèm, kèm theo → 伴随 (bànsuí)
-108. Mới tinh, mới toanh → 崭新 (zhǎnxīn)
-109. di cư → 迁徙 (qiānxǐ)
-110. Từ xa, đường dài → 远程 (yuǎnchéng)
-111. Cá mập → 鲨鱼 (shāyú)
-112. Chiếc → 艘 (sōu)
-113. Một trận, một đợt → 一阵 (yízhèn)
-114. Vũ khí → 武器 (wǔqì)
-115. Lỡ, làm lỡ → 误 (wù)
-116. Ngập, nhấn chìm → 淹 (yān)
-117. Đại sứ → 大使 (dàshǐ)
-118. Rơi xuống đất, chạm đất → 落地 (luòdì)
-119. Quần chúng → 群众 (qúnzhòng)
-120. Khắp nơi, đầy mặt đất → 遍地 (biàndì)
-121. Khen ngợi → 夸 (kuā)
-122. điều lệ → 条例 (tiáolì)
-123. Sói, chó sói → 狼 (láng)
-124. đèn giao thông → 红绿灯 (hónglǜdēng)
-125. Gần đây, dạo này → 近来 (jìnlái)
-126. Đại khái, sơ lược → 大致 (dàzhì)
-127. Thông gió, thoáng khí → 通风 (tōngfēng)
-128. Vòng, khâu → 环 (huán)
-129. Hoa lan → 兰花 (lánhuā)
-130. Quốc vương, vua → 国王 (guówáng)
-131. Tuần hoàn, lặp lại theo vòng → 循环 (xúnhuán)
-132. Vùng biển, hải phận → 海域 (hǎiyù)
-133. lốc xoáy → 龙卷风 (lóngjuǎnfēng)
-134. Mặt chính, mặt phải → 正面 (zhèngmiàn)
-135. Lộ trình, quãng đường → 路程 (lùchéng)
-136. Cành cây → 枝 (zhī)
-137. Nhiệt độ thường, nhiệt độ phòng → 常温 (chángwēn)
-138. tự lái xe → 自驾 (zìjià)
-139. lừa đảo → 诈骗 (zhàpiàn)
-140. thủy năng → 水能 (shuǐnéng)
-141. Xe tải, xe chở hàng → 货车 (huòchē)
-142. Kéo dài trong, có thời hạn → 为期 (wéiqī)
-143. Than đá → 煤 (méi)
-144. dân chăn nuôi → 牧民 (mùmín)
-145. Sư tử → 狮子 (shīzi)
-146. Thịnh hành, ăn khách → 热门 (rèmén)
-147. Hỏa hoạn, vụ cháy → 火灾 (huǒzāi)
-148. Ngay tại chỗ, tại trận → 当场 (dāngchǎng)
-149. ráng chiều → 彩霞 (cǎixiá)
-150. Ban đầu, trước kia → 原先 (yuánxiān)
-151. Bắn → 射 (shè)
-152. Cãi nhau, tranh cãi → 争吵 (zhēngchǎo)
-153. khí thải carbon → 碳排放 (tànpáifàng)
-154. Xã, hội → 社 (shè)
-155. dải ngân hà → 银河 (yínhé)
-156. bụi cát → 沙尘 (shāchén)
-157. To lớn, hùng vĩ → 宏大 (hóngdà)
-158. Phòng cháy chữa cháy → 消防 (xiāofáng)
-159. Xe máy, xe mô tô → 摩托车 (mótuōchē)
-160. động vật hoang dã → 野生动物 (yěshēngdòngwù)
-161. hàn đới → 寒带 (hándài)
-162. Chống đỡ, chống → 支撑 (zhīchēng)
-163. Công nguyên → 公元 (gōngyuán)
-164. Bỏ qua, xem nhẹ → 忽略 (hūlüè)
-165. Ven biển, vùng duyên hải → 沿海 (yánhǎi)
-166. Ngoại lệ, khác với lệ thường → 例外 (lìwài)
-167. Tiêu cực, mặt trái → 负面 (fùmiàn)
-168. Sự riêng tư, chuyện riêng tư → 隐私 (yǐnsī)
-169. Dùng sức, gắng sức → 使劲 (shǐjìn)
-170. Ai ai cũng biết, như mọi người đều biết → 众所周知 (zhòngsuǒzhōuzhī)
-171. Quốc ca → 国歌 (guógē)
-172. gấu trúc → 熊猫 (xióngmāo)
-173. Hai cực → 两极 (liǎngjí)
-174. Trận chiến, chiến đấu → 战斗 (zhàndòu)
-175. Tháp → 塔 (tǎ)
-176. Bản địa, trong nước → 本土 (běntǔ)
-177. Thị trấn, thành thị và thị trấn → 城镇 (chéngzhèn)
-178. Đều đặn, đồng đều → 均匀 (jūnyún)
-179. Nam Mỹ, châu Nam Mỹ → 南美洲 (Nánměizhōu)
-180. Cao cấp, hạng sang → 高端 (gāoduān)
-181. Châu Đại Dương → 大洋洲 (Dàyángzhōu)
-182. Chính sách → 政策 (zhèngcè)
-183. bầu trời sao → 星空 (xīngkōng)
-184. Lối đi, đường thông → 通道 (tōngdào)
-185. cồn cát → 沙丘 (shāqiū)
-186. Trời trong, quang đãng → 晴朗 (qínglǎng)
-187. hoàng hôn → 日落 (rìluò)
-188. con chuồn chuồn → 蜻蜓 (qīngtíng)
-189. ban dân phố → 居委会 (jūwěihuì)
-190. Đánh bại → 击败 (jībài)
-191. Sườn núi, sườn đồi → 山坡 (shānpō)
-192. Làm ruộng, trồng trọt → 种地 (zhòngdì)
-193. Kỳ hạn, thời hạn → 期限 (qīxiàn)
-194. Rẽ, quẹo (động từ) → 拐 (guǎi) / 拐弯 (guǎiwān)
-195. Ngây thơ, hồn nhiên → 天真 (tiānzhēn)
-196. Cực kỳ, hết sức → 极为 (jíwéi)
-197. dãy núi → 山脉 (shānmài)
-198. lãnh sự → 领事 (lǐngshì)
-199. nguyên đơn → 原告 (yuángào)
-200. Bề ngoài, vẻ ngoài → 外表 (wàibiǎo)
-201. Bị thiên tai, gặp thiên tai → 受灾 (shòuzāi)
-202. Dẫn dắt, dẫn đầu → 带领 (dàilǐng)
-203. Nguyên thuỷ, ban đầu → 原始 (yuánshǐ)
-204. Khu vực, vùng → 地域 (dìyù)
-205. Bình nóng lạnh, máy nước nóng → 热水器 (rèshuǐqì)
-206. Từ bên ngoài, ngoại lai → 外来 (wàilái)
-207. Nổ, phát nổ → 爆炸 (bàozhà)
-208. Cảng, bến cảng → 港口 (gǎngkǒu)
-209. Đảo, hòn đảo → 岛 (dǎo)
-210. thoát nghèo → 脱贫 (tuōpín)
-211. Tàu thuyền → 船只 (chuánzhī)
-212. Thiên tai, tai hoạ → 灾害 (zāihài)
-213. Tình hình đất nước, đặc điểm riêng của một quốc gia → 国情 (guóqíng)
-214. Nước thải, nước bẩn → 污水 (wūshuǐ)
-215. Bàn luận sôi nổi, tranh luận sôi nổi → 热议 (rèyì)
-216. ôn đới → 温带 (wēndài)
-217. khu bảo tồn → 保护区 (bǎohùqū)
-218. Địa phương → 地方 (dìfāng)
-219. Châu Nam Cực → 南极洲 (Nánjízhōu)
-220. Vườn cảnh, lâm viên → 园林 (yuánlín)
-221. Keo dán, hồ dán → 胶水 (jiāoshuǐ)
-222. Địa chất → 地质 (dìzhì)
-223. Mưa rào → 阵雨 (zhènyǔ)
-224. Trả lại, hoàn trả → 归还 (guīhuán)
-225. hạn chế phương tiện → 限行 (xiànxíng)
-226. Rãnh, mương → 沟 (gōu)
-227. trung hòa carbon → 碳中和 (tànzhōnghé)
-228. Loại trừ, gạt bỏ → 排除 (páichú)
-229. Thiên nhiên, tự nhiên → 天然 (tiānrán)
-230. hàng xóm láng giềng → 邻里 (línlǐ)
-231. Đỉnh cao, cao điểm → 高峰 (gāofēng)
-232. gió mùa → 季风 (jìfēng)
-233. than đá → 煤炭 (méitàn)
-234. có thể tái tạo → 可再生 (kězàishēng)
-235. Xây dựng, thiết lập → 树立 (shùlì)
-236. Nói trên, kể trên → 上述 (shàngshù)
-237. con công → 孔雀 (kǒngquè)
-238. Trừng phạt, xử phạt → 惩罚 (chéngfá)
-239. Sấm sét, có sấm → 打雷 (dǎléi)
-240. cá heo → 海豚 (hǎitún)
-241. Loại bỏ, xoá bỏ → 消除 (xiāochú)
-242. Ôn hòa, hiền hòa → 温和 (wēnhé)
-243. hiệp ước → 条约 (tiáoyuē)
-244. xả thải → 排污 (páiwū)
-245. Cứu trợ thiên tai → 救灾 (jiùzāi)
-246. Ruộng, đồng ruộng → 田 (tián)
-247. Xe cơ giới → 机动车 (jīdòngchē)
-248. Hạn chế, giới hạn (động từ) → 局限 (júxiàn) / 限 (xiàn)
-249. Bao phủ, che phủ → 覆盖 (fùgài)
-250. Hạng nhất, hàng đầu → 一流 (yīliú)
-251. bảo hiểm xã hội → 社保 (shèbǎo)
-252. Qua, vượt qua → 渡 (dù)
-253. xóa đói giảm nghèo → 扶贫 (fúpín)
-254. chợ phiên → 集市 (jíshì)
-255. Binh sĩ, người lính → 士兵 (shìbīng)
-256. tham nhũng, thối nát → 腐败 (fǔbài)
-257. đời sống nhân dân → 民生 (mínshēng)
-258. Đỉnh núi → 山顶 (shāndǐng)
-259. trợ cấp tối thiểu → 低保 (dībǎo)
-260. Cảnh tượng, quang cảnh (danh từ) → 场面 (chǎngmiàn) / 景象 (jǐngxiàng)
-261. Trong và ngoài nước → 海内外 (hǎinèiwài)
-262. Đến mức, đến nỗi → 至于 (zhìyú)
-263. Đến, sắp đến → 来临 (láilín)
-264. Nhấn chìm, ngập chìm → 淹没 (yānmò)
-265. lũ lụt → 洪涝 (hónglào)
-266. hộ khẩu → 户口 (hùkǒu)
-267. Bằng nhau, tương đương → 相等 (xiāngděng)
-268. Tổ quốc → 祖国 (zǔguó)
-269. Phóng to → 放大 (fàngdà)
-270. Khô hạn, hạn hán → 干旱 (gānhàn)
-271. Khoa trương, phóng đại → 夸张 (kuāzhāng)
-272. sa mạc Gobi → 戈壁 (gēbì)
-273. rừng tre → 竹林 (zhúlín)
-274. Đặc biệt, cất công → 特地 (tèdì)
-275. Sàng lọc, chọn lọc → 筛选 (shāixuǎn)
-276. Coi trọng, xem trọng (động từ) → 看得起 (kàndeqǐ) / 看重 (kànzhòng)
-277. Thôn làng, làng mạc → 村庄 (cūnzhuāng)
-278. Quân cờ → 棋子 (qízǐ)
-279. Nguyên vật liệu → 原材料 (yuáncáiliào)
-280. hiến pháp → 宪法 (xiànfǎ)
-281. thi hành pháp luật → 执法 (zhífǎ)
-282. Quốc bảo, báu vật quốc gia → 国宝 (guóbǎo)
-283. Tình trạng đường sá, tình hình giao thông → 路况 (lùkuàng)
-284. Ngoại giao → 外交 (wàijiāo)
-285. Lũ lụt, nước lũ → 洪水 (hóngshuǐ)
-286. nhà trọ → 客栈 (kèzhàn)
-287. Rẽ, quẹo (động từ) → 拐 (guǎi) / 拐弯 (guǎiwān)
-288. mưa rơi → 降雨 (jiàngyǔ)
-289. phân loại rác → 垃圾分类 (lājīfēnlèi)
-290. Dội, tưới → 淋 (lín)
-291. lập pháp → 立法 (lìfǎ)
-292. Tối tăm, u tối → 黑暗 (hēi'àn)
-293. Giết, sát hại → 杀 (shā)
-294. Tranh cãi, tranh chấp → 争议 (zhēngyì)
-295. Thanh điệu → 声调 (shēngdiào)
-296. Đất, thổ nhưỡng → 土壤 (tǔrǎng)
-297. Công khai → 公开 (gōngkāi)
-298. Công bằng, chính trực → 公正 (gōngzhèng)
-299. Sức gió, cấp gió → 风力 (fēnglì)
-300. mưa ngâu → 梅雨 (méiyǔ)
-301. giàu nghèo → 贫富 (pínfù)
-302. Điểm nóng, vấn đề nóng → 热点 (rèdiǎn)
-303. Hồ chứa nước, đập nước → 水库 (shuǐkù)
-304. năng lượng hạt nhân → 核能 (hénéng)
-305. Chịu, gặp phải → 遭受 (zāoshòu)
-306. kiểm soát biên giới → 边检 (biānjiǎn)
-307. Bão, cơn bão → 台风 (táifēng)
-308. bờ biển → 海滨 (hǎibīn)
-309. Cực nhanh, nhanh chóng → 飞速 (fēisù)
-310. viện kiểm sát → 检察院 (jiǎncháyuàn)
-311. Bờ → 岸 (àn)
-312. rừng rậm → 丛林 (cónglín)
-313. Vợ → 媳妇 (xífu)
-314. Lưu thông → 流通 (liútōng)
-315. khu nghỉ dưỡng → 度假村 (dùjiàcūn)
-316. Công chúng → 公众 (gōngzhòng)
-317. Xếp hạng, xếp thứ tự → 排名 (páimíng)
-318. bị cáo → 被告 (bèigào)
-319. già hóa dân số → 老龄化 (lǎolínghuà)
-320. khách du lịch bụi → 背包客 (bēibāokè)
-321. thung lũng sông → 河谷 (hégǔ)
-322. Vạn vật → 万物 (wànwù)
-323. Hoa mai → 梅花 (méihuā)
-324. Công, chung → 公 (gōng)
-325. Thua, thất bại → 败 (bài)
-326. Vùng, khu vực → 一带 (yídài)
-327. Bốc lên, tỏa ra → 冒 (mào)
-328. Đi chơi, đi du lịch → 出游 (chūyóu)
-329. Hoang dã, mọc hoang → 野生 (yěshēng)
-330. Cứu viện, cứu hộ → 救援 (jiùyuán)
-331. Sấm, sét → 雷 (léi)
-332. Tai nạn, thảm hoạ → 灾难 (zāinàn)
-333. Tập trung, dồn lại → 密集 (mìjí)
-334. Địa điểm, sân bãi → 场地 (chǎngdì)
-335. Phần lớn, đa số → 大都 (dàdū)
-336. Phanh, hãm phanh → 刹车 (shāchē)
-337. Nguy hiểm, hiểm trở → 险 (xiǎn)
-338. Ngọc trai, trân châu → 珍珠 (zhēnzhū)
-339. vườn quốc gia → 国家公园 (guójiāgōngyuán)
-340. Địa hình → 地形 (dìxíng)
-341. ngư dân → 渔民 (yúmín)
-342. Công dân → 公民 (gōngmín)
-343. năng lượng gió → 风能 (fēngnéng)
-344. xuất nhập cảnh → 出入境 (chūrùjìng)
-345. Bảo vệ, giữ gìn → 维护 (wéihù)
-346. hoa sen → 荷花 (héhuā)
-347. Bông hoa, đóa hoa → 花朵 (huāduǒ)
-348. tuyệt chủng → 灭绝 (mièjué)
-349. Khí oxy → 氧气 (yǎngqì)
-350. Đường dây nóng → 热线 (rèxiàn)
-351. Cao nguyên → 高原 (gāoyuán)
-352. Châu báu, đồ trang sức → 珠宝 (zhūbǎo)
-353. Bỏ sót, quên → 落 (là)
-354. Mạnh, đáng kể → 大幅 (dàfú)
-355. nhiệt đới → 热带 (rèdài)
-356. Tàu thủy → 轮船 (lúnchuán)
-357. Ban đầu, lúc đầu → 当初 (dāngchū)
-358. Khích lệ, động viên → 激励 (jīlì)
-359. Chúc, cầu chúc → 祝愿 (zhùyuàn)
-360. Tòa, căn → 栋 (dòng)
-361. Tham quan, du lịch → 观光 (guānguāng)
-362. Xe khách → 客车 (kèchē)
-363. Liên Hợp Quốc → 联合国 (Liánhéguó)
-364. Mạch suy nghĩ, hướng suy nghĩ → 思路 (sīlù)
-365. Rộng lớn, bao la → 广阔 (guǎngkuò)
-366. Triển vọng, viễn cảnh → 前景 (qiánjǐng)
-367. cây thông → 松树 (sōngshù)
-368. khu phố → 街区 (jiēqū)
-369. Phân tán, giải tán → 散 (sàn)
-370. Chính quyền, phía chính phủ → 官方 (guānfāng)
-371. Chiến tranh → 战争 (zhànzhēng)
-372. thung lũng → 山谷 (shāngǔ)
-373. xã, thị trấn → 乡镇 (xiāngzhèn)
-374. Cũng được, cũng tốt → 也好 (yěhǎo)
-375. Trò chuyện, trao đổi → 交谈 (jiāotán)
-376. Ruộng đồng, đất canh tác → 农田 (nóngtián)
-377. Cảnh tượng, quang cảnh (danh từ) → 场面 (chǎngmiàn) / 景象 (jǐngxiàng)
-378. Ngay hôm đó, cùng ngày → 当天 (dàngtiān)
-379. cướp → 抢劫 (qiǎngjié)
-380. Tranh giành, giành giật → 争夺 (zhēngduó)
-381. Thiên hạ, cả thế giới → 天下 (tiānxià)
-382. Lao tới, vồ → 扑 (pū)
-383. Công trình kiến trúc, tòa nhà → 建筑物 (jiànzhùwù)
-384. Cảnh quan → 景观 (jǐngguān)
-385. Nhà thi đấu, sân vận động → 场馆 (chǎngguǎn)
-386. Bạo lực → 暴力 (bàolì)
-387. Rắc, rải → 撒 (sǎ)
-388. Bên ngoài, thế giới bên ngoài → 外界 (wàijiè)
-389. phun trào → 喷发 (pēnfā)
-390. đô thị hóa → 城市化 (chéngshìhuà)
-391. Say xe → 晕车 (yùnchē)
-392. Mặt nước → 水面 (shuǐmiàn)
-393. Phân tán, rải rác → 分散 (fēnsàn)
-394. lượng mưa → 降水 (jiàngshuǐ)
-395. Dựng, bắc → 搭 (dā)
-396. Quan, quan chức → 官 (guān)
-397. bão tuyết → 暴风雪 (bàofēngxuě)
-398. Đẹp mắt, mỹ quan → 美观 (měiguān)
-399. Dân chúng, quần chúng → 民众 (mínzhòng)
-400. dư chấn → 余震 (yúzhèn)
-401. Sau đó, về sau → 过后 (guòhòu)
-402. Lên sân khấu → 上台 (shàngtái)
-403. Cá thể, cá nhân → 个体 (gètǐ)
-404. vùng cực → 极地 (jídì)
-405. Theo luật định, hợp pháp → 法定 (fǎdìng)
-406. Bùng nổ, bộc phát → 爆发 (bàofā)
-407. Kỷ luật → 纪律 (jìlǜ)
+1. Bỏ sót, quên → 落 (là)
+2. Dùng sức, gắng sức → 使劲 (shǐjìn)
+3. Phóng to → 放大 (fàngdà)
+4. Ban đầu, lúc đầu → 当初 (dāngchū)
+5. Liên Hợp Quốc → 联合国 (Liánhéguó)
+6. Xe tải, xe chở hàng → 货车 (huòchē)
+7. Bùng nổ, bộc phát → 爆发 (bàofā)
+8. Loại bỏ, xoá bỏ → 消除 (xiāochú)
+9. Ngoại lệ, khác với lệ thường → 例外 (lìwài)
+10. Xuất cảnh, ra nước ngoài → 出境 (chūjìng)
+11. năng lượng hạt nhân → 核能 (hénéng)
+12. Đi chơi, đi du lịch → 出游 (chūyóu)
+13. Điểm nóng, vấn đề nóng → 热点 (rèdiǎn)
+14. Tai nạn, thảm hoạ → 灾难 (zāinàn)
+15. Sàng lọc, chọn lọc → 筛选 (shāixuǎn)
+16. Đi kèm, kèm theo → 伴随 (bànsuí)
+17. lãnh sự quán → 领事馆 (lǐngshìguǎn)
+18. con bướm → 蝴蝶 (húdié)
+19. Kéo dài trong, có thời hạn → 为期 (wéiqī)
+20. con công → 孔雀 (kǒngquè)
+21. Nước thải, nước bẩn → 污水 (wūshuǐ)
+22. Bốc lên, tỏa ra → 冒 (mào)
+23. Phanh, hãm phanh → 刹车 (shāchē)
+24. Quốc vương, vua → 国王 (guówáng)
+25. gấu trúc → 熊猫 (xióngmāo)
+26. Tàu thuyền → 船只 (chuánzhī)
+27. Cứu giúp, cứu trợ → 救助 (jiùzhù)
+28. Đại khái, sơ lược → 大致 (dàzhì)
+29. Mạnh, đáng kể → 大幅 (dàfú)
+30. Hoa cúc → 菊花 (júhuā)
+31. Thịnh hành, ăn khách → 热门 (rèmén)
+32. Xe máy, xe mô tô → 摩托车 (mótuōchē)
+33. Quần chúng → 群众 (qúnzhòng)
+34. hộ khẩu → 户口 (hùkǒu)
+35. tự lái xe → 自驾 (zìjià)
+36. Công dân → 公民 (gōngmín)
+37. Ngoại giao → 外交 (wàijiāo)
+38. Phản hồi → 反馈 (fǎnkuì)
+39. chim di trú → 候鸟 (hòuniǎo)
+40. Tiêu diệt, diệt trừ → 消灭 (xiāomiè)
+41. Chen chúc, xô đẩy → 拥挤 (yōngjǐ)
+42. Rẽ, quẹo (động từ) → 拐 (guǎi) / 拐弯 (guǎiwān)
+43. Lao tới, vồ → 扑 (pū)
+44. Sói, chó sói → 狼 (láng)
+45. Ngắm, thưởng ngoạn → 观赏 (guānshǎng)
+46. Sấm sét, có sấm → 打雷 (dǎléi)
+47. Bỏ qua, xem nhẹ → 忽略 (hūlüè)
+48. viện kiểm sát → 检察院 (jiǎncháyuàn)
+49. Châu Nam Cực → 南极洲 (Nánjízhōu)
+50. ôn đới → 温带 (wēndài)
+51. Bao phủ, che phủ → 覆盖 (fùgài)
+52. Keo dán, hồ dán → 胶水 (jiāoshuǐ)
+53. Phong cảnh, cảnh sắc → 风光 (fēngguāng)
+54. Đặc biệt, cất công → 特地 (tèdì)
+55. Dội, tưới → 淋 (lín)
+56. Hòa bình → 和平 (hépíng)
+57. Cây, gốc → 株 (zhū)
+58. Công, chung → 公 (gōng)
+59. Chiến tranh → 战争 (zhànzhēng)
+60. Tuổi xuân, tuổi trẻ → 青春 (qīngchūn)
+61. mưa ngâu → 梅雨 (méiyǔ)
+62. xuất nhập cảnh → 出入境 (chūrùjìng)
+63. dải ngân hà → 银河 (yínhé)
+64. Hạn chế, giới hạn (động từ) → 局限 (júxiàn) / 限 (xiàn)
+65. Giết, sát hại → 杀 (shā)
+66. Chiếc → 艘 (sōu)
+67. Thiên hạ, cả thế giới → 天下 (tiānxià)
+68. Rơi xuống đất, chạm đất → 落地 (luòdì)
+69. Hoãn lại, dời ngày → 延期 (yánqī)
+70. Cá mập → 鲨鱼 (shāyú)
+71. Nhập cảnh → 入境 (rùjìng)
+72. Cảng, bến cảng → 港口 (gǎngkǒu)
+73. Cái hại, tai hại → 害 (hài)
+74. có thể tái tạo → 可再生 (kězàishēng)
+75. Quyên tặng, hiến tặng → 捐赠 (juānzèng)
+76. Trúng tuyển, được chọn vào → 入选 (rùxuǎn)
+77. Nguy hiểm, hiểm trở → 险 (xiǎn)
+78. Thanh điệu → 声调 (shēngdiào)
+79. Công chúng → 公众 (gōngzhòng)
+80. khí thải carbon → 碳排放 (tànpáifàng)
+81. Vợ → 媳妇 (xífu)
+82. Cãi nhau, tranh cãi → 争吵 (zhēngchǎo)
+83. Nhỏ bé, rất nhỏ → 微小 (wēixiǎo)
+84. nhà trọ → 客栈 (kèzhàn)
+85. thung lũng sông → 河谷 (hégǔ)
+86. Bắn, xạ kích → 射击 (shèjī)
+87. Thông gió, thoáng khí → 通风 (tōngfēng)
+88. Bắt, tóm → 捉 (zhuō)
+89. Nhiên liệu → 燃料 (ránliào)
+90. Vùng, khu vực → 一带 (yídài)
+91. Lối đi, đường thông → 通道 (tōngdào)
+92. Lần, phen → 番 (fān)
+93. Ngã, té → 跌顶 (diē)
+94. Binh sĩ, người lính → 士兵 (shìbīng)
+95. Nổ, phát nổ → 爆炸 (bàozhà)
+96. Công bằng, chính trực → 公正 (gōngzhèng)
+97. Kẻ lừa đảo, tên lừa bịp → 骗子 (piànzi)
+98. Đại thần → 大臣 (dàchén)
+99. Mặt nước → 水面 (shuǐmiàn)
+100. Nhà thi đấu, sân vận động → 场馆 (chǎngguǎn)
+101. Dẫn dắt, dẫn đầu → 带领 (dàilǐng)
+102. Biển người, đông nghịt người → 人山人海 (rénshānrénhǎi)
+103. bão tuyết → 暴风雪 (bàofēngxuě)
+104. Ai ai cũng biết, như mọi người đều biết → 众所周知 (zhòngsuǒzhōuzhī)
+105. Binh lính, quân đội → 兵 (bīng)
+106. Ruộng đồng, đất canh tác → 农田 (nóngtián)
+107. Trong và ngoài nước → 海内外 (hǎinèiwài)
+108. Ngập, nhấn chìm → 淹 (yān)
+109. Thẩm phán, quan tòa → 法官 (fǎguān)
+110. Bông hoa, đóa hoa → 花朵 (huāduǒ)
+111. bị cáo → 被告 (bèigào)
+112. thoát nghèo → 脱贫 (tuōpín)
+113. lừa đảo → 诈骗 (zhàpiàn)
+114. Quân cờ → 棋子 (qízǐ)
+115. Thôn làng, làng mạc → 村庄 (cūnzhuāng)
+116. Khoa trương, phóng đại → 夸张 (kuāzhāng)
+117. Thảo nguyên, đồng cỏ → 草原 (cǎoyuán)
+118. Hoa màu, cây trồng → 庄稼 (zhuāngjia)
+119. phân loại rác → 垃圾分类 (lājīfēnlèi)
+120. Làm ruộng, trồng trọt → 种地 (zhòngdì)
+121. Rắc, rải → 撒 (sǎ)
+122. Bắc Cực → 北极 (běijí)
+123. Công trình kiến trúc, tòa nhà → 建筑物 (jiànzhùwù)
+124. sạt lở đất → 滑坡 (huápō)
+125. Que diêm → 火柴 (huǒchái)
+126. Rời rạc, lỏng lẻo → 散 (sǎn)
+127. Độ cao so với mực nước biển → 海拔 (hǎibá)
+128. Cao cấp, hạng sang → 高端 (gāoduān)
+129. thủy năng → 水能 (shuǐnéng)
+130. suối → 溪流 (xīliú)
+131. Tai hoạ, thiên tai → 灾 (zāi)
+132. Tòa, căn → 栋 (dòng)
+133. bảo hiểm xã hội → 社保 (shèbǎo)
+134. Lỡ, làm lỡ → 误 (wù)
+135. Tháp → 塔 (tǎ)
+136. Khắp nơi, đầy mặt đất → 遍地 (biàndì)
+137. Khôi phục nguyên trạng, tái hiện → 还原 (huányuán)
+138. Đến nơi, tới → 抵达 (dǐdá)
+139. Say xe → 晕车 (yùnchē)
+140. Nạn hạn hán → 旱灾 (hànzāi)
+141. Hoa mai → 梅花 (méihuā)
+142. khu phố → 街区 (jiēqū)
+143. Hành trình, chuyến đi → 旅程 (lǚchéng)
+144. thông quan → 通关 (tōngguān)
+145. Thiên nhiên, tự nhiên → 天然 (tiānrán)
+146. Phần lớn, đa số → 大都 (dàdū)
+147. Loại trừ, gạt bỏ → 排除 (páichú)
+148. bụi cát → 沙尘 (shāchén)
+149. Trúng cử, được bầu → 当选 (dāngxuǎn)
+150. Vốn dĩ, ban đầu → 原本 (yuánběn)
+151. Phân tán, giải tán → 散 (sàn)
+152. Câu cá → 钓鱼 (diàoyú)
+153. Châu báu, đồ trang sức → 珠宝 (zhūbǎo)
+154. hàng xóm láng giềng → 邻里 (línlǐ)
+155. Trận chiến, chiến đấu → 战斗 (zhàndòu)
+156. ngõ nhỏ → 胡同 (hútòng)
+157. cẩm nang du lịch → 攻略 (gōnglüè)
+158. Mang theo, đem theo → 携带 (xiédài)
+159. Cầu vồng → 彩虹 (cǎihóng)
+160. Trong và ngoài → 内外 (nèiwài)
+161. Nhét, nhồi → 塞 (sāi)
+162. Sau đó, về sau → 过后 (guòhòu)
+163. cồn cát → 沙丘 (shāqiū)
+164. gió mùa → 季风 (jìfēng)
+165. Ngây thơ, hồn nhiên → 天真 (tiānzhēn)
+166. bình minh → 日出 (rìchū)
+167. Đẹp mắt, mỹ quan → 美观 (měiguān)
+168. Chính quyền, phía chính phủ → 官方 (guānfāng)
+169. dãy núi → 山脉 (shānmài)
+170. Đất, thổ nhưỡng → 土壤 (tǔrǎng)
+171. Thua, thất bại → 败 (bài)
+172. hiệp ước → 条约 (tiáoyuē)
+173. ráng chiều → 彩霞 (cǎixiá)
+174. cướp → 抢劫 (qiǎngjié)
+175. Dân chúng, quần chúng → 民众 (mínzhòng)
+176. Kỷ luật → 纪律 (jìlǜ)
+177. Này, ê → 嘿 (hēi)
+178. tham nhũng, thối nát → 腐败 (fǔbài)
+179. Vùng bị thiên tai → 灾区 (zāiqū)
+180. Giao tiếp, giao thiệp → 交际 (jiāojì)
+181. Sáng sớm, tinh mơ → 清晨 (qīngchén)
+182. Rút về, thu hồi → 撤回 (chèhuí)
+183. Phòng và chữa trị → 防治 (fángzhì)
+184. bảo hiểm y tế → 医保 (yībǎo)
+185. Sấm, sét → 雷 (léi)
+186. Ngọn núi, đỉnh núi → 山峰 (shānfēng)
+187. Quốc bảo, báu vật quốc gia → 国宝 (guóbǎo)
+188. tư pháp → 司法 (sīfǎ)
+189. cá heo → 海豚 (hǎitún)
+190. To lớn, hùng vĩ → 宏大 (hóngdà)
+191. hàn đới → 寒带 (hándài)
+192. Quá giờ, quá hạn → 过时 (guòshí)
+193. Dịu dàng, hiền dịu → 温柔 (wēnróu)
+194. Tham quan, du lịch → 观光 (guānguāng)
+195. xã, thị trấn → 乡镇 (xiāngzhèn)
+196. Cứu trợ thiên tai → 救灾 (jiùzāi)
+197. tham ô → 贪污 (tānwū)
+198. Giếng → 井 (jǐng)
+199. Nghiêm, nghiêm khắc → 严 (yán)
+200. Nguyên vật liệu → 原材料 (yuáncáiliào)
+201. Cực kỳ, hết sức → 极为 (jíwéi)
+202. di cư → 迁徙 (qiānxǐ)
+203. hiến pháp → 宪法 (xiànfǎ)
+204. Dã ngoại, vùng ngoại ô → 野外 (yěwài)
+205. thủy triều → 潮汐 (cháoxī)
+206. Tội, tội lỗi → 罪 (zuì)
+207. Triển vọng, viễn cảnh → 前景 (qiánjǐng)
+208. Mặt chính, mặt phải → 正面 (zhèngmiàn)
+209. Khen ngợi → 夸 (kuā)
+210. Ôn hòa, hiền hòa → 温和 (wēnhé)
+211. Micro → 麦克风 (màikèfēng)
+212. rừng tre → 竹林 (zhúlín)
+213. Phương xa, nơi xa → 远方 (yuǎnfāng)
+214. Xuất trình, đưa ra cho xem → 出示 (chūshì)
+215. Sức gió, cấp gió → 风力 (fēnglì)
+216. Khí thiên nhiên, khí đốt → 天然气 (tiānránqì)
+217. Đỉnh, chóp → 顶 (dǐng)
+218. năng lượng gió → 风能 (fēngnéng)
+219. Hai bờ → 两岸 (liǎng'àn)
+220. lập pháp → 立法 (lìfǎ)
+221. Công khai → 公开 (gōngkāi)
+222. Khôi phục, tu sửa → 修复 (xiūfù)
+223. cá voi → 鲸鱼 (jīngyú)
+224. Sinh sôi, sinh sản → 繁殖 (fánzhí)
+225. Xe khách → 客车 (kèchē)
+226. hạn chế phương tiện → 限行 (xiànxíng)
+227. Qua, vượt qua → 渡 (dù)
+228. Trừng phạt, xử phạt → 惩罚 (chéngfá)
+229. Ràng buộc, hạn chế → 约束 (yuēshù)
+230. Bộc lộ, phơi bày → 暴露 (bàolù)
+231. Danh lam thắng cảnh → 名胜 (míngshèng)
+232. Rãnh, mương → 沟 (gōu)
+233. lũ lụt → 洪涝 (hónglào)
+234. Xử phạt, trừng phạt → 处罚 (chǔfá)
+235. bãi biển → 海滩 (hǎitān)
+236. điều lệ → 条例 (tiáolì)
+237. Kỳ hạn, thời hạn → 期限 (qīxiàn)
+238. khu bảo tồn → 保护区 (bǎohùqū)
+239. Quan, quan chức → 官 (guān)
+240. Cầu → 桥梁 (qiáoliáng)
+241. Trả lời, hồi đáp → 答复 (dáfù)
+242. Vũ khí → 武器 (wǔqì)
+243. Trời trong, quang đãng → 晴朗 (qínglǎng)
+244. Coi trọng, xem trọng (động từ) → 看得起 (kàndeqǐ) / 看重 (kànzhòng)
+245. Xa xôi, xa xăm → 遥远 (yáoyuǎn)
+246. Theo luật định, hợp pháp → 法定 (fǎdìng)
+247. Thị trấn, thành thị và thị trấn → 城镇 (chéngzhèn)
+248. Châu Đại Dương → 大洋洲 (Dàyángzhōu)
+249. Pháp quy, luật lệ → 法规 (fǎguī)
+250. lãnh sự → 领事 (lǐngshì)
+251. Ngay hôm đó, cùng ngày → 当天 (dàngtiān)
+252. ô nhiễm không khí → 空气污染 (kōngqìwūrǎn)
+253. Đến mức, đến nỗi → 至于 (zhìyú)
+254. lốc xoáy → 龙卷风 (lóngjuǎnfēng)
+255. Trong, trong trẻo → 清 (qīng)
+256. Tranh giành, giành giật → 争夺 (zhēngduó)
+257. Liên quan, đề cập đến → 涉及 (shèjí)
+258. Thiên tai, tai hoạ → 灾害 (zāihài)
+259. Tình hình đất nước, đặc điểm riêng của một quốc gia → 国情 (guóqíng)
+260. bầu trời sao → 星空 (xīngkōng)
+261. Bão, cơn bão → 台风 (táifēng)
+262. Tuyển chọn, chọn lựa → 选拔 (xuǎnbá)
+263. trợ cấp tối thiểu → 低保 (dībǎo)
+264. Hoang dã, mọc hoang → 野生 (yěshēng)
+265. Đỉnh cao, cao điểm → 高峰 (gāofēng)
+266. Cảnh, cảnh tượng → 场景 (chǎngjǐng)
+267. Cực đoan, thái cực → 极端 (jíduān)
+268. Cá thể, cá nhân → 个体 (gètǐ)
+269. Bên ngoài, thế giới bên ngoài → 外界 (wàijiè)
+270. Hỏa hoạn, vụ cháy → 火灾 (huǒzāi)
+271. trộm cắp → 盗窃 (dàoqiè)
+272. Hạn chế, giới hạn (động từ) → 局限 (júxiàn) / 限 (xiàn)
+273. Xếp hạng, xếp thứ tự → 排名 (páimíng)
+274. Ngọc trai, trân châu → 珍珠 (zhēnzhū)
+275. Đường dây nóng → 热线 (rèxiàn)
+276. Quân đội → 军队 (jūnduì)
+277. Nguyên liệu → 原料 (yuánliào)
+278. Lũ lụt, nước lũ → 洪水 (hóngshuǐ)
+279. Quốc ca → 国歌 (guógē)
+280. hộ tịch → 户籍 (hùjí)
+281. Chuyển giao, chuyển hộ → 转交 (zhuǎnjiāo)
+282. Tỏa ra, phát ra → 散发 (sànfā)
+283. con chuồn chuồn → 蜻蜓 (qīngtíng)
+284. than đá → 煤炭 (méitàn)
+285. khu nghỉ dưỡng → 度假村 (dùjiàcūn)
+286. Dầu mỏ → 石油 (shíyóu)
+287. Lên sân khấu → 上台 (shàngtái)
+288. Chiến thắng, đánh bại → 战胜 (zhànshèng)
+289. Cảnh quan → 景观 (jǐngguān)
+290. Chống đỡ, chống → 支撑 (zhīchēng)
+291. Hồ chứa nước, đập nước → 水库 (shuǐkù)
+292. giàu nghèo → 贫富 (pínfù)
+293. Khu vực, vùng → 地域 (dìyù)
+294. Đến, sắp đến → 来临 (láilín)
+295. Vườn cảnh, lâm viên → 园林 (yuánlín)
+296. Phân tán, rải rác → 分散 (fēnsàn)
+297. nhân chứng → 证人 (zhèngrén)
+298. Lộ trình, quãng đường → 路程 (lùchéng)
+299. xả thải → 排污 (páiwū)
+300. Bắn → 射 (shè)
+301. Bánh xe → 轮 (lún)
+302. Phòng cháy chữa cháy → 消防 (xiāofáng)
+303. Ngoại ô, vùng ngoại thành → 郊外 (jiāowài)
+304. Cũng được, cũng tốt → 也好 (yěhǎo)
+305. Vùng biển, hải phận → 海域 (hǎiyù)
+306. Nổ, làm nổ → 炸 (zhà)
+307. Bờ → 岸 (àn)
+308. Bắc Mỹ → 北美洲 (Běiměizhōu)
+309. Nhiệt độ thường, nhiệt độ phòng → 常温 (chángwēn)
+310. Rộng lớn, bao la → 广阔 (guǎngkuò)
+311. Trả lại, hoàn trả → 归还 (guīhuán)
+312. Mưa rào → 阵雨 (zhènyǔ)
+313. Khô hạn, hạn hán → 干旱 (gānhàn)
+314. mưa rơi → 降雨 (jiàngyǔ)
+315. Cứu viện, cứu hộ → 救援 (jiùyuán)
+316. Bề ngoài, vẻ ngoài → 外表 (wàibiǎo)
+317. Chịu, gặp phải → 遭受 (zāoshòu)
+318. Giới hạn ở, chỉ trong phạm vi → 限于 (xiànyú)
+319. Dấu vết, vết tích → 痕迹 (hénjì)
+320. Khích lệ, động viên → 激励 (jīlì)
+321. Phạm, vi phạm → 犯 (fàn)
+322. nguyên đơn → 原告 (yuángào)
+323. Tái sinh, tái tạo → 再生 (zàishēng)
+324. Ven biển, vùng duyên hải → 沿海 (yánhǎi)
+325. Vòng, khâu → 环 (huán)
+326. Khí oxy → 氧气 (yǎngqì)
+327. Đất trống, bãi đất trống → 空地 (kòngdì)
+328. Bờ biển → 海岸 (hǎi'àn)
+329. ban dân phố → 居委会 (jūwěihuì)
+330. Cái, mái → 母 (mǔ)
+331. Đổi xe, chuyển xe → 倒车 (dǎochē)
+332. Đại sứ → 大使 (dàshǐ)
+333. kiểm soát biên giới → 边检 (biānjiǎn)
+334. Thiên tài, tài năng → 天才 (tiāncái)
+335. Đô thị, thành phố → 都市 (dūshì)
+336. Bình nóng lạnh, máy nước nóng → 热水器 (rèshuǐqì)
+337. Tàu thủy → 轮船 (lúnchuán)
+338. Bùn, đất sét → 泥 (ní)
+339. Sự riêng tư, chuyện riêng tư → 隐私 (yǐnsī)
+340. Dốc, sườn dốc → 坡 (pō)
+341. Lạc, đậu phộng → 花生 (huāshēng)
+342. Mặt đất, đất mẹ → 大地 (dàdì)
+343. Chúc, cầu chúc → 祝愿 (zhùyuàn)
+344. Thước → 尺 (chǐ)
+345. Mới tinh, mới toanh → 崭新 (zhǎnxīn)
+346. Cảnh tượng, quang cảnh (danh từ) → 场面 (chǎngmiàn) / 景象 (jǐngxiàng)
+347. Thà..., so với... → 与其 (yǔqí)
+348. Nhất loạt, đều → 一律 (yílǜ)
+349. Cực nhanh, nhanh chóng → 飞速 (fēisù)
+350. Gần đây, dạo này → 近来 (jìnlái)
+351. Nước hoa → 香水 (xiāngshuǐ)
+352. Tối tăm, u tối → 黑暗 (hēi'àn)
+353. Tuần hoàn, lặp lại theo vòng → 循环 (xúnhuán)
+354. Đều đặn, đồng đều → 均匀 (jūnyún)
+355. Địa hình → 地形 (dìxíng)
+356. Rẽ, quẹo (động từ) → 拐 (guǎi) / 拐弯 (guǎiwān)
+357. Tướng quân, vị tướng → 将军 (jiāngjūn)
+358. Mọi người, cả bọn → 大伙儿 (dàhuǒr)
+359. Quân nhân → 军人 (jūnrén)
+360. Nặng nề, nặng trĩu → 沉重 (chénzhòng)
+361. động vật hoang dã → 野生动物 (yěshēngdòngwù)
+362. Hạng nhất, hàng đầu → 一流 (yīliú)
+363. Tập trung, dồn lại → 密集 (mìjí)
+364. Bạo lực → 暴力 (bàolì)
+365. Tiêu cực, mặt trái → 负面 (fùmiàn)
+366. đời sống nhân dân → 民生 (mínshēng)
+367. đất ngập nước → 湿地 (shīdì)
+368. thung lũng → 山谷 (shāngǔ)
+369. liêm khiết → 廉洁 (liánjié)
+370. tuyệt chủng → 灭绝 (mièjué)
+371. vườn quốc gia → 国家公园 (guójiāgōngyuán)
+372. Ngay tại chỗ, tại trận → 当场 (dāngchǎng)
+373. thi hành pháp luật → 执法 (zhífǎ)
+374. Tổ quốc → 祖国 (zǔguó)
+375. Mặt biển → 海面 (hǎimiàn)
+376. đèn giao thông → 红绿灯 (hónglǜdēng)
+377. ngư dân → 渔民 (yúmín)
+378. khách du lịch bụi → 背包客 (bēibāokè)
+379. Sư tử → 狮子 (shīzi)
+380. Tập trung, tụ tập → 聚集 (jùjí)
+381. Bảo vệ, giữ gìn → 维护 (wéihù)
+382. Bất thường, khác thường → 异常 (yìcháng)
+383. Chất khí, thể khí → 气体 (qìtǐ)
+384. dư chấn → 余震 (yúzhèn)
+385. Chế tạo, làm ra → 制 (zhì)
+386. Trò chuyện, trao đổi → 交谈 (jiāotán)
+387. dân chăn nuôi → 牧民 (mùmín)
+388. Bàn luận sôi nổi, tranh luận sôi nổi → 热议 (rèyì)
+389. Nóng bức, nóng nực → 炎热 (yánrè)
+390. Bị thiên tai, gặp thiên tai → 受灾 (shòuzāi)
+391. Địa phương → 地方 (dìfāng)
+392. bờ biển → 海滨 (hǎibīn)
+393. Xã, hội → 社 (shè)
+394. Dựng, bắc → 搭 (dā)
+395. Vạn vật → 万物 (wànwù)
+396. Một trận, một đợt → 一阵 (yízhèn)
+397. Chặng đường, cuộc hành trình → 旅途 (lǚtú)
+398. hươu cao cổ → 长颈鹿 (chángjǐnglù)
+399. cầu vượt → 立交桥 (lìjiāoqiáo)
+400. Từ xa, đường dài → 远程 (yuǎnchéng)
+401. Thuận buồm xuôi gió → 一帆风顺 (yìfānfēngshùn)
+402. Địa điểm, sân bãi → 场地 (chǎngdì)
+403. Dòng nước, dòng chảy → 水流 (shuǐliú)
+404. Chính sách → 政策 (zhèngcè)
+405. Bộ đội, quân đội → 部队 (bùduì)
+406. Đánh bại → 击败 (jībài)
+407. Bằng nhau, tương đương → 相等 (xiāngděng)
 408. Kết thúc, hết hạn → 截止 (jiézhǐ)
-409. Ngoại ô, vùng ngoại thành → 郊外 (jiāowài)
-410. cẩm nang du lịch → 攻略 (gōnglüè)
-411. Nhiên liệu → 燃料 (ránliào)
-412. Hành trình, chuyến đi → 旅程 (lǚchéng)
-413. Căn cứ, cơ sở → 基地 (jīdì)
-414. Hoãn lại, dời ngày → 延期 (yánqī)
-415. Biển người, đông nghịt người → 人山人海 (rénshānrénhǎi)
-416. Vùng bị thiên tai → 灾区 (zāiqū)
-417. cầu vượt → 立交桥 (lìjiāoqiáo)
-418. Khổng lồ, đồ sộ → 庞大 (pángdà)
-419. Bất thường, khác thường → 异常 (yìcháng)
-420. Mặt biển → 海面 (hǎimiàn)
-421. Tai hoạ, thiên tai → 灾 (zāi)
-422. trộm cắp → 盗窃 (dàoqiè)
-423. Danh lam thắng cảnh → 名胜 (míngshèng)
-424. Thấm qua, xuyên qua → 透 (tòu)
-425. Quân nhân → 军人 (jūnrén)
-426. Thà..., so với... → 与其 (yǔqí)
-427. Quyên tặng, hiến tặng → 捐赠 (juānzèng)
-428. Bắc Mỹ → 北美洲 (Běiměizhōu)
-429. Bùn, đất sét → 泥 (ní)
-430. Trúng tuyển, được chọn vào → 入选 (rùxuǎn)
-431. Phạm, vi phạm → 犯 (fàn)
-432. Lạc, đậu phộng → 花生 (huāshēng)
-433. Kẻ lừa đảo, tên lừa bịp → 骗子 (piànzi)
-434. nhân chứng → 证人 (zhèngrén)
-435. Công an → 公安 (gōng'ān)
-436. Vốn dĩ, ban đầu → 原本 (yuánběn)
-437. Khí chất, phong thái → 气质 (qìzhì)
-438. Thẩm phán, quan tòa → 法官 (fǎguān)
-439. Quá giờ, quá hạn → 过时 (guòshí)
-440. Nóng bức, nóng nực → 炎热 (yánrè)
-441. sạt lở đất → 滑坡 (huápō)
-442. tư pháp → 司法 (sīfǎ)
-443. Xuất trình, đưa ra cho xem → 出示 (chūshì)
-444. Tái sinh, tái tạo → 再生 (zàishēng)
-445. Cảnh cáo, cảnh báo → 警告 (jǐnggào)
-446. Ngắm, thưởng ngoạn → 观赏 (guānshǎng)
-447. Xuất cảnh, ra nước ngoài → 出境 (chūjìng)
-448. Đất trống, bãi đất trống → 空地 (kòngdì)
-449. Lần, phen → 番 (fān)
-450. con bướm → 蝴蝶 (húdié)
-451. Hoa màu, cây trồng → 庄稼 (zhuāngjia)
-452. Pháp quy, luật lệ → 法规 (fǎguī)
-453. Phong cảnh, cảnh sắc → 风光 (fēngguāng)
-454. Trong và ngoài → 内外 (nèiwài)
-455. Quân đội → 军队 (jūnduì)
-456. Xa xôi, xa xăm → 遥远 (yáoyuǎn)
-457. Đại thần → 大臣 (dàchén)
-458. Dòng nước, dòng chảy → 水流 (shuǐliú)
-459. Nước hoa → 香水 (xiāngshuǐ)
-460. Phương xa, nơi xa → 远方 (yuǎnfāng)
-461. Tướng quân, vị tướng → 将军 (jiāngjūn)
-462. Cứu giúp, cứu trợ → 救助 (jiùzhù)
-463. Bộ đội, quân đội → 部队 (bùduì)
-464. Khoa ngoại, ngoại khoa → 外科 (wàikē)
-465. Que diêm → 火柴 (huǒchái)
-466. thủy triều → 潮汐 (cháoxī)
-467. tham ô → 贪污 (tānwū)
+409. Xe cơ giới → 机动车 (jīdòngchē)
+410. Tình trạng đường sá, tình hình giao thông → 路况 (lùkuàng)
+411. Xây dựng, thiết lập → 树立 (shùlì)
+412. vùng cực → 极地 (jídì)
+413. đô thị hóa → 城市化 (chéngshìhuà)
+414. xóa đói giảm nghèo → 扶贫 (fúpín)
+415. Công nguyên → 公元 (gōngyuán)
+416. Nhấn chìm, ngập chìm → 淹没 (yānmò)
+417. Cảnh cáo, cảnh báo → 警告 (jǐnggào)
+418. Tranh cãi, tranh chấp → 争议 (zhēngyì)
+419. nhiệt đới → 热带 (rèdài)
+420. Hoa lan → 兰花 (lánhuā)
+421. Công an → 公安 (gōng'ān)
+422. Ban đầu, trước kia → 原先 (yuánxiān)
+423. Hai cực → 两极 (liǎngjí)
+424. rừng rậm → 丛林 (cónglín)
+425. hoàng hôn → 日落 (rìluò)
+426. Than đá → 煤 (méi)
+427. Khoa ngoại, ngoại khoa → 外科 (wàikē)
+428. Khí chất, phong thái → 气质 (qìzhì)
+429. Địa chất → 地质 (dìzhì)
+430. Đỉnh núi → 山顶 (shāndǐng)
+431. Bản địa, trong nước → 本土 (běntǔ)
+432. Nam Mỹ, châu Nam Mỹ → 南美洲 (Nánměizhōu)
+433. ý dân → 民意 (mínyì)
+434. Kẹp, gắp → 夹 (jiā)
+435. chợ phiên → 集市 (jíshì)
+436. Loại, hạng mục → 类别 (lèibié)
+437. Lưu thông → 流通 (liútōng)
+438. Nói trên, kể trên → 上述 (shàngshù)
+439. Nguyên thuỷ, ban đầu → 原始 (yuánshǐ)
+440. môi trường sống → 栖息地 (qīxīdì)
+441. hoa sen → 荷花 (héhuā)
+442. Cử động, hành động → 举动 (jǔdòng)
+443. Mặt đường → 路面 (lùmiàn)
+444. Căn cứ, cơ sở → 基地 (jīdì)
+445. Mưa gió → 风雨 (fēngyǔ)
+446. Cành cây → 枝 (zhī)
+447. Khổng lồ, đồ sộ → 庞大 (pángdà)
+448. Quốc kỳ → 国旗 (guóqí)
+449. Sườn núi, sườn đồi → 山坡 (shānpō)
+450. lượng mưa → 降水 (jiàngshuǐ)
+451. Cầu tiến, tiến bộ → 上进 (shàngjìn)
+452. trung hòa carbon → 碳中和 (tànzhōnghé)
+453. Từ bên ngoài, ngoại lai → 外来 (wàilái)
+454. cây thông → 松树 (sōngshù)
+455. Cảnh tượng, quang cảnh (danh từ) → 场面 (chǎngmiàn) / 景象 (jǐngxiàng)
+456. già hóa dân số → 老龄化 (lǎolínghuà)
+457. Đảo, hòn đảo → 岛 (dǎo)
+458. Một thời, nhất thời → 一时 (yìshí)
+459. phun trào → 喷发 (pēnfā)
+460. Ruộng, đồng ruộng → 田 (tián)
+461. sa mạc Gobi → 戈壁 (gēbì)
+462. Coi trọng, xem trọng (động từ) → 看得起 (kàndeqǐ) / 看重 (kànzhòng)
+463. Cao nguyên → 高原 (gāoyuán)
+464. Hoa tai, bông tai → 耳环 (ěrhuán)
+465. Nhiều lần, hết lần này đến lần khác → 一再 (yízài)
+466. Mạch suy nghĩ, hướng suy nghĩ → 思路 (sīlù)
+467. Thấm qua, xuyên qua → 透 (tòu)
 
 ## Bài 6. Đánh dấu thanh điệu cho pinyin (chú ý biến điệu của 一 và 不 khi cần).
 
-1. fangda → fàngdà (放大)
-2. shebao → shèbǎo (社保)
-3. gongzhong → gōngzhòng (公众)
-4. yidai → yídài (一带)
-5. yizhen → yízhèn (一阵)
-6. zijia → zìjià (自驾)
-7. chengfa → chéngfá (惩罚)
-8. miejue → mièjué (灭绝)
-9. hukou → hùkǒu (户口)
-10. tiaoyue → tiáoyuē (条约)
-11. huanyuan → huányuán (还原)
-12. shanpo → shānpō (山坡)
-13. xuanba → xuǎnbá (选拔)
-14. yunche → yùnchē (晕车)
-15. zhengduo → zhēngduó (争夺)
-16. shidi → shīdì (湿地)
-17. erhuan → ěrhuán (耳环)
-18. zhicheng → zhīchēng (支撑)
-19. zhengchao → zhēngchǎo (争吵)
-20. pianzi → piànzi (骗子)
-21. haiyu → hǎiyù (海域)
-22. huasheng → huāshēng (花生)
-23. juhua → júhuā (菊花)
-24. guanshang → guānshǎng (观赏)
-25. dizhi → dìzhì (地质)
-26. jingxiang → jǐngxiàng (景象)
-27. waibiao → wàibiǎo (外表)
-28. tanwu → tānwū (贪污)
-29. fugai → fùgài (覆盖)
-30. ruxuan → rùxuǎn (入选)
-31. yumin → yúmín (渔民)
-32. zhuanjiao → zhuǎnjiāo (转交)
-33. fankui → fǎnkuì (反馈)
-34. longjuanfeng → lóngjuǎnfēng (龙卷风)
-35. redian → rèdiǎn (热点)
-36. richu → rìchū (日出)
-37. caoyuan → cǎoyuán (草原)
-38. sifa → sīfǎ (司法)
-39. difang → dìfāng (地方)
-40. jiaowai → jiāowài (郊外)
-41. nongtian → nóngtián (农田)
-42. zhifa → zhífǎ (执法)
-43. juanzeng → juānzèng (捐赠)
-44. bianjian → biānjiǎn (边检)
-45. qiti → qìtǐ (气体)
-46. zhandou → zhàndòu (战斗)
-47. jidi → jídì (极地)
-48. jianzhuwu → jiànzhùwù (建筑物)
-49. liutong → liútōng (流通)
-50. fading → fǎdìng (法定)
-51. zhansheng → zhànshèng (战胜)
-52. qianxi → qiānxǐ (迁徙)
-53. shiyou → shíyóu (石油)
-54. xianfa → xiànfǎ (宪法)
-55. zhubao → zhūbǎo (珠宝)
-56. shizi → shīzi (狮子)
-57. daoche → dǎochē (倒车)
-58. dafu → dàfú (大幅)
-59. bansui → bànsuí (伴随)
-60. tongguan → tōngguān (通关)
+1. jundui → jūnduì (军队)
+2. xuanba → xuǎnbá (选拔)
+3. shache → shāchē (刹车)
+4. caoyuan → cǎoyuán (草原)
+5. mingsheng → míngshèng (名胜)
+6. zhengmian → zhèngmiàn (正面)
+7. daoche → dǎochē (倒车)
+8. shijin → shǐjìn (使劲)
+9. beibaoke → bēibāokè (背包客)
+10. lunchuan → lúnchuán (轮船)
+11. chehui → chèhuí (撤回)
+12. beiji → běijí (北极)
+13. yongji → yōngjǐ (拥挤)
+14. kanzhong → kànzhòng (看重)
+15. gangkou → gǎngkǒu (港口)
+16. chengshihua → chéngshìhuà (城市化)
+17. tongfeng → tōngfēng (通风)
+18. jiaotan → jiāotán (交谈)
+19. jianzhuwu → jiànzhùwù (建筑物)
+20. guanshang → guānshǎng (观赏)
+21. yuanxian → yuánxiān (原先)
+22. shachen → shāchén (沙尘)
+23. penfa → pēnfā (喷发)
+24. zhandou → zhàndòu (战斗)
+25. tianran → tiānrán (天然)
+26. handai → hándài (寒带)
+27. guohou → guòhòu (过后)
+28. jiezhi → jiézhǐ (截止)
+29. ganhan → gānhàn (干旱)
+30. dangchu → dāngchū (当初)
+31. zhengren → zhèngrén (证人)
+32. zhengchao → zhēngchǎo (争吵)
+33. meihua → méihuā (梅花)
+34. reyi → rèyì (热议)
+35. zhongdi → zhòngdì (种地)
+36. paiming → páimíng (排名)
+37. hukou → hùkǒu (户口)
+38. shanfeng → shānfēng (山峰)
+39. fangda → fàngdà (放大)
+40. huaduo → huāduǒ (花朵)
+41. zhengce → zhèngcè (政策)
+42. pangda → pángdà (庞大)
+43. shayu → shāyú (鲨鱼)
+44. linli → línlǐ (邻里)
+45. guobao → guóbǎo (国宝)
+46. juxian → júxiàn (局限)
+47. shanmai → shānmài (山脉)
+48. xiaochu → xiāochú (消除)
+49. changmian → chǎngmiàn (场面)
+50. baofengxue → bàofēngxuě (暴风雪)
+51. dashi → dàshǐ (大使)
+52. gongzhong → gōngzhòng (公众)
+53. kongque → kǒngquè (孔雀)
+54. shebao → shèbǎo (社保)
+55. jiaoji → jiāojì (交际)
+56. jianchayuan → jiǎncháyuàn (检察院)
+57. motuoche → mótuōchē (摩托车)
+58. zaisheng → zàishēng (再生)
+59. shangu → shāngǔ (山谷)
+60. Beimeizhou → Běiměizhōu (北美洲)
 
 ## Bài 7. Nối từ ở cột trái với nghĩa đúng ở cột phải (viết chữ cái tương ứng).
 
-**Nhóm 1:** 1 → D · 2 → F · 3 → J · 4 → H · 5 → E · 6 → A · 7 → I · 8 → B · 9 → G · 10 → C
+**Nhóm 1:** 1 → F · 2 → C · 3 → A · 4 → B · 5 → I · 6 → E · 7 → J · 8 → H · 9 → D · 10 → G
 
-**Nhóm 2:** 1 → I · 2 → J · 3 → H · 4 → D · 5 → G · 6 → F · 7 → B · 8 → E · 9 → A · 10 → C
+**Nhóm 2:** 1 → C · 2 → B · 3 → I · 4 → F · 5 → D · 6 → H · 7 → E · 8 → A · 9 → J · 10 → G
 
-**Nhóm 3:** 1 → I · 2 → A · 3 → C · 4 → B · 5 → E · 6 → J · 7 → F · 8 → H · 9 → G · 10 → D
+**Nhóm 3:** 1 → H · 2 → A · 3 → F · 4 → C · 5 → J · 6 → B · 7 → E · 8 → G · 9 → I · 10 → D
 
-**Nhóm 4:** 1 → F · 2 → H · 3 → E · 4 → C · 5 → G · 6 → B · 7 → D · 8 → I · 9 → A · 10 → J
+**Nhóm 4:** 1 → E · 2 → I · 3 → A · 4 → D · 5 → C · 6 → B · 7 → J · 8 → F · 9 → G · 10 → H
 
-**Nhóm 5:** 1 → A · 2 → C · 3 → F · 4 → E · 5 → B · 6 → G · 7 → H · 8 → J · 9 → D · 10 → I
+**Nhóm 5:** 1 → C · 2 → A · 3 → D · 4 → I · 5 → H · 6 → B · 7 → J · 8 → G · 9 → E · 10 → F
 
-**Nhóm 6:** 1 → F · 2 → A · 3 → G · 4 → D · 5 → H · 6 → C · 7 → I · 8 → B · 9 → J · 10 → E
+**Nhóm 6:** 1 → E · 2 → I · 3 → D · 4 → J · 5 → B · 6 → A · 7 → H · 8 → C · 9 → F · 10 → G
 
-**Nhóm 7:** 1 → E · 2 → I · 3 → C · 4 → F · 5 → J · 6 → A · 7 → B · 8 → D · 9 → H · 10 → G
+**Nhóm 7:** 1 → A · 2 → D · 3 → G · 4 → J · 5 → F · 6 → E · 7 → C · 8 → B · 9 → I · 10 → H
 
-**Nhóm 8:** 1 → C · 2 → G · 3 → E · 4 → B · 5 → D · 6 → H · 7 → F · 8 → A · 9 → J · 10 → I
+**Nhóm 8:** 1 → J · 2 → B · 3 → C · 4 → E · 5 → H · 6 → D · 7 → A · 8 → F · 9 → G · 10 → I
 
-**Nhóm 9:** 1 → E · 2 → H · 3 → D · 4 → F · 5 → I · 6 → A · 7 → C · 8 → B · 9 → G · 10 → J
+**Nhóm 9:** 1 → I · 2 → C · 3 → G · 4 → F · 5 → A · 6 → B · 7 → H · 8 → J · 9 → D · 10 → E
 
-**Nhóm 10:** 1 → D · 2 → C · 3 → H · 4 → A · 5 → B · 6 → G · 7 → E · 8 → I · 9 → J · 10 → F
+**Nhóm 10:** 1 → C · 2 → E · 3 → D · 4 → B · 5 → A · 6 → J · 7 → G · 8 → F · 9 → H · 10 → I
 
-**Nhóm 11:** 1 → H · 2 → E · 3 → J · 4 → F · 5 → C · 6 → D · 7 → I · 8 → A · 9 → B · 10 → G
+**Nhóm 11:** 1 → I · 2 → E · 3 → J · 4 → B · 5 → C · 6 → F · 7 → A · 8 → H · 9 → G · 10 → D
 
-**Nhóm 12:** 1 → B · 2 → I · 3 → E · 4 → G · 5 → F · 6 → J · 7 → D · 8 → H · 9 → A · 10 → C
+**Nhóm 12:** 1 → C · 2 → F · 3 → D · 4 → I · 5 → E · 6 → B · 7 → A · 8 → H · 9 → J · 10 → G
 
-**Nhóm 13:** 1 → G · 2 → J · 3 → H · 4 → A · 5 → C · 6 → B · 7 → E · 8 → F · 9 → D · 10 → I
+**Nhóm 13:** 1 → C · 2 → D · 3 → E · 4 → J · 5 → A · 6 → G · 7 → B · 8 → F · 9 → H · 10 → I
 
-**Nhóm 14:** 1 → I · 2 → G · 3 → H · 4 → B · 5 → C · 6 → F · 7 → J · 8 → E · 9 → A · 10 → D
+**Nhóm 14:** 1 → B · 2 → D · 3 → I · 4 → G · 5 → F · 6 → E · 7 → A · 8 → H · 9 → C · 10 → J
 
-**Nhóm 15:** 1 → G · 2 → C · 3 → H · 4 → E · 5 → I · 6 → A · 7 → J · 8 → D · 9 → B · 10 → F
+**Nhóm 15:** 1 → H · 2 → B · 3 → F · 4 → C · 5 → G · 6 → E · 7 → D · 8 → A · 9 → I · 10 → J
 
-**Nhóm 16:** 1 → C · 2 → F · 3 → H · 4 → A · 5 → G · 6 → B · 7 → J · 8 → D · 9 → E · 10 → I
+**Nhóm 16:** 1 → E · 2 → B · 3 → A · 4 → C · 5 → F · 6 → D · 7 → H · 8 → J · 9 → I · 10 → G
 
-**Nhóm 17:** 1 → I · 2 → C · 3 → D · 4 → J · 5 → A · 6 → G · 7 → H · 8 → B · 9 → E · 10 → F
+**Nhóm 17:** 1 → B · 2 → E · 3 → C · 4 → F · 5 → D · 6 → I · 7 → H · 8 → J · 9 → G · 10 → A
 
-**Nhóm 18:** 1 → B · 2 → C · 3 → J · 4 → I · 5 → E · 6 → G · 7 → F · 8 → H · 9 → D · 10 → A
+**Nhóm 18:** 1 → A · 2 → J · 3 → D · 4 → C · 5 → B · 6 → F · 7 → H · 8 → E · 9 → G · 10 → I
 
-**Nhóm 19:** 1 → H · 2 → B · 3 → I · 4 → E · 5 → F · 6 → J · 7 → C · 8 → D · 9 → G · 10 → A
+**Nhóm 19:** 1 → E · 2 → I · 3 → F · 4 → G · 5 → D · 6 → B · 7 → A · 8 → C · 9 → J · 10 → H
 
-**Nhóm 20:** 1 → D · 2 → E · 3 → C · 4 → B · 5 → F · 6 → J · 7 → H · 8 → A · 9 → I · 10 → G
+**Nhóm 20:** 1 → H · 2 → G · 3 → C · 4 → A · 5 → I · 6 → E · 7 → J · 8 → B · 9 → F · 10 → D
 
-**Nhóm 21:** 1 → I · 2 → B · 3 → D · 4 → G · 5 → C · 6 → J · 7 → F · 8 → H · 9 → A · 10 → E
+**Nhóm 21:** 1 → B · 2 → C · 3 → E · 4 → I · 5 → J · 6 → G · 7 → D · 8 → H · 9 → F · 10 → A
 
-**Nhóm 22:** 1 → C · 2 → J · 3 → I · 4 → B · 5 → G · 6 → E · 7 → D · 8 → F · 9 → H · 10 → A
+**Nhóm 22:** 1 → A · 2 → B · 3 → C · 4 → D · 5 → G · 6 → I · 7 → F · 8 → E · 9 → J · 10 → H
 
-**Nhóm 23:** 1 → D · 2 → A · 3 → E · 4 → I · 5 → H · 6 → G · 7 → J · 8 → B · 9 → F · 10 → C
+**Nhóm 23:** 1 → F · 2 → G · 3 → I · 4 → D · 5 → A · 6 → H · 7 → B · 8 → C · 9 → E · 10 → J
 
-**Nhóm 24:** 1 → G · 2 → H · 3 → C · 4 → E · 5 → F · 6 → I · 7 → J · 8 → B · 9 → A · 10 → D
+**Nhóm 24:** 1 → C · 2 → E · 3 → I · 4 → G · 5 → F · 6 → B · 7 → A · 8 → H · 9 → D · 10 → J
 
 ## Bài 8. Chọn từ khác loại với các từ còn lại (khoanh tròn), giải thích ngắn gọn.
 
-1. **B** (抵达) — 抵达 là động từ, ba từ còn lại là tính từ
-2. **C** (晴朗) — 晴朗 là tính từ, ba từ còn lại là động từ
-3. **B** (路况) — 路况 là danh từ, ba từ còn lại là tính từ
-4. **B** (场馆) — 场馆 là danh từ, ba từ còn lại là tính từ
-5. **A** (母) — 母 là tính từ, ba từ còn lại là động từ
-6. **D** (井) — 井 là danh từ, ba từ còn lại là tính từ
-7. **B** (母) — 母 là tính từ, ba từ còn lại là động từ
-8. **C** (塔) — 塔 là danh từ, ba từ còn lại là động từ
-9. **D** (打雷) — 打雷 là động từ, ba từ còn lại là danh từ
-10. **D** (激励) — 激励 là động từ, ba từ còn lại là danh từ
-11. **B** (庄稼) — 庄稼 là danh từ, ba từ còn lại là tính từ
-12. **B** (崭新) — 崭新 là tính từ, ba từ còn lại là động từ
-13. **D** (晴朗) — 晴朗 là tính từ, ba từ còn lại là danh từ
-14. **D** (淹) — 淹 là động từ, ba từ còn lại là tính từ
-15. **C** (转交) — 转交 là động từ, ba từ còn lại là tính từ
-16. **B** (外界) — 外界 là danh từ, ba từ còn lại là động từ
-17. **D** (入境) — 入境 là động từ, ba từ còn lại là danh từ
-18. **C** (鲨鱼) — 鲨鱼 là danh từ, ba từ còn lại là động từ
-19. **A** (散发) — 散发 là động từ, ba từ còn lại là danh từ
-20. **C** (客车) — 客车 là danh từ, ba từ còn lại là tính từ
-21. **D** (一带) — 一带 là danh từ, ba từ còn lại là tính từ
-22. **C** (个体) — 个体 là danh từ, ba từ còn lại là tính từ
-23. **B** (天真) — 天真 là tính từ, ba từ còn lại là danh từ
-24. **C** (外来) — 外来 là tính từ, ba từ còn lại là danh từ
-25. **C** (出游) — 出游 là động từ, ba từ còn lại là tính từ
-26. **B** (负面) — 负面 là tính từ, ba từ còn lại là danh từ
-27. **C** (场地) — 场地 là danh từ, ba từ còn lại là tính từ
-28. **D** (干旱) — 干旱 là tính từ, ba từ còn lại là động từ
-29. **D** (晴朗) — 晴朗 là tính từ, ba từ còn lại là động từ
-30. **D** (公民) — 公民 là danh từ, ba từ còn lại là động từ
+1. **B** (沉重) — 沉重 là tính từ, ba từ còn lại là danh từ
+2. **B** (野生) — 野生 là tính từ, ba từ còn lại là danh từ
+3. **A** (崭新) — 崭新 là tính từ, ba từ còn lại là danh từ
+4. **B** (地质) — 地质 là danh từ, ba từ còn lại là động từ
+5. **C** (风雨) — 风雨 là danh từ, ba từ còn lại là động từ
+6. **C** (名胜) — 名胜 là danh từ, ba từ còn lại là động từ
+7. **B** (击败) — 击败 là động từ, ba từ còn lại là tính từ
+8. **D** (消除) — 消除 là động từ, ba từ còn lại là danh từ
+9. **A** (宏大) — 宏大 là tính từ, ba từ còn lại là động từ
+10. **A** (天真) — 天真 là tính từ, ba từ còn lại là danh từ
+11. **B** (祖国) — 祖国 là danh từ, ba từ còn lại là tính từ
+12. **C** (宏大) — 宏大 là tính từ, ba từ còn lại là động từ
+13. **B** (警告) — 警告 là động từ, ba từ còn lại là danh từ
+14. **C** (野生) — 野生 là tính từ, ba từ còn lại là danh từ
+15. **D** (遥远) — 遥远 là tính từ, ba từ còn lại là danh từ
+16. **A** (繁殖) — 繁殖 là động từ, ba từ còn lại là tính từ
+17. **B** (撤回) — 撤回 là động từ, ba từ còn lại là danh từ
+18. **C** (制) — 制 là động từ, ba từ còn lại là danh từ
+19. **D** (个体) — 个体 là danh từ, ba từ còn lại là động từ
+20. **A** (外来) — 外来 là tính từ, ba từ còn lại là danh từ
+21. **B** (上述) — 上述 là tính từ, ba từ còn lại là động từ
+22. **B** (路况) — 路况 là danh từ, ba từ còn lại là tính từ
+23. **D** (火灾) — 火灾 là danh từ, ba từ còn lại là động từ
+24. **B** (基地) — 基地 là danh từ, ba từ còn lại là động từ
+25. **D** (大使) — 大使 là danh từ, ba từ còn lại là tính từ
+26. **C** (军队) — 军队 là danh từ, ba từ còn lại là tính từ
+27. **D** (出游) — 出游 là động từ, ba từ còn lại là tính từ
+28. **B** (棋子) — 棋子 là danh từ, ba từ còn lại là tính từ
+29. **A** (归还) — 归还 là động từ, ba từ còn lại là tính từ
+30. **D** (倒车) — 倒车 là động từ, ba từ còn lại là tính từ
 
 ## Bài 9. Xếp các từ sau vào đúng cột từ loại (danh từ / động từ / tính từ / phó từ – từ khác).
 
 **Danh sách 1**
-- **Danh từ:** 建筑物、北极、沿海、彩虹、旅途、灾害、内外、极地
-- **Động từ:** 约束、局限、限、修复、贪污、落、再生、消防
-- **Tính từ:** 天然、严、法定、原始、庞大
-- **Phó từ / khác:** 艘、原本、特地
+- **Danh từ:** 集市、民众、星空、原先、海豚、个体、骗子、公安
+- **Động từ:** 热议、争吵、转交、防治、出示、覆盖、约束、炸
+- **Tính từ:** 法定、干旱、均匀、崭新、晴朗
+- **Phó từ / khác:** 极为、大伙儿、番
 
 **Danh sách 2**
-- **Danh từ:** 草原、国宝、海岸、内外、武器、民生、海面、旅程
-- **Động từ:** 消防、忽略、限、扶贫、扑、伴随、射击、通风
-- **Tính từ:** 沉重、天然、干旱、温柔、美观
-- **Phó từ / khác:** 艘、极为、株
+- **Danh từ:** 梅花、将军、风雨、气质、田、竹林、滑坡、海域
+- **Động từ:** 种地、交际、上台、迁徙、捐赠、救灾、拐、击败
+- **Tính từ:** 温和、均匀、天然、美观、远程
+- **Phó từ / khác:** 番、一帆风顺、大都
 
 **Danh sách 3**
-- **Danh từ:** 龙卷风、公元、农田、气质、蜻蜓、空地、山坡、媳妇
-- **Động từ:** 误、立法、战胜、交际、冒、杀、执法、撤回
-- **Tính từ:** 均匀、温和、远程、干旱、腐败
-- **Phó từ / khác:** 特地、当场、与其
+- **Danh từ:** 边检、气质、热带、武器、本土、国旗、地形、沿海
+- **Động từ:** 聚集、处罚、撒、拐、上台、败、争吵、淹没
+- **Tính từ:** 原始、崭新、干旱、夸张、黑暗
+- **Phó từ / khác:** 人山人海、一律、一帆风顺
 
 # PHẦN C2. ÔN TẬP TỪ VỰNG HSK 1 – HSK 5 – LỜI GIẢI
 
 ## Bài 10. Viết pinyin và nghĩa tiếng Việt của các từ HSK 1 sau.
 
-1. 手 → shǒu — tay
-2. 写 → xiě — viết
-3. 考试 → kǎoshì — kỳ thi
-4. 热 → rè — nóng, nóng lòng
-5. 教 → jiāo — dạy
-6. 帮 → bāng — giúp đỡ
-7. 小学 → xiǎoxué — tiểu học
-8. 放学 → fàngxué — tan học
-9. 雨 → yǔ — mưa
-10. 开会 → kāihuì — họp
-11. 爱好 → àihào — mê, ham
-12. 忘记 → wàngjì — quên, không nhớ
-13. 班 → bān — lớp, lớp học
-14. 听见 → tīngjiàn — nghe, nghe thấy
-15. 准备 → zhǔnbèi — chuẩn bị
-16. 看病 → kànbìng — khám bệnh
-17. 书包 → shūbāo — túi sách, cặp sách
-18. 身上 → shēnshang — trên người, bên mình
-19. 见面 → jiànmiàn — gặp mặt
-20. 读 → dú — đọc
-21. 告诉 → gàosu — kể, bảo
-22. 生病 → shēngbìng — bị bệnh
-23. 动 → dòng — động, chuyển động
-24. 问 → wèn — hỏi
-25. 话 → huà — lời nói, câu nói
-26. 课文 → kèwén — bài khóa, bài văn
-27. 课 → kè — môn học, tiết học
-28. 得到 → dédào — được, đạt được
-29. 下课 → xiàkè — tan học
-30. 歌 → gē — ca khúc, bài hát
+1. 学 → xué — học
+2. 大学 → dàxué — đại học
+3. 听写 → tīngxiě — nghe viết, nghe chép chính tả
+4. 动作 → dòngzuò — động tác, hành động
+5. 小学 → xiǎoxué — tiểu học
+6. 觉得 → juéde — cảm thấy, nghĩ
+7. 没 → méi — chưa, chưa từng
+8. 忘 → wàng — quên, bỏ quên
+9. 班 → bān — lớp, lớp học
+10. 放学 → fàngxué — tan học
+11. 学生 → xuéshēng — học sinh
+12. 话 → huà — lời nói, câu nói
+13. 风 → fēng — gió
+14. 问 → wèn — hỏi
+15. 重 → zhòng — nặng, quan trọng
+16. 上学 → shàngxué — đến trường, đi học
+17. 外语 → wàiyǔ — ngoại ngữ
+18. 医生 → yīshēng — bác sĩ
+19. 病 → bìng — bệnh, ốm đau
+20. 球 → qiú — quả bóng, hình cầu
+21. 别 → bié — chớ, đừng
+22. 告诉 → gàosu — kể, bảo
+23. 老师 → lǎoshī — giáo viên
+24. 帮忙 → bāngmáng — giúp đỡ
+25. 教 → jiāo — dạy
+26. 得到 → dédào — được, đạt được
+27. 不大 → búdà — ít khi / không quá, không ... lắm
+28. 生气 → shēngqì — tức giận, nổi giận
+29. 好听 → hǎotīng — hay, êm tai
+30. 书 → shū — sách
 
 ## Bài 11. Viết pinyin và nghĩa tiếng Việt của các từ HSK 2 sau.
 
-1. 音乐节 → yīnyuèjié — lễ hội âm nhạc
-2. 影片 → yǐngpiàn — phim
+1. 不一会儿 → bùyíhuìr — chẳng bao lâu
+2. 零下 → língxià — âm độ
 3. 流 → liú — chảy
-4. 晴天 → qíngtiān — ngày nắng
-5. 晴 → qíng — trời nắng
-6. 天上 → tiānshàng — trên trời
-7. 爬山 → páshān — leo núi
-8. 吹 → chuī — thổi
-9. 空气 → kōngqì — không khí
-10. 周末 → zhōumò — cuối tuần
-11. 正是 → zhèngshì — chính là
-12. 地球 → dìqiú — trái đất
-13. 作家 → zuòjiā — nhà văn
-14. 雪 → xuě — tuyết
-15. 周 → zhōu — tuần
-16. 气温 → qìwēn — nhiệt độ không khí
-17. 月亮 → yuèliang — mặt trăng
-18. 节 → jié — lễ, ngày lễ / tiết
-19. 这时候 → zhèshíhou — lúc này
-20. 春天 → chūntiān — mùa xuân
-21. 凉 → liáng — mát
-22. 黑 → hēi — đen
-23. 笑话儿 → xiàohuar — trò đùa
-24. 以前 → yǐqián — trước đây
-25. 爬 → pá — trèo
-26. 那时 → nàshí — lúc đó, khi đó
-27. 这时 → zhèshí — lúc đó
-28. 大自然 → dàzìrán — thiên nhiên
-29. 今后 → jīnhòu — từ nay về sau
-30. 发现 → fāxiàn — phát hiện, nhận ra / sự phát hiện
-31. 猫 → māo — mèo
-32. 秋天 → qiūtiān — mùa thu
-33. 夏天 → xiàtiān — mùa hè
-34. 周年 → zhōunián — một năm tròn
-35. 礼物 → lǐwù — quà
-36. 低 → dī — thấp / cúi xuống, hạ xuống
-37. 运动 → yùndòng — vận động, tập thể dục / thể thao
-38. 新闻 → xīnwén — tin tức
-39. 场 → chǎng — trận, cuộc
-40. 晚安 → wǎn'ān — chúc ngủ ngon
+4. 球队 → qiúduì — đội bóng
+5. 刻 → kè — khắc, 15 phút
+6. 鸟 → niǎo — chim
+7. 正好 → zhènghǎo — vừa đúng, vừa khít
+8. 礼物 → lǐwù — quà
+9. 影片 → yǐngpiàn — phim
+10. 体育场 → tǐyùchǎng — sân vận động
+11. 星星 → xīngxing — ngôi sao
+12. 休假 → xiūjià — nghỉ phép
+13. 场 → chǎng — trận, cuộc
+14. 照相 → zhàoxiàng — chụp ảnh
+15. 故事 → gùshi — câu chuyện
+16. 这时候 → zhèshíhou — lúc này
+17. 音乐 → yīnyuè — âm nhạc
+18. 花园 → huāyuán — vườn hoa
+19. 正是 → zhèngshì — chính là
+20. 半夜 → bànyè — nửa đêm
+21. 草地 → cǎodì — bãi cỏ
+22. 低 → dī — thấp / cúi xuống, hạ xuống
+23. 今后 → jīnhòu — từ nay về sau
+24. 多云 → duōyún — nhiều mây
+25. 养 → yǎng — nuôi
+26. 不久 → bùjiǔ — không lâu, chẳng bao lâu
+27. 最近 → zuìjìn — gần đây
+28. 阴天 → yīntiān — trời âm u
+29. 河 → hé — sông
+30. 冬天 → dōngtiān — mùa đông
+31. 晴 → qíng — trời nắng
+32. 运动 → yùndòng — vận động, tập thể dục / thể thao
+33. 变成 → biànchéng — trở thành
+34. 队 → duì — đội
+35. 夏天 → xiàtiān — mùa hè
+36. 假 → jià — giả
+37. 变 → biàn — thay đổi
+38. 云 → yún — mây
+39. 也许 → yěxǔ — có lẽ
+40. 上周 → shàngzhōu — tuần trước
 
 ## Bài 12. Viết pinyin và nghĩa tiếng Việt của các từ HSK 3 sau.
 
-1. 旅馆 → lǚguǎn — nhà nghỉ, khách sạn
-2. 通信 → tōngxìn — liên lạc / truyền tin
-3. 将近 → jiāngjìn — gần, sắp xỉ
-4. 架 → jià — chiếc, cỗ
-5. 上升 → shàngshēng — lên cao / tăng lên
-6. 城 → chéng — thành phố, thành thị
-7. 气候 → qìhòu — khí hậu
-8. 中部 → zhōngbù — miền Trung, Trung Bộ
-9. 农民 → nóngmín — nông dân
-10. 代表 → dàibiǎo — đại biểu, người đại diện
-11. 马 → mǎ — ngựa
-12. 赶紧 → gǎnjǐn — mau mau, khẩn trương
+1. 不断 → búduàn — không ngừng, liên tục
+2. 保存 → bǎocún — bảo tồn, giữ gìn
+3. 公共 → gōnggòng — công cộng
+4. 共有 → gòngyǒu — tổng cộng có, sở hữu chung
+5. 落后 → luòhòu — lạc hậu, tụt lại
+6. 比例 → bǐlì — tỷ lệ
+7. 建成 → jiànchéng — xây dựng xong
+8. 文明 → wénmíng — nền văn minh
+9. 大使馆 → dàshǐguǎn — đại sứ quán
+10. 制造 → zhìzào — chế tạo / gây nên
+11. 当地 → dāngdì — địa phương, bản địa
+12. 上来 → shànglái — đi lên, lên đây
 13. 海关 → hǎiguān — hải quan
-14. 路线 → lùxiàn — tuyến đường
-15. 建 → jiàn — xây dựng
-16. 证 → zhèng — giấy chứng nhận, chứng cứ
-17. 动力 → dònglì — động lực
-18. 只 → zhī — con / chiếc, cái
-19. 赶快 → gǎnkuài — nhanh chóng, ngay lập tức
-20. 生长 → shēngzhǎng — sinh trưởng, phát triển
-21. 持续 → chíxù — duy trì, kéo dài
-22. 大概 → dàgài — đại khái, sơ lược
-23. 前往 → qiánwǎng — đi, đến
-24. 人民 → rénmín — nhân dân, đồng bào
-25. 交警 → jiāojǐng — cảnh sát giao thông
-26. 破坏 → pòhuài — phá hủy, làm hỏng
-27. 订 → dìng — đặt, đặt trước
-28. 现代 → xiàndài — hiện đại, ngày nay
-29. 人类 → rénlèi — nhân loại
-30. 羊 → yáng — con dê, cừu
-31. 土 → tǔ — đất, đất đai
-32. 技术 → jìshù — kỹ thuật
-33. 沙子 → shāzi — cát
-34. 西部 → xībù — phía Tây, miền Tây
-35. 专家 → zhuānjiā — chuyên gia
-36. 创新 → chuàngxīn — đổi mới, cách tân
-37. 高速 → gāosù — nhanh, tốc độ nhanh
-38. 桥 → qiáo — cây cầu
-39. 下去 → xiàqù — xuống, đi xuống
-40. 首都 → shǒudū — thủ đô
+14. 沙子 → shāzi — cát
+15. 代表团 → dàibiǎotuán — đoàn đại biểu, phái đoàn
+16. 高速公路 → gāosùgōnglù — đường cao tốc
+17. 身份证 → shēnfènzhèng — chứng minh thư
+18. 上去 → shàngqù — đi lên
+19. 直 → zhí — thẳng / ngay thẳng / bộc trực / tê cứng
+20. 加强 → jiāqiáng — tăng cường
+21. 城市 → chéngshì — thành phố, thành thị
+22. 生长 → shēngzhǎng — sinh trưởng, phát triển
+23. 铁路 → tiělù — đường sắt, đường ray
+24. 存在 → cúnzài — tồn tại
+25. 技术 → jìshù — kỹ thuật
+26. 造成 → zàochéng — gây ra, dẫn đến
+27. 升 → shēng — tăng lên, mọc / thăng cấp
+28. 推动 → tuīdòng — đẩy mạnh, thúc đẩy
+29. 天空 → tiānkōng — bầu trời, không trung
+30. 试验 → shìyàn — thử nghiệm
+31. 种子 → zhǒngzi — hạt giống
+32. 重大 → zhòngdà — trọng đại, quan trọng
+33. 围 → wéi — vây quanh / quàng
+34. 各地 → gèdì — các nơi, khắp nơi
+35. 首都 → shǒudū — thủ đô
+36. 村 → cūn — thôn, làng
+37. 后果 → hòuguǒ — hậu quả
+38. 代表 → dàibiǎo — đại biểu, người đại diện
+39. 自动 → zìdòng — tự động
+40. 赶 → gǎn — đuổi theo, vội vã
 
 ## Bài 13. Viết pinyin và nghĩa tiếng Việt của các từ HSK 4 sau.
 
-1. 转 → zhuǎn — Chuyển, xoay
-2. 证件 → zhèngjiàn — Giấy tờ tùy thân
-3. 公共 → gōnggòng — Công cộng
-4. 出现 → chūxiàn — Xuất hiện
-5. 仅 → jǐn — Chỉ, duy nhất
-6. 签证 → qiānzhèng — Thị thực
-7. 高速 → gāosù — Tốc độ cao
-8. 多数 → duōshù — Đa số
-9. 重 → chóng — Lại, lần nữa
-10. 乘客 → chéngkè — Hành khách
-11. 共 → gòng — Cùng, tổng cộng
-12. 餐厅 → cāntīng — Nhà hàng, căng tin
-13. 底 → dǐ — Đáy, nền
-14. 前方 → qiánfāng — Phía trước
-15. 自然 → zìrán — Thiên nhiên
-16. 度假 → dùjià — Nghỉ dưỡng
-17. 夜 → yè — Đêm
-18. 自 → zì — Từ, tự
-19. 吹 → chuī — Thổi
-20. 其中 → qízhōng — Trong đó
-21. 动车 → dòngchē — Tàu cao tốc
-22. 气温 → qìwēn — Nhiệt độ không khí
-23. 空 → kòng — Để trống
-24. 仅仅 → jǐnjǐn — Chỉ, duy nhất
-25. 往往 → wǎngwǎng — Thường thường
-26. 法 → fǎ — Pháp luật
-27. 全 → quán — Toàn bộ
-28. 阳光 → yángguāng — Ánh nắng
-29. 降落 → jiàngluò — Hạ cánh
-30. 气候 → qìhòu — Khí hậu
-31. 景点 → jǐngdiǎn — Điểm du lịch, thắng cảnh
-32. 参观 → cānguān — Thăm quan
-33. 旅馆 → lǚguǎn — Khách sạn
-34. 交通 → jiāotōng — Giao thông
-35. 温度 → wēndù — Nhiệt độ
-36. 车速 → chēsù — Tốc độ xe
-37. 身份证 → shēnfènzhèng — Chứng minh thư
-38. 桥 → qiáo — Cầu
-39. 乘 → chéng — Đi, nhân
-40. 约 → yuē — Hẹn
+1. 熊 → xióng — Gấu
+2. 东部 → dōngbù — Phần phía Đông
+3. 土 → tǔ — Đất
+4. 危险 → wēixiǎn — Nguy hiểm
+5. 当 → dāng — Làm, đảm nhận
+6. 出现 → chūxiàn — Xuất hiện
+7. 假日 → jiàrì — Ngày nghỉ, kỳ nghỉ
+8. 普遍 → pǔbiàn — Phổ biến
+9. 乘坐 → chéngzuò — Đi
+10. 对面 → duìmiàn — Phía đối diện
+11. 节假日 → jiéjiàrì — Ngày lễ, kỳ nghỉ
+12. 旅客 → lǚkè — Hành khách, du khách
+13. 区 → qū — Khu vực
+14. 车速 → chēsù — Tốc độ xe
+15. 旅行 → lǚxíng — Du lịch
+16. 寒冷 → hánlěng — Lạnh giá
+17. 左右 → zuǒyòu — Khoảng
+18. 西部 → xībù — Phía Tây
+19. 加快 → jiākuài — Tăng tốc, đẩy nhanh
+20. 距离 → jùlí — Khoảng cách
+21. 法律 → fǎlǜ — Luật pháp
+22. 路过 → lùguò — Đi ngang qua
+23. 底 → dǐ — Đáy, nền
+24. 树林 → shùlín — Rừng cây
+25. 步 → bù — Bước chân, bước tiến
+26. 全球 → quánqiú — Toàn cầu
+27. 入住 → rùzhù — Nhận phòng, vào ở
+28. 低温 → dīwēn — Nhiệt độ thấp
+29. 公路 → gōnglù — Đường cao tốc, đường bộ
+30. 餐厅 → cāntīng — Nhà hàng, căng tin
+31. 地址 → dìzhǐ — Địa chỉ
+32. 往往 → wǎngwǎng — Thường thường
+33. 高速 → gāosù — Tốc độ cao
+34. 乘 → chéng — Đi, nhân
+35. 换乘 → huànchéng — Đổi xe, chuyển tuyến
+36. 转机 → zhuǎnjī — Chuyển máy bay
+37. 不光 → bùguāng — Không chỉ
+38. 高温 → gāowēn — Nhiệt độ cao
+39. 海洋 → hǎiyáng — Đại dương
+40. 旅馆 → lǚguǎn — Khách sạn
 
 ## Bài 14. Viết pinyin và nghĩa tiếng Việt của các từ HSK 5 sau.
 
-1. 匹 → pǐ — Con
-2. 成交 → chéngjiāo — Thành giao, chốt giao dịch
-3. 资助 → zīzhù — Tài trợ
-4. 约束 → yuēshù — Ràng buộc, hạn chế
-5. 上级 → shàngjí — Cấp trên
-6. 清晨 → qīngchén — Sáng sớm, bình minh
-7. 所在 → suǒzài — Nơi ở, chỗ
-8. 福利 → fúlì — Phúc lợi, chế độ đãi ngộ
-9. 此刻 → cǐkè — Lúc này, ngay bây giờ
-10. 代价 → dàijià — Giá phải trả, chi phí
-11. 污水 → wūshuǐ — Nước thải
-12. 罚款 → fákuǎn — Phạt tiền
-13. 许可 → xǔkě — Cho phép
-14. 中央 → zhōngyāng — Trung ương
-15. 环节 → huánjié — Khâu, giai đoạn
-16. 防治 → fángzhì — Phòng và chữa
-17. 基地 → jīdì — Căn cứ, cơ sở
-18. 国民 → guómín — Công dân, quốc dân
-19. 控制 → kòngzhì — Kiểm soát, khống chế
-20. 蛇 → shé — Con rắn
-21. 职能 → zhínéng — Chức năng
-22. 景象 → jǐngxiàng — Cảnh tượng
-23. 当场 → dāngchǎng — Tại chỗ, ngay lập tức
-24. 国籍 → guójí — Quốc tịch
-25. 解除 → jiěchú — Giải trừ, hủy bỏ
-26. 主办 → zhǔbàn — Chủ trì, tổ chức
-27. 灾害 → zāihài — Thiên tai
-28. 气象 → qìxiàng — Khí tượng, thời tiết
-29. 违法 → wéifǎ — Vi phạm pháp luật
-30. 毒 → dú — Độc
-31. 人间 → rénjiān — Nhân gian, thế giới con người
-32. 熊 → xióng — Con gấu
-33. 岸上 → ànshàng — Trên bờ, bờ
-34. 当选 → dāngxuǎn — Được bầu, trúng cử
-35. 违反 → wéifǎn — Vi phạm
-36. 现状 → xiànzhuàng — Hiện trạng
-37. 违规 → wéiguī — Vi phạm quy định
-38. 局长 → júzhǎng — Cục trưởng
-39. 汇款 → huìkuǎn — Chuyển tiền
-40. 暂时 → zànshí — Tạm thời
+1. 山区 → shānqū — Vùng núi
+2. 约束 → yuēshù — Ràng buộc, hạn chế
+3. 区域 → qūyù — Khu vực, vùng
+4. 建筑 → jiànzhù — Kiến trúc
+5. 煤 → méi — Than đá
+6. 押金 → yājīn — Tiền đặt cọc
+7. 正规 → zhèngguī — Chính quy
+8. 漏 → lòu — Rò rỉ, lọt
+9. 团长 → tuánzhǎng — Đoàn trưởng
+10. 靠近 → kàojìn — Lại gần, tiếp cận
+11. 资本 → zīběn — Vốn, tư bản
+12. 经费 → jīngfèi — Kinh phí
+13. 大事 → dàshì — Việc lớn, sự kiện lớn
+14. 地形 → dìxíng — Địa hình
+15. 慰问 → wèiwèn — Thăm hỏi, an ủi
+16. 强迫 → qiǎngpò — Ép buộc
+17. 杀 → shā — Giết, sát hại
+18. 景象 → jǐngxiàng — Cảnh tượng
+19. 许可 → xǔkě — Cho phép
+20. 宾馆 → bīnguǎn — Khách sạn
+21. 命令 → mìnglìng — Lệnh, mệnh lệnh
+22. 社 → shè — Xã, hội
+23. 月球 → yuèqiú — Mặt trăng
+24. 高原 → gāoyuán — Cao nguyên
+25. 赔偿 → péicháng — Bồi thường
+26. 污水 → wūshuǐ — Nước thải
+27. 在场 → zàichǎng — Có mặt tại chỗ
+28. 驾照 → jiàzhào — Bằng lái xe
+29. 有毒 → yǒudú — Có độc
+30. 势力 → shìlì — Thế lực, quyền lực
+31. 外界 → wàijiè — Bên ngoài, thế giới bên ngoài
+32. 干预 → gānyù — Can thiệp, can dự
+33. 污染 → wūrǎn — Ô nhiễm
+34. 抢 → qiǎng — Cướp, giành
+35. 补贴 → bǔtiē — Trợ cấp
+36. 劳动 → láodòng — Lao động
+37. 赔 → péi — Bồi thường, đền
+38. 补偿 → bǔcháng — Bồi thường, đền bù
+39. 一路 → yílù — Suốt dọc đường
+40. 晴朗 → qínglǎng — Nắng đẹp, trời quang đãng
 
 # PHẦN D. BÀI TẬP NGỮ PHÁP – LỜI GIẢI
 
 ## Bài 15. Chọn đáp án đúng điền vào chỗ trống.
 
-1. **B** (无论如何) — Chuyến du lịch này dù thế nào tôi cũng phải đi.
-2. **B** (无论如何) — Dù thế nào đi nữa, bạn cũng không thể từ bỏ ước mơ của mình.
-3. **D** (无论如何) — Vấn đề này bằng mọi giá phải giải quyết trong hôm nay.
+1. **A** (无论如何) — Chuyến du lịch này dù thế nào tôi cũng phải đi.
+2. **D** (无论如何) — Dù thế nào đi nữa, bạn cũng không thể từ bỏ ước mơ của mình.
+3. **C** (无论如何) — Vấn đề này bằng mọi giá phải giải quyết trong hôm nay.
 4. **B** (无论如何) — Bác sĩ nói dù thế nào anh cũng phải nhập viện điều trị.
-5. **A** (任凭) — Mặc cho mưa gió, anh cũng không chịu rời vị trí.
-6. **C** (任凭) — Mặc cho mọi người khuyên thế nào, anh vẫn kiên trì ý kiến của mình.
-7. **C** (任由) — Anh mặc cho con khóc lóc, không hề để ý.
-8. **A** (任由) — Cô không thể để mặc sự việc phát triển như vậy.
-9. **D** (尽管如此) — Thời tiết rất xấu, dù vậy trận đấu vẫn diễn ra như thường.
-10. **C** (尽管如此) — Anh đã làm việc mười tiếng, dù vậy vẫn kiên trì hoàn thành nhiệm vụ.
-11. **C** (尽管如此) — Con đường này rất nguy hiểm, dù vậy vẫn có rất nhiều người chọn đi.
-12. **D** (尽管如此) — Điều kiện của họ không tốt, dù vậy họ vẫn lạc quan.
-13. **D** (相比之下) — Thành phố lớn giao thông đông đúc, so ra thì nhịp sống thành phố nhỏ chậm hơn nhiều.
-14. **A** (相比之下) — Hè năm ngoái rất nóng, so ra thì năm nay mát hơn nhiều.
-15. **B** (相比之下) — Tàu cao tốc vừa nhanh vừa thoải mái, so ra tàu thường chậm hơn nhiều.
-16. **A** (相比之下) — Thành tích của anh luôn ổn định, so ra thì của tôi dao động nhiều hơn.
-17. **C** (占) — Dân số cao tuổi chiếm 18% tổng dân số cả nước.
-18. **C** (占) — Nữ nhân viên chiếm hơn một nửa tổng số nhân viên công ty.
-19. **B** (占) — Nước chiếm 70% tổng diện tích Trái Đất.
-20. **C** (占) — Tỷ trọng mua sắm trực tuyến trong tổng mức bán lẻ xã hội tăng dần theo năm.
-21. **C** (高达) — Sản lượng hằng năm của nhà máy này lên tới một triệu sản phẩm.
-22. **D** (多达) — Tình nguyện viên tham gia hoạt động lần này nhiều tới năm nghìn người.
+5. **D** (任凭) — Mặc cho mưa gió, anh cũng không chịu rời vị trí.
+6. **B** (任凭) — Mặc cho mọi người khuyên thế nào, anh vẫn kiên trì ý kiến của mình.
+7. **A** (任由) — Anh mặc cho con khóc lóc, không hề để ý.
+8. **C** (任由) — Cô không thể để mặc sự việc phát triển như vậy.
+9. **C** (尽管如此) — Thời tiết rất xấu, dù vậy trận đấu vẫn diễn ra như thường.
+10. **B** (尽管如此) — Anh đã làm việc mười tiếng, dù vậy vẫn kiên trì hoàn thành nhiệm vụ.
+11. **D** (尽管如此) — Con đường này rất nguy hiểm, dù vậy vẫn có rất nhiều người chọn đi.
+12. **A** (尽管如此) — Điều kiện của họ không tốt, dù vậy họ vẫn lạc quan.
+13. **C** (相比之下) — Thành phố lớn giao thông đông đúc, so ra thì nhịp sống thành phố nhỏ chậm hơn nhiều.
+14. **B** (相比之下) — Hè năm ngoái rất nóng, so ra thì năm nay mát hơn nhiều.
+15. **A** (相比之下) — Tàu cao tốc vừa nhanh vừa thoải mái, so ra tàu thường chậm hơn nhiều.
+16. **D** (相比之下) — Thành tích của anh luôn ổn định, so ra thì của tôi dao động nhiều hơn.
+17. **D** (占) — Dân số cao tuổi chiếm 18% tổng dân số cả nước.
+18. **A** (占) — Nữ nhân viên chiếm hơn một nửa tổng số nhân viên công ty.
+19. **C** (占) — Nước chiếm 70% tổng diện tích Trái Đất.
+20. **B** (占) — Tỷ trọng mua sắm trực tuyến trong tổng mức bán lẻ xã hội tăng dần theo năm.
+21. **D** (高达) — Sản lượng hằng năm của nhà máy này lên tới một triệu sản phẩm.
+22. **A** (多达) — Tình nguyện viên tham gia hoạt động lần này nhiều tới năm nghìn người.
 23. **B** (长达) — Con sông này dài tới hơn sáu nghìn km.
-24. **B** (高达) — Độ cao đỉnh núi lên tới hơn ba nghìn mét.
+24. **C** (高达) — Độ cao đỉnh núi lên tới hơn ba nghìn mét.
 25. **B** (不亚于) — Hương vị quán nhỏ này không thua kém khách sạn năm sao.
 26. **C** (不亚于) — Trình độ tiếng Trung của anh không kém người Trung Quốc.
-27. **D** (不亚于) — Tốc độ phát triển của khu vực này không kém các thành phố ven biển.
+27. **A** (不亚于) — Tốc độ phát triển của khu vực này không kém các thành phố ven biển.
 28. **D** (不亚于) — Sức hấp dẫn của du lịch nông thôn không thua những danh lam thắng cảnh nổi tiếng.
-29. **D** (以及) — Trong công viên trồng thông, liễu cũng như các loại hoa cỏ.
+29. **A** (以及) — Trong công viên trồng thông, liễu cũng như các loại hoa cỏ.
 30. **D** (以及) — Hội nghị lần này thảo luận các vấn đề kinh tế, giáo dục cũng như bảo vệ môi trường.
 31. **C** (以及) — Khi du lịch phải mang đủ hộ chiếu, thị thực cũng như các giấy tờ liên quan khác.
-32. **A** (以及) — Khu du lịch cung cấp hướng dẫn viên, thuyết minh cũng như dịch vụ ăn uống.
-33. **B** (其中) — Chuyến du lịch này chúng tôi đi năm thành phố, trong đó Hàng Châu để lại ấn tượng sâu nhất.
+32. **B** (以及) — Khu du lịch cung cấp hướng dẫn viên, thuyết minh cũng như dịch vụ ăn uống.
+33. **A** (其中) — Chuyến du lịch này chúng tôi đi năm thành phố, trong đó Hàng Châu để lại ấn tượng sâu nhất.
 34. **C** (其中) — Công ty có ba trăm nhân viên, trong đó một nửa là nữ.
-35. **C** (其中) — Trung Quốc có năm mươi sáu dân tộc, trong đó người Hán đông nhất.
+35. **B** (其中) — Trung Quốc có năm mươi sáu dân tộc, trong đó người Hán đông nhất.
 36. **D** (其中) — Quốc gia này có nhiều danh thắng, trong đó phong cảnh biển được ưa thích nhất.
 37. **C** (在于) — Bí quyết thành công của anh nằm ở sự kiên trì không ngừng.
-38. **D** (在于) — Mấu chốt của vấn đề này nằm ở cách nâng cao hiệu suất.
+38. **A** (在于) — Mấu chốt của vấn đề này nằm ở cách nâng cao hiệu suất.
 39. **D** (在于) — Bảo vệ môi trường, trọng điểm nằm ở giảm ô nhiễm.
-40. **D** (在于) — Sức hấp dẫn của một thành phố thường nằm ở nền văn hóa độc đáo của nó.
-41. **D** (取决于) — Có thành công được hay không thường tùy thuộc vào thái độ của bạn.
-42. **B** (取决于) — Thời gian chuyến đi tùy thuộc vào tình hình thời tiết.
+40. **B** (在于) — Sức hấp dẫn của một thành phố thường nằm ở nền văn hóa độc đáo của nó.
+41. **A** (取决于) — Có thành công được hay không thường tùy thuộc vào thái độ của bạn.
+42. **D** (取决于) — Thời gian chuyến đi tùy thuộc vào tình hình thời tiết.
 43. **B** (取决于) — Tương lai một quốc gia tùy thuộc vào sự phát triển giáo dục.
-44. **D** (取决于) — Dự án này có thực hiện suôn sẻ không tùy thuộc vào việc vốn đã đến chưa.
-45. **C** (致使) — Mưa lớn nhiều ngày khiến nước sông dâng, làng gần đó bị ngập.
-46. **A** (致使) — Quản lý kém khiến công ty xuất hiện thua lỗ nghiêm trọng.
+44. **C** (取决于) — Dự án này có thực hiện suôn sẻ không tùy thuộc vào việc vốn đã đến chưa.
+45. **A** (致使) — Mưa lớn nhiều ngày khiến nước sông dâng, làng gần đó bị ngập.
+46. **B** (致使) — Quản lý kém khiến công ty xuất hiện thua lỗ nghiêm trọng.
 47. **D** (致使) — Chặt phá rừng quá mức khiến nhiều loài vật mất nhà.
 48. **C** (致使) — Sương mù dày đặc khiến trên đường cao tốc xảy ra tai nạn liên hoàn.
-49. **B** (就) — Xét về tài nguyên du lịch, khu vực này rất phong phú.
+49. **D** (就) — Xét về tài nguyên du lịch, khu vực này rất phong phú.
 50. **C** (就) — Xét về tình hình hiện nay, chúng ta chưa thể lạc quan.
 51. **B** (就) — Xét về điều kiện giao thông, thành phố này đã thuận tiện hơn trước nhiều.
-52. **D** (就) — Xét về năng lực cá nhân, anh hoàn toàn đảm nhận được vị trí này.
-53. **C** (随时) — Nếu có vấn đề xin liên hệ với tôi bất cứ lúc nào.
-54. **A** (随时) — Khi du lịch phải chú ý an toàn mọi lúc.
-55. **D** (随时) — Nhân viên khu du lịch sẵn sàng giúp đỡ du khách bất cứ lúc nào.
-56. **B** (随时) — Cửa hàng tiện lợi này mở hai mươi bốn giờ, bạn có thể đến mua bất cứ lúc nào.
-57. **C** (导致) — Khai thác quá mức dẫn đến môi trường bị phá hoại nghiêm trọng.
-58. **B** (导致) — Thiếu ngủ sẽ dẫn đến giảm sự tập trung.
-59. **C** (导致) — Một sơ suất nhỏ có thể dẫn tới hậu quả nghiêm trọng.
+52. **A** (就) — Xét về năng lực cá nhân, anh hoàn toàn đảm nhận được vị trí này.
+53. **A** (随时) — Nếu có vấn đề xin liên hệ với tôi bất cứ lúc nào.
+54. **B** (随时) — Khi du lịch phải chú ý an toàn mọi lúc.
+55. **C** (随时) — Nhân viên khu du lịch sẵn sàng giúp đỡ du khách bất cứ lúc nào.
+56. **D** (随时) — Cửa hàng tiện lợi này mở hai mươi bốn giờ, bạn có thể đến mua bất cứ lúc nào.
+57. **D** (导致) — Khai thác quá mức dẫn đến môi trường bị phá hoại nghiêm trọng.
+58. **C** (导致) — Thiếu ngủ sẽ dẫn đến giảm sự tập trung.
+59. **A** (导致) — Một sơ suất nhỏ có thể dẫn tới hậu quả nghiêm trọng.
 60. **B** (导致) — Sử dụng nhiều phân bón hóa học dẫn tới chất lượng đất giảm.
 
 ## Bài 17. Sắp xếp các từ sau thành câu hoàn chỉnh.
@@ -2412,42 +2412,42 @@
 
 ## Bài 19. Chọn từ vựng HSK 6 thích hợp điền vào chỗ trống.
 
-1. **B** (能源) — Nguồn năng lượng, năng lượng
-2. **C** (给予) — Cho, dành cho, trao cho (văn viết)
-3. **A** (节奏) — Nhịp điệu, tiết tấu
-4. **C** (遭受) — Chịu, gặp phải (tổn thất, bất hạnh)
-5. **C** (齐全) — Đầy đủ, đủ cả
-6. **B** (村庄) — Thôn làng, làng mạc
-7. **B** (台风) — Bão, cơn bão (nhiệt đới)
-8. **B** (沿海) — Ven biển, vùng duyên hải
-9. **A** (身心) — Thể xác và tinh thần, thân tâm
-10. **A** (家园) — Quê hương, mái nhà, gia viên
-11. **A** (收取) — Thu, nhận (tiền, phí)
-12. **B** (遭到) — Bị, gặp phải (điều không may)
-13. **A** (贫困) — Nghèo khó, bần cùng
-14. **A** (风光) — Phong cảnh, cảnh sắc; vẻ vang, nở mày nở mặt
-15. **A** (风力) — Sức gió, cấp gió; năng lượng gió
-16. **B** (品尝) — Nếm, thưởng thức
-17. **A** (炎热) — Nóng bức, nóng nực
-18. **C** (亏损) — Thua lỗ, lỗ vốn
-19. **D** (岗位) — Vị trí công việc, cương vị
-20. **A** (野生) — Hoang dã, mọc hoang, sống hoang
-21. **C** (前提) — Tiền đề, điều kiện tiên quyết
-22. **B** (储存) — Dự trữ, lưu trữ, cất giữ
-23. **D** (饮用水) — Nước uống, nước sinh hoạt
-24. **D** (民宿) — Nhà nghỉ dân dã, nhà dân cho khách thuê ở
-25. **A** (严禁) — Nghiêm cấm
-26. **B** (比重) — Tỷ trọng
-27. **A** (相应) — Tương ứng, phù hợp
-28. **B** (农产品) — Nông sản
-29. **D** (才能) — Tài năng, năng lực
-30. **A** (凌晨) — Rạng sáng, lúc gần sáng
-31. **C** (讲解) — Giảng giải, thuyết minh
-32. **B** (制品) — Sản phẩm, chế phẩm
-33. **C** (法规) — Pháp quy, luật lệ
-34. **B** (成效) — Hiệu quả, thành quả
-35. **B** (土壤) — Đất, thổ nhưỡng
-36. **B** (职位) — Chức vị, vị trí công việc
+1. **B** (贫困) — Nghèo khó, bần cùng
+2. **C** (收取) — Thu, nhận (tiền, phí)
+3. **A** (野生) — Hoang dã, mọc hoang, sống hoang
+4. **D** (成效) — Hiệu quả, thành quả
+5. **A** (凌晨) — Rạng sáng, lúc gần sáng
+6. **D** (遭到) — Bị, gặp phải (điều không may)
+7. **C** (炎热) — Nóng bức, nóng nực
+8. **B** (民宿) — Nhà nghỉ dân dã, nhà dân cho khách thuê ở
+9. **C** (法规) — Pháp quy, luật lệ
+10. **B** (风光) — Phong cảnh, cảnh sắc; vẻ vang, nở mày nở mặt
+11. **D** (严禁) — Nghiêm cấm
+12. **A** (相应) — Tương ứng, phù hợp
+13. **A** (前提) — Tiền đề, điều kiện tiên quyết
+14. **C** (储存) — Dự trữ, lưu trữ, cất giữ
+15. **B** (村庄) — Thôn làng, làng mạc
+16. **D** (才能) — Tài năng, năng lực
+17. **D** (身心) — Thể xác và tinh thần, thân tâm
+18. **A** (节奏) — Nhịp điệu, tiết tấu
+19. **C** (职位) — Chức vị, vị trí công việc
+20. **B** (遭受) — Chịu, gặp phải (tổn thất, bất hạnh)
+21. **D** (家园) — Quê hương, mái nhà, gia viên
+22. **C** (给予) — Cho, dành cho, trao cho (văn viết)
+23. **A** (台风) — Bão, cơn bão (nhiệt đới)
+24. **B** (制品) — Sản phẩm, chế phẩm
+25. **D** (亏损) — Thua lỗ, lỗ vốn
+26. **A** (饮用水) — Nước uống, nước sinh hoạt
+27. **B** (比重) — Tỷ trọng
+28. **C** (岗位) — Vị trí công việc, cương vị
+29. **D** (农产品) — Nông sản
+30. **A** (土壤) — Đất, thổ nhưỡng
+31. **C** (齐全) — Đầy đủ, đủ cả
+32. **B** (能源) — Nguồn năng lượng, năng lượng
+33. **D** (沿海) — Ven biển, vùng duyên hải
+34. **A** (风力) — Sức gió, cấp gió; năng lượng gió
+35. **C** (讲解) — Giảng giải, thuyết minh
+36. **B** (品尝) — Nếm, thưởng thức
 
 ## Bài 20. Ôn ngữ pháp HSK 5 và HSK 1 – HSK 4: chọn đáp án đúng.
 
@@ -2544,19 +2544,19 @@
 
 ## Bài 24. Chọn từ trong khung điền vào chỗ trống (mỗi từ dùng một lần, có từ thừa).
 
-**Khung 1:** 1. 以及 · 2. 致使 · 3. 随时 · 4. 相比之下 · 5. 多达 · 6. 任由 · 7. 取决于 · 8. 不亚于（thừa: 无论如何、就）
+**Khung 1:** 1. 导致 · 2. 在于 · 3. 无论如何 · 4. 其中 · 5. 尽管如此 · 6. 占 · 7. 不亚于 · 8. 就（thừa: 长达、以及）
 
-**Khung 2:** 1. 导致 · 2. 在于 · 3. 以及 · 4. 相比之下 · 5. 随时 · 6. 尽管如此 · 7. 任凭 · 8. 不亚于（thừa: 无论如何、高达）
+**Khung 2:** 1. 占 · 2. 无论如何 · 3. 长达 · 4. 致使 · 5. 随时 · 6. 取决于 · 7. 相比之下 · 8. 任凭（thừa: 以及、就）
 
-**Khung 3:** 1. 其中 · 2. 就 · 3. 不亚于 · 4. 随时 · 5. 在于 · 6. 高达 · 7. 导致 · 8. 任凭（thừa: 占、无论如何）
+**Khung 3:** 1. 尽管如此 · 2. 无论如何 · 3. 占 · 4. 就 · 5. 不亚于 · 6. 取决于 · 7. 任由 · 8. 导致（thừa: 相比之下、以及）
 
 ## Bài 25. Nối vế câu ở cột trái với vế phù hợp ở cột phải.
 
-**Nhóm 1:** 1 → D · 2 → E · 3 → G · 4 → A · 5 → B · 6 → H · 7 → C · 8 → F
+**Nhóm 1:** 1 → D · 2 → C · 3 → A · 4 → B · 5 → F · 6 → E · 7 → H · 8 → G
 
-**Nhóm 2:** 1 → B · 2 → D · 3 → F · 4 → E · 5 → H · 6 → A · 7 → C · 8 → G
+**Nhóm 2:** 1 → A · 2 → C · 3 → G · 4 → E · 5 → F · 6 → D · 7 → H · 8 → B
 
-**Nhóm 3:** 1 → E · 2 → F · 3 → C · 4 → H · 5 → G · 6 → D · 7 → B · 8 → A
+**Nhóm 3:** 1 → D · 2 → C · 3 → G · 4 → F · 5 → E · 6 → A · 7 → H · 8 → B
 
 ## Bài 26. Đọc bảng "三个旅游城市" rồi trả lời câu hỏi.
 
@@ -2580,9 +2580,9 @@
 
 ## Bài 28. Chọn câu trả lời (A–F) phù hợp với mỗi câu hỏi (1–6).
 
-**Bảng 1:** 1 → A · 2 → F · 3 → B · 4 → C · 5 → D · 6 → E
+**Bảng 1:** 1 → A · 2 → E · 3 → B · 4 → C · 5 → D · 6 → F
 
-**Bảng 2:** 1 → E · 2 → D · 3 → B · 4 → C · 5 → F · 6 → A
+**Bảng 2:** 1 → D · 2 → A · 3 → B · 4 → F · 5 → C · 6 → E
 
 ## Bài 29. Đọc bài sau và làm bài tập. Bài đọc 1：乡村旅游的兴起
 
@@ -2756,84 +2756,84 @@
 
 ## Bài 35. Dịch các câu sau sang tiếng Việt.
 
-1. Anh đã làm việc mười tiếng, dù vậy vẫn kiên trì hoàn thành nhiệm vụ.
-2. Con sông này dài tới hơn sáu nghìn km.
-3. Sử dụng nhiều phân bón hóa học dẫn tới chất lượng đất giảm.
-4. Mặc cho mưa gió, anh cũng không chịu rời vị trí.
-5. Xét về tình hình hiện nay, chúng ta chưa thể lạc quan.
-6. Nữ nhân viên chiếm hơn một nửa tổng số nhân viên công ty.
-7. Thành phố lớn giao thông đông đúc, so ra thì nhịp sống thành phố nhỏ chậm hơn nhiều.
-8. Nhân viên khu du lịch sẵn sàng giúp đỡ du khách bất cứ lúc nào.
-9. Sự sơ suất của anh khiến cả dự án chịu tổn thất lớn.
-10. Ở thành phố ô nhiễm không khí nặng, so ra môi trường nông thôn tốt hơn nhiều.
-11. Trung Quốc có năm mươi sáu dân tộc, trong đó người Hán đông nhất.
-12. Trận mưa lớn lần này kéo dài tới ba ngày ba đêm.
-13. Tỷ trọng mua sắm trực tuyến trong tổng mức bán lẻ xã hội tăng dần theo năm.
-14. Mức hiểu biết của anh về thành phố này không kém người địa phương.
-15. Trong lớp này, học sinh miền Nam chiếm hai phần ba.
-16. Công ty cần nhân viên quản lý, nhân viên kỹ thuật cũng như nhân viên bán hàng.
-17. Dự án này có thực hiện suôn sẻ không tùy thuộc vào việc vốn đã đến chưa.
-18. Khai thác quá mức dẫn đến môi trường bị phá hoại nghiêm trọng.
-19. Xét về chất lượng môi trường, nông thôn tốt hơn thành phố nhiều.
-20. Sức hấp dẫn của một thành phố thường nằm ở nền văn hóa độc đáo của nó.
-21. Xét về tài nguyên du lịch, khu vực này rất phong phú.
-22. Sản lượng hằng năm của nhà máy này lên tới một triệu sản phẩm.
-23. Sản lượng nông sản chủ yếu tùy thuộc vào điều kiện khí hậu.
-24. Thời gian chuyến đi tùy thuộc vào tình hình thời tiết.
-25. Chặt phá rừng quá mức khiến nhiều loài vật mất nhà.
-26. Bác sĩ khuyên đi khuyên lại, dù vậy anh vẫn không chịu bỏ thuốc.
-27. Mỗi tối anh hoặc tăng ca hoặc đi tiếp khách, rất ít khi ăn cơm ở nhà.
-28. Mặc cho thế giới bên ngoài thay đổi thế nào, anh vẫn không lay động.
-29. Điều kiện của họ không tốt, dù vậy họ vẫn lạc quan.
-30. Mưa lớn nhiều ngày khiến nước sông dâng, làng gần đó bị ngập.
-31. Vấn đề này hoặc bạn giải quyết hoặc tôi giải quyết.
-32. Hội nghị lần này thảo luận các vấn đề kinh tế, giáo dục cũng như bảo vệ môi trường.
-33. Trong công viên trồng thông, liễu cũng như các loại hoa cỏ.
-34. Hè năm ngoái rất nóng, so ra thì năm nay mát hơn nhiều.
-35. Khi du lịch phải mang đủ hộ chiếu, thị thực cũng như các giấy tờ liên quan khác.
-36. Cuối tuần chúng ta hoặc đi leo núi hoặc ở nhà xem phim.
-37. Có thành công được hay không thường tùy thuộc vào thái độ của bạn.
-38. Dù thế nào, bảo vệ môi trường là trách nhiệm của mỗi người.
-39. Bảo vệ môi trường, trọng điểm nằm ở giảm ô nhiễm.
-40. Xét về điều kiện giao thông, thành phố này đã thuận tiện hơn trước nhiều.
-41. Ý nghĩa của du lịch không chỉ ở ngắm cảnh mà còn ở việc trải nghiệm cuộc sống khác.
-42. Trái đất nóng lên dẫn đến băng hà không ngừng tan chảy.
-43. Trình độ tiếng Trung của anh không kém người Trung Quốc.
-44. Khi du lịch phải chú ý an toàn mọi lúc.
-45. Thời tiết rất xấu, dù vậy trận đấu vẫn diễn ra như thường.
-46. Thiếu ngủ sẽ dẫn đến giảm sự tập trung.
-47. Tình nguyện viên tham gia hoạt động lần này nhiều tới năm nghìn người.
-48. Anh mặc cho con khóc lóc, không hề để ý.
-49. Tương lai một quốc gia tùy thuộc vào sự phát triển giáo dục.
-50. Mặc cho mọi người khuyên thế nào, anh vẫn kiên trì ý kiến của mình.
-51. Quản lý kém khiến công ty xuất hiện thua lỗ nghiêm trọng.
-52. Sương mù dày đặc khiến trên đường cao tốc xảy ra tai nạn liên hoàn.
-53. Hương vị quán nhỏ này không thua kém khách sạn năm sao.
-54. Bí quyết thành công của anh nằm ở sự kiên trì không ngừng.
-55. Dù thế nào đi nữa, bạn cũng không thể từ bỏ ước mơ của mình.
-56. Thời tiết thay đổi nhanh, mọi người cần luôn sẵn sàng ứng phó.
-57. Dân số cao tuổi chiếm 18% tổng dân số cả nước.
-58. Tốc độ phát triển của khu vực này không kém các thành phố ven biển.
+1. Thời tiết thay đổi nhanh, mọi người cần luôn sẵn sàng ứng phó.
+2. Thời gian chuyến đi tùy thuộc vào tình hình thời tiết.
+3. Trung Quốc có năm mươi sáu dân tộc, trong đó người Hán đông nhất.
+4. Dù thế nào đi nữa, bạn cũng không thể từ bỏ ước mơ của mình.
+5. Tỷ trọng mua sắm trực tuyến trong tổng mức bán lẻ xã hội tăng dần theo năm.
+6. Khai thác quá mức dẫn đến môi trường bị phá hoại nghiêm trọng.
+7. Khu du lịch cung cấp hướng dẫn viên, thuyết minh cũng như dịch vụ ăn uống.
+8. Chuyến du lịch này chúng tôi đi năm thành phố, trong đó Hàng Châu để lại ấn tượng sâu nhất.
+9. Dân số cao tuổi chiếm 18% tổng dân số cả nước.
+10. Tàu cao tốc vừa nhanh vừa thoải mái, so ra tàu thường chậm hơn nhiều.
+11. Xét về năng lực cá nhân, anh hoàn toàn đảm nhận được vị trí này.
+12. Sự sơ suất của anh khiến cả dự án chịu tổn thất lớn.
+13. Vấn đề này hoặc bạn giải quyết hoặc tôi giải quyết.
+14. Mặc cho thế giới bên ngoài thay đổi thế nào, anh vẫn không lay động.
+15. Mặc cho mọi người khuyên thế nào, anh vẫn kiên trì ý kiến của mình.
+16. Sử dụng nhiều phân bón hóa học dẫn tới chất lượng đất giảm.
+17. Bạn hoặc là chấp nhận điều kiện này, hoặc là bỏ lỡ cơ hội lần này.
+18. Bác sĩ nói dù thế nào anh cũng phải nhập viện điều trị.
+19. Thành tích của anh luôn ổn định, so ra thì của tôi dao động nhiều hơn.
+20. Độ cao đỉnh núi lên tới hơn ba nghìn mét.
+21. Cửa hàng tiện lợi này mở hai mươi bốn giờ, bạn có thể đến mua bất cứ lúc nào.
+22. Bác sĩ khuyên đi khuyên lại, dù vậy anh vẫn không chịu bỏ thuốc.
+23. Anh mặc cho con khóc lóc, không hề để ý.
+24. Sương mù dày đặc khiến trên đường cao tốc xảy ra tai nạn liên hoàn.
+25. Anh đã làm việc mười tiếng, dù vậy vẫn kiên trì hoàn thành nhiệm vụ.
+26. Thời tiết rất xấu, dù vậy trận đấu vẫn diễn ra như thường.
+27. Con đường này rất nguy hiểm, dù vậy vẫn có rất nhiều người chọn đi.
+28. Cuối tuần chúng ta hoặc đi leo núi hoặc ở nhà xem phim.
+29. Tốc độ phát triển của khu vực này không kém các thành phố ven biển.
+30. Xét về chất lượng môi trường, nông thôn tốt hơn thành phố nhiều.
+31. Dù thế nào, bảo vệ môi trường là trách nhiệm của mỗi người.
+32. Công ty có ba trăm nhân viên, trong đó một nửa là nữ.
+33. Bí quyết thành công của anh nằm ở sự kiên trì không ngừng.
+34. Thành phố lớn giao thông đông đúc, so ra thì nhịp sống thành phố nhỏ chậm hơn nhiều.
+35. Khi du lịch phải chú ý an toàn mọi lúc.
+36. Trong công viên trồng thông, liễu cũng như các loại hoa cỏ.
+37. Trong lớp này, học sinh miền Nam chiếm hai phần ba.
+38. Sản lượng nông sản chủ yếu tùy thuộc vào điều kiện khí hậu.
+39. Tôi mua mười cuốn sách, trong đó ba cuốn là tiểu thuyết.
+40. Trận mưa lớn lần này kéo dài tới ba ngày ba đêm.
+41. Tương lai một quốc gia tùy thuộc vào sự phát triển giáo dục.
+42. Công ty cần nhân viên quản lý, nhân viên kỹ thuật cũng như nhân viên bán hàng.
+43. Hè năm ngoái rất nóng, so ra thì năm nay mát hơn nhiều.
+44. Nước chiếm 70% tổng diện tích Trái Đất.
+45. Hội nghị lần này thảo luận các vấn đề kinh tế, giáo dục cũng như bảo vệ môi trường.
+46. Tình nguyện viên tham gia hoạt động lần này nhiều tới năm nghìn người.
+47. Mấu chốt của vấn đề này nằm ở cách nâng cao hiệu suất.
+48. Xét về điều kiện giao thông, thành phố này đã thuận tiện hơn trước nhiều.
+49. Xét về tài nguyên du lịch, khu vực này rất phong phú.
+50. Mưa lớn nhiều ngày khiến nước sông dâng, làng gần đó bị ngập.
+51. Ý nghĩa của du lịch không chỉ ở ngắm cảnh mà còn ở việc trải nghiệm cuộc sống khác.
+52. Nhân viên khu du lịch sẵn sàng giúp đỡ du khách bất cứ lúc nào.
+53. Quốc gia này có nhiều danh thắng, trong đó phong cảnh biển được ưa thích nhất.
+54. Cô không thể để mặc sự việc phát triển như vậy.
+55. Có thành công được hay không thường tùy thuộc vào thái độ của bạn.
+56. Con sông này dài tới hơn sáu nghìn km.
+57. Ở thành phố ô nhiễm không khí nặng, so ra môi trường nông thôn tốt hơn nhiều.
+58. Khi du lịch phải mang đủ hộ chiếu, thị thực cũng như các giấy tờ liên quan khác.
 59. Một sơ suất nhỏ có thể dẫn tới hậu quả nghiêm trọng.
-60. Con đường này rất nguy hiểm, dù vậy vẫn có rất nhiều người chọn đi.
-61. Độ cao đỉnh núi lên tới hơn ba nghìn mét.
-62. Khu du lịch cung cấp hướng dẫn viên, thuyết minh cũng như dịch vụ ăn uống.
-63. Chuyến du lịch này dù thế nào tôi cũng phải đi.
-64. Thành tích của anh luôn ổn định, so ra thì của tôi dao động nhiều hơn.
-65. Mấu chốt của vấn đề này nằm ở cách nâng cao hiệu suất.
-66. Công ty có ba trăm nhân viên, trong đó một nửa là nữ.
-67. Nếu có vấn đề xin liên hệ với tôi bất cứ lúc nào.
-68. Nước chiếm 70% tổng diện tích Trái Đất.
-69. Tôi mua mười cuốn sách, trong đó ba cuốn là tiểu thuyết.
-70. Xét về năng lực cá nhân, anh hoàn toàn đảm nhận được vị trí này.
-71. Kỳ nghỉ tôi hoặc đi du lịch hoặc về quê thăm bố mẹ.
-72. Sức hấp dẫn của du lịch nông thôn không thua những danh lam thắng cảnh nổi tiếng.
-73. Bạn hoặc là chấp nhận điều kiện này, hoặc là bỏ lỡ cơ hội lần này.
-74. Cửa hàng tiện lợi này mở hai mươi bốn giờ, bạn có thể đến mua bất cứ lúc nào.
-75. Tàu cao tốc vừa nhanh vừa thoải mái, so ra tàu thường chậm hơn nhiều.
-76. Quốc gia này có nhiều danh thắng, trong đó phong cảnh biển được ưa thích nhất.
-77. Vấn đề này bằng mọi giá phải giải quyết trong hôm nay.
-78. Chuyến du lịch này chúng tôi đi năm thành phố, trong đó Hàng Châu để lại ấn tượng sâu nhất.
-79. Cô không thể để mặc sự việc phát triển như vậy.
-80. Bác sĩ nói dù thế nào anh cũng phải nhập viện điều trị.
+60. Trình độ tiếng Trung của anh không kém người Trung Quốc.
+61. Bảo vệ môi trường, trọng điểm nằm ở giảm ô nhiễm.
+62. Sức hấp dẫn của du lịch nông thôn không thua những danh lam thắng cảnh nổi tiếng.
+63. Xét về tình hình hiện nay, chúng ta chưa thể lạc quan.
+64. Sản lượng hằng năm của nhà máy này lên tới một triệu sản phẩm.
+65. Mỗi tối anh hoặc tăng ca hoặc đi tiếp khách, rất ít khi ăn cơm ở nhà.
+66. Quản lý kém khiến công ty xuất hiện thua lỗ nghiêm trọng.
+67. Vấn đề này bằng mọi giá phải giải quyết trong hôm nay.
+68. Dự án này có thực hiện suôn sẻ không tùy thuộc vào việc vốn đã đến chưa.
+69. Chuyến du lịch này dù thế nào tôi cũng phải đi.
+70. Sức hấp dẫn của một thành phố thường nằm ở nền văn hóa độc đáo của nó.
+71. Chặt phá rừng quá mức khiến nhiều loài vật mất nhà.
+72. Mặc cho mưa gió, anh cũng không chịu rời vị trí.
+73. Thiếu ngủ sẽ dẫn đến giảm sự tập trung.
+74. Nữ nhân viên chiếm hơn một nửa tổng số nhân viên công ty.
+75. Kỳ nghỉ tôi hoặc đi du lịch hoặc về quê thăm bố mẹ.
+76. Nếu có vấn đề xin liên hệ với tôi bất cứ lúc nào.
+77. Mức hiểu biết của anh về thành phố này không kém người địa phương.
+78. Hương vị quán nhỏ này không thua kém khách sạn năm sao.
+79. Điều kiện của họ không tốt, dù vậy họ vẫn lạc quan.
+80. Trái đất nóng lên dẫn đến băng hà không ngừng tan chảy.
 

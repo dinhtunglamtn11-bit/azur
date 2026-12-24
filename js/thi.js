@@ -6,6 +6,7 @@ import { markdown, esc, inline } from './md.js';
 import { record } from './kho.js';
 import { beep } from './am.js';
 import { speak, hush, chiChu } from './doc.js';
+import { play as docThoai, stopLR } from './lr.js';
 import { burst } from './fx.js';
 import { pickExam } from './tiendo.js';
 import { saveButton } from './so.js';
@@ -40,7 +41,7 @@ export function gradeEntry(entry, given) {
 
 let timer = null;
 export function stopExam() {
-  clearInterval(timer); timer = null; hush();
+  clearInterval(timer); timer = null; stopLR(); hush();
   document.getElementById('hoi')?.remove();
   document.documentElement.classList.remove('dangthi');
 }
@@ -87,7 +88,7 @@ function card(e, n, lastPassage) {
     const right = shuffle(q.right);
     body = q.left.map((l) => `<label class="pair"><span>${esc(l.text)}</span><select class="blank"><option value="">Chọn…</option>${right.map((r) => `<option value="${esc(r.key)}">${esc(r.text)}</option>`).join('')}</select></label>`).join('');
   }
-  return `${passage}<section class="card ask exq" data-n="${n}"><p class="stem"><b class="no">${n + 1}</b> ${esc(q.text).replace(/\*\*(.+?)\*\*/g, '<u>$1</u>').replace(/\n/g, '<br>')}</p>
+  return `${passage}<section class="card ask exq" data-n="${n}">${item.bang ? `<p class="bang">${esc(item.bang)}</p>` : ''}<p class="stem"><b class="no">${n + 1}</b> ${esc(q.text).replace(/\*\*(.+?)\*\*/g, '<u>$1</u>').replace(/\n/g, '<br>')}</p>
     ${q.listen ? `<button class="play" aria-label="Nghe"><b>${glyph('phat')}</b></button>` : ''}<div class="answers">${body}</div></section>`;
 }
 
@@ -120,7 +121,17 @@ export function startExam(box, { key, title, parts, back }) {
         const built = el.querySelector('.built');
         (b.parentElement === built ? el.querySelector('.tiles') : built).append(b);
       }));
-      el.querySelector('.play')?.addEventListener('click', () => speak(e.q.listen.type === 'tu' ? chiChu(e.q.listen.text) : e.q.listen.text, e.q.listen.lang, 0.85));
+      el.querySelector('.play')?.addEventListener('click', (ev) => {
+        const l = e.q.listen;
+        if (!l.hoiThoai) { speak(l.type === 'tu' ? chiChu(l.text) : l.text, l.lang, 0.85); return; }
+        // đề thi: mỗi đoạn chỉ nghe một lần, khóa nút của mọi câu cùng đoạn
+        const cung = [...box.querySelectorAll('.exq')].filter((x) => p.list[x.dataset.n].q.listen?.text === l.text).map((x) => x.querySelector('.play'));
+        cung.forEach((b) => { b.disabled = true; });
+        const nut = ev.currentTarget;
+        let phat = false;
+        const mo = () => cung.forEach((b) => { b.disabled = false; });
+        docThoai(l.text, () => { phat = true; nut.classList.add('playing'); }, () => { nut.classList.remove('playing'); if (!phat) mo(); }).then((ok) => { if (!ok) mo(); });
+      });
     });
     let warned = false;
     const submit = (timeUp) => {

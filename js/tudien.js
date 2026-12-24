@@ -14,7 +14,7 @@ export function parseVocab(text) {
     if (!prevTable) {
       prevTable = true;
       const find = (re) => row.findIndex((c) => re.test(c));
-      const word = find(/^(từ|mục từ|chữ hán|thuật ngữ|từ vựng|idiom|thành ngữ|cụm từ|word \/ phrase|phrase)$/i);
+      const word = find(/^(từ|mục từ|chữ hán|thuật ngữ|từ vựng|idiom|thành ngữ|cụm từ|word \/ phrase|word|phrase)$/i);
       const meaning = find(/^nghĩa/i);
       // cột trống ngay trước nghĩa là cột chữ cái a, b, c của bài nối
       cols = word >= 0 && meaning >= 0 && row[meaning - 1] !== '' ? { word, meaning, pinyin: find(/^(pinyin|phiên âm|cách đọc|kana)/i), pos: find(/^từ loại/i) } : null;

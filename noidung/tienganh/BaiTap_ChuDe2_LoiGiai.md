@@ -635,3 +635,353 @@
 19. Đáp án: D – -ing for the cause, -ed for the effect. · Trọng tâm: demanding / challenging
 
 20. Đáp án: A – as = in the role. · Trọng tâm: as / like
+
+## Bài 16. Kết hợp từ (phần 1)
+
+1. Đáp án: A – “Raise concerns”. · Trọng tâm: vocabulary – raise
+
+2. Đáp án: C – “Hand in your notice”. · Trọng tâm: vocabulary – notice
+
+3. Đáp án: A – “Turn down” = refuse. · Trọng tâm: vocabulary – turned down
+
+4. Đáp án: D – “Fill in for”. · Trọng tâm: vocabulary – in
+
+5. Đáp án: D – “Short-staffed”. · Trọng tâm: vocabulary – staffed
+
+6. Đáp án: A – “Strike a balance”. · Trọng tâm: vocabulary – balance
+
+7. Đáp án: B – “Hold a meeting”. · Trọng tâm: vocabulary – hold
+
+8. Đáp án: C – “Track record”. · Trọng tâm: vocabulary – record
+
+9. Đáp án: C – “On leave”. · Trọng tâm: vocabulary – on
+
+10. Đáp án: C – “Assigned to”. · Trọng tâm: vocabulary – assigned
+
+11. Đáp án: A – “Create jobs”. · Trọng tâm: vocabulary – create
+
+12. Đáp án: A – “Suited to”. · Trọng tâm: vocabulary – to
+
+13. Đáp án: A – “Take over”. · Trọng tâm: vocabulary – take
+
+14. Đáp án: C – “Take the minutes”. · Trọng tâm: vocabulary – take
+
+15. Đáp án: C – “Make a call”. · Trọng tâm: vocabulary – make
+
+16. Đáp án: C – “Do business”. · Trọng tâm: vocabulary – do
+
+17. Đáp án: D – “Apply for”. · Trọng tâm: vocabulary – apply
+
+18. Đáp án: A – “Work overtime”. · Trọng tâm: vocabulary – work
+
+19. Đáp án: A – “In charge of”. · Trọng tâm: vocabulary – charge
+
+20. Đáp án: B – “A rise in salary” (British). · Trọng tâm: vocabulary – rise
+
+21. Đáp án: D – “Short of”. · Trọng tâm: vocabulary – of
+
+22. Đáp án: A – “Take early retirement”. · Trọng tâm: vocabulary – retirement
+
+23. Đáp án: B – “Work to a deadline”. · Trọng tâm: vocabulary – to
+
+24. Đáp án: A – “Earn a living”. · Trọng tâm: vocabulary – earn
+
+25. Đáp án: C – “Accused of”. · Trọng tâm: vocabulary – of
+
+## Bài 17. Dạng từ (phần 1)
+
+1. Đáp án: C – A noun modifies “process”. · Trọng tâm: vocabulary – recruitment
+
+2. Đáp án: B – A noun is the subject. · Trọng tâm: vocabulary – supervision
+
+3. Đáp án: D – An adjective modifies “spirit”. · Trọng tâm: vocabulary – entrepreneurial
+
+4. Đáp án: C – An adverb modifies “work”. · Trọng tâm: vocabulary – efficiently
+
+5. Đáp án: C – A noun is the subject. · Trọng tâm: vocabulary – negotiations
+
+6. Đáp án: D – People are “employees”. · Trọng tâm: vocabulary – employees
+
+7. Đáp án: B – “Considerable” = much. · Trọng tâm: vocabulary – considerable
+
+8. Đáp án: D – Those who give jobs. · Trọng tâm: vocabulary – employers
+
+9. Đáp án: C – An adjective modifies “action”. · Trọng tâm: vocabulary – disciplinary
+
+10. Đáp án: B – A noun follows “top”. · Trọng tâm: vocabulary – priority
+
+11. Đáp án: A – An adjective follows “is”. · Trọng tâm: vocabulary – negotiable
+
+12. Đáp án: B – A noun modifies “rate”. · Trọng tâm: vocabulary – unemployment
+
+13. Đáp án: A – A noun is the subject. · Trọng tâm: vocabulary – resignation
+
+14. Đáp án: B – A noun follows “raise”. · Trọng tâm: vocabulary – productivity
+
+15. Đáp án: D – People are “applicants”. · Trọng tâm: vocabulary – applicants
+
+16. Đáp án: B – An adjective modifies “hours”. · Trọng tâm: vocabulary – flexible
+
+17. Đáp án: A – An adjective modifies “equipment”. · Trọng tâm: vocabulary – protective
+
+18. Đáp án: D – A noun follows “his”. · Trọng tâm: vocabulary – commitment
+
+19. Đáp án: D – An adjective follows “very”. · Trọng tâm: vocabulary – demanding
+
+20. Đáp án: A – An adjective follows “is”. · Trọng tâm: vocabulary – reliant
+
+21. Đáp án: B – An adjective follows “highly”. · Trọng tâm: vocabulary – qualified
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+1. Đáp án: C – “Moral” is a lesson or ethics. · Trọng tâm: vocabulary – morale
+
+2. Đáp án: D – A perk is a bonus benefit. · Trọng tâm: vocabulary – perk
+
+3. Đáp án: B – Payroll. · Trọng tâm: vocabulary – payroll
+
+4. Đáp án: D – Upskill. · Trọng tâm: vocabulary – upskill
+
+5. Đáp án: B – Probation is a trial period. · Trọng tâm: vocabulary – probation
+
+6. Đáp án: C – A rota assigns shifts. · Trọng tâm: vocabulary – rota
+
+7. Đáp án: B – The glass ceiling. · Trọng tâm: vocabulary – glass ceiling
+
+8. Đáp án: D – Rewarding = satisfying. · Trọng tâm: vocabulary – rewarding
+
+9. Đáp án: D – Monotonous = unchanging. · Trọng tâm: vocabulary – monotonous
+
+10. Đáp án: C – Dismissal is by the employer. · Trọng tâm: vocabulary – dismissal
+
+11. Đáp án: B – Induction introduces newcomers. · Trọng tâm: vocabulary – induction
+
+12. Đáp án: B – The agenda is planned. · Trọng tâm: vocabulary – agenda
+
+13. Đáp án: A – A secondment is a loan of staff. · Trọng tâm: vocabulary – secondment
+
+14. Đáp án: A – Freelancers are independent. · Trọng tâm: vocabulary – freelancer
+
+15. Đáp án: C – Staff turnover. · Trọng tâm: vocabulary – turnover
+
+16. Đáp án: C – Appraisal = performance review. · Trọng tâm: vocabulary – appraisal
+
+17. Đáp án: B – Redundancy is not the worker's fault. · Trọng tâm: vocabulary – redundancy
+
+18. Đáp án: C – Resigning is voluntary. · Trọng tâm: vocabulary – resignation
+
+19. Đáp án: A – Headquarters. · Trọng tâm: vocabulary – headquarters
+
+20. Đáp án: B – Delegate = hand over. · Trọng tâm: vocabulary – delegate
+
+21. Đáp án: A – Minutes record what was said. · Trọng tâm: vocabulary – minutes
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+1. Đáp án: B – Remuneration = pay. · Trọng tâm: vocabulary – precise paraphrase
+
+2. Đáp án: C – Networking. · Trọng tâm: vocabulary – precise paraphrase
+
+3. Đáp án: B – Self-employed = own boss. · Trọng tâm: vocabulary – precise paraphrase
+
+4. Đáp án: D – Flexitime = flexible hours. · Trọng tâm: vocabulary – precise paraphrase
+
+5. Đáp án: B – Sick leave. · Trọng tâm: vocabulary – precise paraphrase
+
+6. Đáp án: A – Supervise = oversee. · Trọng tâm: vocabulary – precise paraphrase
+
+7. Đáp án: A – Prioritise. · Trọng tâm: vocabulary – precise paraphrase
+
+8. Đáp án: D – Turnover = leaving rate. · Trọng tâm: vocabulary – precise paraphrase
+
+9. Đáp án: D – Permanent = ongoing. · Trọng tâm: vocabulary – precise paraphrase
+
+10. Đáp án: C – Sacked = dismissed. · Trọng tâm: vocabulary – precise paraphrase
+
+11. Đáp án: D – Skills gap = missing abilities. · Trọng tâm: vocabulary – precise paraphrase
+
+12. Đáp án: D – Strike = stop work to protest. · Trọng tâm: vocabulary – precise paraphrase
+
+13. Đáp án: D – Lay off = cut jobs. · Trọng tâm: vocabulary – precise paraphrase
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
+
+1. Đáp án: vacancy
+
+2. Đáp án: applicant
+
+3. Đáp án: candidate
+
+4. Đáp án: recruit
+
+5. Đáp án: hire
+
+6. Đáp án: covering letter
+
+7. Đáp án: résumé
+
+8. Đáp án: interview
+
+9. Đáp án: reference
+
+10. Đáp án: probation
+
+11. Đáp án: Induction
+
+12. Đáp án: job prospects
+
+13. Đáp án: contract
+
+14. Đáp án: full-time
+
+15. Đáp án: part-time
+
+16. Đáp án: freelance
+
+17. Đáp án: temporary
+
+18. Đáp án: permanent
+
+19. Đáp án: zero-hours
+
+20. Đáp án: salary
+
+21. Đáp án: wage
+
+22. Đáp án: perk
+
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
+
+1. Đáp án: fringe benefits
+
+2. Đáp án: overtime
+
+3. Đáp án: increment
+
+4. Đáp án: remuneration
+
+5. Đáp án: workload
+
+6. Đáp án: shift
+
+7. Đáp án: task
+
+8. Đáp án: duty
+
+9. Đáp án: responsibility
+
+10. Đáp án: colleague
+
+11. Đáp án: supervisor
+
+12. Đáp án: subordinate
+
+13. Đáp án: delegate
+
+14. Đáp án: collaborate
+
+15. Đáp án: multitask
+
+16. Đáp án: commute
+
+17. Đáp án: Remote working
+
+18. Đáp án: Flexitime
+
+19. Đáp án: promotion
+
+20. Đáp án: appraisal
+
+21. Đáp án: incentive
+
+22. Đáp án: morale
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+1. Đáp án: job satisfaction
+
+2. Đáp án: turnover
+
+3. Đáp án: resign
+
+4. Đáp án: dismiss
+
+5. Đáp án: redundant
+
+6. Đáp án: lay off
+
+7. Đáp án: retire
+
+8. Đáp án: notice
+
+9. Đáp án: occupation
+
+10. Đáp án: profession
+
+11. Đáp án: career path
+
+12. Đáp án: vocation
+
+13. Đáp án: livelihood
+
+14. Đáp án: workforce
+
+15. Đáp án: labour market
+
+16. Đáp án: skills gap
+
+17. Đáp án: self-employed
+
+18. Đáp án: trade union
+
+19. Đáp án: strike
+
+20. Đáp án: burnout
+
+21. Đáp án: occupational hazard
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+1. Đáp án: work ethic
+
+2. Đáp án: glass ceiling
+
+3. Đáp án: employer
+
+4. Đáp án: employee
+
+5. Đáp án: staff
+
+6. Đáp án: headquarters
+
+7. Đáp án: branch
+
+8. Đáp án: department
+
+9. Đáp án: agenda
+
+10. Đáp án: minutes
+
+11. Đáp án: deadline
+
+12. Đáp án: schedule
+
+13. Đáp án: rota
+
+14. Đáp án: sick leave
+
+15. Đáp án: maternity leave
+
+16. Đáp án: pension
+
+17. Đáp án: entrepreneur
+
+18. Đáp án: client
+
+19. Đáp án: negotiate
+
+20. Đáp án: prioritise
+
+21. Đáp án: network
+
+22. Đáp án: upskill

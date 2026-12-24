@@ -630,7 +630,175 @@
 
 20. Đáp án: B – protect from. · Trọng tâm: prevent / protect
 
-## Bài 16. Điền từ theo chữ cái đầu
+## Bài 16. Kết hợp từ (phần 1)
+
+1. Đáp án: D – “Cause damage”. · Trọng tâm: vocabulary – caused
+
+2. Đáp án: A – “Leak into”. · Trọng tâm: vocabulary – into
+
+3. Đáp án: B – “Cut down on” = reduce. · Trọng tâm: vocabulary – collocation
+
+4. Đáp án: C – “On the brink of”. · Trọng tâm: vocabulary – brink
+
+5. Đáp án: A – “Take action”. · Trọng tâm: vocabulary – action
+
+6. Đáp án: D – “Call for” = demand. · Trọng tâm: vocabulary – for
+
+7. Đáp án: B – “Run out of”. · Trọng tâm: vocabulary – of
+
+8. Đáp án: B – “Protected by law”. · Trọng tâm: vocabulary – by
+
+9. Đáp án: A – “Take its toll”. · Trọng tâm: vocabulary – toll
+
+10. Đáp án: D – “Pose a threat”. · Trọng tâm: vocabulary – threat
+
+11. Đáp án: A – “Take measures”. · Trọng tâm: vocabulary – measures
+
+12. Đáp án: B – “Ban” = forbid. · Trọng tâm: vocabulary – ban
+
+13. Đáp án: C – “Combat pollution”. · Trọng tâm: vocabulary – combat
+
+14. Đáp án: B – “Shelter for”. · Trọng tâm: vocabulary – for
+
+15. Đáp án: D – “Act as”. · Trọng tâm: vocabulary – as
+
+16. Đáp án: D – “Generate electricity”. · Trọng tâm: vocabulary – generate
+
+17. Đáp án: A – “Impact on”. · Trọng tâm: vocabulary – on
+
+18. Đáp án: C – “Raise awareness”. · Trọng tâm: vocabulary – awareness
+
+19. Đáp án: B – “Fined for”. · Trọng tâm: vocabulary – for
+
+20. Đáp án: A – “Make way for”. · Trọng tâm: vocabulary – make
+
+21. Đáp án: B – “At a rate”. · Trọng tâm: vocabulary – at
+
+22. Đáp án: D – “Reliance on”. · Trọng tâm: vocabulary – on
+
+23. Đáp án: C – “Throw something out of a window”. · Trọng tâm: vocabulary – out
+
+24. Đáp án: C – “Clean up”. · Trọng tâm: vocabulary – clean
+
+25. Đáp án: D – “Rely on”. · Trọng tâm: vocabulary – rely
+
+## Bài 17. Dạng từ (phần 1)
+
+1. Đáp án: A – A noun follows “widespread”. · Trọng tâm: vocabulary – devastation
+
+2. Đáp án: A – Continuous verb form after “are”. · Trọng tâm: vocabulary – retreating
+
+3. Đáp án: B – People are “conservationists”. · Trọng tâm: vocabulary – conservationists
+
+4. Đáp án: D – An adjective follows “be”. · Trọng tâm: vocabulary – irreversible
+
+5. Đáp án: B – An adverb modifies “use”. · Trọng tâm: vocabulary – sparingly
+
+6. Đáp án: B – A noun is the subject. · Trọng tâm: vocabulary – pollution
+
+7. Đáp án: A – An adjective modifies “solution”. · Trọng tâm: vocabulary – sustainable
+
+8. Đáp án: C – An adjective modifies “value”. · Trọng tâm: vocabulary – ecological
+
+9. Đáp án: A – An adjective modifies “material”. · Trọng tâm: vocabulary – recyclable
+
+10. Đáp án: A – A noun follows “the”. · Trọng tâm: vocabulary – preservation
+
+11. Đáp án: A – An adjective modifies “weather”. · Trọng tâm: vocabulary – unpredictable
+
+12. Đáp án: D – A noun is the subject. · Trọng tâm: vocabulary – consumption
+
+13. Đáp án: D – A noun follows “in”. · Trọng tâm: vocabulary – danger
+
+14. Đáp án: C – A noun is needed. · Trọng tâm: vocabulary – erosion
+
+15. Đáp án: B – An adverb modifies “harmful”. · Trọng tâm: vocabulary – environmentally
+
+16. Đáp án: C – A noun is the subject. · Trọng tâm: vocabulary – deforestation
+
+17. Đáp án: A – An adjective modifies “resources”. · Trọng tâm: vocabulary – natural
+
+18. Đáp án: C – An adjective follows “highly”. · Trọng tâm: vocabulary – vulnerable
+
+19. Đáp án: B – An adjective modifies “bird”. · Trọng tâm: vocabulary – extinct
+
+20. Đáp án: C – A verb follows “to”. · Trọng tâm: vocabulary – enforce
+
+21. Đáp án: C – A noun follows “a”. · Trọng tâm: vocabulary – hazard
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+1. Đáp án: D – Exhaust fumes. · Trọng tâm: vocabulary – exhaust fumes
+
+2. Đáp án: A – Mitigation addresses causes. · Trọng tâm: vocabulary – mitigation
+
+3. Đáp án: C – Offset = balance. · Trọng tâm: vocabulary – offset
+
+4. Đáp án: B – Erosion wears land. · Trọng tâm: vocabulary – erosion
+
+5. Đáp án: C – “Draught” is a current of air. · Trọng tâm: vocabulary – drought
+
+6. Đáp án: B – Grassroots. · Trọng tâm: vocabulary – grassroots
+
+7. Đáp án: D – Carbon neutral. · Trọng tâm: vocabulary – carbon neutral
+
+8. Đáp án: D – Pesticide. · Trọng tâm: vocabulary – pesticide
+
+9. Đáp án: D – Biodegradable = rots naturally. · Trọng tâm: vocabulary – biodegradable
+
+10. Đáp án: B – Poaching is illegal. · Trọng tâm: vocabulary – poaching
+
+11. Đáp án: D – A glacier flows on land. · Trọng tâm: vocabulary – glacier
+
+12. Đáp án: A – Finite = limited. · Trọng tâm: vocabulary – finite
+
+13. Đáp án: D – Phase out. · Trọng tâm: vocabulary – phase out
+
+14. Đáp án: B – Landfill. · Trọng tâm: vocabulary – landfill
+
+15. Đáp án: C – Replenish = refill. · Trọng tâm: vocabulary – replenish
+
+16. Đáp án: D – Vulnerable = exposed to harm. · Trọng tâm: vocabulary – vulnerable
+
+17. Đáp án: B – Deforestation removes forest. · Trọng tâm: vocabulary – deforestation
+
+18. Đáp án: A – Adaptation copes with effects. · Trọng tâm: vocabulary – adaptation
+
+19. Đáp án: D – “Affluent” means rich. · Trọng tâm: vocabulary – effluent
+
+20. Đáp án: A – An ecosystem. · Trọng tâm: vocabulary – ecosystem
+
+21. Đáp án: D – Wetland. · Trọng tâm: vocabulary – wetland
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+1. Đáp án: B – Conserve = save. · Trọng tâm: vocabulary – conserve water
+
+2. Đáp án: B – Coping = adaptation. · Trọng tâm: vocabulary – precise paraphrase
+
+3. Đáp án: A – Phase out = gradual removal. · Trọng tâm: vocabulary – precise paraphrase
+
+4. Đáp án: B – Pledge = promise. · Trọng tâm: vocabulary – precise paraphrase
+
+5. Đáp án: A – Curb = limit. · Trọng tâm: vocabulary – curb emissions
+
+6. Đáp án: C – Irreversible = permanent. · Trọng tâm: vocabulary – precise paraphrase
+
+7. Đáp án: C – Packaging. · Trọng tâm: vocabulary – precise paraphrase
+
+8. Đáp án: C – Frequent = common. · Trọng tâm: vocabulary – precise paraphrase
+
+9. Đáp án: C – Biodiversity. · Trọng tâm: vocabulary – precise paraphrase
+
+10. Đáp án: A – Finite = limited. · Trọng tâm: vocabulary – precise paraphrase
+
+11. Đáp án: C – Endangered = at risk, not yet gone. · Trọng tâm: vocabulary – endangered species
+
+12. Đáp án: D – Devastate = ruin. · Trọng tâm: vocabulary – precise paraphrase
+
+13. Đáp án: C – Eco-friendly. · Trọng tâm: vocabulary – eco-friendly
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 1. Đáp án: emit
 
@@ -674,10 +842,174 @@
 
 21. Đáp án: deplete
 
-22. Đáp án: scarce
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
-23. Đáp án: awareness
+1. Đáp án: scarce
 
-24. Đáp án: consequently
+2. Đáp án: awareness
 
-25. Đáp án: suggest
+3. Đáp án: consequently
+
+4. Đáp án: suggest
+
+5. Đáp án: Climate change
+
+6. Đáp án: Global warming
+
+7. Đáp án: greenhouse gas
+
+8. Đáp án: carbon dioxide
+
+9. Đáp án: fossil fuel
+
+10. Đáp án: drought
+
+11. Đáp án: flood
+
+12. Đáp án: heatwave
+
+13. Đáp án: sea level
+
+14. Đáp án: erosion
+
+15. Đáp án: Extreme weather
+
+16. Đáp án: ice cap
+
+17. Đáp án: Smog
+
+18. Đáp án: exhaust fumes
+
+19. Đáp án: effluent
+
+20. Đáp án: Litter
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+1. Đáp án: toxic
+
+2. Đáp án: hazardous
+
+3. Đáp án: biodegradable
+
+4. Đáp án: microplastics
+
+5. Đáp án: single-use
+
+6. Đáp án: dump
+
+7. Đáp án: recycle
+
+8. Đáp án: compost
+
+9. Đáp án: ecosystem
+
+10. Đáp án: wildlife
+
+11. Đáp án: species
+
+12. Đáp án: endangered
+
+13. Đáp án: extinction
+
+14. Đáp án: Deforestation
+
+15. Đáp án: Reforestation
+
+16. Đáp án: poaching
+
+17. Đáp án: nature reserve
+
+18. Đáp án: natural habitat
+
+19. Đáp án: overexploit
+
+20. Đáp án: thrive
+
+21. Đáp án: natural resources
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+1. Đáp án: solar power
+
+2. Đáp án: wind turbine
+
+3. Đáp án: hydroelectricity
+
+4. Đáp án: Nuclear power
+
+5. Đáp án: consumption
+
+6. Đáp án: conserve
+
+7. Đáp án: replenish
+
+8. Đáp án: energy-efficient
+
+9. Đáp án: finite
+
+10. Đáp án: off-grid
+
+11. Đáp án: emission target
+
+12. Đáp án: carbon tax
+
+13. Đáp án: carbon neutral
+
+14. Đáp án: legislation
+
+15. Đáp án: enforce
+
+16. Đáp án: curb
+
+17. Đáp án: phase out
+
+18. Đáp án: offset
+
+19. Đáp án: pledge
+
+20. Đáp án: grassroots
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+1. Đáp án: environmentally friendly
+
+2. Đáp án: irreversible
+
+3. Đáp án: devastate
+
+4. Đáp án: atmosphere
+
+5. Đáp án: ozone layer
+
+6. Đáp án: Acid rain
+
+7. Đáp án: pesticide
+
+8. Đáp án: fertiliser
+
+9. Đáp án: landfill
+
+10. Đáp án: incinerator
+
+11. Đáp án: packaging
+
+12. Đáp án: biodiversity
+
+13. Đáp án: wetland
+
+14. Đáp án: rainforest
+
+15. Đáp án: coral reef
+
+16. Đáp án: glacier
+
+17. Đáp án: emission
+
+18. Đáp án: contaminant
+
+19. Đáp án: Sustainability
+
+20. Đáp án: Mitigation
+
+21. Đáp án: adaptation

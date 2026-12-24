@@ -303,6 +303,12 @@ let cong; // độ to chung
 let phong; // đường âm của bài đang phát
 let bai; // { i, ds, dai, goc, k }
 let chon;
+let tui = []; // các bài chưa phát trong lượt ngẫu nhiên này
+// bốc ngẫu nhiên, hết lượt mới lặp lại
+function boc(truoc) {
+  if (!tui.length) tui = BAI.map((_, i) => i).filter((i) => i !== truoc);
+  return tui.splice(Math.floor(Math.random() * tui.length), 1)[0];
+}
 let yen = 0; // lúc máy đọc xong gần nhất
 let dangNghi = true;
 let moiBat = true; // lần phát đầu sau khi vào app hoặc vừa bật nhạc
@@ -318,11 +324,11 @@ function mo(i) {
   bai = { i, ...soan(BAI[i]), goc: ctx.currentTime + 0.3, k: 0 };
 }
 
-// phải im khi: máy đang đọc, đang ở bài nghe IELTS, hoặc app bị khuất
+// phải im khi: đang mở thư gacha (có nhạc riêng), máy đang đọc, đang ở bài nghe IELTS, hoặc app bị khuất
 function canIm() {
   const s = globalThis.speechSynthesis;
   if (s?.speaking || s?.pending) yen = Date.now();
-  return document.hidden || Date.now() - yen < 1500 || /^#\/lr\/Listening\/\d+\/./.test(location.hash);
+  return document.hidden || !!document.querySelector('.mothu') || Date.now() - yen < 1500 || /^#\/(lr\/Listening\/\d+\/.|bo\/toeic-Nghe-|thi\/toeic)/.test(location.hash);
 }
 
 function nhip() {
@@ -351,7 +357,7 @@ function nhip() {
     // máy bị chậm thì bỏ tiếng đã trễ, không dồn lại một lúc
     if (bai.goc + e.t > ctx.currentTime - 0.1) phat(ctx, phong, e, Math.max(ctx.currentTime, bai.goc + e.t));
   }
-  if (ctx.currentTime > bai.goc + bai.dai + 5) mo(chon === 'lan' ? (bai.i + 1) % BAI.length : bai.i);
+  if (ctx.currentTime > bai.goc + bai.dai + 5) mo(chon === 'lan' ? (bai.i + 1) % BAI.length : chon === 'ngau' ? boc(bai.i) : bai.i);
 }
 
 // gọi mỗi khi vẽ lại màn hình: bật, tắt, đổi bài, đổi độ to theo Cài đặt
@@ -384,7 +390,7 @@ export function sync() {
     const moi = get('nhacbai');
     if (!bai || moi !== chon) {
       chon = moi;
-      const i = BAI.findIndex((b) => b.id === moi);
+      const i = moi === 'ngau' ? boc(bai?.i) : BAI.findIndex((b) => b.id === moi);
       ctx.resume();
       mo(Math.max(0, i));
       dangNghi = true;

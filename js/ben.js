@@ -173,7 +173,8 @@ function stoneQuay(s) {
 const CARGO = [['#5a140f', '#f0776a', '#d9483b', '#a33227'], ['#10324f', '#6fb0e8', '#3f7fc4', '#2d5d94'], ['#173c14', '#8fd070', '#57a83c', '#3f7e2c'], ['#5a3608', '#ffc45c', '#e8982f', '#b07020'], ['#2f1c48', '#b890e0', '#8a5cb8', '#66428c']];
 function cargo(s, topics, passed) {
   const slots = [];
-  for (let row = 0; slots.length < topics.length && row < 4; row++) for (let col = 0; col < 4 - row && slots.length < topics.length; col++) slots.push([158 + col * 19 + row * 9, QUAY - 13 - row * 12]);
+  const wide = topics.length > 10 ? 5 : 4; // 5+4+3+2 = đủ 14 chủ đề
+  for (let row = 0; slots.length < topics.length && row < 4; row++) for (let col = 0; col < wide - row && slots.length < topics.length; col++) slots.push([158 + col * 19 + row * 9, QUAY - 13 - row * 12]);
   return slots.map(([x, y], i) => {
     const p = clamp(topics[i]);
     s.rect(x, y, 18, 12, '#2a2230');

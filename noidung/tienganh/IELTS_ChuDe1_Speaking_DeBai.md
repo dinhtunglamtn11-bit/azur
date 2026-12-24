@@ -5,82 +5,82 @@
 Choose the most natural answer: direct, developed a little and conversational.
 
 Câu 1: Do you work or are you a student?
-A. Yes, I do. Work and study are both very important things in modern society.
-B. I'm a student. I'm in my final year, so things are pretty busy at the moment.
-C. I am a student. Furthermore, I am at present enrolled in the fourth and final academic year.
-D. Student. Final year. Busy.
+A. I'm a student. I'm on my final year, so it's quite busy now.
+B. I'm a student. I'm in my final year at the moment, so things are getting pretty busy, as you can imagine.
+C. I used to work part-time at a café near campus, which was pretty busy, to be honest.
+D. I'm a student. I'm presently undertaking my final year, so things are pretty hectic.
 
 Câu 2: What subject are you studying?
-A. The subject which I am currently studying at my university is the subject of logistics.
-B. Logistics. I got into it because I like seeing how things actually move around.
-C. I study. It's good. I like it very much because it is good.
-D. Studying is a process by which a person acquires knowledge and also skills.
+A. I'd like to study economics next, because I enjoy seeing how markets actually work.
+B. Logistics. I got into it mainly because I like seeing how things actually get moved around.
+C. Logistics. I was drawn to it owing to a keen interest in the movement of commodities.
+D. Logistics. I got into it because I'm interested about how things actually move around.
 
 Câu 3: Did you enjoy primary school?
-A. On the whole, yes. I had a lovely teacher who let us grow beans on the windowsill.
-B. Yes, I enjoy it. Yesterday I will go there with my friend.
-C. Enjoyment of primary school depends on numerous social and economic factors.
-D. In conclusion, my primary school years were highly enjoyable for a wide variety of reasons.
+A. On the whole, yes. I had a lovely teacher in year two who let us grow beans on the windowsill.
+B. On the whole, yes. I was fortunate to have an educator of a most nurturing disposition.
+C. On the whole, yes. I had a lovely teacher who let us to grow beans on the windowsill.
+D. On the whole, yes, I'm enjoying it. My tutors are lovely and the campus is really green.
 
 Câu 4: Do you prefer studying alone or with others?
-A. Alone, because alone is the way of studying that is alone.
+A. Predominantly alone, though I shall join a group pre-exam.
 B. Mostly alone, though I'll join a group before exams to test myself.
-C. Each method has its own advantages and disadvantages, which I shall now outline in turn.
-D. Firstly, studying alone is beneficial. Secondly, studying with others is beneficial.
+C. Last night I studied alone, actually, although a friend rang me halfway through.
+D. Mostly alone, though I'll join with a group before exams for testing myself.
 
 Câu 5: What was your favourite subject at school?
-A. Favourite subject my is geography very much.
-B. At school there are many subjects, for example maths, literature, history and also science.
+A. Probably geography. Cartography held a particular fascination for me, to be honest.
+B. Probably geography. I could never get enough from maps.
 C. Probably geography. I could never get enough of maps, to be honest.
-D. My most preferential academic discipline was undoubtedly that of geography.
+D. I'm doing a geography module this term, and there's a fair bit of map work in it.
 
 Câu 6: Is there anything you would like to learn in future?
-A. Indeed, there exist numerous competencies that I aspire to obtain in the years henceforth.
-B. Learning is essential for everybody, regardless of their age or background.
-C. I will like learn Japanese in the future time.
+A. I learnt a bit of Japanese at school, although I've forgotten most of it by now.
+B. I'd love to pick up some Japanese. I keep putting off to start it, though.
+C. I'd love to acquire some Japanese. I keep postponing the undertaking, though.
 D. I'd love to pick up some Japanese. I keep putting it off, though.
 
 Câu 7: How do you usually revise for exams?
 A. I quiz myself. Just rereading notes doesn't really stick for me.
-B. Exams are a method of assessment that is widely used in many countries.
-C. I am revise by reading, reading and reading is what I revise.
-D. Revision is conducted by me in accordance with a carefully structured schedule.
+B. I quiz myself. Just to reread notes doesn't really stick me.
+C. I engage in self-testing, as the mere rereading of notes proves ineffective.
+D. My last exam was in June, and I did quite a lot of revision for that one.
 
 Câu 8: Are you good at remembering things?
-A. Yes I am good remember many thing.
-B. Memory is one of the most remarkable functions of the human brain.
+A. Faces, certainly. Names, less so; they are apt to escape my recollection.
+B. Faces, yes. Names, not so much; they go out from my head.
 C. Faces, yes. Names, not so much; they go straight out of my head.
-D. My memory capacity is, generally speaking, of an entirely satisfactory standard overall.
+D. I've got a lot to remember this week, what with two deadlines and a presentation.
 
 Câu 9: Do you like reading?
-A. Affirmative. I engage in the activity of reading on a regular basis.
-B. Reading is a worthwhile hobby which broadens one's horizons and greatly enriches one's life.
+A. I do, though it's mainly articles in my phone on the bus.
+B. My gran used to read a lot. She got through the same newspaper twice every morning.
 C. I do, though these days it's mainly articles on my phone on the bus.
-D. I like. Read is good for the knowledge and for the relax.
+D. I do indeed, although at present it consists chiefly of articles on my device.
 
 Câu 10: What did your school look like?
-A. Schools generally consist of classrooms, offices and a playground.
-B. It look like a school with the things of school.
-C. The architectural characteristics of the institution were extremely noteworthy.
+A. Nothing fancy: two yellow buildings and a huge tree we all were sitting under it.
+B. Nothing elaborate: two yellow edifices and a vast tree beneath which we sat.
+C. It's still there, actually, though I haven't been back for a good few years.
 D. Nothing fancy: two yellow buildings and a huge tree we all sat under.
 
 Câu 11: Would you like to be a teacher?
-A. No, I wouldn't to be teacher because not like.
-B. I would not, due to the fact that my personality is unsuited to pedagogy.
+A. I doubt it. I lack the requisite patience to reiterate a point on five occasions.
+B. I doubt it. I'm not patient enough for explaining a same thing five times.
 C. I doubt it. I'm not patient enough to explain the same thing five times.
-D. Teaching is indeed a noble profession which contributes a great deal to modern society.
+D. I had a really good teacher once. She never minded explaining things five times.
 
 Câu 12: Do you think your school prepared you well?
-A. Prepared well yes my school did me.
-B. Yes, without a single exception, my school prepared me perfectly for absolutely everything.
-C. School preparation is a topic that has been discussed by many experts.
+A. To a certain extent. The mathematics provision was sound; public speaking, less so.
+B. My school's preparing us for finals now, with a mock exam nearly every week.
+C. In some ways. Maths was solid, but we hardly never gave talks.
 D. In some ways. The maths was solid, but we hardly ever spoke in public.
 
 Câu 13: How long have you been learning English?
-A. I learn English since ten years ago until now.
-B. The duration of my English acquisition has been considerably lengthy.
+A. I first learnt it at primary school, in a tiny classroom at the end of the corridor.
+B. Since primary school, although I only got serious about it since a few years ago.
 C. Since primary school, although I only got serious about it a few years ago.
-D. English is learned by many people for a long time.
+D. Since primary school, though I commenced serious study later.
 
 ## Bài 2. Chọn cụm từ khẩu ngữ
 
@@ -386,81 +386,81 @@ Choose the answer that develops the idea best: opinion, reason, example or conse
 
 Câu 1: Why do some students dislike school?
 A. Partly because lessons can feel pointless; if you never see where algebra is used, it's hard to care.
-B. Well, I quite liked mine, especially the art room, where we could stay behind and paint after lessons.
-C. Partly because school takes up most of the day, so students go there five days a week for many years.
-D. There are lots of reasons, such as teachers, friends, homework, exams, uniforms and the timetable.
+B. Partly because lessons can feel pointless, such as ones pupils use the very same evening.
+C. Partly because lessons can fail to hold them, and it's hard to enjoy a class that leaves you cold.
+D. Partly because lessons can feel pointless; a class may hate maths when the room is stifling all afternoon.
 
 Câu 2: Should children choose their own subjects?
-A. Up to a point. Some subjects are chosen by children, and other subjects are chosen for them instead.
+A. Up to a point. Children usually do well to have a say, as it's their education being decided.
 B. Up to a point. Choice builds motivation, but a child who drops maths early may close off careers.
-C. I did choose mine at sixteen, and I went for geography, history and a second foreign language.
-D. Yes, definitely, because choosing is something that children ought to be able to do by themselves.
+C. Up to a point. Choice builds motivation; a neighbour of mine picked art and now paints better than her teacher.
+D. Up to a point, since children of ten already know exactly which skills adult life will ask for.
 
 Câu 3: How has technology changed learning?
-A. Personally I use my phone a lot, mostly for videos and for chatting with classmates in the evening.
-B. Mainly through devices: there are laptops, tablets, phones, projectors and interactive whiteboards.
-C. It has changed enormously, and I'd say the change is still going on and will probably continue.
+A. Mainly in access; a student I know finds recorded lectures easier to pause and rewind.
+B. Mainly in access: far more material is within reach now, so getting at it has become much easier.
+C. Mainly in access: a village pupil now has to travel further than before to hear a lecture.
 D. Mainly in access: someone in a village can now follow a lecture that once meant moving to the city.
 
 Câu 4: What makes a good teacher?
-A. Above all, being good at teaching, since that is what separates the good ones from the weaker ones.
-B. Patience, knowledge, humour, fairness and energy are all important, and so is being organised.
+A. Above all, skill in the classroom: the best teachers are the ones who know how to teach well.
+B. Above all, patience; my old teacher waited ages before handing back any marked homework.
 C. Above all, patience: a teacher who can try a third explanation keeps the slower ones on board.
-D. The one I remember best taught maths, wore bright scarves and always arrived ten minutes early.
+D. Above all, patience, since slow learners do best when an explanation is given only once.
 
 Câu 5: Is university necessary for success?
-A. A lot of my friends went to university, and most of them seem to have enjoyed their time there.
-B. Not for everyone. Plenty of electricians earn well, though some professions plainly require a degree.
-C. Yes, because without university education people would not have the education that university gives.
-D. Not necessarily, because success is one thing and university is another thing that is quite different.
+A. Not for everyone, as plenty of trades, surgery for instance, are learnt without any degree.
+B. Not for everyone. Plenty of electricians earn a good living, though some professions quite plainly require a degree.
+C. Not for everyone. Plenty of people prove it; a friend's brother left school at sixteen and still regrets it badly.
+D. Not for everyone. People get ahead in various ways, so a degree is just one of the options open.
 
 Câu 6: Why is lifelong learning important now?
-A. Many organisations now talk about it, and there are courses on almost every subject you can imagine.
-B. Jobs keep shifting; a clerk who never learns new software may find the role has moved on without her.
-C. Because learning goes on throughout life, which is exactly why people call it lifelong learning.
-D. My grandmother learnt to use a smartphone last year, which the whole family found very sweet.
+A. Because skills now date quickly, so whatever we learnt at school will see us through.
+B. Jobs keep shifting these days; a clerk who never learns new software may find that the role has simply moved on without her.
+C. We live in a fast-changing age, so it matters that people carry on learning as they get older.
+D. Jobs keep shifting; my aunt learnt the same filing method in 1990 and uses it to this day.
 
 Câu 7: Should schools grade pupils?
 A. I'd keep grades but add comments; a bare C shows where you stand, not what to do next.
-B. I'd say grades matter, since they are the marks that teachers give for the work pupils hand in.
-C. I usually got decent grades myself, apart from chemistry, which was a bit of a struggle.
-D. Some countries use letters and others use numbers, and a few use both at the same time.
+B. I'd keep grades; they're a useful part of school life, giving pupils a clear mark for their work.
+C. I'd keep grades but add comments; my class worked much harder once the marks were pinned to the wall.
+D. I'd keep grades, since a single number tells a pupil exactly which mistakes to fix.
 
 Câu 8: Why do parents pay for tutors?
-A. I tutor two children myself, on Tuesdays and Fridays, and they are both lovely to work with.
-B. Often because they want their children to have a tutor, so they find one and pay the fees.
+A. Often out of worry; a family I know hired a tutor so someone would be home with their son.
+B. Often out of concern: they want their child to do well and feel that some extra help is called for.
 C. Often out of worry: when one exam decides so much, any extra edge seems worth buying.
-D. It's very common where I live, and there are tutoring centres on almost every main street.
+D. Often because tutors can go at one child's pace, which is why they teach forty at once.
 
 Câu 9: How can governments narrow the gap between schools?
-A. By taking action on the gap, because a gap between schools is something that ought to be narrowed.
-B. Governments have many priorities, such as health, transport and defence as well as education.
+A. By targeting the problem, putting effort into the weaker schools so that they can catch up.
+B. By paying strong teachers to work where they're scarce; some cities pay families to move nearer the schools with high scores.
 C. By paying strong teachers to work where they're scarce, since new buildings alone rarely change much.
-D. The gap is very large, particularly between city schools and those in remote mountain areas.
+D. By sending the most experienced teachers to the schools which already get the best results.
 
 Câu 10: Will classrooms disappear?
 A. I doubt it. Videos can deliver facts, but young children need someone to notice when they're lost.
-B. I doubt it, because I simply can't imagine a future in which there are no classrooms at all.
-C. It's hard to say. Technology moves so fast that almost anything could happen in the future.
-D. Some classes moved online during the pandemic, and people had mixed feelings about that.
+B. I doubt it. Classrooms have been central to education for so long that they're likely to stay.
+C. I doubt it, since children learn to share and argue best when each one studies alone.
+D. I doubt it. Videos can deliver facts well; many pupils can follow a video at double speed without missing much.
 
 Câu 11: Do exams cause too much stress?
-A. Stress is a big topic these days, and people discuss it much more openly than they used to.
-B. I was extremely nervous before my last one and hardly slept at all the night before it.
-C. They can, since exams are stressful events and stressful events tend to cause people stress.
+A. They can, especially when everything rides on one day; my sister felt sick before one driving test she'd barely practised for.
+B. They can, because a result that decides so little is hard to stop worrying about.
+C. They can, since sitting an exam is a tense business that leaves plenty of pupils feeling anxious.
 D. They can, especially when everything rides on one day; spreading the marks out would ease that.
 
 Câu 12: Practical or academic skills: which are more useful?
-A. Practical skills include cooking and repairs, while academic ones include writing and research.
+A. It depends on the aim: a future plumber needs essays far more than time with real pipes.
 B. It depends on the aim, but each feeds the other: a baker who grasps chemistry fixes problems faster.
-C. I'm more of a practical person, so I'd always rather build something than read about it.
-D. Both are useful in their own way, and each of them has its own particular uses in life.
+C. It depends on the aim, but each feeds the other; my uncle chose carpentry because sitting at a desk bored him stiff.
+D. It depends on the aim; each kind of skill has its own uses, depending on what you need it for.
 
 Câu 13: Why do adults return to study?
-A. My uncle went back to study at forty, and he is now nearly fifty and still working.
-B. Often to change direction; after ten years in retail, someone might retrain as a nurse for more meaning.
-C. Often because they did not study enough before, so now as adults they want to study again.
-D. Evening classes are popular with adults, as they can attend them once the working day is over.
+A. Often to change direction; a man I know went back to evening class mainly to meet new friends.
+B. Often to change direction; after ten years working in retail, someone might decide to retrain as a nurse for more meaning.
+C. Often to change direction, having decided that they'd like to move on to something different.
+D. Often online or in the evenings, because those are the hours when most jobs are done.
 
 ## Bài 6. Chọn mẫu câu nêu ý kiến
 
@@ -546,84 +546,84 @@ D. I doubt that certainly online courses becoming common.
 
 ## Bài 7. Chọn câu phản biện ý kiến
 
-Choose the most polite and logical response to the view.
+All four openings sound reasonable. Choose the response whose reason actually answers the view, without overstating.
 
 Câu 1: View: "Exams should be abolished completely."
-A. Exams are taken in June, which is usually rather warm.
-B. I see the appeal, so I completely agree that we should keep every exam.
-C. You are wrong. Exams are good, and that is the end of the matter.
-D. I see the appeal, but without some common test, how would universities compare applicants?
+A. I see the appeal, but coursework gives a much truer picture of a student than a timed paper does.
+B. I see the appeal, and you're right that a single paper often tells us very little about what a student can do.
+C. I see the appeal, but exams have been part of schooling for so long that most families would find it strange to lose them.
+D. I see the appeal, but without some kind of common test, how would universities be able to compare applicants from different schools?
 
 Câu 2: View: "Only academic subjects matter."
 A. I'd push back a little: art and sport can build persistence that carries over to maths.
-B. I'd push back a little: academic subjects are the ones that matter most.
-C. That's nonsense, and only a foolish person would say such a thing.
-D. Some academic subjects have very long names.
+B. I'd push back a little, though universities mostly look at academic results.
+C. I'd push back a little: plenty of pupils find academic subjects far harder than anything else.
+D. I'd push back a little: art and sport probably shape a child's future more than maths or science.
 
 Câu 3: View: "Private schools are always better."
-A. Always is always, so there is nothing for me to discuss about it.
-B. I'm not sure 'always' holds, because private schools are better every time.
+A. I'm not sure 'always' holds; many parents choose a private school simply because it is close by.
+B. I'm not sure 'always' holds; then again, their smaller classes and better facilities do speak for themselves.
 C. I'm not sure 'always' holds; their results may partly reflect which pupils they admit.
-D. My neighbour's school has a blue front gate.
+D. I'm not sure 'always' holds; a good state school usually gets more out of pupils than a private one.
 
 Câu 4: View: "Technology makes teachers unnecessary."
-A. That may be true for drilling facts, but it can't easily motivate a child who has given up.
-B. No way. Technology is a thing and teachers are people, full stop.
-C. That may be true, so schools should dismiss all teachers next year.
-D. Teachers often use technology to take the register.
+A. That may be true for drilling facts, but it can't easily motivate a child who has already given up on the subject altogether.
+B. That may be true for drilling facts, but many teachers were never properly trained to use the newest devices in their lessons.
+C. That may be true for drilling facts, and since facts are what exams test, schools could manage with fewer staff.
+D. That may be true for drilling facts, but software can't really teach a child much beyond those.
 
 Câu 5: View: "Homework teaches nothing."
-A. Homework is often handed in on Fridays.
+A. I wouldn't go that far; homework is where most real learning happens.
 B. I wouldn't go that far; regular practice does help with things like spelling.
-C. You clearly never did yours, which is why you think this way.
-D. I wouldn't go that far, as homework teaches absolutely nothing.
+C. I wouldn't go that far; teachers usually spend a long time deciding what to set.
+D. I wouldn't go that far; it does fill the evening, even if pupils forget most of it by the following week.
 
 Câu 6: View: "Children should start school at three."
-A. That idea is stupid and I refuse to consider it at all.
+A. There's something in that, since an early start puts them ahead.
 B. There's something in that, though long formal days might tire them out.
-C. There's something in that, so they should study for ten hours daily.
-D. Three is the number that comes after two.
+C. There's something in that, though most three-year-olds do seem curious about other children.
+D. There's something in that, though children tend to do better when formal school starts later.
 
 Câu 7: View: "Uniforms destroy creativity."
-A. I'm not convinced; pupils can express ideas in their work rather than their clothes.
-B. I'm not convinced, because uniforms certainly destroy all creativity.
-C. Uniforms are sold in shops before September.
-D. Creativity is destroyed by you saying things like that.
+A. I'm not convinced; pupils can still express their ideas through the work they produce rather than the clothes they wear.
+B. I'm not convinced; many pupils grumble about their uniform at first but soon stop noticing that they are wearing it at all.
+C. I'm not convinced; having a uniform tends to push pupils to express themselves in cleverer ways.
+D. I'm not convinced; then again, when everyone dresses alike, it's bound to make them think alike too.
 
 Câu 8: View: "Money solves every problem in schools."
-A. Funding helps, of course, so every problem vanishes once it arrives.
-B. Schools keep money in bank accounts.
-C. Money is money, and problems are problems, so who can say.
+A. Funding helps, of course, and once a school can afford enough, most of its difficulties tend to sort themselves out.
+B. Funding helps, of course, but it's the teacher that really counts.
+C. Funding helps, of course, but schools don't always agree on what they'd like to buy first.
 D. Funding helps, of course, but a new building won't fix weak teaching on its own.
 
 Câu 9: View: "Online degrees are worthless."
-A. Online degrees are studied using the internet.
-B. It depends on nothing, since they are all equally worthless.
+A. It depends on the provider; a well-run online degree now beats what most campuses can offer.
+B. It depends on the provider; more people enrol on such courses every year.
 C. It depends on the provider; some are demanding and well regarded.
-D. You only say that because you are jealous of online students.
+D. It depends on the provider, although employers can see at a glance that none of them involves real effort.
 
 Câu 10: View: "Boys are naturally better at science."
-A. Science is taught in a laboratory with safety glasses.
-B. Don't talk to me if that is what you believe.
+A. I'd question that; a few girls do well, but they're the exceptions.
+B. I'd question that; if anything, girls seem to have the more natural gift for scientific work.
 C. I'd question that; expectations and encouragement may explain much of any gap.
-D. I'd question that, since boys are obviously born better at science.
+D. I'd question that; science has become much more popular with pupils of both sexes lately.
 
 Câu 11: View: "Memorising is useless now we have the internet."
-A. The internet was not available when my grandparents were young.
+A. Up to a point, since anything you might need to think about can simply be looked up at the very moment you need it.
 B. Up to a point, but you can't think critically about facts you've never absorbed.
-C. Up to a point, so nobody should ever remember anything again.
-D. That is the worst opinion I have heard all week.
+C. Up to a point, but schools have asked pupils to memorise things for many generations.
+D. Up to a point, but you can only think with what you've memorised.
 
 Câu 12: View: "Students learn nothing from failing."
 A. I see it differently: a failed test often shows exactly what to work on.
-B. If you had ever failed, you would keep quiet.
-C. I see it differently: failing teaches students nothing whatsoever.
-D. Failing is a word that begins with the letter f.
+B. I see it differently: pupils learn next to nothing until they have failed.
+C. I see it differently: most people can still recall a test they failed years later.
+D. I see it differently: a failed test mostly confirms what a pupil already knew, namely that they're weak at it.
 
 Câu 13: View: "Teachers should be paid by results."
-A. I can see why, and there is no possible risk of any kind.
-B. Results are announced, and then teachers go on holiday.
-C. Absolutely not, because I simply don't like it.
+A. I can see why, but teachers rarely go into the job mainly for the sake of the money.
+B. I can see why, and since results show exactly how hard a teacher has worked, it does seem the fairest way.
+C. I can see why, but salary has very little to do with how much effort a teacher puts in.
 D. I can see why, but it might push schools to ignore pupils who struggle most.
 
 ## Bài 8. Tìm lỗi trong câu nói

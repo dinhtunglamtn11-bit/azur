@@ -502,1548 +502,1548 @@
 
 ## Bài 3. Viết chữ Hán cho các pinyin sau. (491 từ)
 
-1. wèikǒu
-2. jiǎnféi
-3. jiānyìng
-4. fángshǒu
-5. bàofālì
-6. tiàoshuǐ
-7. sàishì
-8. jī'è
-9. nǎozi
-10. yǔróngfú
-11. bǎoguǎn
-12. dòngtīng
-13. qiáo
-14. dòujiāng
-15. yǎngshēng
-16. shǒushù
-17. yě
-18. dūn
-19. jiàngyóu
-20. jiǎngpǐn
-21. bànjuésài
-22. xiānqián
-23. dēngshān
-24. zhèngguī
-25. gǎnmáng
-26. jiě
-27. jiànquán
-28. nǎodai
-29. chuàn
-30. yǎnglǎoyuàn
-31. lāshāng
-32. yètǐ
-33. tuōyùn
-34. qīngchūnqī
-35. kuàngquánshuǐ
-36. xīnzàng
-37. jiūzhèng
-38. zhēng
-39. rèshēn
-40. zǒuláng
-41. lúnyǐ
-42. tàijí
-43. diàodòng
-44. zhòng
-45. tiándiǎn
-46. huǒguō
-47. nàilì
-48. jiāzhòng
-49. yǒujìn
-50. jiǎshè
-51. dēnglong
-52. yátòng
-53. jízhěn
-54. fēngbì
-55. qiúmén
-56. gāi
-57. bēnpǎo
-58. zhǔ
-59. jiǎoluò
-60. sǎnwén
-61. cù
-62. bìnglì
-63. shànshí
-64. pī
-65. niǔshāng
-66. dànshēng
-67. diào
-68. kāiqǐ
-69. qīngdàn
-70. nuǎn
-71. ànmó
-72. yùshì
-73. pāo
-74. hūncài
-75. lāshēn
-76. xuètáng
-77. yèxiāo
-78. róngrù
-79. liàng
-80. fánmáng
-81. bǐfēn
-82. shípǔ
-83. dǎdòng
-84. chōujiǎng
-85. dǐkànglì
-86. chēng
-87. jǔzhòng
-88. jiābèi
-89. dòngtài
-90. guòmǐnyuán
-91. míngmíng
-92. bǎonuǎn
-93. kǒugǎn
-94. bīngxiāng
-95. pǎodào
-96. fèiyán
-97. mìfēng
-98. zǔdǎng
-99. huáiyùn
-100. táo
-101. qiàhǎo
-102. hǎobù
-103. zhuāngxiū
-104. jìjūn
-105. jiàn
-106. sùcài
-107. bāotāng
-108. mùcái
-109. néngliàng
-110. yìkǒuqì
-111. húzi
-112. bǔ
-113. péiyù
-114. jiājū
-115. qiān
-116. xuèyè
-117. yīyào
-118. tāo
-119. cuìruò
-120. miànfěn
-121. xǐwǎn
-122. lì
-123. báguàn
-124. nuǎnqì
-125. jiǎngjiě
-126. jiǔzuò
-127. zhǔshí
-128. tǐjī
-129. shìfàng
-130. zhǐtòngyào
-131. kǒuzhào
-132. suī
-133. jiēzhǒng
-134. shàn
-135. jiāodài
-136. táiqiú
-137. xuèxíng
-138. yīguì
-139. yǎng
-140. cōngcōng
-141. jiědú
-142. liúdòng
-143. miè
-144. hǎixiān
-145. lòudòng
-146. yóurú
-147. língchén
-148. xìjūn
-149. guàhào
-150. miǎnyì
-151. quánjī
-152. shēngmìnglì
-153. dāpèi
-154. yánzhèng
-155. tiáowèi
-156. gānzào
-157. dàchīyìjīng
-158. zhōubiān
-159. wùtǐ
-160. dùnshí
-161. yàowù
+1. xiāodú
+2. háomǐ
+3. yìzhì
+4. jiéwěi
+5. yǒuxù
+6. bǔ
+7. lán
+8. tuīná
+9. píbèi
+10. dūn
+11. pūmiè
+12. qīngdàn
+13. yùnsòng
+14. zhōu
+15. xìngnéng
+16. chuàn
+17. jǔzhòng
+18. zhèn
+19. wā
+20. zhǐdé
+21. húzi
+22. tǐzhī
+23. táopǎo
+24. kěkǒu
+25. jiànquán
+26. hòutuì
+27. pī
+28. huīchén
+29. wùtǐ
+30. chuǎng
+31. bēnpǎo
+32. tuántǐ
+33. dàchīyìjīng
+34. shōunà
+35. jiāzhòng
+36. jìn
+37. jiědú
+38. qièshí
+39. tāo
+40. jiědá
+41. tuōdì
+42. jízhěn
+43. niúpái
+44. tǔ
+45. chāzuò
+46. yíguàn
+47. jiǔjīng
+48. sàishì
+49. dòngtīng
+50. yǎnglǎo
+51. jiēzhǒng
+52. xiānqián
+53. dī
+54. yóurú
+55. fǔwòchēng
+56. xīnzàng
+57. jiùmìng
+58. mázuì
+59. yāozhuī
+60. zhèngzhuàng
+61. tóng
+62. fúyòng
+63. yátòng
+64. lì
+65. yīshízhùxíng
+66. tàng
+67. jiūzhèng
+68. diào
+69. jī'è
+70. tuìshāo
+71. wūguī
+72. tiáowèi
+73. kāiqǐ
+74. mànpǎo
+75. dēnglong
+76. hú
+77. yàng
+78. jiěshuō
+79. lúnyǐ
+80. bìngdú
+81. chúfēi
+82. tàocān
+83. chángshòu
+84. nàilì
+85. ma
+86. jiǎshè
+87. fàngfēi
+88. qiúpāi
+89. fèi
+90. zhòngjiǎng
+91. guàhào
+92. xīchénqì
+93. yánzhèng
+94. gān
+95. jiǔzuò
+96. zhǔshí
+97. yàowù
+98. dāpèi
+99. jiǎngjiě
+100. hǎobù
+101. cuìruò
+102. yèxiāo
+103. yuèguāng
+104. qīngxǐ
+105. táo
+106. xiāngcháng
+107. jīyīn
+108. píngfāng
+109. bīngxiāng
+110. yóulái
+111. bèizēng
+112. tànsuǒ
+113. yǎng
+114. quān
+115. qiúmén
+116. déle
+117. jíjiù
+118. fánmáng
+119. jiǎnféi
+120. láo
+121. dòujiāng
+122. wèitòng
+123. tàijí
+124. áoyè
+125. zhēn
+126. chōujiǎng
+127. huáxuě
+128. yǒujìn
+129. shīmián
+130. sǎngzi
+131. tuōyùn
+132. tōu
+133. qǐchū
+134. shēngmìnglì
+135. zuòxī
+136. kāngfù
+137. bànjuésài
+138. bǎoguǎn
+139. fāyán
+140. mǎyǐ
+141. jiàn
+142. fādòng
+143. yètǐ
+144. pǎodào
+145. chuānguò
+146. xuèguǎn
+147. zhōubiān
+148. jìngōng
+149. shíyù
+150. nǎifěn
+151. báguàn
+152. qiángbì
+153. ànmó
+154. wéishēngsù
+155. pí
+156. mài
+157. qúdào
+158. héng
+159. duān
+160. jiàngyóu
+161. huáiyùn
 162. càipǔ
-163. dùn
-164. yíguàn
-165. duān
-166. fàngfēi
-167. xiānwéi
+163. suī
+164. yìkǒuqì
+165. bùwèi
+166. fāngfāngmiànmiàn
+167. bǎozhàng
 168. chuāngkǒu
-169. bǎoxiū
-170. yìshēn
-171. lán
-172. xiāngcháng
-173. tuìshāo
-174. xiùzi
-175. liánsài
-176. cháng
-177. zhīfáng
-178. jiān
-179. búnàifán
-180. miǎnyìlì
-181. jíjiù
-182. liúbítì
-183. zhèn
-184. jīnglì
-185. zhōu
-186. shí
-187. yìzhì
-188. jiǎngpái
-189. cháoshī
-190. fāyán
-191. xuèyā
-192. jiàowéi
-193. mǎlāsōng
-194. tōu
-195. dú
-196. lājītǒng
-197. féiwò
-198. yǒuxù
-199. kǒutóu
-200. yánlì
-201. pū
-202. yàng
-203. yìmiáo
-204. guǎndào
-205. shèmén
-206. qiángbì
-207. qiúpāi
-208. bù
-209. qínláo
-210. chǎocài
-211. fùxiè
-212. niǔ
-213. mìngmíng
-214. tóng
-215. láodònglì
-216. kāngfù
-217. jiéwěi
-218. cáinéng
-219. qùwèi
-220. bèizēng
-221. chuānguò
-222. běnnéng
-223. fú
-224. fángyì
-225. shǒuyào
-226. qiánlì
-227. shīmián
-228. tuántǐ
-229. bǎi
-230. tòngkuài
-231. huáxuě
-232. niúpái
-233. jiǔjīng
-234. gǎnmàoyào
-235. zhuān
-236. chún
-237. áoyè
-238. shòumìng
-239. zuòxī
-240. bǎozhàng
-241. tǐnéng
-242. mànpǎo
-243. yóulái
-244. yàjūn
-245. yuèqiú
-246. tàiyángnéng
-247. zhēnjiǔ
-248. yùnsòng
-249. duóguàn
-250. chuánrǎnbìng
-251. fābìng
-252. gān
-253. làn
-254. dònglì
-255. tiàoshéng
-256. fèi
-257. xīyào
-258. shuǐní
-259. tiánjìng
-260. shōunà
-261. dòufǔ
-262. huīchén
-263. shíshí
-264. wā
-265. háomǐ
-266. láo
-267. shāokǎo
-268. bào
-269. píngfāng
-270. dézhī
-271. yǐnjiǔ
-272. zōngsè
-273. xìbāo
-274. jiàn
-275. mázuì
-276. zhòngshǔ
-277. yāotòng
-278. bèidòng
-279. yùndòngyuán
-280. xiànsuǒ
-281. jíqiè
-282. jiěfàng
-283. pěng
-284. chāo
-285. biànzhì
-286. jièzhi
-287. hǎoróngyì
-288. huáxíng
-289. shuāilǎo
-290. píbèi
-291. tǐzhī
-292. gǔzhé
-293. wèicǐ
-294. wénmíng
-295. gélí
-296. jiěshuō
-297. jiǔshuǐ
-298. jǐyǔ
-299. qiángzhuàng
-300. fǔwòchēng
-301. wèitòng
-302. jíxiáng
-303. xuèzhī
-304. fúcóng
-305. qiánzhě
-306. jiědá
-307. xīyān
-308. rǎn
-309. jiùmìng
-310. xīchénqì
-311. ma
-312. yǎnglǎo
-313. yújiā
-314. fādòng
-315. qīngsǎo
-316. qīngxǐ
-317. tiáoliào
+169. niǔshāng
+170. jìngsài
+171. cháoshī
+172. chǔfāng
+173. shíyán
+174. jièyān
+175. cíqì
+176. rèshēn
+177. tiān
+178. qiān
+179. jiān
+180. zǔdǎng
+181. diàodòng
+182. jiéshí
+183. pán
+184. féipàng
+185. huábīng
+186. yìmiáo
+187. jiāodài
+188. néngyuán
+189. fēngbì
+190. lāshāng
+191. tiáoliào
+192. huóyuè
+193. shāngkǒu
+194. fángshǒu
+195. tèdìng
+196. liúdòng
+197. qiángzhuàng
+198. xīnnéngyuán
+199. fángyì
+200. zhuān
+201. dǎdòng
+202. shàn
+203. qùwèi
+204. xiǎomài
+205. màibó
+206. gébì
+207. shuāilǎo
+208. fùxiè
+209. jǐyǔ
+210. gānzào
+211. yǎng
+212. zhēng
+213. láosǔn
+214. qiánlì
+215. yùndònghuì
+216. yīyào
+217. zhùzhái
+218. kěxíng
+219. zhèngguī
+220. jìjūn
+221. xiē
+222. miǎnyì
+223. lǎoshǔ
+224. jiān
+225. běnnéng
+226. fāshāo
+227. róngrù
+228. dòufǔ
+229. zhuāngxiū
+230. tiàoshuǐ
+231. féi
+232. wèicǐ
+233. lājītǒng
+234. kǒugǎn
+235. cháng
+236. chēng
+237. shípǔ
+238. liào
+239. búnàifán
+240. pāo
+241. lāshēn
+242. bàofālì
+243. yùshì
+244. huànzhě
+245. shìfàng
+246. tiàoshéng
+247. kuājiǎng
+248. guàn
+249. cáinéng
+250. nǎodai
+251. xuèzhī
+252. tóngpái
+253. dìngwèi
+254. bù
+255. cáihuá
+256. qiáo
+257. néngliàng
+258. shèmén
+259. xuèyè
+260. gǎnmáng
+261. xiàn
+262. jiǎngpǐn
+263. jiě
+264. jiājū
+265. qiàhǎo
+266. yīguì
+267. rǎn
+268. liào
+269. zhuàndòng
+270. tòngkuài
+271. shòumìng
+272. báilǐng
+273. yīng'ér
+274. gēnqián
+275. niǔ
+276. fāyù
+277. qiánzhě
+278. kǒuqiāng
+279. xiùzi
+280. zhòngdú
+281. láodònglì
+282. tiándiǎn
+283. cùn
+284. nuǎnqì
+285. liúbítì
+286. tǐcāo
+287. zǒuláng
+288. jiàowéi
+289. jiǎnyā
+290. àoyùnhuì
+291. wénmíng
+292. zhǐtòngyào
+293. hūncài
+294. yǐnjiǔ
+295. cuì
+296. fābìng
+297. táiqiú
+298. guòmǐnyuán
+299. dēngshān
+300. guǎndào
+301. hùn
+302. shāokǎo
+303. jiǔshuǐ
+304. qìwèi
+305. mìnglìng
+306. gǔzhé
+307. yánlì
+308. zōngsè
+309. hǎixiān
+310. zhòng
+311. qíxíng
+312. xìjūn
+313. pěng
+314. yǎnglǎoyuàn
+315. pānyán
+316. zhēng
+317. yuèqiú
 318. xiāoyán
-319. fāngfāngmiànmiàn
-320. zúyǐ
-321. déle
-322. zhuàndòng
-323. yīshízhùxíng
-324. chǔfāng
-325. liào
-326. huànzhě
-327. liángbàn
-328. xiē
-329. cíqì
-330. tǐcāo
-331. néngyuán
-332. fěn
-333. nǎifěn
-334. mián
-335. dìngwèi
-336. qǐchū
-337. hú
-338. yùnxíng
-339. tàocān
-340. héng
-341. chōngdòng
-342. tàng
-343. tuīná
-344. gē
-345. tànshuǐ
-346. jiēshi
-347. yǎng
-348. tànsuǒ
-349. xiǎomài
-350. xīnlǜ
-351. féipàng
-352. zhǐdé
-353. cáihuá
-354. gǒnggù
-355. nèiyī
-356. bì
-357. zhēng
-358. xuèguǎn
-359. qìwèi
-360. féi
-361. tèdìng
-362. hòutuì
-363. jièyān
-364. kāiguān
-365. wēibōlú
-366. yūn
-367. táopǎo
-368. jīyīn
-369. tiān
-370. chénpǎo
-371. fùzhěn
-372. zhòngjiǎng
-373. tuōdì
-374. huàn
-375. mài
-376. kǎn
-377. diǎnxīn
-378. jièjiǔ
-379. zhèngzhuàng
-380. pào
-381. qǐdòng
-382. kǒuhào
-383. shūyè
-384. tǔ
-385. tújìng
-386. tāngyuán
-387. gùn
-388. shāngkǒu
-389. huábīng
-390. chāzuò
-391. àoyùnhuì
-392. yīng'ér
-393. yàyùnhuì
-394. guàn
-395. bùwèi
-396. xǐshù
-397. tù
-398. shēndūn
-399. lǎoshi
-400. zhùzhái
-401. jiéshí
-402. lǎoshǔ
-403. yùndònghuì
-404. pūmiè
-405. xiāodú
-406. pānyán
-407. qíxíng
-408. biànmì
-409. yǐmiǎn
-410. kuājiǎng
-411. xīnnéngyuán
-412. liào
-413. xìngnéng
-414. tángguǒ
-415. dī
-416. pō
-417. cuòzhé
-418. rìqián
-419. jiǎnyā
-420. pán
-421. zhòngdú
-422. mìnglìng
-423. kǒuqiāng
-424. chángshòu
-425. duōméitǐ
-426. qúdào
-427. mǎyǐ
-428. jìngōng
-429. jiēguǒ
-430. huóyuè
-431. shíyán
-432. zūfáng
-433. hùn
-434. wūguī
-435. shēnyè
-436. cuì
-437. jiān
-438. jiàng
-439. jiāonáng
-440. huólì
-441. tāngmiàn
-442. lǎotàitai
-443. báilǐng
-444. zǔ'ài
-445. bìngdú
-446. jìngsài
-447. kěkǒu
-448. yuèguāng
-449. yāozhuī
-450. qièshí
-451. jìn
-452. màibó
-453. gēnqián
-454. chúfēi
-455. bǎifàng
-456. bǎojiàn
-457. wéishēngsù
-458. zhōu
-459. dànbáizhì
-460. shíyù
-461. hújiāo
-462. gébì
-463. jiānnán
-464. cùn
-465. jìnqiú
-466. kěxíng
-467. fāshāo
-468. gùtǐ
-469. pí
-470. fāyù
-471. yǎlíng
-472. zhēn
-473. sǎngzi
-474. yǐnyòngshuǐ
-475. zhǒng
-476. tóngpái
-477. chéng
-478. quān
-479. chuǎng
-480. dǎpēntì
-481. cǎi
-482. láosǔn
-483. tǐxì
-484. zá
+319. jiàng
+320. bàngqiú
+321. xuèyā
+322. yūn
+323. kāiguān
+324. bǐfēn
+325. bì
+326. kǒuhào
+327. shēnyè
+328. miànfěn
+329. huàn
+330. huólì
+331. shǒuyào
+332. mián
+333. xǐwǎn
+334. jiānnán
+335. bǎoxiū
+336. tújìng
+337. hújiāo
+338. qǐdòng
+339. wēibōlú
+340. jìnqiú
+341. bào
+342. wèikǒu
+343. shíshí
+344. zūfáng
+345. xuètáng
+346. miè
+347. gélí
+348. lǎotàitai
+349. dézhī
+350. dànbáizhì
+351. duōméitǐ
+352. pō
+353. zhēnjiǔ
+354. shēndūn
+355. cuòzhé
+356. tù
+357. bǎi
+358. dòngtài
+359. dùn
+360. xǐshù
+361. nèiyī
+362. yàjūn
+363. jíxiáng
+364. miǎnyìlì
+365. tǐjī
+366. huáxíng
+367. xìbāo
+368. tiánjìng
+369. yǎngshēng
+370. nǎozi
+371. yǎlíng
+372. liángbàn
+373. quánjī
+374. cǎi
+375. làn
+376. shí
+377. bèidòng
+378. jiēshi
+379. chéng
+380. dǎpēntì
+381. bāotāng
+382. dònglì
+383. huǒguō
+384. yǐmiǎn
+385. tàiyángnéng
+386. xuèxíng
+387. xiānwéi
+388. kuàngquánshuǐ
+389. gǒnggù
+390. zhòngshǔ
+391. fùzhěn
+392. dùnshí
+393. zhǒng
+394. diǎnxīn
+395. liánsài
+396. pū
+397. fèiyán
+398. lǎoshi
+399. tāngmiàn
+400. mǎlāsōng
+401. cōngcōng
+402. zǔ'ài
+403. duóguàn
+404. lòudòng
+405. chǎocài
+406. sùcài
+407. wèijué
+408. jiǎoluò
+409. yě
+410. chénpǎo
+411. gē
+412. fú
+413. jíqiè
+414. yǔróngfú
+415. shǒushù
+416. qīngchūnqī
+417. xīyān
+418. yìshēn
+419. yùndòngyuán
+420. zhǔ
+421. xiànsuǒ
+422. zúyǐ
+423. kǎn
+424. yāotòng
+425. shuǐní
+426. mìngmíng
+427. jiābèi
+428. làjiāo
+429. yújiā
+430. mùcái
+431. jièjiǔ
+432. gāi
+433. tāngyuán
+434. qīngsǎo
+435. jiēguǒ
+436. yàyùnhuì
+437. dǐkànglì
+438. tángguǒ
+439. jīnglì
+440. tànshuǐ
+441. bìnglì
+442. qīngjié
+443. pào
+444. tǐxì
+445. bǎonuǎn
+446. zhōu
+447. chún
+448. gùn
+449. zá
+450. gǎnmàoyào
+451. xīnlǜ
+452. míngmíng
+453. liàng
+454. yǐnyòngshuǐ
+455. hǎoróngyì
+456. tǐnéng
+457. língchén
+458. nuǎn
+459. jiǎngpái
+460. dú
+461. kǒutóu
+462. gùtǐ
+463. jiěfàng
+464. kǒuzhào
+465. jiàn
+466. jièzhi
+467. shànshí
+468. cù
+469. xīyào
+470. féiwò
+471. biànzhì
+472. fúcóng
+473. jiāonáng
+474. yùnxíng
+475. chōngdòng
+476. shūyè
+477. zhīfáng
+478. sǎnwén
+479. qínláo
+480. biànmì
+481. dànshēng
+482. bǎifàng
+483. fěn
+484. chuánrǎnbìng
 485. xiāohào
-486. bàngqiú
-487. qīngjié
-488. làjiāo
-489. xiàn
-490. wèijué
-491. fúyòng
+486. rìqián
+487. chāo
+488. bǎojiàn
+489. péiyù
+490. mìfēng
+491. jiānyìng
 
 ## Bài 4. Viết nghĩa tiếng Việt của các từ sau. (491 từ)
 
-1. 走廊
-2. 豆腐
-3. 酱油
-4. 失眠
-5. 才能
-6. 举重
-7. 渠道
-8. 隔离
-9. 生命力
-10. 精力
-11. 奖牌
-12. 蛋白质
-13. 发动
-14. 繁忙
-15. 清淡
-16. 汤圆
-17. 晕
-18. 变质
-19. 口感
-20. 圈
-21. 季军
-22. 推拿
-23. 混
-24. 接种
-25. 实时
-26. 肺
-27. 肥胖
-28. 捧
-29. 途径
-30. 煲汤
-31. 养老院
-32. 添
-33. 摆放
-34. 食欲
-35. 甜点
-36. 转动
-37. 大吃一惊
-38. 解读
-39. 日前
-40. 拖地
-41. 培育
-42. 穿过
-43. 固体
-44. 顿时
-45. 进攻
-46. 打动
-47. 线索
-48. 麻醉
-49. 仰
-50. 健全
-51. 脑子
-52. 食盐
-53. 泡
-54. 太阳能
-55. 罐
-56. 开关
-57. 命令
-58. 壶
-59. 饥饿
-60. 讲解
-61. 开启
-62. 得知
-63. 一贯
-64. 便秘
-65. 歇
-66. 射门
-67. 灯笼
-68. 活跃
-69. 太极
-70. 胶囊
-71. 吐
-72. 服
-73. 烫
-74. 明明
-75. 牵
-76. 才华
-77. 加重
-78. 老鼠
-79. 可口
-80. 免疫力
-81. 心率
-82. 牛排
-83. 运行
-84. 康复
-85. 奶粉
-86. 尖
-87. 野
-88. 新能源
-89. 能源
-90. 套餐
-91. 跑道
-92. 勤劳
-93. 糖果
-94. 脑袋
-95. 保障
-96. 瑜伽
-97. 夜宵
-98. 切实
-99. 水泥
-100. 晨跑
-101. 内衣
-102. 感冒药
-103. 爆发力
-104. 作息
-105. 滴
-106. 吸烟
-107. 洗漱
-108. 肝
-109. 吸尘器
-110. 轮椅
-111. 砖
-112. 香肠
-113. 痒
-114. 救命
-115. 保修
-116. 爆
-117. 加倍
-118. 住宅
-119. 汤面
-120. 衣食住行
-121. 皮
-122. 乌龟
-123. 料
-124. 脂肪
-125. 挖
-126. 铜牌
-127. 病历
-128. 隔壁
-129. 海鲜
-130. 中暑
-131. 线
-132. 防疫
-133. 素菜
-134. 针灸
-135. 症状
-136. 进球
-137. 抵抗力
-138. 面粉
-139. 插座
-140. 倍增
-141. 血型
-142. 防守
-143. 阻碍
-144. 团体
-145. 砍
-146. 散文
-147. 体积
-148. 煎
-149. 肺炎
-150. 西药
-151. 毒
-152. 释放
-153. 好容易
-154. 球拍
-155. 样
-156. 马拉松
-157. 窗口
-158. 潜力
-159. 赛事
-160. 灭
-161. 以免
-162. 痛快
-163. 保暖
-164. 棍
-165. 月球
-166. 保健
-167. 纤维
-168. 探索
-169. 得了
-170. 抽奖
-171. 抛
-172. 横
-173. 酒水
-174. 打喷嚏
-175. 体脂
-176. 封闭
-177. 夺冠
-178. 嗓子
-179. 服用
-180. 假设
-181. 粥
-182. 膳食
-183. 蚂蚁
-184. 首要
-185. 毫米
-186. 披
-187. 灰尘
-188. 田径
-189. 纠正
-190. 暖
-191. 消毒
-192. 动态
-193. 本能
-194. 结尾
-195. 扑灭
-196. 月光
-197. 蹲
-198. 羽绒服
-199. 镇
-200. 炖
-201. 凌晨
-202. 小麦
-203. 由来
-204. 戒指
-205. 有序
-206. 盘
-207. 解答
-208. 棉
-209. 晾
-210. 奥运会
-211. 特定
-212. 保管
-213. 犹如
-214. 动听
-215. 性能
-216. 手术
-217. 正规
-218. 尽
-219. 荤菜
-220. 强壮
-221. 放飞
-222. 患
-223. 补
-224. 多媒体
-225. 州
-226. 趣味
-227. 哑铃
-228. 闯
-229. 急救
-230. 节食
-231. 跳水
-232. 结果
-233. 脆弱
-234. 拳击
-235. 发烧
-236. 止痛药
-237. 半决赛
-238. 牢
-239. 后退
-240. 粉
-241. 清洗
-242. 血糖
-243. 过敏源
-244. 病毒
-245. 滑行
-246. 端
-247. 戒烟
-248. 该
-249. 巩固
-250. 患者
-251. 严厉
-252. 挂号
-253. 抄
-254. 割
-255. 疫苗
-256. 可行
-257. 逃跑
-258. 除非
-259. 久坐
-260. 脉搏
-261. 铜
-262. 细胞
-263. 输液
-264. 起初
-265. 联赛
-266. 运动会
-267. 棒球
-268. 血压
-269. 长寿
-270. 饮用水
-271. 拉伤
-272. 洗碗
-273. 台球
-274. 药物
-275. 箭
-276. 干燥
-277. 肠
-278. 活力
-279. 肥
-280. 老太太
-281. 煮
-282. 运送
-283. 垃圾桶
-284. 装修
-285. 部位
-286. 血液
-287. 急诊
-288. 血管
-289. 搭配
-290. 炎症
-291. 炒菜
-292. 启动
-293. 先前
-294. 细菌
-295. 冰箱
-296. 滑雪
-297. 有劲
-298. 给予
-299. 传染病
-300. 深蹲
-301. 酱
-302. 处方
-303. 融入
-304. 流鼻涕
-305. 俯卧撑
-306. 迈
-307. 拦
-308. 蒸
-309. 热身
-310. 收纳
+1. 拉伤
+2. 口罩
+3. 迈
+4. 装修
+5. 腰痛
+6. 闯
+7. 巩固
+8. 汤圆
+9. 症状
+10. 挖
+11. 疲惫
+12. 牙痛
+13. 哑铃
+14. 瞧
+15. 麻醉
+16. 灭
+17. 戒酒
+18. 扇
+19. 衣柜
+20. 患
+21. 血管
+22. 竞赛
+23. 趣味
+24. 肿
+25. 消耗
+26. 吐
+27. 甜点
+28. 补
+29. 老实
+30. 面粉
+31. 胃痛
+32. 保健
+33. 口头
+34. 嘛
+35. 消炎
+36. 毒
+37. 繁忙
+38. 耐力
+39. 潮湿
+40. 奖牌
+41. 月光
+42. 蜜蜂
+43. 冰箱
+44. 添
+45. 衰老
+46. 逃跑
+47. 才能
+48. 体操
+49. 太阳能
+50. 州
+51. 细胞
+52. 管道
+53. 寸
+54. 散文
+55. 煲汤
+56. 夜宵
+57. 滑冰
+58. 解
+59. 蹲
+60. 闭
+61. 袖子
+62. 尖
+63. 退烧
+64. 衣食住行
+65. 恰好
+66. 中
+67. 野
+68. 割
+69. 团体
+70. 清扫
+71. 烫
+72. 保暖
+73. 起初
+74. 强壮
+75. 奥运会
+76. 脆弱
+77. 解答
+78. 发动
+79. 脑袋
+80. 该
+81. 加倍
+82. 解说
+83. 假设
+84. 箭
+85. 开启
+86. 健全
+87. 皮
+88. 隔离
+89. 固体
+90. 周边
+91. 给予
+92. 才华
+93. 潜力
+94. 命令
+95. 月球
+96. 血液
+97. 好容易
+98. 泡
+99. 加重
+100. 踩
+101. 明明
+102. 被动
+103. 骑行
+104. 运行
+105. 瑜伽
+106. 泼
+107. 撑
+108. 失眠
+109. 发育
+110. 传染病
+111. 释放
+112. 阻挡
+113. 养老
+114. 铜牌
+115. 戒烟
+116. 主食
+117. 气味
+118. 铺
+119. 套餐
+120. 饮用水
+121. 晕
+122. 好不
+123. 特定
+124. 体能
+125. 球拍
+126. 穿过
+127. 挫折
+128. 体脂
+129. 痛快
+130. 培育
+131. 实时
+132. 偷
+133. 赛事
+134. 复诊
+135. 烂
+136. 木材
+137. 炖
+138. 戒指
+139. 急诊
+140. 减压
+141. 由来
+142. 途径
+143. 血型
+144. 清洁
+145. 可行
+146. 醋
+147. 伤口
+148. 灰尘
+149. 吸尘器
+150. 虽
+151. 西药
+152. 有劲
+153. 荤菜
+154. 糖果
+155. 滴
+156. 饥饿
+157. 减肥
+158. 搭配
+159. 后退
+160. 老鼠
+161. 胡子
+162. 粒
+163. 牛排
+164. 只得
+165. 物体
+166. 推拿
+167. 拳击
+168. 血脂
+169. 吊
+170. 老太太
+171. 一贯
+172. 料
+173. 线
+174. 棒球
+175. 劳损
+176. 香肠
+177. 切实
+178. 病历
+179. 纠正
+180. 轮椅
+181. 爆
+182. 接种
+183. 文明
+184. 拖地
+185. 匆匆
+186. 清洗
+187. 捧
+188. 食谱
+189. 俯卧撑
+190. 毫米
+191. 命名
+192. 灯笼
+193. 肝
+194. 炒菜
+195. 洗漱
+196. 烧烤
+197. 混
+198. 壶
+199. 药物
+200. 阻碍
+201. 保修
+202. 食欲
+203. 摆放
+204. 长寿
+205. 定位
+206. 足以
+207. 正规
+208. 抵抗力
+209. 流鼻涕
+210. 晨跑
+211. 凌晨
+212. 以免
+213. 逃
+214. 服用
+215. 酒水
+216. 基因
+217. 服
+218. 棉
+219. 急切
+220. 节食
+221. 针灸
+222. 铜
+223. 水泥
+224. 煎
+225. 止痛药
+226. 跟前
+227. 发炎
+228. 新能源
+229. 拉伸
+230. 过敏源
+231. 砍
+232. 串
+233. 凉拌
+234. 托运
+235. 多媒体
+236. 中暑
+237. 结果
+238. 活跃
+239. 登山
+240. 盛
+241. 矿泉水
+242. 养生
+243. 胡椒
+244. 部位
+245. 内衣
+246. 棕色
+247. 豆腐
+248. 融入
+249. 解放
+250. 血压
+251. 杂
+252. 医药
+253. 心脏
+254. 乌龟
+255. 腹泻
+256. 开关
+257. 肺炎
+258. 消毒
+259. 垃圾桶
+260. 料
+261. 披
+262. 浴室
+263. 亚军
+264. 探索
+265. 酒精
+266. 租房
+267. 急救
+268. 发烧
+269. 剑
+270. 炎症
+271. 洗碗
+272. 得知
+273. 小麦
+274. 维生素
+275. 脑子
+276. 体积
+277. 保障
+278. 性能
+279. 睁
+280. 怀孕
+281. 发病
+282. 晾
+283. 启动
+284. 骨折
+285. 细菌
+286. 保管
+287. 调味
+288. 吸烟
+289. 便秘
+290. 收纳
+291. 棍
+292. 不耐烦
+293. 豆浆
+294. 夸奖
+295. 角落
+296. 养老院
+297. 家居
+298. 调料
+299. 样
+300. 讲解
+301. 肺
+302. 跳水
+303. 染
+304. 结尾
+305. 一身
+306. 久坐
+307. 线索
+308. 痒
+309. 渠道
+310. 歇
 311. 球门
-312. 比分
-313. 被动
-314. 结实
-315. 足以
-316. 逃
-317. 物体
-318. 角落
-319. 火锅
-320. 艰难
-321. 发炎
-322. 定位
-323. 腰痛
-324. 婴儿
-325. 解说
-326. 复诊
-327. 烧烤
-328. 食谱
-329. 按摩
-330. 中毒
-331. 胃痛
-332. 平方
-333. 中奖
-334. 租房
-335. 剑
-336. 偷
-337. 气味
-338. 流动
-339. 急切
-340. 清扫
-341. 醋
-342. 解放
-343. 不耐烦
-344. 肥沃
-345. 免疫
-346. 袖子
-347. 调动
-348. 胶带
-349. 液体
-350. 奔跑
-351. 服从
-352. 衣柜
-353. 拉伸
-354. 虽
-355. 托运
-356. 基因
+312. 点心
+313. 跳绳
+314. 拾
+315. 肠
+316. 盘
+317. 纯
+318. 举重
+319. 扭伤
+320. 脆
+321. 掏
+322. 挂号
+323. 康复
+324. 为此
+325. 肥沃
+326. 患者
+327. 免疫力
+328. 慢跑
+329. 奔跑
+330. 能源
+331. 进攻
+332. 得了
+333. 布
+334. 蒸
+335. 夺冠
+336. 圈
+337. 干燥
+338. 田径
+339. 仰
+340. 除非
+341. 酱
+342. 防疫
+343. 太极
+344. 前者
+345. 抽奖
+346. 深夜
+347. 作息
+348. 液体
+349. 镇
+350. 滑行
+351. 动态
+352. 先前
+353. 心率
+354. 饮酒
+355. 季军
+356. 隔壁
 357. 方方面面
-358. 纯
-359. 酒精
-360. 泼
-361. 体系
-362. 吐
-363. 碳水
-364. 口号
-365. 怀孕
-366. 口头
-367. 清洁
-368. 针
-369. 掏
-370. 拾
-371. 阻挡
-372. 肿
-373. 消炎
-374. 深夜
-375. 退烧
-376. 好不
-377. 为此
-378. 滑冰
-379. 骑行
-380. 周边
-381. 漏洞
-382. 胡椒
-383. 青春期
-384. 嘛
-385. 粒
-386. 管道
-387. 伤口
-388. 辣椒
-389. 凉拌
-390. 一口气
-391. 布
-392. 扇
-393. 吊
-394. 饮酒
-395. 体能
-396. 衰老
-397. 潮湿
-398. 胃口
-399. 豆浆
-400. 腰椎
-401. 撑
-402. 竞赛
-403. 只得
-404. 胡子
-405. 抑制
-406. 诞生
-407. 动力
-408. 夸奖
-409. 棕色
-410. 串
-411. 矿泉水
-412. 维生素
-413. 杂
-414. 调料
-415. 墙壁
-416. 命名
-417. 跳绳
-418. 浴室
-419. 木材
-420. 养生
-421. 减肥
-422. 腹泻
-423. 微波炉
-424. 疲惫
-425. 瓷器
-426. 戒酒
-427. 瞧
-428. 能量
-429. 烂
-430. 铺
-431. 慢跑
-432. 赶忙
-433. 运动员
-434. 奖品
-435. 劳损
-436. 解
-437. 中
-438. 登山
-439. 家居
-440. 恰好
-441. 冲动
-442. 染
-443. 睁
-444. 料
-445. 挫折
-446. 攀岩
-447. 血脂
-448. 骨折
-449. 寿命
-450. 白领
-451. 闭
-452. 跟前
-453. 主食
-454. 消耗
-455. 扭
-456. 发育
-457. 前者
-458. 口腔
-459. 蜜蜂
-460. 医药
-461. 踩
-462. 亚军
-463. 菜谱
-464. 点心
-465. 调味
-466. 心脏
-467. 劳动力
-468. 拔罐
-469. 一身
-470. 老实
-471. 寸
-472. 养老
-473. 暖气
-474. 牙痛
-475. 盛
-476. 体操
-477. 摆
-478. 熬夜
-479. 耐力
-480. 较为
-481. 扭伤
-482. 减压
-483. 吉祥
-484. 文明
-485. 亚运会
-486. 味觉
-487. 匆匆
-488. 坚硬
-489. 脆
-490. 发病
-491. 口罩
+358. 罐
+359. 调动
+360. 较为
+361. 酱油
+362. 清淡
+363. 动力
+364. 奖品
+365. 精力
+366. 走廊
+367. 火锅
+368. 口号
+369. 解读
+370. 针
+371. 粉
+372. 横
+373. 蚂蚁
+374. 胶带
+375. 尽
+376. 热身
+377. 变质
+378. 吉祥
+379. 诞生
+380. 脉搏
+381. 中奖
+382. 日前
+383. 素菜
+384. 扑灭
+385. 食盐
+386. 勤劳
+387. 跑道
+388. 转动
+389. 中毒
+390. 攀岩
+391. 活力
+392. 摆
+393. 胃口
+394. 冲动
+395. 瓷器
+396. 深蹲
+397. 封闭
+398. 生命力
+399. 病毒
+400. 嗓子
+401. 碳水
+402. 抑制
+403. 放飞
+404. 拦
+405. 大吃一惊
+406. 进球
+407. 漏洞
+408. 救命
+409. 结实
+410. 有序
+411. 体系
+412. 寿命
+413. 能量
+414. 坚硬
+415. 腰椎
+416. 平方
+417. 马拉松
+418. 爆发力
+419. 羽绒服
+420. 肥
+421. 半决赛
+422. 拔罐
+423. 煮
+424. 菜谱
+425. 犹如
+426. 打喷嚏
+427. 蛋白质
+428. 插座
+429. 脂肪
+430. 动听
+431. 感冒药
+432. 扭
+433. 青春期
+434. 亚运会
+435. 联赛
+436. 运动会
+437. 抛
+438. 按摩
+439. 微波炉
+440. 可口
+441. 端
+442. 艰难
+443. 运送
+444. 劳动力
+445. 暖
+446. 打动
+447. 味觉
+448. 赶忙
+449. 肥胖
+450. 窗口
+451. 运动员
+452. 抄
+453. 粥
+454. 台球
+455. 防守
+456. 流动
+457. 本能
+458. 纤维
+459. 奶粉
+460. 吐
+461. 手术
+462. 倍增
+463. 熬夜
+464. 婴儿
+465. 砖
+466. 一口气
+467. 滑雪
+468. 膳食
+469. 输液
+470. 血糖
+471. 顿时
+472. 处方
+473. 白领
+474. 暖气
+475. 严厉
+476. 服从
+477. 墙壁
+478. 口腔
+479. 海鲜
+480. 住宅
+481. 疫苗
+482. 口感
+483. 牢
+484. 首要
+485. 比分
+486. 汤面
+487. 射门
+488. 辣椒
+489. 牵
+490. 胶囊
+491. 免疫
 
 ## Bài 5. Viết chữ Hán và pinyin cho các từ có nghĩa sau. (491 từ)
 
-1. chống đẩy
-2. Thật thà, trung thực
-3. căng cơ
-4. Năng lượng
-5. đường chạy
-6. tái khám
-7. Khử trùng, tiệt trùng
-8. Đồ uống
-9. món mặn
-10. Chạy trốn, bỏ chạy
-11. uống rượu
-12. Bưng, nâng bằng hai tay
-13. Phát triển, phát dục
-14. Bột mì
-15. Cuộc thi đấu, giải đấu
-16. Trộn lẫn, pha trộn
-17. Vi khuẩn
-18. nhảy dây
-19. Máu
-20. Chống, đỡ
-21. Thôi, được rồi
-22. chảy nước mũi
-23. Chất rắn, thể rắn
-24. Mất kiên nhẫn, sốt ruột
-25. hắt hơi
-26. Nôn, mửa
-27. Nặng thêm, tăng thêm
-28. Sữa bột
-29. Trước mặt, bên cạnh
-30. Bộ phận, vị trí
-31. Nước uống, nước sinh hoạt
-32. rán
-33. Trải, rải
-34. Áo lông vũ
-35. thuốc cảm
-36. Trúng thưởng
-37. ngồi lâu
-38. Hệ thống
-39. Đa phương tiện
-40. Vết thương
-41. Béo, mập
-42. Động thái, diễn biến
-43. Ong mật
-44. Tương đối, khá
-45. Khắp người, cả người
-46. quyền Anh
-47. tổn thương do làm việc quá sức
-48. Gan
-49. Nguyên liệu, vật liệu
-50. hạt tiêu
-51. Dắt, kéo
-52. tiêm chủng
-53. Lùi lại, rút lui
-54. squat
-55. Vững chắc, ổn định
-56. Hàng đầu, quan trọng nhất
-57. Ruột
-58. đại hội thể thao
-59. chất gây dị ứng
-60. Treo, treo lên
-61. đau dạ dày
-62. Lưu động, chảy
-63. Tiêu hao, tiêu tốn
-64. Cửa sổ
-65. Xi măng
-66. Nhóm máu
-67. Bụi, bụi bặm
-68. Ra đời, sinh ra
-69. Khỏe mạnh, lành mạnh
-70. Nhà bên cạnh, sát vách
-71. Giảng giải, thuyết minh
-72. Xì dầu, nước tương
-73. viên nang
-74. giảm cân
-75. giành chức vô địch
-76. rửa bát
-77. Bày biện, sắp xếp
-78. Màu mỡ, phì nhiêu
-79. Tương
-80. Phục tùng, tuân theo
-81. Trượt, lướt
-82. yoga
-83. Nhừ, nát
-84. Dưỡng lão
-85. xào rau
-86. tiêu chảy
-87. nước khoáng
+1. bỏ rượu
+2. Cản trở, ngăn trở
+3. Chuột
+4. dưỡng sinh
+5. Đồ lót
+6. Thật là, biết bao
+7. Bình phương
+8. Huy chương
+9. lẩu
+10. Già yếu, suy lão
+11. Tuổi thọ
+12. Nhân viên văn phòng, dân công sở
+13. Cồn, rượu cồn
+14. Êm tai, dễ nghe
+15. Phối hợp, kết hợp
+16. Năng lượng mới
+17. Kênh, mương
+18. Khô, khô ráo
+19. muối ăn
+20. Ném, quăng
+21. Bong bóng, bọt
+22. Bưng, bê
+23. Cứu mạng
+24. hầm
+25. Gan
+26. Chạy trốn, bỏ chạy
+27. Hoang dã
+28. Sốt ruột, nóng lòng
+29. Năng lượng
+30. Châu, bang
+31. thái cực
+32. Nguyên liệu, vật liệu
+33. Vận hành, hoạt động
+34. Hạt
+35. yoga
+36. Áo lông vũ
+37. Chạy trốn, bỏ trốn
+38. Đồng
+39. Hành lang, lối đi
+40. Nhà ở, khu dân cư
+41. châm cứu
+42. Gen
+43. Tế bào
+44. điểm tâm
+45. thức khuya
+46. Nhảy cầu, lặn
+47. Ngồi xổm
+48. Yếu ớt, mong manh
+49. thể lực
+50. mỡ máu
+51. Đào, khoét
+52. Tính năng, hiệu năng
+53. Nhừ, nát
+54. sức lực, tinh lực
+55. Vội vàng, vội
+56. sửa sang, trang trí nhà
+57. Tạp, lẫn lộn
+58. Giòn
+59. Viêm phổi
+60. món chay
+61. Lời nói, ngoài miệng
+62. Chép, sao chép
+63. phòng thủ
+64. sút bóng
+65. Giảm áp lực, giảm căng thẳng
+66. Tăng gấp đôi, tăng gấp bội
+67. Mùi, mùi vị
+68. Phơi, hong khô
+69. Tuổi dậy thì
+70. Góc
+71. Sạch sẽ, vệ sinh
+72. Bước, sải bước
+73. mệt mỏi, kiệt sức
+74. Kẹo
+75. Kiếm, gươm
+76. Xâu, chuỗi
+77. Khắp người, cả người
+78. táo bón
+79. Móc ra, lấy ra
+80. giảm cân
+81. Làm nản lòng, cản trở
+82. Da
+83. Béo phì
+84. Thể tích
+85. Bưng, nâng bằng hai tay
+86. Dập tắt, tắt
+87. sức đề kháng (danh từ)
 88. dược phẩm
-89. Định vị, xác định vị trí
-90. Rõ ràng, rõ ràng là
-91. Châu, bang
-92. Nhuộm
-93. ghi bàn
-94. Xoay, quay
-95. Mấy hôm trước, hôm trước
-96. Này, đó
-97. Tạp, lẫn lộn
-98. Hoang dã
-99. Béo phì
-100. khẩu trang
-101. Đặc định, riêng biệt
-102. Tay áo
-103. Thú vị, hứng thú
-104. khung thành
-105. gây mê
-106. Xuyên qua, đi qua
-107. sữa đậu nành
-108. Làm bỏng, bị bỏng
-109. Sự xúc động, sự thôi thúc
-110. Giẫm, đạp
-111. Trước đây, trước kia
-112. Bày, đặt
-113. Chạy trốn, bỏ trốn
-114. Viêm, chứng viêm
-115. sút bóng
-116. Bốc thăm trúng thưởng, rút thăm
-117. Thể dục dụng cụ
-118. thuốc giảm đau
-119. Giật nảy mình, vô cùng kinh ngạc
-120. Ngồi xổm
-121. Tiềm năng, tiềm lực
-122. Râu
-123. Yếu ớt, mong manh
-124. hấp
-125. kháng viêm
-126. cất gọn
-127. Làm nản lòng, cản trở
-128. dưỡng sinh
-129. đậu phụ
-130. Mở
-131. muối ăn
-132. bán kết
-133. Bản năng
-134. Điều động, thuyên chuyển
-135. Mở ra, khởi đầu
-136. Mắc
-137. Xâu, chuỗi
-138. Tuổi dậy thì
-139. lò vi sóng
-140. Tế bào
-141. Có sức, khoẻ
-142. Đêm khuya
-143. Vá, sửa
-144. tấn công
-145. Bà cụ, cụ bà
-146. Bông, vải bông
-147. Khen ngợi, tán dương
-148. Vội vàng, vội vã
-149. Dập tắt
-150. Milimét
-151. Sưng, phù
-152. Ngon miệng, vừa miệng
-153. thuê nhà
-154. Ngẩng, ngửa
-155. Giống như, tựa như
-156. Chạy, chạy nhanh
-157. Khẩu hiệu
-158. Một hơi, liền một mạch
-159. Sức sống
-160. Tăng gấp bội
-161. bỏ rượu
-162. Nhổ, khạc
-163. gãy xương
-164. đồ nướng
-165. Gỗ, vật liệu gỗ
-166. Vừa đúng, vừa vặn
-167. gia vị
-168. Phối hợp, kết hợp
-169. Hành lang, lối đi
-170. Tuổi thọ
-171. Biến chất, hỏng
-172. sức bật
-173. Giải thích, thuyết minh
-174. Tăng gấp đôi, tăng gấp bội
-175. bò bít tết
-176. Chặn, ngăn cản
-177. Huyết áp
-178. Khoang miệng, răng miệng
-179. Làm cảm động, lay động
-180. Đựng, chứa
-181. mạch đập
-182. hút thuốc
-183. Hồi phục, bình phục
-184. Êm tai, dễ nghe
-185. Thuần, tinh khiết
-186. Sửa chữa, uốn nắn
-187. Già yếu, suy lão
-188. mỡ cơ thể
-189. Nhảy cầu, lặn
-190. bong gân
-191. Tài năng, năng lực
-192. Hắt, tạt
-193. Gian nan, khó khăn
-194. chạy buổi sáng
-195. Kẹo
-196. Xông vào, xông pha
-197. leo núi
-198. Đóng, nhắm
-199. Rửa mặt đánh răng, vệ sinh cá nhân
-200. Năng lượng mặt trời
-201. Trượt tuyết
-202. phẫu thuật
-203. Nghỉ, nghỉ ngơi
-204. Nhặt, lượm
-205. Nhìn, xem
-206. Sôi nổi, năng động
-207. Văn minh, nền văn minh
-208. vợt
-209. Giải mã, giải thích
-210. nêm nếm
-211. vắc-xin
-212. Bận rộn, tấp nập
-213. món tráng miệng
-214. Chặt, đốn
-215. trộn nguội
-216. Nguồn gốc, căn nguyên
-217. Ổ cắm
-218. sửa sang, trang trí nhà
-219. Viện dưỡng lão
-220. Cần cù, siêng năng
-221. Khó khăn lắm mới, vất vả lắm mới
-222. Mà, đấy
-223. chạy bộ nhẹ
-224. Ném, quăng
-225. Điền kinh
-226. cử tạ
-227. Viêm, bị viêm
-228. Xung quanh, vùng lân cận
-229. Sức lao động, lực lượng lao động
-230. Suất ăn trọn gói
-231. máy hút bụi
-232. bữa ăn khuya
-233. Có trật tự, ngăn nắp
-234. Mũi tên
-235. Mặt trăng
-236. Đầu, cái đầu
-237. Đường ống
-238. Vận chuyển, chuyên chở
-239. hạ sốt
-240. Đành phải, buộc phải
-241. truyền dịch
-242. bệnh án
-243. Đồng
-244. Vì vậy, vì thế
-245. Miễn dịch
-246. Ngang, nằm ngang
-247. Kết thúc, hoàn tất
-248. Manh mối, đầu mối
-249. Rạng sáng, lúc gần sáng
-250. Gậy, côn
-251. Đồ lót
-252. Động lực
-253. Nhẫn
-254. Cởi, tháo
-255. Lập tức, bỗng chốc
-256. Khả thi
-257. Đồ sứ
-258. Nguồn năng lượng, năng lượng
-259. Y dược, y tế và thuốc men
-260. Con đường, cách thức
-261. châm cứu
-262. món chay
-263. Bình phương
-264. Tấc
-265. Ấm, ấm áp
-266. Con kiến
-267. Sự thèm ăn, cảm giác ngon miệng
-268. đơn thuốc
-269. Phòng tắm
-270. Cứng, rắn chắc
-271. Choáng, chóng mặt
-272. Gửi hàng, ký gửi
-273. giãn cơ
-274. Vui vẻ, sảng khoái
-275. Tài hoa, tài năng
-276. Ra lệnh
-277. mỡ máu
-278. Cắt, gặt
-279. Cho, dành cho
-280. Bảo vệ sức khỏe, chăm sóc sức khỏe
-281. Cái trước, người trước
-282. Phong tỏa, niêm phong
-283. Họng, cổ họng
-284. Mỡ, chất béo
-285. Giòn
-286. Trấn áp, đè
-287. tủ lạnh
-288. Thả, phóng thích
-289. xoa bóp bấm huyệt
-290. carbohydrate
-291. Vật thể, vật chất
-292. Giải đáp, trả lời
-293. Nhọn
-294. hầm
-295. Mùi, mùi vị
-296. phòng dịch
-297. Giả sử, giả định
-298. Loại, kiểu
-299. Trúng độc, ngộ độc
-300. Ớt
-301. Bóng chày
-302. Tản văn, văn xuôi
-303. Thêm, tăng thêm
-304. thực đơn, công thức nấu ăn
-305. Dập tắt, tắt
-306. đường huyết
-307. Theo thời gian thực, tức thì
-308. Ăn, mặc
-309. Lỗ thủng, lỗ hổng
-310. Năng lượng mới
-311. Băng dính
-312. Sạch sẽ, vệ sinh
-313. điểm tâm
-314. Á quân, giải nhì
-315. sinh hoạt, giờ giấc
-316. Gạch
-317. Trẻ sơ sinh, em bé
-318. Trượt băng
-319. lẩu
-320. Ăn trộm, ăn cắp
-321. Bánh trôi, chè trôi nước
-322. đốt sống thắt lưng
-323. Tường, bức tường
-324. Tính năng, hiệu năng
-325. táo bón
-326. Con rùa
-327. Kết trái, ra quả
-328. Trúng, trúng đích
-329. Tim, trái tim
-330. Khô, khô ráo
-331. leo vách đá
-332. Khỏe mạnh, cường tráng
-333. sức đề kháng (danh từ)
-334. khởi động
-335. Giảm áp lực, giảm căng thẳng
-336. Lúc đầu, ban đầu
-337. Bưng, bê
-338. Đoàn thể, tập thể
-339. Sức sống, sinh lực
-340. Rửa sạch, làm sạch
-341. bỏ thuốc lá
-342. Kim, cây kim
-343. Lon, hũ
-344. Bong bóng, bọt
-345. công thức nấu ăn
-346. Da
-347. giải đấu liên đoàn
-348. Nhà ở, khu dân cư
-349. Tuy, mặc dù
-350. đau lưng
-351. Phục, tâm phục
-352. Ấm, bình
-353. Huy chương
-354. Đói, đói khát
-355. sức bền
-356. Thật là, biết bao
-357. ăn kiêng
-358. Bệnh truyền nhiễm
-359. Bảo hành
-360. Thanh đạm, nhạt
-361. Ánh trăng
-362. Trước sau như một, nhất quán
-363. sức lực, tinh lực
-364. Mạch máu
-365. Đĩa, mâm
-366. Vải
-367. Hệ thống sưởi, lò sưởi
-368. tủ quần áo
-369. Hết, cạn
-370. Uống, dùng
-371. hầm canh
-372. cấp cứu
-373. mất ngủ
-374. Ẩm ướt, ẩm thấp
-375. Thế vận hội
-376. sốt
-377. Người bệnh, bệnh nhân
-378. Chuột
-379. đau răng
-380. Giải phóng
-381. luộc, nấu
-382. Thiết thực, thực tế
-383. Bồi dưỡng, đào tạo
-384. thùng rác
-385. Gen
-386. Virus, vi rút
-387. vận động viên
-388. Giữ ấm
-389. Đèn lồng
-390. Sốt ruột, nóng lòng
-391. Đặt tên
-392. Huy chương đồng
-393. đăng ký khám
-394. tỷ số
-395. Nổ, vỡ tung
-396. Đủ để
-397. Vội vàng, vội
-398. Nhà lao, nhà tù
-399. Nghiêm khắc, gay gắt
-400. Vòng tròn, vòng
-401. Lời nói, ngoài miệng
-402. cách ly
-403. Hòa nhập, hòa vào
-404. Cánh
-405. Bi-a
-406. Nhỏ, chảy nhỏ giọt
-407. Cản trở, ngăn trở
-408. Xoa bóp, mát-xa
-409. Để tránh, khỏi phải
-410. Bước, sải bước
-411. Chắc chắn, bền
-412. thái cực
-413. thể lực
-414. Chất lỏng, thể lỏng
-415. Thả bay
-416. nhịp tim
-417. Khởi động
-418. Phần thưởng, giải thưởng
-419. Thi đấu, thi đua
-420. Vitamin, sinh tố
-421. Quét dọn, dọn dẹp
-422. Protein, chất đạm
-423. Chất độc, ma túy
-424. Trường thọ, sống lâu
-425. thức khuya
-426. Chính quy, theo tiêu chuẩn
-427. Giấm
-428. khẩu phần ăn
-429. Xe lăn
-430. Khẩu vị, sự thèm ăn
-431. Lạp xưởng, xúc xích
-432. Hạt
-433. Ngăn cản, chặn lại
-434. Á vận hội
-435. Bị động
-436. mì nước
-437. Công tắc
-438. Đào, khoét
-439. Viêm phổi
-440. Góc
-441. Bột, phấn
-442. Màu nâu
-443. Dự liệu, đoán trước
-444. Chứng say nắng
-445. Khoác, choàng
-446. Móc ra, lấy ra
-447. hải sản
-448. Cứu mạng
-449. Thăm dò, khám phá
-450. Cồn, rượu cồn
-451. Cháo
-452. món chính
-453. Nhân viên văn phòng, dân công sở
-454. Cấp cứu, sơ cứu
-455. mệt mỏi, kiệt sức
-456. Cát tường, tốt lành
-457. Kiếm, gươm
-458. Kênh, mương
-459. Vận hành, hoạt động
-460. tạ tay
-461. sức đề kháng (danh từ)
-462. Sợi, chỉ
-463. chất xơ
-464. Triệu chứng
-465. Chép, sao chép
-466. Biết được, được biết
-467. Nhà ở, nơi ở
-468. lau nhà
-469. Não, đầu óc
-470. Thể tích
-471. Vị giác
-472. Bảo đảm, bảo vệ
-473. Phổi
-474. Trừ phi, trừ khi
-475. Kìm nén, ức chế
-476. Ngứa
-477. phòng thủ
-478. Mang thai, có thai
-479. Phát bệnh, mắc bệnh
-480. Phơi, hong khô
-481. đạp xe đường dài
-482. Khởi động, vận hành
-483. marathon
-484. Hạng ba, giải ba
-485. giác hơi
-486. thuốc tây
-487. Cảm giác khi ăn, vị
-488. Bảo quản, cất giữ
-489. Vặn, xoay
-490. Mọi mặt, mọi phương diện
-491. Lúa mì
+89. Này, đó
+90. Vặn, xoay
+91. Trải, rải
+92. gia vị
+93. Sửa chữa, uốn nắn
+94. Đèn lồng
+95. Chất lỏng, thể lỏng
+96. Kết trái, ra quả
+97. ngồi lâu
+98. tấn công
+99. Khó khăn lắm mới, vất vả lắm mới
+100. Thú vị, hứng thú
+101. Trượt băng
+102. Cát tường, tốt lành
+103. Mất kiên nhẫn, sốt ruột
+104. Thiết thực, thực tế
+105. Đồ uống
+106. vắc-xin
+107. Điều động, thuyên chuyển
+108. Có sức, khoẻ
+109. thuốc tây
+110. squat
+111. Biến chất, hỏng
+112. Giữ ấm
+113. Phong tỏa, niêm phong
+114. Đặc định, riêng biệt
+115. ghi bàn
+116. Chất rắn, thể rắn
+117. Làm cảm động, lay động
+118. chất xơ
+119. Protein, chất đạm
+120. Ngang, nằm ngang
+121. Cảm giác khi ăn, vị
+122. leo núi
+123. Trượt, lướt
+124. Kim, cây kim
+125. luộc, nấu
+126. Tấc
+127. Trúng độc, ngộ độc
+128. Bà cụ, cụ bà
+129. Ánh trăng
+130. Đường ống
+131. đốt sống thắt lưng
+132. bữa ăn khuya
+133. Bộ phận, vị trí
+134. Á vận hội
+135. Vội vàng, vội vã
+136. Ra đời, sinh ra
+137. Giải phóng
+138. xoa bóp bấm huyệt
+139. Cần cù, siêng năng
+140. nêm nếm
+141. Bốc thăm trúng thưởng, rút thăm
+142. Bệnh truyền nhiễm
+143. món chính
+144. Cánh
+145. Con kiến
+146. sức đề kháng (danh từ)
+147. Mà, đấy
+148. Nhặt, lượm
+149. Vitamin, sinh tố
+150. Nước uống, nước sinh hoạt
+151. đau răng
+152. Nhọn
+153. đậu phụ
+154. Lỗ thủng, lỗ hổng
+155. Rửa mặt đánh răng, vệ sinh cá nhân
+156. truyền dịch
+157. Tuy, mặc dù
+158. Gỗ, vật liệu gỗ
+159. máy hút bụi
+160. Hết, cạn
+161. chảy nước mũi
+162. thuốc cảm
+163. Thể dục dụng cụ
+164. Mấy hôm trước, hôm trước
+165. Thả, phóng thích
+166. Gạch
+167. rửa bát
+168. Đêm khuya
+169. chạy buổi sáng
+170. Nhà ở, nơi ở
+171. Hạng ba, giải ba
+172. Vết thương
+173. Trẻ sơ sinh, em bé
+174. Vòng tròn, vòng
+175. Bột mì
+176. Bảo hành
+177. hạ sốt
+178. Cho, dành cho
+179. Vá, sửa
+180. Hòa nhập, hòa vào
+181. Người bệnh, bệnh nhân
+182. tiêm chủng
+183. sốt
+184. Tương đối, khá
+185. Trước sau như một, nhất quán
+186. Băng dính
+187. Mỡ, chất béo
+188. Trượt tuyết
+189. Manh mối, đầu mối
+190. Nhà bên cạnh, sát vách
+191. chất gây dị ứng
+192. giác hơi
+193. Xì dầu, nước tương
+194. Nguồn năng lượng, năng lượng
+195. Lưu động, chảy
+196. Mặt trăng
+197. lò vi sóng
+198. Sức lao động, lực lượng lao động
+199. Xoay, quay
+200. khung thành
+201. Hệ thống sưởi, lò sưởi
+202. Béo, mập
+203. bệnh án
+204. lau nhà
+205. đường chạy
+206. Tản văn, văn xuôi
+207. Ăn trộm, ăn cắp
+208. Chặt, đốn
+209. Rạng sáng, lúc gần sáng
+210. Khử trùng, tiệt trùng
+211. Giấm
+212. Năng lượng mặt trời
+213. Nhìn, xem
+214. cất gọn
+215. Loại, kiểu
+216. Động lực
+217. Gửi hàng, ký gửi
+218. Thêm, tăng thêm
+219. Thanh đạm, nhạt
+220. Phòng tắm
+221. Virus, vi rút
+222. trộn nguội
+223. Ấm, bình
+224. đơn thuốc
+225. vợt
+226. Văn minh, nền văn minh
+227. Nôn, mửa
+228. Biết được, được biết
+229. Giật nảy mình, vô cùng kinh ngạc
+230. hút thuốc
+231. bán kết
+232. Viêm, chứng viêm
+233. Giải mã, giải thích
+234. khẩu phần ăn
+235. Nhẫn
+236. Bánh trôi, chè trôi nước
+237. Bóng chày
+238. Tương
+239. Ong mật
+240. thùng rác
+241. bò bít tết
+242. Thuần, tinh khiết
+243. mì nước
+244. đồ nướng
+245. Tài hoa, tài năng
+246. Huyết áp
+247. Quét dọn, dọn dẹp
+248. món mặn
+249. Đặt tên
+250. phẫu thuật
+251. Trường thọ, sống lâu
+252. tổn thương do làm việc quá sức
+253. carbohydrate
+254. Lạp xưởng, xúc xích
+255. Hệ thống
+256. Tường, bức tường
+257. Râu
+258. Đoàn thể, tập thể
+259. tủ lạnh
+260. chạy bộ nhẹ
+261. Khả thi
+262. Thăm dò, khám phá
+263. Động thái, diễn biến
+264. sức bật
+265. Tay áo
+266. Dập tắt
+267. tỷ số
+268. Nổ, vỡ tung
+269. Theo thời gian thực, tức thì
+270. xào rau
+271. Thật thà, trung thực
+272. Miễn dịch
+273. Khỏe mạnh, cường tráng
+274. Con đường, cách thức
+275. Sự thèm ăn, cảm giác ngon miệng
+276. Bảo vệ sức khỏe, chăm sóc sức khỏe
+277. sinh hoạt, giờ giấc
+278. giãn cơ
+279. Mở
+280. giải đấu liên đoàn
+281. Trước mặt, bên cạnh
+282. thuê nhà
+283. Tim, trái tim
+284. Lúa mì
+285. Nặng thêm, tăng thêm
+286. nhịp tim
+287. khởi động
+288. Khen ngợi, tán dương
+289. Đói, đói khát
+290. đau dạ dày
+291. sữa đậu nành
+292. ăn kiêng
+293. Dắt, kéo
+294. Cứng, rắn chắc
+295. hắt hơi
+296. Tăng gấp bội
+297. bong gân
+298. Vải
+299. Xung quanh, vùng lân cận
+300. Choáng, chóng mặt
+301. Sôi nổi, năng động
+302. Họng, cổ họng
+303. cách ly
+304. Con rùa
+305. Trấn áp, đè
+306. nhảy dây
+307. Điền kinh
+308. Trừ phi, trừ khi
+309. Nhóm máu
+310. đau lưng
+311. Phần thưởng, giải thưởng
+312. phòng dịch
+313. Xông vào, xông pha
+314. Y dược, y tế và thuốc men
+315. Bận rộn, tấp nập
+316. Chứng say nắng
+317. Dự liệu, đoán trước
+318. đăng ký khám
+319. Khỏe mạnh, lành mạnh
+320. uống rượu
+321. Chặn, ngăn cản
+322. Huy chương đồng
+323. Ngon miệng, vừa miệng
+324. Trúng, trúng đích
+325. Cái trước, người trước
+326. Á quân, giải nhì
+327. tái khám
+328. Lùi lại, rút lui
+329. Khởi động, vận hành
+330. Rõ ràng, rõ ràng là
+331. Trúng thưởng
+332. Nguồn gốc, căn nguyên
+333. Ngẩng, ngửa
+334. Dưỡng lão
+335. Máu
+336. Màu mỡ, phì nhiêu
+337. hầm canh
+338. Hắt, tạt
+339. Phổi
+340. mạch đập
+341. Xi măng
+342. Công tắc
+343. đạp xe đường dài
+344. Mắc
+345. Bị động
+346. cấp cứu
+347. Khoác, choàng
+348. Kìm nén, ức chế
+349. Treo, treo lên
+350. Viêm, bị viêm
+351. Một hơi, liền một mạch
+352. Triệu chứng
+353. Sợi, chỉ
+354. Định vị, xác định vị trí
+355. Thi đấu, thi đua
+356. mỡ cơ thể
+357. kháng viêm
+358. Nhổ, khạc
+359. Sữa bột
+360. rán
+361. Ngứa
+362. Cháo
+363. căng cơ
+364. Lập tức, bỗng chốc
+365. Bày, đặt
+366. leo vách đá
+367. thực đơn, công thức nấu ăn
+368. Đa phương tiện
+369. Thôi, được rồi
+370. Bi-a
+371. bỏ thuốc lá
+372. Kết thúc, hoàn tất
+373. Cuộc thi đấu, giải đấu
+374. Vững chắc, ổn định
+375. Phát triển, phát dục
+376. Ớt
+377. Đồ sứ
+378. Xuyên qua, đi qua
+379. Hồi phục, bình phục
+380. nước khoáng
+381. Làm bỏng, bị bỏng
+382. Cắt, gặt
+383. Nghiêm khắc, gay gắt
+384. Thế vận hội
+385. Bông, vải bông
+386. Khẩu vị, sự thèm ăn
+387. Cởi, tháo
+388. Xoa bóp, mát-xa
+389. Mũi tên
+390. Lon, hũ
+391. Vị giác
+392. Bảo đảm, bảo vệ
+393. Bảo quản, cất giữ
+394. Đủ để
+395. Giảng giải, thuyết minh
+396. Hàng đầu, quan trọng nhất
+397. chống đẩy
+398. hấp
+399. Suất ăn trọn gói
+400. Xe lăn
+401. Nghỉ, nghỉ ngơi
+402. Nhà lao, nhà tù
+403. Ra lệnh
+404. Chống, đỡ
+405. Tài năng, năng lực
+406. gây mê
+407. hải sản
+408. Để tránh, khỏi phải
+409. sức bền
+410. Chính quy, theo tiêu chuẩn
+411. Vừa đúng, vừa vặn
+412. Vi khuẩn
+413. Gian nan, khó khăn
+414. khẩu trang
+415. đại hội thể thao
+416. Ẩm ướt, ẩm thấp
+417. Cấp cứu, sơ cứu
+418. cử tạ
+419. Tiềm năng, tiềm lực
+420. mất ngủ
+421. Vui vẻ, sảng khoái
+422. Thả bay
+423. Chắc chắn, bền
+424. Nhỏ, chảy nhỏ giọt
+425. Trộn lẫn, pha trộn
+426. Rửa sạch, làm sạch
+427. Khoang miệng, răng miệng
+428. Trước đây, trước kia
+429. Cửa sổ
+430. Mang thai, có thai
+431. tủ quần áo
+432. Đựng, chứa
+433. Khởi động
+434. Uống, dùng
+435. Phục, tâm phục
+436. Viện dưỡng lão
+437. Não, đầu óc
+438. Mọi mặt, mọi phương diện
+439. Giẫm, đạp
+440. Mở ra, khởi đầu
+441. Bồi dưỡng, đào tạo
+442. Vì vậy, vì thế
+443. món tráng miệng
+444. tiêu chảy
+445. Có trật tự, ngăn nắp
+446. Ruột
+447. Đóng, nhắm
+448. thuốc giảm đau
+449. Phục tùng, tuân theo
+450. Khẩu hiệu
+451. Ổ cắm
+452. Lúc đầu, ban đầu
+453. đường huyết
+454. gãy xương
+455. Giải đáp, trả lời
+456. Bản năng
+457. Sức sống, sinh lực
+458. Nhuộm
+459. Phát bệnh, mắc bệnh
+460. Ấm, ấm áp
+461. Đành phải, buộc phải
+462. Gậy, côn
+463. Vật thể, vật chất
+464. Đầu, cái đầu
+465. Sự xúc động, sự thôi thúc
+466. Sưng, phù
+467. Chạy, chạy nhanh
+468. Màu nâu
+469. Tiêu hao, tiêu tốn
+470. viên nang
+471. Sức sống
+472. Đĩa, mâm
+473. Vận chuyển, chuyên chở
+474. Bụi, bụi bặm
+475. vận động viên
+476. Giống như, tựa như
+477. Milimét
+478. tạ tay
+479. công thức nấu ăn
+480. hạt tiêu
+481. Ngăn cản, chặn lại
+482. Chất độc, ma túy
+483. Bày biện, sắp xếp
+484. marathon
+485. Giải thích, thuyết minh
+486. Ăn, mặc
+487. giành chức vô địch
+488. quyền Anh
+489. Giả sử, giả định
+490. Bột, phấn
+491. Mạch máu
 
 ## Bài 6. Đánh dấu thanh điệu cho pinyin (chú ý biến điệu của 一 và 不 khi cần).
 
-1. ganmaoyao
-2. quwei
-3. niupai
-4. liansai
-5. guzhe
-6. jiabei
-7. xiaomai
-8. laodongli
-9. zhenjiu
-10. lunyi
-11. jieyan
-12. youru
-13. nengyuan
-14. sucai
-15. duoguan
-16. yaling
-17. jiangjie
-18. houtui
-19. maibo
-20. qingsao
-21. guominyuan
-22. jixiang
-23. yinjiu
-24. chuanranbing
-25. liangban
-26. baonuan
-27. zhenggui
-28. lajitong
-29. kuangquanshui
-30. xueye
-31. taocan
-32. paodao
-33. xiyan
-34. shangkou
-35. laotaitai
-36. juzhong
-37. yunxing
-38. weibolu
-39. beizeng
-40. tiaoliao
-41. lashang
-42. xianwei
-43. bianzhi
-44. xiaohao
-45. youxu
-46. huaxue
-47. shouna
-48. jieshi
-49. liubiti
-50. yundonghui
-51. jiyu
-52. zhuandong
-53. yaotong
-54. qingdan
-55. tineng
-56. kaiguan
-57. zhoubian
-58. bingli
-59. jiezhong
-60. yayunhui
+1. shishi
+2. dadong
+3. huoli
+4. yajun
+5. qingchunqi
+6. jieshuo
+7. shimian
+8. shengmingli
+9. tangguo
+10. dapenti
+11. qianzhe
+12. yizhi
+13. nengliang
+14. guahao
+15. yinjiu
+16. teding
+17. xuexing
+18. naifen
+19. zhifang
+20. tiandian
+21. weishengsu
+22. malasong
+23. jiyu
+24. duoguan
+25. zudang
+26. riqian
+27. jiannan
+28. mianyi
+29. shuye
+30. naozi
+31. tuina
+32. qiangzhuang
+33. taiji
+34. caineng
+35. yurongfu
+36. qixing
+37. mazui
+38. saishi
+39. shenye
+40. yunsong
+41. xiuzi
+42. hujiao
+43. kaiguan
+44. juzhong
+45. jieda
+46. bingli
+47. doujiang
+48. xianwei
+49. jiangyou
+50. naodai
+51. qieshi
+52. danbaizhi
+53. jiuming
+54. haorongyi
+55. weici
+56. xuezhi
+57. guzhe
+58. xinlü
+59. huichen
+60. laodongli
 
 ## Bài 7. Nối từ ở cột trái với nghĩa đúng ở cột phải (viết chữ cái tương ứng).
 
@@ -2051,618 +2051,618 @@
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 炒菜 | A. gãy xương |
-| 2. 吸烟 | B. Thú vị, hứng thú |
-| 3. 吸尘器 | C. Giấm |
-| 4. 骨折 | D. Choáng, chóng mặt |
-| 5. 趣味 | E. hút thuốc |
-| 6. 醋 | F. xào rau |
-| 7. 腰椎 | G. căng cơ |
-| 8. 晕 | H. đốt sống thắt lưng |
-| 9. 爆 | I. máy hút bụi |
-| 10. 拉伤 | J. Nổ, vỡ tung |
+| 1. 射门 | A. sút bóng |
+| 2. 味觉 | B. Cửa sổ |
+| 3. 窗口 | C. thuốc giảm đau |
+| 4. 碳水 | D. Xuyên qua, đi qua |
+| 5. 打动 | E. Làm cảm động, lay động |
+| 6. 肿 | F. Sưng, phù |
+| 7. 止痛药 | G. Vị giác |
+| 8. 尖 | H. carbohydrate |
+| 9. 插座 | I. Ổ cắm |
+| 10. 穿过 | J. Nhọn |
 
 **Nhóm 2**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 饮用水 | A. đồ nướng |
-| 2. 强壮 | B. Hắt, tạt |
-| 3. 吉祥 | C. Ngứa |
-| 4. 泼 | D. Nhân viên văn phòng, dân công sở |
-| 5. 痒 | E. Cát tường, tốt lành |
-| 6. 免疫 | F. Khỏe mạnh, cường tráng |
-| 7. 一口气 | G. Miễn dịch |
-| 8. 烧烤 | H. Này, đó |
-| 9. 该 | I. Một hơi, liền một mạch |
-| 10. 白领 | J. Nước uống, nước sinh hoạt |
+| 1. 拾 | A. mì nước |
+| 2. 针 | B. Lập tức, bỗng chốc |
+| 3. 脑袋 | C. Nhặt, lượm |
+| 4. 汤面 | D. Ném, quăng |
+| 5. 熬夜 | E. Đầu, cái đầu |
+| 6. 棍 | F. Kim, cây kim |
+| 7. 药物 | G. dược phẩm |
+| 8. 顿时 | H. Gậy, côn |
+| 9. 实时 | I. thức khuya |
+| 10. 抛 | J. Theo thời gian thực, tức thì |
 
 **Nhóm 3**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 犹如 | A. Có trật tự, ngăn nắp |
-| 2. 拳击 | B. viên nang |
-| 3. 胶囊 | C. vận động viên |
-| 4. 解答 | D. Giải đáp, trả lời |
-| 5. 有序 | E. Kết thúc, hoàn tất |
-| 6. 晾 | F. Ngẩng, ngửa |
-| 7. 闯 | G. Xông vào, xông pha |
-| 8. 结尾 | H. quyền Anh |
-| 9. 运动员 | I. Phơi, hong khô |
-| 10. 仰 | J. Giống như, tựa như |
+| 1. 一贯 | A. cách ly |
+| 2. 隔离 | B. Áo lông vũ |
+| 3. 衣柜 | C. Sức sống |
+| 4. 纯 | D. Thuần, tinh khiết |
+| 5. 羽绒服 | E. giảm cân |
+| 6. 生命力 | F. Ngăn cản, chặn lại |
+| 7. 阻挡 | G. Giẫm, đạp |
+| 8. 食谱 | H. tủ quần áo |
+| 9. 减肥 | I. Trước sau như một, nhất quán |
+| 10. 踩 | J. công thức nấu ăn |
 
 **Nhóm 4**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 老太太 | A. Viêm, chứng viêm |
-| 2. 横 | B. giải đấu liên đoàn |
-| 3. 医药 | C. Nhừ, nát |
-| 4. 定位 | D. Bộ phận, vị trí |
-| 5. 田径 | E. Định vị, xác định vị trí |
-| 6. 部位 | F. Bà cụ, cụ bà |
-| 7. 炎症 | G. Đường ống |
-| 8. 烂 | H. Ngang, nằm ngang |
-| 9. 管道 | I. Y dược, y tế và thuốc men |
-| 10. 联赛 | J. Điền kinh |
+| 1. 食盐 | A. Hạt |
+| 2. 急诊 | B. muối ăn |
+| 3. 洗碗 | C. Ấm, bình |
+| 4. 泼 | D. cấp cứu |
+| 5. 拦 | E. Thả bay |
+| 6. 镇 | F. Trộn lẫn, pha trộn |
+| 7. 壶 | G. Hắt, tạt |
+| 8. 混 | H. rửa bát |
+| 9. 放飞 | I. Chặn, ngăn cản |
+| 10. 粒 | J. Trấn áp, đè |
 
 **Nhóm 5**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 拦 | A. Chứng say nắng |
-| 2. 中暑 | B. dưỡng sinh |
-| 3. 凌晨 | C. Bảo quản, cất giữ |
-| 4. 抽奖 | D. Rạng sáng, lúc gần sáng |
-| 5. 染 | E. Chặn, ngăn cản |
-| 6. 散文 | F. Bốc thăm trúng thưởng, rút thăm |
-| 7. 打动 | G. Nhặt, lượm |
-| 8. 养生 | H. Làm cảm động, lay động |
-| 9. 保管 | I. Tản văn, văn xuôi |
-| 10. 拾 | J. Nhuộm |
+| 1. 团体 | A. nhịp tim |
+| 2. 作息 | B. chảy nước mũi |
+| 3. 心率 | C. Nhìn, xem |
+| 4. 吸烟 | D. Xì dầu, nước tương |
+| 5. 流鼻涕 | E. sinh hoạt, giờ giấc |
+| 6. 封闭 | F. Đoàn thể, tập thể |
+| 7. 酱油 | G. Phong tỏa, niêm phong |
+| 8. 俯卧撑 | H. Con kiến |
+| 9. 蚂蚁 | I. chống đẩy |
+| 10. 瞧 | J. hút thuốc |
 
 **Nhóm 6**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 体操 | A. Tiềm năng, tiềm lực |
-| 2. 便秘 | B. Đói, đói khát |
-| 3. 饥饿 | C. gia vị |
-| 4. 潜力 | D. Thể dục dụng cụ |
-| 5. 胡椒 | E. hạt tiêu |
-| 6. 烫 | F. Làm bỏng, bị bỏng |
-| 7. 汤圆 | G. Bánh trôi, chè trôi nước |
-| 8. 调料 | H. Mạch máu |
-| 9. 血管 | I. táo bón |
-| 10. 艰难 | J. Gian nan, khó khăn |
+| 1. 冲动 | A. Phơi, hong khô |
+| 2. 球门 | B. Nhừ, nát |
+| 3. 晾 | C. thuốc tây |
+| 4. 点心 | D. Trải, rải |
+| 5. 租房 | E. gây mê |
+| 6. 铺 | F. Nghỉ, nghỉ ngơi |
+| 7. 西药 | G. thuê nhà |
+| 8. 歇 | H. điểm tâm |
+| 9. 麻醉 | I. Sự xúc động, sự thôi thúc |
+| 10. 烂 | J. khung thành |
 
 **Nhóm 7**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 荤菜 | A. Ấm, bình |
-| 2. 割 | B. món mặn |
-| 3. 长寿 | C. Cắt, gặt |
-| 4. 先前 | D. Máu |
-| 5. 久坐 | E. ngồi lâu |
-| 6. 赛事 | F. Ấm, ấm áp |
-| 7. 血液 | G. Cuộc thi đấu, giải đấu |
-| 8. 壶 | H. Chuột |
-| 9. 老鼠 | I. Trước đây, trước kia |
-| 10. 暖 | J. Trường thọ, sống lâu |
+| 1. 扇 | A. táo bón |
+| 2. 罐 | B. Giải phóng |
+| 3. 圈 | C. tạ tay |
+| 4. 血压 | D. Huyết áp |
+| 5. 毒 | E. Khẩu vị, sự thèm ăn |
+| 6. 解放 | F. Cánh |
+| 7. 便秘 | G. Thêm, tăng thêm |
+| 8. 哑铃 | H. Lon, hũ |
+| 9. 添 | I. Chất độc, ma túy |
+| 10. 胃口 | J. Vòng tròn, vòng |
 
 **Nhóm 8**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 尖 | A. giảm cân |
-| 2. 防疫 | B. Cứu mạng |
-| 3. 打喷嚏 | C. Bày, đặt |
-| 4. 药物 | D. Hàng đầu, quan trọng nhất |
-| 5. 减肥 | E. dược phẩm |
-| 6. 摆 | F. Nhọn |
-| 7. 首要 | G. phẫu thuật |
-| 8. 救命 | H. yoga |
-| 9. 手术 | I. hắt hơi |
-| 10. 瑜伽 | J. phòng dịch |
+| 1. 素菜 | A. nhảy dây |
+| 2. 滴 | B. Giữ ấm |
+| 3. 烧烤 | C. Nhỏ, chảy nhỏ giọt |
+| 4. 培育 | D. Bồi dưỡng, đào tạo |
+| 5. 汤圆 | E. đồ nướng |
+| 6. 健全 | F. Khỏe mạnh, lành mạnh |
+| 7. 保暖 | G. món chay |
+| 8. 加倍 | H. Tăng gấp đôi, tăng gấp bội |
+| 9. 季军 | I. Bánh trôi, chè trôi nước |
+| 10. 跳绳 | J. Hạng ba, giải ba |
 
 **Nhóm 9**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 后退 | A. đường huyết |
-| 2. 有劲 | B. Kết trái, ra quả |
-| 3. 本能 | C. Có sức, khoẻ |
-| 4. 逃跑 | D. Nặng thêm, tăng thêm |
-| 5. 结果 | E. Lúc đầu, ban đầu |
-| 6. 起初 | F. Khẩu vị, sự thèm ăn |
-| 7. 穿过 | G. Lùi lại, rút lui |
-| 8. 加重 | H. Chạy trốn, bỏ chạy |
-| 9. 血糖 | I. Bản năng |
-| 10. 胃口 | J. Xuyên qua, đi qua |
+| 1. 内衣 | A. Phần thưởng, giải thưởng |
+| 2. 血型 | B. Làm nản lòng, cản trở |
+| 3. 奖品 | C. Đồ lót |
+| 4. 管道 | D. Bận rộn, tấp nập |
+| 5. 繁忙 | E. Đường ống |
+| 6. 洗漱 | F. Virus, vi rút |
+| 7. 挫折 | G. Nhóm máu |
+| 8. 活力 | H. Sức sống, sinh lực |
+| 9. 病毒 | I. Rửa mặt đánh răng, vệ sinh cá nhân |
+| 10. 染 | J. Nhuộm |
 
 **Nhóm 10**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 纤维 | A. bò bít tết |
-| 2. 牛排 | B. Để tránh, khỏi phải |
-| 3. 煮 | C. luộc, nấu |
-| 4. 粥 | D. Ra lệnh |
-| 5. 以免 | E. Cháo |
-| 6. 维生素 | F. Dưỡng lão |
-| 7. 内衣 | G. Đồ lót |
-| 8. 养老 | H. sốt |
-| 9. 发烧 | I. chất xơ |
-| 10. 命令 | J. Vitamin, sinh tố |
+| 1. 周边 | A. Xung quanh, vùng lân cận |
+| 2. 运送 | B. Ngồi xổm |
+| 3. 体脂 | C. tỷ số |
+| 4. 迈 | D. Bước, sải bước |
+| 5. 解读 | E. Giải mã, giải thích |
+| 6. 月球 | F. mỡ cơ thể |
+| 7. 料 | G. Dự liệu, đoán trước |
+| 8. 比分 | H. Vận chuyển, chuyên chở |
+| 9. 变质 | I. Biến chất, hỏng |
+| 10. 蹲 | J. Mặt trăng |
 
 **Nhóm 11**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 酱 | A. Châu, bang |
-| 2. 大吃一惊 | B. Bệnh truyền nhiễm |
-| 3. 举重 | C. Khen ngợi, tán dương |
-| 4. 深蹲 | D. Tương |
-| 5. 州 | E. Cho, dành cho |
-| 6. 得知 | F. Giật nảy mình, vô cùng kinh ngạc |
-| 7. 传染病 | G. Biết được, được biết |
-| 8. 夸奖 | H. squat |
-| 9. 袖子 | I. cử tạ |
-| 10. 给予 | J. Tay áo |
+| 1. 抑制 | A. Đồng |
+| 2. 怀孕 | B. Kìm nén, ức chế |
+| 3. 暖 | C. Dập tắt |
+| 4. 中毒 | D. Hồi phục, bình phục |
+| 5. 嗓子 | E. Mọi mặt, mọi phương diện |
+| 6. 方方面面 | F. Trúng độc, ngộ độc |
+| 7. 野 | G. Họng, cổ họng |
+| 8. 扑灭 | H. Mang thai, có thai |
+| 9. 铜 | I. Hoang dã |
+| 10. 康复 | J. Ấm, ấm áp |
 
 **Nhóm 12**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 凉拌 | A. trộn nguội |
-| 2. 水泥 | B. leo núi |
-| 3. 口号 | C. Khẩu hiệu |
-| 4. 登山 | D. sút bóng |
-| 5. 吐 | E. Tài năng, năng lực |
-| 6. 蚂蚁 | F. Gen |
-| 7. 样 | G. Xi măng |
-| 8. 才能 | H. Loại, kiểu |
-| 9. 基因 | I. Nhổ, khạc |
-| 10. 射门 | J. Con kiến |
+| 1. 急切 | A. Não, đầu óc |
+| 2. 月光 | B. Nhảy cầu, lặn |
+| 3. 跳水 | C. Nhẫn |
+| 4. 疫苗 | D. Ngứa |
+| 5. 脑子 | E. Chặt, đốn |
+| 6. 戒指 | F. Sốt ruột, nóng lòng |
+| 7. 干燥 | G. Khô, khô ráo |
+| 8. 免疫 | H. Miễn dịch |
+| 9. 痒 | I. Ánh trăng |
+| 10. 砍 | J. vắc-xin |
 
 **Nhóm 13**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 滑冰 | A. Chính quy, theo tiêu chuẩn |
-| 2. 中奖 | B. Milimét |
-| 3. 毫米 | C. Nhà ở, khu dân cư |
-| 4. 住宅 | D. Ném, quăng |
-| 5. 竞赛 | E. Dự liệu, đoán trước |
-| 6. 正规 | F. cất gọn |
-| 7. 料 | G. Trượt băng |
-| 8. 收纳 | H. Trúng thưởng |
-| 9. 火锅 | I. lẩu |
-| 10. 抛 | J. Thi đấu, thi đua |
+| 1. 中奖 | A. Kiếm, gươm |
+| 2. 纤维 | B. Sức lao động, lực lượng lao động |
+| 3. 转动 | C. Lạp xưởng, xúc xích |
+| 4. 劳动力 | D. ghi bàn |
+| 5. 剑 | E. Trúng thưởng |
+| 6. 香肠 | F. Tài hoa, tài năng |
+| 7. 太阳能 | G. Năng lượng mặt trời |
+| 8. 进球 | H. Xoay, quay |
+| 9. 文明 | I. chất xơ |
+| 10. 才华 | J. Văn minh, nền văn minh |
 
 **Nhóm 14**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 热身 | A. Bảo vệ sức khỏe, chăm sóc sức khỏe |
-| 2. 活力 | B. Da |
-| 3. 皮 | C. Sức sống, sinh lực |
-| 4. 防守 | D. phòng thủ |
-| 5. 保健 | E. Phát bệnh, mắc bệnh |
-| 6. 发病 | F. khẩu trang |
-| 7. 疲惫 | G. Phòng tắm |
-| 8. 口罩 | H. khởi động |
-| 9. 不耐烦 | I. Mất kiên nhẫn, sốt ruột |
-| 10. 浴室 | J. mệt mỏi, kiệt sức |
+| 1. 半决赛 | A. Tạp, lẫn lộn |
+| 2. 装修 | B. Trượt, lướt |
+| 3. 运动会 | C. Bình phương |
+| 4. 酒水 | D. sửa sang, trang trí nhà |
+| 5. 细胞 | E. đại hội thể thao |
+| 6. 登山 | F. leo núi |
+| 7. 料 | G. bán kết |
+| 8. 杂 | H. Tế bào |
+| 9. 滑行 | I. Đồ uống |
+| 10. 平方 | J. Nguyên liệu, vật liệu |
 
 **Nhóm 15**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 杂 | A. thuê nhà |
-| 2. 解读 | B. Băng dính |
-| 3. 棒球 | C. Giải mã, giải thích |
-| 4. 流动 | D. Lưu động, chảy |
-| 5. 租房 | E. Tuy, mặc dù |
-| 6. 面粉 | F. Lỗ thủng, lỗ hổng |
-| 7. 虽 | G. Bột mì |
-| 8. 胶带 | H. Bóng chày |
-| 9. 漏洞 | I. Tạp, lẫn lộn |
-| 10. 扭伤 | J. bong gân |
+| 1. 肺 | A. Phổi |
+| 2. 骨折 | B. Tiêu hao, tiêu tốn |
+| 3. 保障 | C. Gan |
+| 4. 肝 | D. Nước uống, nước sinh hoạt |
+| 5. 豆腐 | E. gãy xương |
+| 6. 逃跑 | F. Cuộc thi đấu, giải đấu |
+| 7. 消耗 | G. Chống, đỡ |
+| 8. 赛事 | H. Chạy trốn, bỏ chạy |
+| 9. 撑 | I. đậu phụ |
+| 10. 饮用水 | J. Bảo đảm, bảo vệ |
 
 **Nhóm 16**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 嗓子 | A. Họng, cổ họng |
-| 2. 血脂 | B. Cởi, tháo |
-| 3. 过敏源 | C. mỡ máu |
-| 4. 周边 | D. Vết thương |
-| 5. 伤口 | E. Hòa nhập, hòa vào |
-| 6. 融入 | F. chất gây dị ứng |
-| 7. 解 | G. tủ lạnh |
-| 8. 台球 | H. Bi-a |
-| 9. 节食 | I. ăn kiêng |
-| 10. 冰箱 | J. Xung quanh, vùng lân cận |
+| 1. 有序 | A. Vải |
+| 2. 阻碍 | B. phòng dịch |
+| 3. 防疫 | C. Khử trùng, tiệt trùng |
+| 4. 性能 | D. Cản trở, ngăn trở |
+| 5. 养老院 | E. Trước mặt, bên cạnh |
+| 6. 严厉 | F. Tính năng, hiệu năng |
+| 7. 消毒 | G. Viện dưỡng lão |
+| 8. 布 | H. Có trật tự, ngăn nắp |
+| 9. 灯笼 | I. Đèn lồng |
+| 10. 跟前 | J. Nghiêm khắc, gay gắt |
 
 **Nhóm 17**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 病毒 | A. Protein, chất đạm |
-| 2. 恰好 | B. Đồ uống |
-| 3. 素菜 | C. món chay |
-| 4. 镇 | D. Nhỏ, chảy nhỏ giọt |
-| 5. 劳动力 | E. Giải thích, thuyết minh |
-| 6. 解说 | F. Sức lao động, lực lượng lao động |
-| 7. 酒水 | G. Khỏe mạnh, lành mạnh |
-| 8. 健全 | H. Virus, vi rút |
-| 9. 蛋白质 | I. Vừa đúng, vừa vặn |
-| 10. 滴 | J. Trấn áp, đè |
+| 1. 减压 | A. Gian nan, khó khăn |
+| 2. 艰难 | B. Khoác, choàng |
+| 3. 亚军 | C. Mạch máu |
+| 4. 结实 | D. bữa ăn khuya |
+| 5. 披 | E. Động lực |
+| 6. 夜宵 | F. Giảng giải, thuyết minh |
+| 7. 血管 | G. Á quân, giải nhì |
+| 8. 老鼠 | H. Chắc chắn, bền |
+| 9. 讲解 | I. Chuột |
+| 10. 动力 | J. Giảm áp lực, giảm căng thẳng |
 
 **Nhóm 18**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 盘 | A. hầm canh |
-| 2. 康复 | B. Đĩa, mâm |
-| 3. 煲汤 | C. Đêm khuya |
-| 4. 为此 | D. sữa đậu nành |
-| 5. 调味 | E. lò vi sóng |
-| 6. 睁 | F. Vì vậy, vì thế |
-| 7. 微波炉 | G. Mở |
-| 8. 豆浆 | H. nêm nếm |
-| 9. 深夜 | I. Hồi phục, bình phục |
-| 10. 保障 | J. Bảo đảm, bảo vệ |
+| 1. 老实 | A. Chạy trốn, bỏ trốn |
+| 2. 正规 | B. Chính quy, theo tiêu chuẩn |
+| 3. 逃 | C. Cần cù, siêng năng |
+| 4. 运动员 | D. Thật thà, trung thực |
+| 5. 勤劳 | E. Khoang miệng, răng miệng |
+| 6. 口腔 | F. Cắt, gặt |
+| 7. 中暑 | G. vận động viên |
+| 8. 日前 | H. Chứng say nắng |
+| 9. 垃圾桶 | I. thùng rác |
+| 10. 割 | J. Mấy hôm trước, hôm trước |
 
 **Nhóm 19**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 口感 | A. món chính |
-| 2. 月光 | B. Nhà lao, nhà tù |
-| 3. 牢 | C. Kiếm, gươm |
-| 4. 汤面 | D. Ánh trăng |
-| 5. 线索 | E. Cảm giác khi ăn, vị |
-| 6. 病历 | F. bệnh án |
-| 7. 阻碍 | G. Sức sống |
-| 8. 主食 | H. Cản trở, ngăn trở |
-| 9. 剑 | I. Manh mối, đầu mối |
-| 10. 生命力 | J. mì nước |
+| 1. 竞赛 | A. món mặn |
+| 2. 滑雪 | B. thực đơn, công thức nấu ăn |
+| 3. 菜谱 | C. Trượt tuyết |
+| 4. 骑行 | D. thái cực |
+| 5. 失眠 | E. đạp xe đường dài |
+| 6. 太极 | F. cất gọn |
+| 7. 可行 | G. Thi đấu, thi đua |
+| 8. 荤菜 | H. Vừa đúng, vừa vặn |
+| 9. 收纳 | I. mất ngủ |
+| 10. 恰好 | J. Khả thi |
 
 **Nhóm 20**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 一身 | A. Móc ra, lấy ra |
-| 2. 半决赛 | B. Thật là, biết bao |
-| 3. 好不 | C. Chất rắn, thể rắn |
-| 4. 掏 | D. Sạch sẽ, vệ sinh |
-| 5. 假设 | E. Kênh, mương |
-| 6. 发动 | F. Khởi động |
-| 7. 渠道 | G. Khắp người, cả người |
-| 8. 固体 | H. bán kết |
-| 9. 木材 | I. Giả sử, giả định |
-| 10. 清洁 | J. Gỗ, vật liệu gỗ |
+| 1. 口罩 | A. sức bền |
+| 2. 拳击 | B. Suất ăn trọn gói |
+| 3. 耐力 | C. quyền Anh |
+| 4. 粥 | D. Béo phì |
+| 5. 才能 | E. Cháo |
+| 6. 台球 | F. Bi-a |
+| 7. 强壮 | G. Khỏe mạnh, cường tráng |
+| 8. 肥胖 | H. Tài năng, năng lực |
+| 9. 套餐 | I. khẩu trang |
+| 10. 脂肪 | J. Mỡ, chất béo |
 
 **Nhóm 21**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 转动 | A. Trước mặt, bên cạnh |
-| 2. 由来 | B. Gan |
-| 3. 铺 | C. Màu mỡ, phì nhiêu |
-| 4. 日前 | D. Chắc chắn, bền |
-| 5. 肥沃 | E. Xoay, quay |
-| 6. 较为 | F. Nguồn gốc, căn nguyên |
-| 7. 跟前 | G. Mấy hôm trước, hôm trước |
-| 8. 月球 | H. Mặt trăng |
-| 9. 肝 | I. Trải, rải |
-| 10. 结实 | J. Tương đối, khá |
+| 1. 扭 | A. căng cơ |
+| 2. 炒菜 | B. cử tạ |
+| 3. 拉伤 | C. Vặn, xoay |
+| 4. 举重 | D. Tương |
+| 5. 酱 | E. đăng ký khám |
+| 6. 挂号 | F. lau nhà |
+| 7. 后退 | G. Dưỡng lão |
+| 8. 拖地 | H. Phát triển, phát dục |
+| 9. 发育 | I. Lùi lại, rút lui |
+| 10. 养老 | J. xào rau |
 
 **Nhóm 22**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 糖果 | A. Gậy, côn |
-| 2. 肺炎 | B. Lời nói, ngoài miệng |
-| 3. 灰尘 | C. Dập tắt, tắt |
-| 4. 中 | D. Bụi, bụi bặm |
-| 5. 甜点 | E. châm cứu |
-| 6. 针灸 | F. Kẹo |
-| 7. 豆腐 | G. món tráng miệng |
-| 8. 灭 | H. Trúng, trúng đích |
-| 9. 口头 | I. đậu phụ |
-| 10. 棍 | J. Viêm phổi |
+| 1. 打喷嚏 | A. thuốc cảm |
+| 2. 棒球 | B. hắt hơi |
+| 3. 肠 | C. Hàng đầu, quan trọng nhất |
+| 4. 首要 | D. Ra đời, sinh ra |
+| 5. 诞生 | E. Ruột |
+| 6. 糖果 | F. Protein, chất đạm |
+| 7. 蛋白质 | G. Kẹo |
+| 8. 矿泉水 | H. nước khoáng |
+| 9. 感冒药 | I. Bóng chày |
+| 10. 足以 | J. Đủ để |
 
 **Nhóm 23**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 闭 | A. Bình phương |
-| 2. 串 | B. Mũi tên |
-| 3. 能量 | C. Nguyên liệu, vật liệu |
-| 4. 料 | D. Gạch |
-| 5. 活跃 | E. Tài hoa, tài năng |
-| 6. 吊 | F. Xâu, chuỗi |
-| 7. 平方 | G. Treo, treo lên |
-| 8. 才华 | H. Năng lượng |
-| 9. 箭 | I. Đóng, nhắm |
-| 10. 砖 | J. Sôi nổi, năng động |
+| 1. 清洁 | A. squat |
+| 2. 调味 | B. nêm nếm |
+| 3. 进攻 | C. Sạch sẽ, vệ sinh |
+| 4. 潜力 | D. Một hơi, liền một mạch |
+| 5. 一口气 | E. Sữa bột |
+| 6. 释放 | F. Sôi nổi, năng động |
+| 7. 奶粉 | G. Vận hành, hoạt động |
+| 8. 活跃 | H. tấn công |
+| 9. 深蹲 | I. Tiềm năng, tiềm lực |
+| 10. 运行 | J. Thả, phóng thích |
 
 **Nhóm 24**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 巩固 | A. Vững chắc, ổn định |
-| 2. 患者 | B. Người bệnh, bệnh nhân |
-| 3. 清扫 | C. Vá, sửa |
-| 4. 比分 | D. Giữ ấm |
-| 5. 青春期 | E. Tuổi dậy thì |
-| 6. 急救 | F. Dập tắt |
-| 7. 扑灭 | G. tỷ số |
-| 8. 补 | H. Quét dọn, dọn dẹp |
-| 9. 粒 | I. Cấp cứu, sơ cứu |
-| 10. 保暖 | J. Hạt |
+| 1. 爆 | A. bỏ rượu |
+| 2. 小麦 | B. Để tránh, khỏi phải |
+| 3. 凌晨 | C. Lúa mì |
+| 4. 以免 | D. Khó khăn lắm mới, vất vả lắm mới |
+| 5. 流动 | E. Rạng sáng, lúc gần sáng |
+| 6. 摆 | F. Lưu động, chảy |
+| 7. 启动 | G. Nổ, vỡ tung |
+| 8. 戒酒 | H. Khởi động, vận hành |
+| 9. 好容易 | I. Y dược, y tế và thuốc men |
+| 10. 医药 | J. Bày, đặt |
 
 ## Bài 8. Chọn từ khác loại với các từ còn lại (khoanh tròn), giải thích ngắn gọn.
 
-1. A. 繁忙   B. 切实   C. 野   D. 粥
-2. A. 晾   B. 奖品   C. 壶   D. 胡子
-3. A. 物体   B. 体系   C. 亚军   D. 可口
-4. A. 体系   B. 脆弱   C. 州   D. 月光
-5. A. 老实   B. 融入   C. 奔跑   D. 患
-6. A. 肥沃   B. 劳动力   C. 好容易   D. 清淡
-7. A. 砍   B. 肿   C. 踩   D. 能量
-8. A. 解读   B. 口感   C. 挫折   D. 端
-9. A. 干燥   B. 正规   C. 香肠   D. 清洁
-10. A. 可口   B. 切实   C. 脆   D. 血液
-11. A. 料   B. 严厉   C. 匆匆   D. 可口
-12. A. 封闭   B. 基因   C. 晾   D. 扭
-13. A. 辣椒   B. 患者   C. 肺   D. 长寿
-14. A. 潮湿   B. 匆匆   C. 减压   D. 首要
-15. A. 犹如   B. 逃   C. 服   D. 医药
-16. A. 脂肪   B. 清淡   C. 痛快   D. 烂
-17. A. 酒精   B. 运送   C. 由来   D. 血型
-18. A. 清淡   B. 一贯   C. 可口   D. 日前
-19. A. 可口   B. 切实   C. 抑制   D. 严厉
-20. A. 摆放   B. 灰尘   C. 酒精   D. 血管
-21. A. 洗漱   B. 保健   C. 闯   D. 嗓子
-22. A. 饥饿   B. 切实   C. 长寿   D. 奔跑
-23. A. 田径   B. 野   C. 衰老   D. 可口
-24. A. 坚硬   B. 匆匆   C. 饮用水   D. 清淡
-25. A. 解   B. 中   C. 灭   D. 固体
-26. A. 香肠   B. 杂   C. 窗口   D. 白领
-27. A. 严厉   B. 野   C. 一身   D. 特定
-28. A. 长寿   B. 青春期   C. 走廊   D. 医药
-29. A. 漏洞   B. 季军   C. 闯   D. 基因
-30. A. 传染病   B. 勤劳   C. 汤圆   D. 羽绒服
+1. A. 匆匆   B. 急切   C. 倍增   D. 结实
+2. A. 严厉   B. 减压   C. 动听   D. 烂
+3. A. 清洁   B. 首要   C. 伤口   D. 正规
+4. A. 养老   B. 肥沃   C. 融入   D. 发病
+5. A. 棒球   B. 月球   C. 可行   D. 剑
+6. A. 方方面面   B. 体积   C. 棕色   D. 衰老
+7. A. 可口   B. 闯   C. 泼   D. 铺
+8. A. 撑   B. 割   C. 趣味   D. 解答
+9. A. 线索   B. 月球   C. 袖子   D. 脆
+10. A. 烂   B. 砍   C. 讲解   D. 吐
+11. A. 首要   B. 干燥   C. 脆弱   D. 闭
+12. A. 清淡   B. 剑   C. 勤劳   D. 繁忙
+13. A. 抄   B. 瞧   C. 艰难   D. 抛
+14. A. 干燥   B. 痒   C. 正规   D. 给予
+15. A. 摆放   B. 端   C. 吐   D. 脆弱
+16. A. 铜   B. 开启   C. 盛   D. 清洗
+17. A. 踩   B. 胶带   C. 饮用水   D. 能量
+18. A. 掏   B. 补   C. 转动   D. 干燥
+19. A. 潮湿   B. 先前   C. 炎症   D. 液体
+20. A. 端   B. 田径   C. 亚军   D. 口腔
+21. A. 运行   B. 滑冰   C. 开启   D. 肥胖
+22. A. 日前   B. 墙壁   C. 足以   D. 香肠
+23. A. 康复   B. 结果   C. 犹如   D. 心脏
+24. A. 发动   B. 布   C. 摆   D. 探索
+25. A. 挖   B. 体系   C. 托运   D. 披
+26. A. 饥饿   B. 液体   C. 细胞   D. 棒球
+27. A. 酒精   B. 特定   C. 切实   D. 潮湿
+28. A. 长寿   B. 结果   C. 诞生   D. 启动
+29. A. 晾   B. 解读   C. 泼   D. 切实
+30. A. 日前   B. 野   C. 肝   D. 口号
 
 ## Bài 9. Xếp các từ sau vào đúng cột từ loại (danh từ / động từ / tính từ / phó từ – từ khác).
 
-**Danh sách 1:** 匆匆、套餐、老实、好容易、只得、调味、急切、吐、血脂、节食、潜力、伤口、勤劳、糖果、寸、牛排、仰、探索、装修、奖牌、逃、球拍、盛、好不
+**Danh sách 1:** 切实、好容易、迈、窗口、微波炉、处方、炒菜、艰难、住宅、倍增、渠道、诞生、壶、登山、耐力、一贯、吐、赶忙、顿时、蹲、样、痒、发育、抵抗力
 
-**Danh sách 2:** 饮酒、肥胖、疫苗、戒烟、野、跑道、肠、嘛、伤口、服从、扑灭、奖品、摆、潮湿、泼、轮椅、患者、可行、清淡、明明、清洗、减肥、牛排、样
+**Danh sách 2:** 精力、保修、开启、膳食、虽、嘛、解答、消炎、体系、寿命、节食、烂、饥饿、中毒、婴儿、租房、特定、维生素、奥运会、勤劳、口号、拦、一贯、只得
 
-**Danh sách 3:** 前者、恰好、血压、除非、野、婴儿、抽奖、心率、杂、流鼻涕、攀岩、嘛、中、腰椎、服用、中毒、痛快、打动、饮用水、感冒药、减肥、长寿、清淡、袖子
+**Danh sách 3:** 康复、吉祥、解读、州、保管、嘛、烂、吊、扇、甜点、不耐烦、起初、吸烟、主食、口号、细胞、扭伤、中毒、铺、胶带、推拿、好容易、切实、脆
 
 # PHẦN C2. ÔN TẬP TỪ VỰNG HSK 1 – HSK 5
 
 ## Bài 10. Viết pinyin và nghĩa tiếng Việt của các từ HSK 1 sau.
 
-1. 商店
-2. 喝
-3. 找到
-4. 最
-5. 穿
-6. 还
-7. 好吃
-8. 一半
-9. 多少
-10. 吃饭
-11. 饿
-12. 菜
-13. 米饭
-14. 拿
-15. 鸡蛋
-16. 饭
-17. 页
-18. 还有
-19. 好看
-20. 吧
-21. 吃
-22. 白
-23. 商场
-24. 一些
-25. 肉
-26. 杯子
-27. 新
-28. 要
-29. 渴
-30. 找
+1. 页
+2. 杯
+3. 还有
+4. 好看
+5. 买
+6. 非常
+7. 一半
+8. 一点儿
+9. 包
+10. 水
+11. 好吃
+12. 本
+13. 毛
+14. 菜
+15. 拿
+16. 找到
+17. 面条儿
+18. 还
+19. 用
+20. 饭
+21. 请
+22. 还
+23. 一样
+24. 面包
+25. 钱包
+26. 太
+27. 吧
+28. 包子
+29. 本子
+30. 水果
 
 ## Bài 11. Viết pinyin và nghĩa tiếng Việt của các từ HSK 2 sau.
 
-1. 顾客
-2. 好处
-3. 洗澡
-4. 数
-5. 不要
-6. 万
-7. 卖
-8. 许多
-9. 一共
-10. 坏处
-11. 满
-12. 份
-13. 拿到
-14. 健康
-15. 全
-16. 筷子
-17. 角
-18. 方便面
-19. 黄
-20. 随便
-21. 黑色
-22. 平
-23. 商人
-24. 正常
-25. 碗
-26. 颜色
-27. 院长
-28. 不少
-29. 只
-30. 以上
-31. 味道
-32. 出院
-33. 如果
-34. 千克
-35. 送给
-36. 快餐
-37. 饭馆
-38. 客人
-39. 排队
-40. 加
+1. 油
+2. 饱
+3. 随便
+4. 碗
+5. 灯
+6. 掉
+7. 或者
+8. 或
+9. 万
+10. 做饭
+11. 大量
+12. 好处
+13. 中医
+14. 顾客
+15. 放下
+16. 那
+17. 平时
+18. 颜色
+19. 洗澡
+20. 表
+21. 加
+22. 卡
+23. 套
+24. 排队
+25. 药
+26. 酒
+27. 斤
+28. 以上
+29. 不少
+30. 店
+31. 红
+32. 怎么办
+33. 蛋
+34. 借
+35. 等于
+36. 出院
+37. 全部
+38. 换
+39. 鸡
+40. 墙
 
 ## Bài 12. Viết pinyin và nghĩa tiếng Việt của các từ HSK 3 sau.
 
-1. 会员
-2. 保险
-3. 皮
-4. 金
-5. 房东
-6. 被子
-7. 裙子
-8. 浪费
-9. 对手
-10. 缺少
-11. 服装
-12. 定期
-13. 下面
-14. 整天
-15. 女子
-16. 空调
-17. 啤酒
-18. 决赛
-19. 输
-20. 纪录
-21. 沙发
-22. 汤
+1. 救
+2. 交费
+3. 注意
+4. 大夫
+5. 价格
+6. 需求
+7. 挂
+8. 支付
+9. 金牌
+10. 凉水
+11. 后年
+12. 皮
+13. 搬
+14. 对手
+15. 足够
+16. 种
+17. 木头
+18. 甜
+19. 放到
+20. 划船
+21. 总
+22. 尽量
 23. 乱
-24. 营养
-25. 收费
-26. 手指
-27. 压
-28. 调
-29. 现金
-30. 比赛
-31. 内
-32. 整个
-33. 齐
-34. 选手
-35. 破
-36. 单元
-37. 牌子
-38. 胜利
-39. 付
+24. 费用
+25. 除了
+26. 缺
+27. 保持
+28. 血
+29. 球迷
+30. 收费
+31. 板
+32. 跑步
+33. 烟
+34. 汤
+35. 衬衫
+36. 整理
+37. 可乐
+38. 齐
+39. 支
 40. 价钱
 
 ## Bài 13. Viết pinyin và nghĩa tiếng Việt của các từ HSK 4 sau.
 
-1. 鼻子
-2. 外套
-3. 便于
-4. 咳
-5. 辣
-6. 乒乓球
-7. 身
-8. 窗
-9. 修理
-10. 小吃
-11. 适合
-12. 亮
-13. 整
-14. 皮肤
-15. 量
-16. 困
-17. 食堂
-18. 增加
-19. 帽子
-20. 千克
-21. 背包
-22. 果汁
-23. 棵
-24. 打针
-25. 指
-26. 镜子
-27. 加油
-28. 纸巾
-29. 输
-30. 台
-31. 皮鞋
-32. 茶叶
-33. 高价
-34. 浪费
-35. 压
-36. 桶
-37. 说明书
-38. 咳嗽
-39. 放松
-40. 付
+1. 茶叶
+2. 零钱
+3. 弄
+4. 队
+5. 大夫
+6. 食品
+7. 味道
+8. 亮
+9. 赢
+10. 千克
+11. 毛巾
+12. 浪费
+13. 正好
+14. 扔
+15. 活
+16. 排球
+17. 收费
+18. 免费
+19. 平常
+20. 价格
+21. 快递
+22. 盒子
+23. 减
+24. 食物
+25. 购物
+26. 受伤
+27. 动作
+28. 护士
+29. 球迷
+30. 油
+31. 窗户
+32. 早餐
+33. 日常
+34. 肚子
+35. 网购
+36. 适合
+37. 西红柿
+38. 质量
+39. 鲜花
+40. 理发
 
 ## Bài 14. Viết pinyin và nghĩa tiếng Việt của các từ HSK 5 sau.
 
-1. 桃树
-2. 冻
-3. 领带
-4. 赠送
-5. 摘
-6. 背包
-7. 剩下
-8. 部位
-9. 强度
-10. 桃花
-11. 热量
-12. 高大
-13. 病毒
-14. 软
-15. 睡眠
-16. 秒
-17. 胶水
-18. 清理
-19. 增强
-20. 盒
-21. 门诊
-22. 葡萄酒
-23. 火腿
-24. 豆制品
-25. 叉子
-26. 扇
-27. 扇
-28. 修复
-29. 递给
-30. 休闲
-31. 饮料
-32. 玻璃
-33. 书桌
-34. 灰色
-35. 池子
-36. 实惠
-37. 瘦
-38. 拆
-39. 神经
-40. 饼干
+1. 部位
+2. 敲门
+3. 烤肉
+4. 中毒
+5. 涨
+6. 烤鸭
+7. 喷
+8. 按摩
+9. 香肠
+10. 盆
+11. 鲜艳
+12. 装饰
+13. 深度
+14. 打包
+15. 包装
+16. 土豆
+17. 夹
+18. 中药
+19. 优惠
+20. 灰色
+21. 歇
+22. 撞
+23. 扇子
+24. 摩擦
+25. 扇
+26. 盒子
+27. 封
+28. 餐厅
+29. 吨
+30. 高跟鞋
+31. 神经
+32. 强度
+33. 比重
+34. 叉
+35. 汗
+36. 大脑
+37. 染
+38. 物价
+39. 煤气
+40. 屋
 
 # PHẦN D. BÀI TẬP NGỮ PHÁP
 
 ## Bài 15. Chọn đáp án đúng điền vào chỗ trống. (Ghi chú [NP …] cho biết mục ngữ pháp HSK 6 liên quan.)
 
 **Câu 1:** 他听了我的话，沉思了一___才点点头。   [NP 3.1]
-A. 份
-B. 件
-C. 番
+A. 番
+B. 份
+C. 件
 D. 条
 
 **Câu 2:** 经过几___努力，他终于通过了考试。   [NP 3.1]
@@ -2678,118 +2678,118 @@ C. 番
 D. 件
 
 **Câu 4:** 这家公司的销量五年内翻了两___。   [NP 3.1]
-A. 份
-B. 条
-C. 番
-D. 件
+A. 件
+B. 番
+C. 条
+D. 份
 
 **Câu 5:** 他对孩子的要求___严格了。   [NP 3.2]
-A. 过于
-B. 极其
-C. 格外
-D. 稍微
-
-**Câu 6:** 吃得___油腻，对身体不好。   [NP 3.2]
 A. 稍微
 B. 格外
-C. 极其
+C. 过于
+D. 极其
+
+**Câu 6:** 吃得___油腻，对身体不好。   [NP 3.2]
+A. 过程
+B. 稍微
+C. 格外
 D. 过于
 
 **Câu 7:** 他___相信自己的判断，结果犯了大错。   [NP 3.2]
+A. 稍微
+B. 过于
+C. 过程
+D. 格外
+
+**Câu 8:** 不要___担心，事情会好起来的。   [NP 3.2]
 A. 过于
 B. 格外
 C. 极其
 D. 稍微
 
-**Câu 8:** 不要___担心，事情会好起来的。   [NP 3.2]
-A. 过于
-B. 极其
-C. 稍微
-D. 格外
-
 **Câu 9:** 别着急，离考试还早___。   [NP 3.3]
-A. 着呢
-B. 着了
-C. 着吗
+A. 着了
+B. 着吗
+C. 着呢
 D. 着的
 
 **Câu 10:** 这种西瓜可甜___，你尝尝。   [NP 3.3]
 A. 着吗
 B. 着呢
-C. 着的
-D. 着了
+C. 着了
+D. 着的
 
 **Câu 11:** 他的汉语好___，你别担心。   [NP 3.3]
 A. 着呢
-B. 着了
-C. 着的
-D. 着吗
-
-**Câu 12:** 这儿的冬天冷___，你要多带点儿衣服。   [NP 3.3]
-A. 着呢
-B. 着吗
-C. 着的
+B. 着的
+C. 着吗
 D. 着了
 
+**Câu 12:** 这儿的冬天冷___，你要多带点儿衣服。   [NP 3.3]
+A. 着的
+B. 着了
+C. 着吗
+D. 着呢
+
 **Câu 13:** 小孩子每天___要睡九个小时。   [NP 3.4]
-A. 不过
-B. 但是
-C. 起码
+A. 但是
+B. 起码
+C. 不过
 D. 而且
 
 **Câu 14:** 这是对学生最___的要求。   [NP 3.4]
-A. 但是
-B. 起码
-C. 而且
+A. 而且
+B. 但是
+C. 起码
 D. 不过
 
 **Câu 15:** 完成这项任务，___需要三天时间。   [NP 3.4]
 A. 至少
 B. 但是
-C. 而且
-D. 不过
+C. 不过
+D. 而且
 
 **Câu 16:** 今天的会议，___有三千人参加。   [NP 3.4]
-A. 至少
-B. 而且
-C. 不过
-D. 但是
+A. 但是
+B. 不过
+C. 而且
+D. 至少
 
 **Câu 17:** 他脾气不好，___就发火。   [NP 3.5]
-A. 不得不
-B. 动不动
-C. 总是要
-D. 不一定
-
-**Câu 18:** 小孩子___就哭，让妈妈很头疼。   [NP 3.5]
-A. 不一定
-B. 总是要
-C. 动不动
-D. 不得不
-
-**Câu 19:** 他___就请假，老板很不满意。   [NP 3.5]
 A. 动不动
 B. 不一定
 C. 总是要
 D. 不得不
 
-**Câu 20:** 这台电脑___就死机，我打算换一台新的。   [NP 3.5]
-A. 动不动
+**Câu 18:** 小孩子___就哭，让妈妈很头疼。   [NP 3.5]
+A. 不一定
+B. 不得不
+C. 动不动
+D. 总是要
+
+**Câu 19:** 他___就请假，老板很不满意。   [NP 3.5]
+A. 不一定
 B. 总是要
+C. 不得不
+D. 动不动
+
+**Câu 20:** 这台电脑___就死机，我打算换一台新的。   [NP 3.5]
+A. 总是要
+B. 动不动
 C. 不一定
 D. 不得不
 
 **Câu 21:** 吃了药以后，他的病不但没有好，___更重了。   [NP 3.6]
-A. 否则
-B. 反之
+A. 从而
+B. 否则
 C. 反而
-D. 从而
+D. 反之
 
 **Câu 22:** 你批评他，他不但不听，___生起气来。   [NP 3.6]
-A. 反而
+A. 否则
 B. 从而
 C. 反之
-D. 否则
+D. 反而
 
 **Câu 23:** 雨停了，天气___更闷热了。   [NP 3.6]
 A. 从而
@@ -2799,316 +2799,316 @@ D. 反之
 
 **Câu 24:** 运动后他不但不觉得累，___更有精神了。   [NP 3.6]
 A. 反而
-B. 反之
-C. 从而
+B. 从而
+C. 反之
 D. 否则
 
 **Câu 25:** 他不让我去，我___要去。   [NP 3.7]
-A. 从而
-B. 以便
-C. 偏偏
-D. 幸亏
-
-**Câu 26:** 我们打算出去玩，___今天下起了大雨。   [NP 3.7]
 A. 以便
 B. 偏偏
 C. 从而
 D. 幸亏
 
-**Câu 27:** 大家都劝他休息，他___要继续工作。   [NP 3.7]
-A. 从而
-B. 偏偏
-C. 以便
+**Câu 26:** 我们打算出去玩，___今天下起了大雨。   [NP 3.7]
+A. 偏偏
+B. 以便
+C. 从而
 D. 幸亏
 
-**Câu 28:** 越是着急，电脑___越慢。   [NP 3.7]
-A. 从而
+**Câu 27:** 大家都劝他休息，他___要继续工作。   [NP 3.7]
+A. 幸亏
 B. 以便
 C. 偏偏
-D. 幸亏
+D. 从而
+
+**Câu 28:** 越是着急，电脑___越慢。   [NP 3.7]
+A. 以便
+B. 从而
+C. 幸亏
+D. 偏偏
 
 **Câu 29:** 这件事关系重大，你___不能告诉别人。   [NP 3.8]
 A. 万万
 B. 多么
-C. 一万
-D. 万一
+C. 万一
+D. 一万
 
 **Câu 30:** 我___没想到，他会拒绝我的邀请。   [NP 3.8]
-A. 多么
-B. 一万
-C. 万一
+A. 万一
+B. 多么
+C. 一万
 D. 万万
 
 **Câu 31:** 这种药吃多了对身体有害，___不可大意。   [NP 3.8]
-A. 万万
-B. 多么
+A. 多么
+B. 万万
 C. 一万
 D. 万一
 
 **Câu 32:** 开车的时候，___不能喝酒。   [NP 3.8]
-A. 多么
-B. 万一
+A. 万一
+B. 多么
 C. 万万
 D. 一万
 
 **Câu 33:** 这次考试没过也没关系，___明年再考一次。   [NP 3.9]
+A. 大不了
+B. 了不起
+C. 了不得
+D. 不得了
+
+**Câu 34:** 失败了怕什么，___从头再来。   [NP 3.9]
 A. 了不得
 B. 大不了
 C. 了不起
 D. 不得了
 
-**Câu 34:** 失败了怕什么，___从头再来。   [NP 3.9]
+**Câu 35:** ___多花点钱，把这个问题解决了。   [NP 3.9]
 A. 了不得
 B. 了不起
 C. 不得了
 D. 大不了
 
-**Câu 35:** ___多花点钱，把这个问题解决了。   [NP 3.9]
-A. 大不了
-B. 了不得
-C. 了不起
-D. 不得了
-
 **Câu 36:** 你不去就不去，___我一个人去。   [NP 3.9]
-A. 了不得
-B. 大不了
-C. 了不起
-D. 不得了
+A. 不得了
+B. 了不得
+C. 大不了
+D. 了不起
 
 **Câu 37:** ___我带了雨伞，不然就被淋湿了。   [NP 3.10]
+A. 难免
+B. 反而
+C. 幸亏
+D. 偏偏
+
+**Câu 38:** ___朋友及时赶到，我才没有错过航班。   [NP 3.10]
 A. 偏偏
-B. 幸亏
+B. 多亏
 C. 难免
 D. 反而
 
-**Câu 38:** ___朋友及时赶到，我才没有错过航班。   [NP 3.10]
-A. 反而
-B. 多亏
-C. 偏偏
-D. 难免
-
 **Câu 39:** ___抢救及时，病人才脱离了危险。   [NP 3.10]
-A. 难免
-B. 幸亏
-C. 反而
-D. 偏偏
-
-**Câu 40:** 这次___了你的帮助，我们才完成了任务。   [NP 3.10]
-A. 多亏
-B. 难免
-C. 偏偏
+A. 幸亏
+B. 偏偏
+C. 难免
 D. 反而
 
+**Câu 40:** 这次___了你的帮助，我们才完成了任务。   [NP 3.10]
+A. 难免
+B. 反而
+C. 偏偏
+D. 多亏
+
 **Câu 41:** 路上堵车了，___我们提前出发了，没有迟到。   [NP 3.11]
+A. 好在
+B. 尤其
+C. 何况
+D. 宁可
+
+**Câu 42:** 他受了点伤，___不严重，休息几天就好了。   [NP 3.11]
 A. 宁可
 B. 尤其
 C. 何况
 D. 好在
 
-**Câu 42:** 他受了点伤，___不严重，休息几天就好了。   [NP 3.11]
-A. 好在
-B. 尤其
-C. 宁可
-D. 何况
-
 **Câu 43:** 这次考试很难，___我复习得比较充分。   [NP 3.11]
-A. 尤其
-B. 宁可
-C. 何况
-D. 好在
-
-**Câu 44:** 手机掉进水里了，___里面的照片都备份过了。   [NP 3.11]
 A. 何况
 B. 尤其
-C. 宁可
-D. 好在
+C. 好在
+D. 宁可
+
+**Câu 44:** 手机掉进水里了，___里面的照片都备份过了。   [NP 3.11]
+A. 尤其
+B. 好在
+C. 何况
+D. 宁可
 
 **Câu 45:** 他昨天骑车时不小心，___摔倒。   [NP 3.12]
-A. 几乎不
-B. 偶尔
-C. 不免
-D. 险些
+A. 不免
+B. 险些
+C. 偶尔
+D. 几乎不
 
 **Câu 46:** 跑得太快，我___撞到了前面的人。   [NP 3.12]
 A. 几乎不
-B. 不免
-C. 偶尔
-D. 险些
+B. 偶尔
+C. 险些
+D. 不免
 
 **Câu 47:** 因为堵车，他___错过了重要的会议。   [NP 3.12]
 A. 偶尔
-B. 险些
-C. 几乎不
-D. 不免
-
-**Câu 48:** 听到这个消息，他激动得___哭了出来。   [NP 3.12]
-A. 几乎不
-B. 不免
-C. 偶尔
+B. 几乎不
+C. 不免
 D. 险些
 
+**Câu 48:** 听到这个消息，他激动得___哭了出来。   [NP 3.12]
+A. 险些
+B. 几乎不
+C. 不免
+D. 偶尔
+
 **Câu 49:** 随着经济的发展，人们的生活水平___提高。   [NP 3.13]
+A. 日后
+B. 日前
+C. 日益
+D. 日夜
+
+**Câu 50:** 环境污染问题___严重，引起了社会的关注。   [NP 3.13]
 A. 日后
 B. 日益
 C. 日前
 D. 日夜
 
-**Câu 50:** 环境污染问题___严重，引起了社会的关注。   [NP 3.13]
-A. 日前
-B. 日后
-C. 日益
-D. 日夜
-
 **Câu 51:** 随着网络的普及，网上购物___流行。   [NP 3.13]
-A. 日前
-B. 日后
-C. 日夜
-D. 日益
+A. 日益
+B. 日前
+C. 日后
+D. 日夜
 
 **Câu 52:** 城市的交通压力___增大。   [NP 3.13]
 A. 日后
-B. 日益
+B. 日前
 C. 日夜
-D. 日前
+D. 日益
 
 **Câu 53:** 太阳下山了，天色___暗了下来。   [NP 3.14]
 A. 马上
-B. 渐渐
+B. 逐步地
 C. 突然
-D. 逐步地
+D. 渐渐
 
 **Câu 54:** 经过一年的治疗，他的身体___恢复了健康。   [NP 3.14]
 A. 逐渐
-B. 突然
+B. 一再
+C. 马上
+D. 突然
+
+**Câu 55:** 刚来的时候他很不习惯，___地就适应了。   [NP 3.14]
+A. 突然
+B. 渐渐
 C. 逐步地
 D. 马上
 
-**Câu 55:** 刚来的时候他很不习惯，___地就适应了。   [NP 3.14]
-A. 渐渐
-B. 突然
-C. 马上
-D. 逐步地
-
 **Câu 56:** 随着年龄的增长，他___明白了父母的苦心。   [NP 3.14]
-A. 突然
+A. 马上
 B. 逐步地
-C. 马上
-D. 逐渐
+C. 逐渐
+D. 突然
 
 **Câu 57:** 因为一时的粗心，他___丢掉了一次好机会。   [NP 3.15]
 A. 专门
 B. 特地
-C. 白白
-D. 马上
+C. 马上
+D. 白白
 
 **Câu 58:** 他等了一整天，结果___浪费了时间。   [NP 3.15]
-A. 马上
-B. 专门
-C. 白白
-D. 特地
-
-**Câu 59:** 大家的努力不能___浪费。   [NP 3.15]
 A. 白白
-B. 特地
-C. 专门
+B. 专门
+C. 特地
 D. 马上
 
-**Câu 60:** 看着___流走的河水，农民们心里很着急。   [NP 3.15]
-A. 专门
+**Câu 59:** 大家的努力不能___浪费。   [NP 3.15]
+A. 特地
 B. 马上
 C. 白白
-D. 特地
+D. 专门
+
+**Câu 60:** 看着___流走的河水，农民们心里很着急。   [NP 3.15]
+A. 马上
+B. 白白
+C. 特地
+D. 专门
 
 **Câu 61:** 这次任务___艰巨，需要大家共同努力。   [NP 3.16]
+A. 不过
+B. 而且
+C. 极其
+D. 但是
+
+**Câu 62:** 这种病毒___危险，大家要小心。   [NP 3.16]
 A. 极其
 B. 而且
 C. 但是
 D. 不过
 
-**Câu 62:** 这种病毒___危险，大家要小心。   [NP 3.16]
-A. 而且
-B. 不过
-C. 极其
-D. 但是
-
 **Câu 63:** 他对工作的态度___认真。   [NP 3.16]
 A. 不过
-B. 但是
-C. 而且
+B. 而且
+C. 但是
 D. 极为
 
 **Câu 64:** 这件文物___珍贵，必须妥善保管。   [NP 3.16]
-A. 而且
+A. 但是
 B. 极为
 C. 不过
-D. 但是
+D. 而且
 
 ## Bài 17. Sắp xếp các từ sau thành câu hoàn chỉnh.
 
-1. 通过 / 终于 / 了 / 。 / 经过 / 考试 / 努力 / 他 / 几番 / ，
-2. 情绪 / 了 / 好多 / 一番话 / 说 / 地 / 病人 / 耐心 / 。 / ， / 医生 / 了 / 的
-3. 内翻 / 销量 / 两番 / 的 / 五年 / 这家 / 公司 / 。 / 了
-4. 他 / 经过 / 珍惜 / 。 / 风雨 / 一番 / 的 / 生活 / 懂得 / ， / 眼前 / 才
-5. 不好 / 对 / 。 / 得 / 吃 / 身体 / ， / 油腻 / 过于
-6. 的 / 过于 / 结果 / ， / 犯 / 。 / 自己 / 他 / 判断 / 相信 / 了 / 大错
-7. 好 / 过于 / ， / 。 / 起来 / 事情 / 不要 / 担心 / 的 / 会
-8. 完成 / 很难 / 复杂 / 这个 / 计划 / 过于 / ， / 在 / 内 / 短时间 / 。
-9. ， / 呢 / 着 / 西瓜 / 可甜 / 你 / 这种 / 尝尝 / 。
-10. 担心 / 着 / 呢 / 你别 / 的 / 好 / 他 / 。 / 汉语 / ，
-11. 点儿 / 的 / 冷着 / 你 / 多 / 这儿 / ， / 。 / 带 / 衣服 / 呢 / 要 / 冬天
-12. 你 / ， / 脾气 / 他 / 呢 / 小心 / 。 / 的 / 大着 / 点儿 / 说话
-13. 对 / 的 / 是 / 最起码 / 这 / 要求 / 。 / 学生
-14. ， / 三天 / 至少 / 时间 / 需要 / 这项 / 任务 / 。 / 完成
-15. 有 / 的 / 三千 / 人 / 。 / 参加 / 今天 / 至少 / 会议 / ，
-16. 话费 / 钱 / 月 / 每个 / 的 / 起码 / 一百块 / 。 / 要 / 他
-17. 小孩子 / 头疼 / 。 / ， / 让 / 哭 / 妈妈 / 就 / 很 / 动不动
-18. 满意 / 他 / 动不动 / 请假 / 很 / ， / 老板 / 不 / 。 / 就
-19. 死机 / 动不动 / 的 / 换 / 新 / 就 / 打算 / 这台 / 一台 / 我 / ， / 。 / 电脑
-20. 辞职 / 要 / 动不动 / ， / 这样 / 的 / 就 / 很难 / 说 / 取得 / 。 / 成就 / 年轻人 / 现在
-21. 听 / 气来 / 反而 / 不 / ， / 你 / 不但 / 。 / 他 / ， / 他 / 批评 / 生起
-22. 反而 / 雨停 / 更 / ， / 闷热 / 。 / 天气 / 了 / 了
-23. 运动 / 累 / 精神 / ， / 有 / 了 / 觉得 / 更 / 后 / 不 / 他 / 反而 / 不但 / 。
-24. ， / 没有 / 他 / 灰心 / 失败 / 了 / 而 / 努力 / 因为 / 更加 / 。 / 反而
-25. 今天 / 打算 / 出去玩 / 偏偏 / ， / 下起 / 了 / 。 / 我们 / 大雨
-26. 休息 / 大家 / 他 / 要 / ， / 都 / 他 / 劝 / 继续 / 。 / 工作 / 偏偏
-27. 着急 / 。 / 偏偏 / 越是 / 越慢 / ， / 电脑
-28. 。 / 的 / 了 / 来 / 来 / 不该 / 人 / 偏偏 / 的 / 没来 / ， / 人 / 该来
-29. 我 / 他会 / 我 / 。 / 拒绝 / 没想到 / 万万 / 的 / ， / 邀请
-30. 万万不可 / 大意 / 多 / 有害 / 吃 / 。 / 药 / ， / 这种 / 了 / 对 / 身体
-31. 时候 / 。 / 开车 / 万万不能 / ， / 喝酒 / 的
-32. 自己 / 做人 / 万万不可 / 根本 / 的 / 。 / 忘记
-33. 失败 / 怕 / 什么 / 从头再来 / ， / 了 / 大不了 / 。
-34. 钱 / 解决 / 了 / 多花点 / 这个 / 大不了 / 把 / 问题 / ， / 。
-35. 你 / 一个 / 不 / 就 / 大不了 / 去 / 不 / ， / 我 / 。 / 人去 / 去
-36. 这点 / 小伤 / ， / 别 / 。 / 没什么 / 大不了 / 紧张 / 的
-37. 赶到 / 才 / 没有 / 错过 / 及时 / 我 / 航班 / 多亏 / 朋友 / ， / 。
-38. 脱离 / 及时 / 幸亏 / 抢救 / 。 / 了 / 危险 / 病人 / ， / 才
-39. 完成 / 你 / 了 / 我们 / 多亏 / 才 / 。 / 这次 / 的 / ， / 帮助 / 了 / 任务
-40. 后果 / 不然 / ， / 发现 / 不堪设想 / 幸亏 / 早 / 得 / 。
-41. 休息 / 几天 / 他 / 严重 / 。 / ， / 就 / 点伤 / ， / 受 / 在 / 好 / 好 / 了 / 了 / 不
-42. 很难 / 得 / 复习 / 考试 / 我 / 在 / 。 / ， / 这次 / 好 / 比较 / 充分
-43. 备份 / 过 / 进水 / 掉 / 好 / 里 / 的 / 手机 / 了 / 都 / 了 / 里面 / 在 / 。 / 照片 / ，
-44. 很 / 家离 / 很 / 在 / 。 / 好 / 方便 / ， / 远 / 坐地铁 / 公司
-45. 到 / 得 / 太快 / 撞 / 前面 / 人 / 的 / ， / 险些 / 跑 / 。 / 了 / 我
-46. 因为 / 重要 / 的 / 错过 / 了 / 会议 / 堵车 / 他 / ， / 。 / 险些
-47. 他 / 了 / 。 / ， / 得 / 消息 / 哭 / 听到 / 险些 / 激动 / 出来 / 这个
-48. 。 / 地上 / ， / 杯子 / 在 / 掉 / 险些 / 手一滑
-49. 引起 / 。 / 关注 / 日益严重 / 了 / ， / 环境污染问题 / 社会 / 的
-50. 随着 / 。 / 流行 / 网上 / 普及 / ， / 网络 / 日益 / 购物 / 的
-51. 压力 / 的 / 。 / 日益 / 增大 / 交通 / 城市
-52. 上升 / 。 / 比例 / 日益 / 的 / 口 / 老年人
-53. 治疗 / 恢复 / 的 / 一年 / 健康 / 的 / 逐渐 / 身体 / 。 / 经过 / 他 / ， / 了
-54. 渐渐 / 习惯 / 时候 / 。 / 就 / 不 / 适应 / ， / 地 / 很 / 刚来 / 的 / 他 / 了
-55. 了 / 。 / 的 / 的 / 年龄 / 逐渐 / 父母 / 增长 / 明白 / 苦心 / 他 / ， / 随着
-56. 听 / 睡着 / 着 / 渐渐 / 着 / 。 / ， / 孩子 / 了 / 听
-57. ， / 了 / 了 / 白白浪费 / 等 / 一整天 / 。 / 结果 / 他 / 时间
-58. 不能 / 。 / 的 / 努力 / 大家 / 白白浪费
-59. 农民 / 看着 / 流走 / 们 / 。 / 的 / 很着急 / 心里 / ， / 河水 / 白白
-60. 了 / ， / 被 / 了 / 误会 / 的 / 好心 / 真是 / 帮 / 忙 / 。 / 他 / 白白
-61. 。 / ， / 极其 / 危险 / 小心 / 要 / 这种 / 病毒 / 大家
-62. 他 / 的 / 态度 / 工作 / 。 / 认真 / 极为 / 对
-63. ， / 妥善 / 珍贵 / 保管 / 必须 / 这件 / 极为 / 。 / 文物
-64. 是 / 在 / 这种 / 恶劣 / ， / 登山 / 天气 / 里 / 的 / 危险 / 极其 / 极其 / 。 / 的
+1. 他 / 几番 / 。 / 通过 / 经过 / 终于 / 了 / 努力 / 考试 / ，
+2. 医生 / 说 / ， / 地 / 好多 / 耐心 / 情绪 / 的 / 病人 / 了 / 。 / 了 / 一番话
+3. 的 / 。 / 销量 / 了 / 内翻 / 这家 / 五年 / 两番 / 公司
+4. 风雨 / 经过 / 生活 / 一番 / 懂得 / ， / 才 / 。 / 他 / 眼前 / 的 / 珍惜
+5. ， / 身体 / 得 / 。 / 油腻 / 吃 / 不好 / 对 / 过于
+6. 自己 / ， / 的 / 判断 / 大错 / 过于 / 结果 / 了 / 他 / 相信 / 犯 / 。
+7. 不要 / 。 / 会 / 事情 / 担心 / 过于 / 起来 / ， / 好 / 的
+8. 内 / 复杂 / 过于 / 短时间 / 计划 / 完成 / 这个 / 。 / 很难 / 在 / ，
+9. 尝尝 / 呢 / 可甜 / 你 / 着 / ， / 西瓜 / 这种 / 。
+10. 担心 / 他 / 的 / 呢 / 着 / 你别 / 汉语 / 。 / 好 / ，
+11. 这儿 / 呢 / ， / 的 / 衣服 / 带 / 你 / 冷着 / 。 / 冬天 / 点儿 / 要 / 多
+12. ， / 大着 / 你 / 呢 / 。 / 点儿 / 说话 / 脾气 / 的 / 他 / 小心
+13. 这 / 。 / 最起码 / 学生 / 是 / 要求 / 的 / 对
+14. 完成 / 这项 / 需要 / 三天 / 。 / 任务 / ， / 时间 / 至少
+15. ， / 三千 / 人 / 参加 / 会议 / 有 / 。 / 今天 / 的 / 至少
+16. 要 / 月 / 他 / 每个 / 。 / 一百块 / 钱 / 话费 / 的 / 起码
+17. ， / 哭 / 头疼 / 动不动 / 很 / 小孩子 / 。 / 妈妈 / 让 / 就
+18. 很 / 老板 / ， / 动不动 / 不 / 他 / 请假 / 。 / 满意 / 就
+19. 死机 / 打算 / 。 / 电脑 / 一台 / 换 / 这台 / 我 / ， / 新 / 的 / 动不动 / 就
+20. 年轻人 / 很难 / 成就 / 。 / 的 / 现在 / 取得 / 就 / 说 / 动不动 / 要 / ， / 这样 / 辞职
+21. 不 / 气来 / 。 / 批评 / ， / 反而 / 你 / 他 / ， / 听 / 不但 / 生起 / 他
+22. 闷热 / 雨停 / 天气 / ， / 反而 / 。 / 更 / 了 / 了
+23. 了 / 。 / 累 / ， / 更 / 后 / 精神 / 运动 / 有 / 反而 / 不 / 他 / 觉得 / 不但
+24. 失败 / 他 / 反而 / 。 / 没有 / 灰心 / ， / 因为 / 努力 / 了 / 而 / 更加
+25. 打算 / 今天 / 偏偏 / 大雨 / 出去玩 / 我们 / 了 / 下起 / ， / 。
+26. ， / 工作 / 继续 / 劝 / 要 / 大家 / 他 / 偏偏 / 他 / 。 / 休息 / 都
+27. 着急 / 偏偏 / 。 / 越慢 / 越是 / ， / 电脑
+28. 该来 / 来 / 偏偏 / 不该 / 没来 / ， / 。 / 的 / 人 / 来 / 人 / 的 / 了
+29. 我 / 万万 / 邀请 / 的 / ， / 。 / 没想到 / 拒绝 / 他会 / 我
+30. 药 / 大意 / 有害 / 。 / 身体 / 这种 / 吃 / 了 / 多 / 对 / 万万不可 / ，
+31. 时候 / 。 / ， / 开车 / 喝酒 / 的 / 万万不能
+32. 根本 / 。 / 的 / 做人 / 万万不可 / 自己 / 忘记
+33. 了 / ， / 。 / 什么 / 大不了 / 从头再来 / 怕 / 失败
+34. 大不了 / 多花点 / 了 / 这个 / 问题 / 解决 / 把 / 。 / ， / 钱
+35. 我 / 就 / 不 / 去 / 去 / 你 / 不 / 大不了 / 。 / ， / 人去 / 一个
+36. 大不了 / 没什么 / 别 / ， / 紧张 / 的 / 小伤 / 这点 / 。
+37. 多亏 / 错过 / 。 / 才 / 我 / 没有 / 及时 / ， / 朋友 / 赶到 / 航班
+38. 及时 / 抢救 / 。 / 才 / 危险 / 了 / 病人 / 幸亏 / 脱离 / ，
+39. 。 / 我们 / 任务 / 了 / ， / 完成 / 的 / 这次 / 多亏 / 了 / 才 / 你 / 帮助
+40. 后果 / 不堪设想 / ， / 得 / 早 / 发现 / 不然 / 。 / 幸亏
+41. 休息 / 了 / 点伤 / 了 / 。 / 不 / 他 / 几天 / ， / 受 / 好 / 好 / ， / 就 / 严重 / 在
+42. 比较 / 这次 / 考试 / ， / 复习 / 得 / 在 / 我 / 好 / 。 / 很难 / 充分
+43. 备份 / 在 / 里面 / 的 / 里 / 照片 / 好 / 过 / 手机 / 进水 / 了 / 掉 / 了 / 都 / 。 / ，
+44. ， / 方便 / 很 / 远 / 公司 / 坐地铁 / 好 / 在 / 家离 / 很 / 。
+45. 跑 / 太快 / 险些 / 了 / 得 / 到 / 。 / 我 / 的 / 撞 / 人 / ， / 前面
+46. 他 / 险些 / 。 / 会议 / 的 / 因为 / 了 / 错过 / 堵车 / ， / 重要
+47. ， / 。 / 哭 / 这个 / 激动 / 消息 / 了 / 险些 / 出来 / 他 / 得 / 听到
+48. 掉 / 。 / 在 / 险些 / ， / 手一滑 / 地上 / 杯子
+49. ， / 日益严重 / 的 / 。 / 了 / 环境污染问题 / 关注 / 社会 / 引起
+50. 。 / 随着 / 网上 / ， / 的 / 流行 / 购物 / 网络 / 普及 / 日益
+51. 的 / 压力 / 。 / 增大 / 交通 / 日益 / 城市
+52. 老年人 / 上升 / 。 / 口 / 日益 / 的 / 比例
+53. 健康 / 了 / 身体 / 。 / 的 / 一年 / 经过 / 的 / 恢复 / 逐渐 / 他 / ， / 治疗
+54. 刚来 / 适应 / 很 / ， / 不 / 时候 / 渐渐 / 就 / 习惯 / 。 / 他 / 地 / 的 / 了
+55. 苦心 / 。 / 的 / 的 / 了 / 随着 / 父母 / ， / 明白 / 他 / 增长 / 逐渐 / 年龄
+56. ， / 。 / 孩子 / 着 / 听 / 着 / 了 / 听 / 渐渐 / 睡着
+57. 了 / 等 / ， / 白白浪费 / 。 / 了 / 一整天 / 结果 / 他 / 时间
+58. 的 / 大家 / 白白浪费 / 。 / 不能 / 努力
+59. 河水 / 流走 / 白白 / 看着 / ， / 们 / 心里 / 的 / 农民 / 。 / 很着急
+60. 帮 / ， / 好心 / 了 / 被 / 白白 / 。 / 的 / 了 / 忙 / 误会 / 他 / 真是
+61. 危险 / ， / 要 / 这种 / 大家 / 。 / 病毒 / 极其 / 小心
+62. 认真 / 态度 / 。 / 工作 / 对 / 极为 / 的 / 他
+63. 妥善 / 。 / ， / 珍贵 / 极为 / 文物 / 必须 / 这件 / 保管
+64. ， / 天气 / 在 / 极其 / 的 / 恶劣 / 里 / 的 / 极其 / 。 / 危险 / 这种 / 是 / 登山
 
 ## Bài 18. Mỗi câu sau có một lỗi sai. Tìm và sửa lại cho đúng.
 
@@ -3131,239 +3131,239 @@ D. 但是
 
 ## Bài 19. Chọn từ vựng HSK 6 thích hợp điền vào chỗ trống.
 
-**Câu 1:** ___朋友及时赶到，我才没有错过航班。
-A. 洗漱
-B. 消灭
-C. 约束
-D. 多亏
-
-**Câu 2:** 很多人参加马拉松并不是为了争夺名次，而是为了挑战自己、___压力。
-A. 赞赏
-B. 释放
-C. 创办
-D. 模拟
-
-**Câu 3:** 我们打算出去玩，偏偏今___起了大雨。
-A. 天下
-B. 数目
-C. 性能
-D. 童话
-
-**Câu 4:** 营养专家指出，人体需要蛋白质、脂肪、___等多种营养，缺少任何一种都会影响健康。
-A. 传染病
-B. 南极洲
-C. 维生素
-D. 俱乐部
-
-**Câu 5:** 赛前要进行体检，了解自己的心脏和关节状况；比赛时要量力而行，一旦出现头晕、胸闷等___，应立即停下来求助。
-A. 口号
-B. 骗子
-C. 相声
-D. 症状
-
-**Câu 6:** 近几年，马拉松运动在全国各地迅速___。
-A. 合成
-B. 摆放
-C. 科普
-D. 兴起
-
-**Câu 7:** ___：医生什么时候能看？
-A. 场馆
-B. 患者
-C. 部队
-D. 瓷器
-
-**Câu 8:** 有的人睡前刷手机，___越刷越精神，难以入睡。
-A. 用餐
-B. 结果
-C. 模拟
-D. 消防
-
-**Câu 9:** 护士：请___您的身份证和医保卡。
-A. 旋转
+**Câu 1:** 护士：请___您的身份证和医保卡。
+A. 选拔
 B. 出示
-C. 看似
-D. 保健
+C. 猜测
+D. 输送
 
-**Câu 10:** 小张：我再考虑一下，明天给您___。
-A. 认知
-B. 答复
-C. 念书
-D. 提取
+**Câu 2:** 细嚼慢咽有助于消化，晚餐过晚则会___肠胃的负担。
+A. 不许
+B. 排除
+C. 加重
+D. 赞同
 
-**Câu 11:** 赛前要进行体检，了解自己的心脏和关节状况；比赛时要量力而行，一旦出现头晕、胸闷等症状，应立即停下来___。
-A. 求助
-B. 来往
-C. 优化
-D. 改造
+**Câu 3:** 不过，医生提醒，马拉松对身体素质要求很高，没有经过系统训练的人___贸然参加。
+A. 不宜
+B. 治理
+C. 流通
+D. 演奏
 
-**Câu 12:** 养成规律的饮食习惯，比任何___品都更有效。
-A. 发炎
-B. 发动
-C. 损伤
-D. 保健
-
-**Câu 13:** 营养专家指出，人体需要蛋白质、___、维生素等多种营养，缺少任何一种都会影响健康。
-A. 气体
-B. 中央
-C. 脂肪
-D. 寒冬
-
-**Câu 14:** ___的运动能增强体质，但过度的运动则可能损害健康。
-A. 适度
-B. 好客
-C. 寂寞
-D. 初等
-
-**Câu 15:** 每逢比赛日，___巡逻的志愿者、沿途加油的市民和成千上万的参赛者，共同构成了一道亮丽的风景。
-A. 街头
-B. 等级
-C. 乐曲
-D. 起初
-
-**Câu 16:** 他没有因为失败而___，反而更加努力了。
-A. 灰心
-B. 肥沃
-C. 夸张
-D. 愤怒
-
-**Câu 17:** 这种___极其危险，大家要小心。
-A. 病毒
-B. 势力
-C. 幅度
-D. 洪水
-
-**Câu 18:** 例如，长期不吃主食的人容易出现疲劳、注意力不集中的问题；而过量摄入油腻食物，则会增加肥胖和___升高的风险。
-A. 通道
-B. 脚印
-C. 科幻
-D. 血压
-
-**Câu 19:** 经过一番___，他才懂得珍惜眼前的生活。
-A. 相声
-B. 蜜蜂
-C. 概率
-D. 风雨
-
-**Câu 20:** 幸亏发现得早，不然后果不堪___。
-A. 科普
-B. 设想
-C. 倒车
-D. 访谈
-
-**Câu 21:** 专家建议，睡前一小时应远离电子产品，保持房间安静、温度___。
-A. 适宜
-B. 野生
-C. 恶劣
-D. 微小
-
-**Câu 22:** 研究表明，成年人每天应该睡七到八个小时，长期睡眠不足会削弱___力，导致记忆力下降，甚至增加患心脏病的风险。
-A. 交谈
-B. 加重
-C. 给予
-D. 免疫
-
-**Câu 23:** 小张：采光不错，家具也比较___，就是房租有点儿贵。
-A. 薄弱
-B. 脆弱
-C. 精美
-D. 齐全
-
-**Câu 24:** 这件___极为珍贵，必须妥善保管。
-A. 元素
-B. 文物
-C. 协会
-D. 场景
-
-**Câu 25:** 例如，长期不吃主食的人容易出现___、注意力不集中的问题；而过量摄入油腻食物，则会增加肥胖和血压升高的风险。
-A. 勤劳
-B. 潮湿
-C. 中等
-D. 疲劳
-
-**Câu 26:** 患者：我已经发烧三天了，还咳嗽，___也很痛。
-A. 老鼠
-B. 家属
-C. 嗓子
-D. 暴力
-
-**Câu 27:** 然而，在快___的生活中，熬夜已成为许多年轻人的常态。
-A. 节奏
-B. 气质
-C. 力度
-D. 国王
-
-**Câu 28:** 不过，医生提醒，马拉松对身体素质要求很高，没有经过系统训练的人___贸然参加。
-A. 洗漱
-B. 跟随
-C. 保修
-D. 不宜
-
-**Câu 29:** 很多人认为只要少吃肉、多吃蔬菜就是健康饮食，其实这种想法有些___。
-A. 精致
-B. 新兴
-C. 片面
-D. 被动
-
-**Câu 30:** 研究表明，成年人每天应该睡七到八个小时，长期睡眠不足会削弱免疫力，导致记忆力下降，甚至增加患___病的风险。
-A. 百货
-B. 草原
-C. 材质
-D. 心脏
-
-**Câu 31:** 细嚼慢咽有助于消化，晚餐过晚则会___肠胃的负担。
-A. 加重
-B. 当选
-C. 成交
-D. 转动
-
-**Câu 32:** 营养专家指出，人体需要___、脂肪、维生素等多种营养，缺少任何一种都会影响健康。
-A. 多媒体
-B. 新媒体
-C. 老太太
+**Câu 4:** 营养专家指出，人体需要___、脂肪、维生素等多种营养，缺少任何一种都会影响健康。
+A. 劳动力
+B. 南美洲
+C. 机动车
 D. 蛋白质
 
-**Câu 33:** 在这种极其___的天气里，登山是极其危险的。
-A. 远程
-B. 透明
-C. 脆弱
+**Câu 5:** 专家建议，睡前一小时应远离电子产品，保持房间安静、温度___。
+A. 晴朗
+B. 适宜
+C. 繁忙
+D. 坚硬
+
+**Câu 6:** 这件___极为珍贵，必须妥善保管。
+A. 文物
+B. 花生
+C. 职务
+D. 百货
+
+**Câu 7:** 这种___极其危险，大家要小心。
+A. 启事
+B. 习俗
+C. 病毒
+D. 中央
+
+**Câu 8:** 研究表明，成年人每天应该睡七到八个小时，长期睡眠不足会削弱___力，导致记忆力下降，甚至增加患心脏病的风险。
+A. 承诺
+B. 流入
+C. 简化
+D. 免疫
+
+**Câu 9:** 很多人参加马拉松并不是为了___名次，而是为了挑战自己、释放压力。
+A. 吵架
+B. 争夺
+C. 自助
+D. 足以
+
+**Câu 10:** 然而，在快___的生活中，熬夜已成为许多年轻人的常态。
+A. 狮子
+B. 地形
+C. 节奏
+D. 焦点
+
+**Câu 11:** 他没有因为失败而___，反而更加努力了。
+A. 悲伤
+B. 顽强
+C. 新兴
+D. 灰心
+
+**Câu 12:** 近几年，马拉松运动在全国各地迅速___。
+A. 兴起
+B. 联网
+C. 链接
+D. 会见
+
+**Câu 13:** 很多人参加马拉松并不是为了争夺名次，而是为了挑战自己、___压力。
+A. 后退
+B. 释放
+C. 示范
+D. 截至
+
+**Câu 14:** 他等了一整天，___白白浪费了时间。
+A. 维护
+B. 限于
+C. 结果
+D. 争吵
+
+**Câu 15:** 例如，长期不吃主食的人容易出现___、注意力不集中的问题；而过量摄入油腻食物，则会增加肥胖和血压升高的风险。
+A. 快捷
+B. 悲伤
+C. 美观
+D. 疲劳
+
+**Câu 16:** 营养专家指出，人体需要蛋白质、___、维生素等多种营养，缺少任何一种都会影响健康。
+A. 脂肪
+B. 款式
+C. 力度
+D. 个体
+
+**Câu 17:** 在这种极其___的天气里，登山是极其危险的。
+A. 薄弱
+B. 悲伤
+C. 国产
 D. 恶劣
 
-**Câu 34:** 很多人参加马拉松并不是为了___名次，而是为了挑战自己、释放压力。
-A. 消防
-B. 编写
-C. 观光
-D. 争夺
+**Câu 18:** 养成规律的饮食习惯，比任何___品都更有效。
+A. 保健
+B. 耽误
+C. 拜访
+D. 摆脱
 
-**Câu 35:** 例如，长期不吃主食的人容易出现疲劳、注意力不集中的问题；而过量摄入油腻食物，则会增加___和血压升高的风险。
-A. 肥胖
-B. 必修
-C. 法定
-D. 新颖
+**Câu 19:** ___朋友及时赶到，我才没有错过航班。
+A. 相应
+B. 多亏
+C. 出力
+D. 犹如
 
-**Câu 36:** 不过，医生提醒，马拉松对身体___要求很高，没有经过系统训练的人不宜贸然参加。
-A. 金牌
-B. 背心
-C. 占比
-D. 素质
+**Câu 20:** 良好的睡眠不仅能让人精神饱满，还能帮助情绪保持稳定，减轻___。
+A. 适度
+B. 清洁
+C. 焦虑
+D. 难免
 
-**Câu 37:** 患者：您好，我想挂一个___的号。
-A. 战争
-B. 内科
-C. 核心
-D. 周期
+**Câu 21:** 赛前要进行体检，了解自己的___和关节状况；比赛时要量力而行，一旦出现头晕、胸闷等症状，应立即停下来求助。
+A. 氧气
+B. 心脏
+C. 后人
+D. 凌晨
 
-**Câu 38:** 良好的睡眠不仅能让人精神饱满，还能帮助情绪保持稳定，减轻___。
-A. 焦虑
-B. 晴朗
-C. 动听
-D. 黑暗
+**Câu 22:** 赛前要进行体检，了解自己的心脏和关节状况；比赛时要量力而行，一旦出现头晕、胸闷等症状，应立即停下来___。
+A. 观赏
+B. 康复
+C. 对立
+D. 求助
+
+**Câu 23:** 不过，医生提醒，马拉松对身体___要求很高，没有经过系统训练的人不宜贸然参加。
+A. 素质
+B. 青春
+C. 奶粉
+D. 天下
+
+**Câu 24:** 我们打算出去玩，偏偏今___起了大雨。
+A. 厂商
+B. 新款
+C. 天下
+D. 气质
+
+**Câu 25:** 幸亏发现得早，不然后果不堪___。
+A. 访谈
+B. 忽略
+C. 设想
+D. 启动
+
+**Câu 26:** ___：医生什么时候能看？
+A. 终身
+B. 患者
+C. 木材
+D. 声调
+
+**Câu 27:** 患者：我已经发烧三天了，还咳嗽，___也很痛。
+A. 嗓子
+B. 上级
+C. 医药
+D. 梅花
+
+**Câu 28:** 小张：我再考虑一下，明天给您___。
+A. 排放
+B. 访谈
+C. 跟踪
+D. 答复
+
+**Câu 29:** 营养专家指出，人体需要蛋白质、脂肪、___等多种营养，缺少任何一种都会影响健康。
+A. 老太太
+B. 小偷儿
+C. 维生素
+D. 摄像头
+
+**Câu 30:** 患者：您好，我想挂一个___的号。
+A. 隐私
+B. 实话
+C. 乐器
+D. 内科
+
+**Câu 31:** 小张：采光不错，家具也比较___，就是房租有点儿贵。
+A. 齐全
+B. 适宜
+C. 清淡
+D. 一流
+
+**Câu 32:** 经过一番___，他才懂得珍惜眼前的生活。
+A. 民歌
+B. 风雨
+C. 金子
+D. 版本
+
+**Câu 33:** ___的运动能增强体质，但过度的运动则可能损害健康。
+A. 遥远
+B. 枯燥
+C. 书面
+D. 适度
+
+**Câu 34:** 赛前要进行体检，了解自己的心脏和关节状况；比赛时要量力而行，一旦出现头晕、胸闷等___，应立即停下来求助。
+A. 症状
+B. 铜牌
+C. 幅度
+D. 土壤
+
+**Câu 35:** 每逢比赛日，___巡逻的志愿者、沿途加油的市民和成千上万的参赛者，共同构成了一道亮丽的风景。
+A. 模型
+B. 街头
+C. 轨道
+D. 终身
+
+**Câu 36:** 很多人认为只要少吃肉、多吃蔬菜就是健康饮食，其实这种想法有些___。
+A. 巧妙
+B. 炎热
+C. 片面
+D. 贫困
+
+**Câu 37:** 例如，长期不吃主食的人容易出现疲劳、注意力不集中的问题；而过量摄入油腻食物，则会增加肥胖和___升高的风险。
+A. 血压
+B. 案例
+C. 外科
+D. 心目
+
+**Câu 38:** 例如，长期不吃主食的人容易出现疲劳、注意力不集中的问题；而过量摄入油腻食物，则会增加___和血压升高的风险。
+A. 精致
+B. 肥胖
+C. 抽象
+D. 悲观
 
 **Câu 39:** 这件文物极为珍贵，必须妥善___。
-A. 发育
-B. 保管
-C. 分工
-D. 收购
+A. 听取
+B. 投票
+C. 落地
+D. 保管
 
 ## Bài 20. Ôn ngữ pháp HSK 5 và HSK 1 – HSK 4: chọn đáp án đúng.
 
@@ -3607,38 +3607,38 @@ Ví dụ: 他很努力，所以成绩很好。→ 他很努力，因此成绩很
 
 ## Bài 24. Chọn từ trong khung điền vào chỗ trống (mỗi từ dùng một lần, có từ thừa).
 
-**Khung từ:** 多亏  ·  动不动  ·  反而  ·  险些  ·  至少  ·  番  ·  极为  ·  着呢  ·  万万  ·  大不了
+**Khung từ:** 着呢  ·  番  ·  动不动  ·  白白  ·  反而  ·  逐渐  ·  过于  ·  幸亏  ·  万万  ·  大不了
 
-1. 医生耐心地说了一__话，病人的情绪好多了。
-2. 他昨天骑车时不小心，__摔倒。
-3. 他的脾气大__，你说话小心点儿。
-4. 现在的年轻人__就说要辞职，这样很难取得成就。
-5. 吃了药以后，他的病不但没有好，__更重了。
-6. __朋友及时赶到，我才没有错过航班。
+1. __抢救及时，病人才脱离了危险。
+2. 经过几__努力，他终于通过了考试。
+3. 运动后他不但不觉得累，__更有精神了。
+4. 小孩子__就哭，让妈妈很头疼。
+5. 他的好心被误会了，真是__帮了忙。
+6. 不要__担心，事情会好起来的。
 7. 这次考试没过也没关系，__明年再考一次。
-8. 做人__不可忘记自己的根本。
+8. 随着年龄的增长，他__明白了父母的苦心。
 
-**Khung từ:** 大不了  ·  险些  ·  偏偏  ·  起码  ·  反而  ·  动不动  ·  过于  ·  渐渐  ·  番  ·  好在
+**Khung từ:** 偏偏  ·  过于  ·  番  ·  逐渐  ·  万万  ·  大不了  ·  起码  ·  险些  ·  多亏  ·  白白
 
-1. 不要__担心，事情会好起来的。
-2. __多花点钱，把这个问题解决了。
-3. 太阳下山了，天色__暗了下来。
-4. 跑得太快，我__撞到了前面的人。
-5. 小孩子每天__要睡九个小时。
-6. 他脾气不好，__就发火。
-7. 经过几__努力，他终于通过了考试。
-8. 手机掉进水里了，__里面的照片都备份过了。
+1. __多花点钱，把这个问题解决了。
+2. 我__没想到，他会拒绝我的邀请。
+3. 经过一__风雨，他才懂得珍惜眼前的生活。
+4. 他对孩子的要求__严格了。
+5. 这次__了你的帮助，我们才完成了任务。
+6. 听到这个消息，他激动得__哭了出来。
+7. 他不让我去，我__要去。
+8. 这是对学生最__的要求。
 
-**Khung từ:** 反而  ·  险些  ·  过于  ·  番  ·  动不动  ·  逐渐  ·  起码  ·  万万  ·  白白  ·  好在
+**Khung từ:** 番  ·  万万  ·  日益  ·  反而  ·  着呢  ·  险些  ·  至少  ·  白白  ·  动不动  ·  渐渐
 
-1. 家离公司很远，__坐地铁很方便。
-2. 他__相信自己的判断，结果犯了大错。
-3. 我__没想到，他会拒绝我的邀请。
-4. 他没有因为失败而灰心，__更加努力了。
-5. 因为一时的粗心，他__丢掉了一次好机会。
-6. 他脾气不好，__就发火。
-7. 经过一__风雨，他才懂得珍惜眼前的生活。
-8. 小孩子每天__要睡九个小时。
+1. 城市的交通压力__增大。
+2. 这件事关系重大，你__不能告诉别人。
+3. 经过几__努力，他终于通过了考试。
+4. 这种西瓜可甜__，你尝尝。
+5. 刚来的时候他很不习惯，__地就适应了。
+6. 看着__流走的河水，农民们心里很着急。
+7. 他__就请假，老板很不满意。
+8. 吃了药以后，他的病不但没有好，__更重了。
 
 ## Bài 25. Nối vế câu ở cột trái với vế phù hợp ở cột phải.
 
@@ -3646,40 +3646,40 @@ Ví dụ: 他很努力，所以成绩很好。→ 他很努力，因此成绩很
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 小孩子动不动就哭， | A. 让妈妈很头疼。 |
-| 2. 他的好心被误会了， | B. 结果犯了大错。 |
-| 3. 这点小伤没什么大不了的， | C. 我偏偏要去。 |
-| 4. 这次多亏了你的帮助， | D. 真是白白帮了忙。 |
-| 5. 他过于相信自己的判断， | E. 他逐渐明白了父母的苦心。 |
-| 6. 经过一番风雨， | F. 他才懂得珍惜眼前的生活。 |
-| 7. 随着年龄的增长， | G. 我们才完成了任务。 |
-| 8. 他不让我去， | H. 别紧张。 |
+| 1. 经过一番风雨， | A. 至少有三千人参加。 |
+| 2. 他的汉语好着呢， | B. 需要大家共同努力。 |
+| 3. 他动不动就请假， | C. 老板很不满意。 |
+| 4. 运动后他不但不觉得累， | D. 事情会好起来的。 |
+| 5. 今天的会议， | E. 反而更有精神了。 |
+| 6. 不要过于担心， | F. 引起了社会的关注。 |
+| 7. 这次任务极其艰巨， | G. 他才懂得珍惜眼前的生活。 |
+| 8. 环境污染问题日益严重， | H. 你别担心。 |
 
 **Nhóm 2**
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 太阳下山了， | A. 好在坐地铁很方便。 |
-| 2. 这种西瓜可甜着呢， | B. 天色渐渐暗了下来。 |
-| 3. 多亏朋友及时赶到， | C. 反而更加努力了。 |
-| 4. 因为堵车， | D. 他偏偏要继续工作。 |
-| 5. 现在的年轻人动不动就说要辞职， | E. 我才没有错过航班。 |
-| 6. 大家都劝他休息， | F. 这样很难取得成就。 |
-| 7. 他没有因为失败而灰心， | G. 你尝尝。 |
-| 8. 家离公司很远， | H. 他险些错过了重要的会议。 |
+| 1. 随着网络的普及， | A. 事情会好起来的。 |
+| 2. 他等了一整天， | B. 我险些撞到了前面的人。 |
+| 3. 太阳下山了， | C. 他才懂得珍惜眼前的生活。 |
+| 4. 这件事关系重大， | D. 你万万不能告诉别人。 |
+| 5. 你不去就不去， | E. 大不了我一个人去。 |
+| 6. 不要过于担心， | F. 天色渐渐暗了下来。 |
+| 7. 跑得太快， | G. 网上购物日益流行。 |
+| 8. 经过一番风雨， | H. 结果白白浪费了时间。 |
 
 **Nhóm 3**
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 他听了我的话， | A. 结果白白浪费了时间。 |
-| 2. 他等了一整天， | B. 登山是极其危险的。 |
-| 3. 我万万没想到， | C. 反而更有精神了。 |
-| 4. 这种西瓜可甜着呢， | D. 你尝尝。 |
-| 5. 在这种极其恶劣的天气里， | E. 沉思了一番才点点头。 |
-| 6. 因为堵车， | F. 孩子渐渐睡着了。 |
-| 7. 听着听着， | G. 他险些错过了重要的会议。 |
-| 8. 运动后他不但不觉得累， | H. 他会拒绝我的邀请。 |
+| 1. 吃得过于油腻， | A. 必须妥善保管。 |
+| 2. 看着白白流走的河水， | B. 不然后果不堪设想。 |
+| 3. 幸亏发现得早， | C. 不该来的人偏偏来了。 |
+| 4. 太阳下山了， | D. 天色渐渐暗了下来。 |
+| 5. 这件文物极为珍贵， | E. 农民们心里很着急。 |
+| 6. 他动不动就请假， | F. 老板很不满意。 |
+| 7. 我万万没想到， | G. 他会拒绝我的邀请。 |
+| 8. 该来的人没来， | H. 对身体不好。 |
 
 ## Bài 26. Đọc bảng "四种运动对比" rồi trả lời câu hỏi.
 
@@ -3723,21 +3723,21 @@ Ví dụ: 他很努力，所以成绩很好。→ 他很努力，因此成绩很
 |---|---|
 | 1. 你哪里不舒服？ | A. 不太好，总是睡不着。 |
 | 2. 医生，我需要住院吗？ | B. 味道很不错，价格也实惠。 |
-| 3. 你经常锻炼吗？ | C. 医生建议我少吃油腻的东西。 |
-| 4. 你吃饭为什么这么清淡？ | D. 不用，开点药回家休息几天就好。 |
-| 5. 你最近睡得怎么样？ | E. 我一直咳嗽，还有点发烧。 |
-| 6. 这家餐厅的菜怎么样？ | F. 是的，每天早晨慢跑半小时。 |
+| 3. 你经常锻炼吗？ | C. 是的，每天早晨慢跑半小时。 |
+| 4. 你吃饭为什么这么清淡？ | D. 我一直咳嗽，还有点发烧。 |
+| 5. 你最近睡得怎么样？ | E. 不用，开点药回家休息几天就好。 |
+| 6. 这家餐厅的菜怎么样？ | F. 医生建议我少吃油腻的东西。 |
 
 **Bảng 2**
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 你喜欢什么运动？ | A. 差不多完工了，下周就能搬进去。 |
+| 1. 你喜欢什么运动？ | A. 是啊，今天一点精神也没有。 |
 | 2. 你的体检结果怎么样？ | B. 拿了一块金牌。 |
 | 3. 你为什么不吃零食？ | C. 我喜欢游泳，因为可以锻炼全身。 |
-| 4. 你昨晚熬夜了吗？ | D. 是啊，今天一点精神也没有。 |
+| 4. 你昨晚熬夜了吗？ | D. 血压有点高，需要注意饮食。 |
 | 5. 你家的装修怎么样了？ | E. 我在减肥，要控制热量。 |
-| 6. 他运动会拿了什么奖？ | F. 血压有点高，需要注意饮食。 |
+| 6. 他运动会拿了什么奖？ | F. 差不多完工了，下周就能搬进去。 |
 
 ## Bài 29. Đọc bài sau và làm bài tập. Bài đọc 1：健康饮食的误区
 
@@ -3947,84 +3947,84 @@ Ví dụ: 他很努力，所以成绩很好。→ 他很努力，因此成绩很
 
 ## Bài 35. Dịch các câu sau sang tiếng Việt. (80 câu)
 
-1. 这种西瓜可甜着呢，你尝尝。
-2. 老年人口的比例日益上升。
-3. 经过一番风雨，他才懂得珍惜眼前的生活。
-4. 他的好心被误会了，真是白白帮了忙。
-5. 这件文物极为珍贵，必须妥善保管。
-6. 这次考试很难，好在我复习得比较充分。
-7. 他的汉语好着呢，你别担心。
-8. 经过一年的治疗，他的身体逐渐恢复了健康。
-9. 这件事关系重大，你万万不能告诉别人。
-10. 雨停了，天气反而更闷热了。
-11. 他受了点伤，好在不严重，休息几天就好了。
-12. 随着年龄的增长，他逐渐明白了父母的苦心。
-13. 我万万没想到，他会拒绝我的邀请。
-14. 家离公司很远，好在坐地铁很方便。
-15. 该来的人没来，不该来的人偏偏来了。
-16. 他没有因为失败而灰心，反而更加努力了。
-17. 大家的努力不能白白浪费。
-18. 运动后他不但不觉得累，反而更有精神了。
-19. 他脾气不好，动不动就发火。
-20. 这种药吃多了对身体有害，万万不可大意。
-21. 这是对学生最起码的要求。
-22. 越是着急，电脑偏偏越慢。
-23. 你不去就不去，大不了我一个人去。
-24. 路上堵车了，好在我们提前出发了，没有迟到。
-25. 城市的交通压力日益增大。
-26. 这次多亏了你的帮助，我们才完成了任务。
-27. 在这种极其恶劣的天气里，登山是极其危险的。
-28. 现在的年轻人动不动就说要辞职，这样很难取得成就。
-29. 吃了药以后，他的病不但没有好，反而更重了。
-30. 他对工作的态度极为认真。
-31. 环境污染问题日益严重，引起了社会的关注。
-32. 这次任务极其艰巨，需要大家共同努力。
-33. 我们打算出去玩，偏偏今天下起了大雨。
-34. 大家都劝他休息，他偏偏要继续工作。
-35. 他过于相信自己的判断，结果犯了大错。
-36. 他的脾气大着呢，你说话小心点儿。
-37. 刚来的时候他很不习惯，渐渐地就适应了。
-38. 看着白白流走的河水，农民们心里很着急。
-39. 因为一时的粗心，他白白丢掉了一次好机会。
-40. 失败了怕什么，大不了从头再来。
-41. 跑得太快，我险些撞到了前面的人。
-42. 这儿的冬天冷着呢，你要多带点儿衣服。
-43. 手一滑，杯子险些掉在地上。
-44. 随着网络的普及，网上购物日益流行。
-45. 这家公司的销量五年内翻了两番。
-46. 他动不动就请假，老板很不满意。
-47. 他昨天骑车时不小心，险些摔倒。
-48. 做人万万不可忘记自己的根本。
-49. 完成这项任务，至少需要三天时间。
-50. 这点小伤没什么大不了的，别紧张。
-51. 吃得过于油腻，对身体不好。
-52. 小孩子动不动就哭，让妈妈很头疼。
-53. 随着经济的发展，人们的生活水平日益提高。
-54. 听到这个消息，他激动得险些哭了出来。
-55. 幸亏发现得早，不然后果不堪设想。
-56. 因为堵车，他险些错过了重要的会议。
-57. 开车的时候，万万不能喝酒。
-58. 幸亏抢救及时，病人才脱离了危险。
-59. 别着急，离考试还早着呢。
-60. 手机掉进水里了，好在里面的照片都备份过了。
-61. 太阳下山了，天色渐渐暗了下来。
-62. 听着听着，孩子渐渐睡着了。
-63. 这个计划过于复杂，很难在短时间内完成。
-64. 医生耐心地说了一番话，病人的情绪好多了。
-65. 不要过于担心，事情会好起来的。
-66. 多亏朋友及时赶到，我才没有错过航班。
-67. 这台电脑动不动就死机，我打算换一台新的。
-68. 这次考试没过也没关系，大不了明年再考一次。
-69. 他对孩子的要求过于严格了。
-70. 他不让我去，我偏偏要去。
-71. 你批评他，他不但不听，反而生起气来。
-72. 小孩子每天起码要睡九个小时。
-73. 他每个月的话费起码要一百块钱。
-74. 大不了多花点钱，把这个问题解决了。
-75. 幸亏我带了雨伞，不然就被淋湿了。
-76. 他等了一整天，结果白白浪费了时间。
-77. 他听了我的话，沉思了一番才点点头。
-78. 经过几番努力，他终于通过了考试。
-79. 今天的会议，至少有三千人参加。
-80. 这种病毒极其危险，大家要小心。
+1. 这次任务极其艰巨，需要大家共同努力。
+2. 随着年龄的增长，他逐渐明白了父母的苦心。
+3. 他对工作的态度极为认真。
+4. 多亏朋友及时赶到，我才没有错过航班。
+5. 你批评他，他不但不听，反而生起气来。
+6. 完成这项任务，至少需要三天时间。
+7. 他每个月的话费起码要一百块钱。
+8. 他的脾气大着呢，你说话小心点儿。
+9. 手机掉进水里了，好在里面的照片都备份过了。
+10. 这是对学生最起码的要求。
+11. 大不了多花点钱，把这个问题解决了。
+12. 幸亏我带了雨伞，不然就被淋湿了。
+13. 因为一时的粗心，他白白丢掉了一次好机会。
+14. 这个计划过于复杂，很难在短时间内完成。
+15. 失败了怕什么，大不了从头再来。
+16. 他的汉语好着呢，你别担心。
+17. 他对孩子的要求过于严格了。
+18. 他等了一整天，结果白白浪费了时间。
+19. 雨停了，天气反而更闷热了。
+20. 别着急，离考试还早着呢。
+21. 这点小伤没什么大不了的，别紧张。
+22. 吃了药以后，他的病不但没有好，反而更重了。
+23. 经过一年的治疗，他的身体逐渐恢复了健康。
+24. 该来的人没来，不该来的人偏偏来了。
+25. 这种西瓜可甜着呢，你尝尝。
+26. 刚来的时候他很不习惯，渐渐地就适应了。
+27. 这次多亏了你的帮助，我们才完成了任务。
+28. 他的好心被误会了，真是白白帮了忙。
+29. 他动不动就请假，老板很不满意。
+30. 经过一番风雨，他才懂得珍惜眼前的生活。
+31. 大家都劝他休息，他偏偏要继续工作。
+32. 因为堵车，他险些错过了重要的会议。
+33. 这件文物极为珍贵，必须妥善保管。
+34. 今天的会议，至少有三千人参加。
+35. 这台电脑动不动就死机，我打算换一台新的。
+36. 随着经济的发展，人们的生活水平日益提高。
+37. 现在的年轻人动不动就说要辞职，这样很难取得成就。
+38. 他听了我的话，沉思了一番才点点头。
+39. 他没有因为失败而灰心，反而更加努力了。
+40. 城市的交通压力日益增大。
+41. 看着白白流走的河水，农民们心里很着急。
+42. 做人万万不可忘记自己的根本。
+43. 他不让我去，我偏偏要去。
+44. 你不去就不去，大不了我一个人去。
+45. 大家的努力不能白白浪费。
+46. 小孩子每天起码要睡九个小时。
+47. 老年人口的比例日益上升。
+48. 我万万没想到，他会拒绝我的邀请。
+49. 这次考试没过也没关系，大不了明年再考一次。
+50. 跑得太快，我险些撞到了前面的人。
+51. 开车的时候，万万不能喝酒。
+52. 幸亏抢救及时，病人才脱离了危险。
+53. 他过于相信自己的判断，结果犯了大错。
+54. 越是着急，电脑偏偏越慢。
+55. 太阳下山了，天色渐渐暗了下来。
+56. 医生耐心地说了一番话，病人的情绪好多了。
+57. 家离公司很远，好在坐地铁很方便。
+58. 听着听着，孩子渐渐睡着了。
+59. 这家公司的销量五年内翻了两番。
+60. 这件事关系重大，你万万不能告诉别人。
+61. 在这种极其恶劣的天气里，登山是极其危险的。
+62. 这种药吃多了对身体有害，万万不可大意。
+63. 幸亏发现得早，不然后果不堪设想。
+64. 他受了点伤，好在不严重，休息几天就好了。
+65. 这次考试很难，好在我复习得比较充分。
+66. 这儿的冬天冷着呢，你要多带点儿衣服。
+67. 经过几番努力，他终于通过了考试。
+68. 不要过于担心，事情会好起来的。
+69. 这种病毒极其危险，大家要小心。
+70. 吃得过于油腻，对身体不好。
+71. 运动后他不但不觉得累，反而更有精神了。
+72. 路上堵车了，好在我们提前出发了，没有迟到。
+73. 手一滑，杯子险些掉在地上。
+74. 他昨天骑车时不小心，险些摔倒。
+75. 环境污染问题日益严重，引起了社会的关注。
+76. 我们打算出去玩，偏偏今天下起了大雨。
+77. 小孩子动不动就哭，让妈妈很头疼。
+78. 听到这个消息，他激动得险些哭了出来。
+79. 他脾气不好，动不动就发火。
+80. 随着网络的普及，网上购物日益流行。
 

@@ -1830,7 +1830,495 @@ B. Describe it another way, such as "the thing you use to..."
 C. Switch to Vietnamese for the rest of the answer
 D. Stop speaking until the word comes back to you
 
-## Bài 16. Điền từ theo chữ cái đầu
+## Bài 16. Kết hợp từ (phần 1)
+
+Câu 1: Many adults suffer ___ back pain.
+A. by
+B. with of
+C. from
+D. of
+
+Câu 2: The nurse will ___ your blood pressure.
+A. take
+B. hold
+C. bring
+D. catch
+
+Câu 3: My arm was in ___ for six weeks.
+A. plaster
+B. glue
+C. paste
+D. cement
+
+Câu 4: Smoking increases the risk ___ heart disease.
+A. for
+B. of
+C. at
+D. to
+
+Câu 5: The patient was rushed ___ hospital.
+A. for
+B. in to the
+C. to
+D. at
+
+Câu 6: You should ___ a doctor about that cough.
+A. result
+B. consult
+C. insult
+D. consume
+
+Câu 7: He passed ___ in the heat.
+A. off
+B. out
+C. over to
+D. away from
+
+Câu 8: He is ___ a diet to lower cholesterol.
+A. on
+B. in
+C. at
+D. under
+
+Câu 9: The medicine may have side ___.
+A. effects
+B. efforts
+C. infects
+D. affects
+
+Câu 10: She is recovering ___ flu.
+A. of
+B. off
+C. out
+D. from
+
+Câu 11: The doctor ___ him some tablets.
+A. prescribed
+B. described
+C. subscribed
+D. inscribed
+
+Câu 12: The patient is now on the ___.
+A. cure
+B. repair
+C. fix
+D. mend
+
+Câu 13: The doctor will ___ your temperature.
+A. catch
+B. hold up
+C. bring
+D. take
+
+Câu 14: Children are more susceptible ___ infection.
+A. of
+B. to
+C. for
+D. with
+
+Câu 15: The disease ___ rapidly in crowded areas.
+A. expands of
+B. sprays
+C. spreads
+D. stretches
+
+Câu 16: Regular exercise helps to keep illness at ___.
+A. beam
+B. bay
+C. base
+D. back
+
+Câu 17: She ___ her ankle while running.
+A. turned round
+B. twisted
+C. curled
+D. bent over
+
+Câu 18: He is trying to ___ smoking.
+A. give out
+B. give off
+C. give up
+D. give in
+
+Câu 19: The drug is used to relieve ___.
+A. painful
+B. ache of it
+C. hurting of
+D. pain
+
+Câu 20: She had to ___ an operation.
+A. overgo
+B. underlie
+C. undergo
+D. undertake of
+
+Câu 21: I think I have ___ a cold.
+A. taken
+B. got up
+C. held
+D. caught
+
+Câu 22: I have been feeling under the ___ all week.
+A. rain
+B. weather
+C. climate
+D. cloud
+
+Câu 23: The cut may become ___.
+A. infected
+B. infectious
+C. infection
+D. infecting
+
+Câu 24: You need to ___ plenty of rest.
+A. make
+B. win
+C. do
+D. get
+
+Câu 25: It is wise to have a check-up ___ a year.
+A. one
+B. single
+C. first
+D. once
+
+## Bài 17. Dạng từ (phần 1)
+
+Câu 1: She has made a full ___.
+A. recovering of
+B. recovered
+C. recovery
+D. recover
+
+Câu 2: The illness is highly ___.
+A. infectiously
+B. infection
+C. infectious
+D. infect
+
+Câu 3: Walking has ___ benefits.
+A. therapeutic
+B. therapeutically
+C. therapy
+D. therapist
+
+Câu 4: Early ___ saves lives.
+A. diagnostic
+B. diagnosis
+C. diagnose
+D. diagnosed
+
+Câu 5: The clinic offers ___ advice.
+A. nutritional
+B. nutrient
+C. nutrition of
+D. nutritionally
+
+Câu 6: Smoking is ___ to health.
+A. deteriorate
+B. detrimental
+C. detriment
+D. detrimentally
+
+Câu 7: We need a ___ approach, not only cures.
+A. preventable of
+B. prevent
+C. prevention
+D. preventive
+
+Câu 8: The vaccine gives ___ against measles.
+A. immunological of
+B. immunity
+C. immune
+D. immunise
+
+Câu 9: The clinic offers free ___.
+A. consult
+B. consultations
+C. consultative
+D. consulting of
+
+Câu 10: Lack of sleep affects ___ health.
+A. mental
+B. mentally
+C. mind
+D. mentality
+
+Câu 11: Breathing became ___.
+A. difficulty
+B. difficultly
+C. difficult
+D. difficulties
+
+Câu 12: The ___ took three hours.
+A. surgical
+B. surgeon
+C. surgery
+D. surgically
+
+Câu 13: The area lacks ___ facilities.
+A. medically
+B. medicate
+C. medicine
+D. medical
+
+Câu 14: Many of these deaths are ___.
+A. prevention
+B. prevent
+C. preventably
+D. preventable
+
+Câu 15: Obesity raises the ___ of diabetes.
+A. liken
+B. likelihood
+C. likely
+D. likewise
+
+Câu 16: The nurse was very ___ to the patient.
+A. attend
+B. attention
+C. attentive
+D. attentively
+
+Câu 17: His condition began to ___.
+A. deteriorate
+B. deterioration
+C. deteriorated
+D. deteriorating
+
+Câu 18: Organ ___ saves lives.
+A. donation
+B. donated
+C. donate
+D. donor of
+
+Câu 19: The pain was ___.
+A. unbearable
+B. unbearably
+C. unbear
+D. bearance
+
+Câu 20: The drug has a ___ effect.
+A. harmfully
+B. harm
+C. harmful
+D. harming of
+
+Câu 21: He is ___ ill and needs constant care.
+A. series
+B. seriousness
+C. serious
+D. seriously
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+Câu 1: Which word means testing people without symptoms to find disease early?
+A. treatment
+B. surgery
+C. rehabilitation
+D. screening
+
+Câu 2: Which word means the amount of medicine taken at one time?
+A. portion of food
+B. prescription form
+C. dosage chart
+D. dose
+
+Câu 3: Which word describes a pain that is sudden and sharp?
+A. mild
+B. acute
+C. dull
+D. chronic
+
+Câu 4: Which word means a written order for medicine?
+A. referral
+B. receipt
+C. prescription
+D. description
+
+Câu 5: Which word means a letter sending a patient to another doctor?
+A. reference for a job
+B. refund
+C. referral
+D. refusal
+
+Câu 6: Which word means extreme tiredness?
+A. fatigue
+B. fitness
+C. vigour
+D. nausea
+
+Câu 7: Which word means to make a problem worse?
+A. aggravate
+B. soothe
+C. alleviate
+D. relieve
+
+Câu 8: Which word means shame attached to a condition?
+A. symptom
+B. stamina
+C. syndrome
+D. stigma
+
+Câu 9: Which word means a patient treated without staying overnight?
+A. outpatient
+B. inpatient
+C. resident
+D. invalid
+
+Câu 10: Which word means likely to be affected by something?
+A. invulnerable
+B. resistant
+C. susceptible
+D. immune
+
+Câu 11: Which word means living for a long time?
+A. lethargy
+B. lenience
+C. longevity
+D. levity
+
+Câu 12: Which word means a person who gives blood or an organ?
+A. donor
+B. recipient
+C. dealer
+D. patient in need
+
+Câu 13: Which word means an injury to a joint without a broken bone?
+A. fracture
+B. burn
+C. cut
+D. sprain
+
+Câu 14: Which word means a drug that stops you feeling pain during surgery?
+A. antiseptic
+B. anaesthetic
+C. antidote
+D. antibiotic
+
+Câu 15: Which word means to choose not to drink or smoke?
+A. attain
+B. sustain
+C. abstain
+D. obtain
+
+Câu 16: Which word means a disease spreading across many countries at once?
+A. pandemic
+B. outbreak at a school
+C. allergy
+D. epidemic in one town
+
+Câu 17: Which word means a feeling of wanting to be sick?
+A. migraine
+B. nausea
+C. fever
+D. fatigue
+
+Câu 18: Which word means an illness that lasts a long time?
+A. chronic condition
+B. acute attack
+C. minor injury
+D. passing bug
+
+Câu 19: Which word means the number of deaths in a population?
+A. fertility
+B. longevity
+C. morbidity rate of illness only
+D. mortality
+
+Câu 20: Which word means spread by touch or close contact?
+A. contagious
+B. curable
+C. hereditary
+D. chronic
+
+Câu 21: Which word means a broken bone?
+A. fracture
+B. bruise
+C. rash
+D. sprain
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+Câu 1: Which keeps the meaning of "He sits for most of the day"?
+A. He leads a sediment life.
+B. He leads a sedentary life.
+C. He leads a strenuous life.
+D. He leads a sensitive life.
+
+Câu 2: Which keeps the meaning of "Eat and drink, but not too much"?
+A. Consume in abstinence.
+B. Consume in excess.
+C. Consume in isolation.
+D. Consume in moderation.
+
+Câu 3: Which keeps the meaning of "Stopping disease is better than treating it"?
+A. Prescription is better than cure.
+B. Prevention is better than cure.
+C. Cure is better than prevention.
+D. Prevention is worse than care.
+
+Câu 4: Which keeps the meaning of "People now live longer"?
+A. Mortality has risen.
+B. Life expense has risen.
+C. Life expectation has risen.
+D. Life expectancy has risen.
+
+Câu 5: Which keeps the meaning of "Too little sleep"?
+A. oversleeping
+B. sleep disorder cure
+C. sleep deprivation
+D. sleep depreciation
+
+Câu 6: Which keeps the meaning of "This disease runs in families"?
+A. The disorder is contagious.
+B. The disorder is infectious.
+C. The disorder is hereditary.
+D. The disorder is acute.
+
+Câu 7: Which keeps the meaning of "A growing share of people are old"?
+A. The population is aged one.
+B. The population is ageing.
+C. The age of population is raising.
+D. The population is growing younger.
+
+Câu 8: Which keeps the meaning of "Rest eased her symptoms"?
+A. Rest elevated her symptoms.
+B. Rest aggravated her symptoms.
+C. Rest alleviated her symptoms.
+D. Rest allocated her symptoms.
+
+Câu 9: Which keeps the meaning of "The disease can be cured"?
+A. The disease is chronic.
+B. The disease is durable.
+C. The disease is incurable.
+D. The disease is curable.
+
+Câu 10: Which keeps the meaning of "Everyone gets medical care"?
+A. There is unique healthcare.
+B. There is private healthcare only.
+C. There is united health insurance fee.
+D. There is universal healthcare.
+
+Câu 11: Which keeps the meaning of "help given before the doctor arrives"?
+A. first response fee
+B. first opinion
+C. first aid
+D. first course
+
+Câu 12: Which keeps the meaning of "bad for your health"?
+A. determined by health
+B. detrimental to health
+C. beneficial to health
+D. detached from health
+
+Câu 13: Which keeps the meaning of "He was badly hurt at work"?
+A. He attained a serious injury.
+B. He sustained a serious injury.
+C. He maintained a serious injury.
+D. He retained a serious injury.
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 Câu 1: A sore throat can be an early sym___.
 
@@ -1844,7 +2332,7 @@ Câu 5: A sed___ lifestyle harms the heart.
 
 Câu 6: Fresh food has high nutritional va___.
 
-Câu 7: Flexible hours may improve staff well-___.
+Câu 7: Flexible hours may improve staff well-be___.
 
 Câu 8: Asthma is a chr___ condition.
 
@@ -1874,10 +2362,176 @@ Câu 20: Many carers struggle to co___ with the workload.
 
 Câu 21: Lung disease often results fr___ smoking.
 
-Câu 22: The scheme pro___ families with free check-ups.
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
-Câu 23: A small out___ of food poisoning closed the school.
+Câu 1: The scheme pro___ families with free check-ups.
 
-Câu 24: I should h___ gone to the dentist.
+Câu 2: A small out___ of food poisoning closed the school.
 
-Câu 25: The number of patients h___ risen. (singular verb)
+Câu 3: I should h___ gone to the dentist.
+
+Câu 4: The number of patients h___ risen. (singular verb)
+
+Câu 5: Smoking is linked to lung dis___.
+
+Câu 6: He missed work through ill___.
+
+Câu 7: Insomnia is a common sleep dis___.
+
+Câu 8: Washing hands prevents inf___.
+
+Câu 9: The vir___ spread through the school.
+
+Câu 10: The epi___ filled the wards.
+
+Câu 11: Schools closed during the pan___.
+
+Câu 12: A cough is a common sym___.
+
+Câu 13: The child had a high fev___.
+
+Câu 14: Fat___ reduces concentration.
+
+Câu 15: The smell caused nau___.
+
+Câu 16: A mig___ can last all day.
+
+Câu 17: Too much salt worsens hyp___.
+
+Câu 18: Smog makes her ast___ worse.
+
+Câu 19: An early dia___ helps.
+
+Câu 20: The tre___ lasted six weeks.
+
+Câu 21: Speech the___ helped him after the stroke.
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+Câu 1: She had knee sur___.
+
+Câu 2: You need a pre___ for this drug.
+
+Câu 3: Some med___ causes sleepiness.
+
+Câu 4: An ant___ does not work on viruses.
+
+Câu 5: Vac___ protects young children.
+
+Câu 6: A yearly che___ can find problems early.
+
+Câu 7: Scr___ finds disease before symptoms.
+
+Câu 8: Reh___ followed the accident.
+
+Câu 9: The clinic gave me a ref___ to a specialist.
+
+Câu 10: He spent two nights on the wa___.
+
+Câu 11: An out___ goes home the same day.
+
+Câu 12: Pre___ costs less than cure.
+
+Câu 13: Good hyg___ stops germs.
+
+Câu 14: Stress weakens the imm___ sys___.
+
+Câu 15: A bal___ di___ includes vegetables.
+
+Câu 16: Phy___ act___ lifts mood.
+
+Câu 17: A sed___ day harms the back.
+
+Câu 18: Some ove___ adults start walking.
+
+Câu 19: Nicotine is add___.
+
+Câu 20: Patients must abs___ from alcohol.
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+Câu 1: Sle___ dep___ slows reactions.
+
+Câu 2: Mod___ is wiser than strict bans.
+
+Câu 3: Parks support our wel___.
+
+Câu 4: Clean water raised li___ exp___.
+
+Câu 5: Better care cut infant mor___.
+
+Câu 6: Music helps me relieve str___.
+
+Câu 7: Exams can cause anx___.
+
+Câu 8: Dep___ is more than sadness.
+
+Câu 9: The school offers free cou___.
+
+Câu 10: Min___ can calm the mind.
+
+Câu 11: Sti___ stops people asking for help.
+
+Câu 12: Friendship builds res___.
+
+Câu 13: Hea___ is costly to provide.
+
+Câu 14: Hea___ ins___ paid most of the bill.
+
+Câu 15: Pub___ hea___ improved with clean water.
+
+Câu 16: Each pra___ must register.
+
+Câu 17: A heart spe___ examined him.
+
+Câu 18: There is a long wai___ li___ for scans.
+
+Câu 19: Diabetes is a chr___ condition.
+
+Câu 20: Chickenpox is very con___.
+
+Câu 21: Many early cancers are cur___.
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+Câu 1: Rest can all___ the pain.
+
+Câu 2: Dust may agg___ a cough.
+
+Câu 3: Most people rec___ within a week.
+
+Câu 4: The inj___ took a month to heal.
+
+Câu 5: The nurse dressed the wou___.
+
+Câu 6: The X-ray showed a fra___.
+
+Câu 7: Her all___ is to peanuts.
+
+Câu 8: Do not exceed the do___.
+
+Câu 9: A pai___ eased the ache.
+
+Câu 10: He was given a local ana___.
+
+Câu 11: Salt raises blo___ pre___.
+
+Câu 12: Oats may lower cho___.
+
+Câu 13: Obe___ is linked to sugary drinks.
+
+Câu 14: Mal___ weakens children.
+
+Câu 15: The liver is a vital org___.
+
+Câu 16: The don___ gave a kidney.
+
+Câu 17: A par___ arrived in minutes.
+
+Câu 18: Every worker learns fir___ ai___.
+
+Câu 19: Call 115 in an eme___.
+
+Câu 20: Diet may affect lon___.
+
+Câu 21: An age___ pop___ needs more nurses.

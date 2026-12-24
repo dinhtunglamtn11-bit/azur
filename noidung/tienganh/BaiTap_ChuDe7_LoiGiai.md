@@ -630,7 +630,175 @@
 
 20. Đáp án: B – opinion. · Trọng tâm: editorial
 
-## Bài 16. Điền từ theo chữ cái đầu (phần 1)
+## Bài 16. Kết hợp từ (phần 1)
+
+1. Đáp án: D – “Crack down on”. · Trọng tâm: vocabulary – crack
+
+2. Đáp án: C – “At face value”. · Trọng tâm: vocabulary – value
+
+3. Đáp án: D – “Go on air”. · Trọng tâm: vocabulary – on
+
+4. Đáp án: D – “Accused of”. · Trọng tâm: vocabulary – of
+
+5. Đáp án: A – News “breaks” when it first becomes known. · Trọng tâm: vocabulary – broke
+
+6. Đáp án: B – “Sue for”. · Trọng tâm: vocabulary – for
+
+7. Đáp án: A – “Splashed across the front page”. · Trọng tâm: vocabulary – splashed
+
+8. Đáp án: A – “Blow out of proportion”. · Trọng tâm: vocabulary – proportion
+
+9. Đáp án: B – “Up to date with”. · Trọng tâm: vocabulary – with
+
+10. Đáp án: C – “Aimed at”. · Trọng tâm: vocabulary – at
+
+11. Đáp án: A – “In a bad light”. · Trọng tâm: vocabulary – light
+
+12. Đáp án: B – “Press conference”. · Trọng tâm: vocabulary – conference
+
+13. Đáp án: A – “Broadcast a match”. · Trọng tâm: vocabulary – broadcast
+
+14. Đáp án: A – “Everything”. · Trọng tâm: vocabulary – everything
+
+15. Đáp án: C – “Spread like wildfire”. · Trọng tâm: vocabulary – wildfire
+
+16. Đáp án: C – “In the public eye”. · Trọng tâm: vocabulary – eye
+
+17. Đáp án: D – “Make the headlines”. · Trọng tâm: vocabulary – made
+
+18. Đáp án: B – “Prime time”. · Trọng tâm: vocabulary – prime
+
+19. Đáp án: A – “Comment on”. · Trọng tâm: vocabulary – comment
+
+20. Đáp án: D – “Issue a statement”. · Trọng tâm: vocabulary – issue
+
+21. Đáp án: C – “Mixed reviews”. · Trọng tâm: vocabulary – reviews
+
+22. Đáp án: D – “Subscribe to”. · Trọng tâm: vocabulary – subscribe
+
+23. Đáp án: A – “Front-page news”. · Trọng tâm: vocabulary – news
+
+24. Đáp án: A – “Reveal a source”. · Trọng tâm: vocabulary – reveal
+
+25. Đáp án: B – “Jump to conclusions”. · Trọng tâm: vocabulary – conclusions
+
+## Bài 17. Dạng từ (phần 1)
+
+1. Đáp án: A – A participle follows “are”. · Trọng tâm: vocabulary – sensationalised
+
+2. Đáp án: C – A participle follows “are”. · Trọng tâm: vocabulary – moderated
+
+3. Đáp án: C – A participle follows “widely”. · Trọng tâm: vocabulary – publicised
+
+4. Đáp án: B – An adjective modifies “claims”. · Trọng tâm: vocabulary – alleged
+
+5. Đáp án: D – An adjective follows “more”. · Trọng tâm: vocabulary – intrusive
+
+6. Đáp án: A – A noun follows “the”. · Trọng tâm: vocabulary – circulation
+
+7. Đáp án: A – A participle follows “was”. · Trọng tâm: vocabulary – fabricated
+
+8. Đáp án: C – A noun follows “media”. · Trọng tâm: vocabulary – intrusion
+
+9. Đáp án: B – A past participle follows “been”. · Trọng tâm: vocabulary – manipulated
+
+10. Đáp án: B – A noun follows “its”. · Trọng tâm: vocabulary – credibility
+
+11. Đáp án: C – An adjective follows “very”. · Trọng tâm: vocabulary – influential
+
+12. Đáp án: D – A noun is the subject. · Trọng tâm: vocabulary – speculation
+
+13. Đáp án: B – An adjective modifies “reporting”. · Trọng tâm: vocabulary – impartial
+
+14. Đáp án: A – An adverb modifies “reported”. · Trọng tâm: vocabulary – objectively
+
+15. Đáp án: B – A noun follows “the”. · Trọng tâm: vocabulary – verification
+
+16. Đáp án: B – An adjective follows “highly”. · Trọng tâm: vocabulary – biased
+
+17. Đáp án: C – An adjective follows “was”. · Trọng tâm: vocabulary – misleading
+
+18. Đáp án: C – A noun for the field. · Trọng tâm: vocabulary – journalism
+
+19. Đáp án: D – People are “subscribers”. · Trọng tâm: vocabulary – subscribers
+
+20. Đáp án: B – An adjective modifies “journalist”. · Trọng tâm: vocabulary – investigative
+
+21. Đáp án: C – A noun follows “a”. · Trọng tâm: vocabulary – scandal
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+1. Đáp án: B – Columnist. · Trọng tâm: vocabulary – columnist
+
+2. Đáp án: C – Correspondent. · Trọng tâm: vocabulary – correspondent
+
+3. Đáp án: A – Echo chamber. · Trọng tâm: vocabulary – echo chamber
+
+4. Đáp án: B – Propaganda. · Trọng tâm: vocabulary – propaganda
+
+5. Đáp án: B – An editorial. · Trọng tâm: vocabulary – editorial
+
+6. Đáp án: A – A scoop. · Trọng tâm: vocabulary – scoop
+
+7. Đáp án: B – Anchor. · Trọng tâm: vocabulary – anchor
+
+8. Đáp án: D – Retract. · Trọng tâm: vocabulary – retract
+
+9. Đáp án: C – A tabloid. · Trọng tâm: vocabulary – tabloid
+
+10. Đáp án: D – Digital footprint. · Trọng tâm: vocabulary – digital footprint
+
+11. Đáp án: B – Allegation. · Trọng tâm: vocabulary – allegation
+
+12. Đáp án: B – A press release. · Trọng tâm: vocabulary – press release
+
+13. Đáp án: D – Paparazzi. · Trọng tâm: vocabulary – paparazzi
+
+14. Đáp án: D – Whistleblower. · Trọng tâm: vocabulary – whistleblower
+
+15. Đáp án: A – Product placement. · Trọng tâm: vocabulary – product placement
+
+16. Đáp án: B – Readership. · Trọng tâm: vocabulary – readership
+
+17. Đáp án: C – Impartial. · Trọng tâm: vocabulary – impartial
+
+18. Đáp án: D – Paywall. · Trọng tâm: vocabulary – paywall
+
+19. Đáp án: A – Slander is spoken. · Trọng tâm: vocabulary – slander
+
+20. Đáp án: D – Clickbait. · Trọng tâm: vocabulary – clickbait
+
+21. Đáp án: C – Libel is written defamation. · Trọng tâm: vocabulary – libel
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+1. Đáp án: C – Hype = exaggerated publicity. · Trọng tâm: vocabulary – precise paraphrase
+
+2. Đáp án: D – Intrusion. · Trọng tâm: vocabulary – precise paraphrase
+
+3. Đáp án: D – Leak. · Trọng tâm: vocabulary – precise paraphrase
+
+4. Đáp án: D – Cyberbullying. · Trọng tâm: vocabulary – precise paraphrase
+
+5. Đáp án: A – Live = in real time. · Trọng tâm: vocabulary – precise paraphrase
+
+6. Đáp án: A – Fabricate = invent. · Trọng tâm: vocabulary – precise paraphrase
+
+7. Đáp án: D – Go viral. · Trọng tâm: vocabulary – precise paraphrase
+
+8. Đáp án: B – Verify. · Trọng tâm: vocabulary – precise paraphrase
+
+9. Đáp án: C – Biased. · Trọng tâm: vocabulary – precise paraphrase
+
+10. Đáp án: A – Coverage = reporting. · Trọng tâm: vocabulary – precise paraphrase
+
+11. Đáp án: D – Ratings. · Trọng tâm: vocabulary – precise paraphrase
+
+12. Đáp án: C – Censor ≠ censure. · Trọng tâm: vocabulary – precise paraphrase
+
+13. Đáp án: C – Sway = influence. · Trọng tâm: vocabulary – precise paraphrase
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 1. Đáp án: coverage
 
@@ -672,7 +840,7 @@
 
 20. Đáp án: proportion
 
-## Bài 17. Điền từ theo chữ cái đầu (phần 2)
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
 1. Đáp án: up
 
@@ -712,4 +880,168 @@
 
 19. Đáp án: being
 
-20. Đáp án: reputation
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+1. Đáp án: reputation
+
+2. Đáp án: Mass media
+
+3. Đáp án: Print media
+
+4. Đáp án: broadcast
+
+5. Đáp án: tabloid
+
+6. Đáp án: broadsheet
+
+7. Đáp án: periodical
+
+8. Đáp án: podcast
+
+9. Đáp án: streaming service
+
+10. Đáp án: social media
+
+11. Đáp án: documentary
+
+12. Đáp án: journalist
+
+13. Đáp án: correspondent
+
+14. Đáp án: editor
+
+15. Đáp án: editorial
+
+16. Đáp án: headline
+
+17. Đáp án: article
+
+18. Đáp án: coverage
+
+19. Đáp án: scoop
+
+20. Đáp án: exclusive
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+1. Đáp án: source
+
+2. Đáp án: press release
+
+3. Đáp án: bulletin
+
+4. Đáp án: breaking news
+
+5. Đáp án: audience
+
+6. Đáp án: readership
+
+7. Đáp án: viewer
+
+8. Đáp án: subscriber
+
+9. Đáp án: influencer
+
+10. Đáp án: public opinion
+
+11. Đáp án: propaganda
+
+12. Đáp án: agenda
+
+13. Đáp án: publicity
+
+14. Đáp án: hype
+
+15. Đáp án: credibility
+
+16. Đáp án: bias
+
+17. Đáp án: impartial
+
+18. Đáp án: accurate
+
+19. Đáp án: misleading
+
+20. Đáp án: sensational
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+1. Đáp án: fabricate
+
+2. Đáp án: verify
+
+3. Đáp án: retract
+
+4. Đáp án: libel
+
+5. Đáp án: Censorship
+
+6. Đáp án: Freedom of the press
+
+7. Đáp án: intrusion
+
+8. Đáp án: Fake news
+
+9. Đáp án: clickbait
+
+10. Đáp án: go viral
+
+11. Đáp án: algorithm
+
+12. Đáp án: echo chamber
+
+13. Đáp án: engagement
+
+14. Đáp án: content creator
+
+15. Đáp án: advertising
+
+16. Đáp án: sponsorship
+
+17. Đáp án: product placement
+
+18. Đáp án: commercial
+
+19. Đáp án: Media literacy
+
+## Bài 25. Điền từ theo chữ cái đầu (phần 6)
+
+1. Đáp án: digital footprint
+
+2. Đáp án: trend
+
+3. Đáp án: newsroom
+
+4. Đáp án: anchor
+
+5. Đáp án: columnist
+
+6. Đáp án: Paparazzi
+
+7. Đáp án: whistleblower
+
+8. Đáp án: leak
+
+9. Đáp án: allegation
+
+10. Đáp án: speculation
+
+11. Đáp án: scandal
+
+12. Đáp án: circulation
+
+13. Đáp án: ratings
+
+14. Đáp án: prime time
+
+15. Đáp án: paywall
+
+16. Đáp án: hashtag
+
+17. Đáp án: moderator
+
+18. Đáp án: Cyberbullying
+
+19. Đáp án: Data privacy
+
+20. Đáp án: manipulate

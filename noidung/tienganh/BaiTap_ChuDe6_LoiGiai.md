@@ -630,7 +630,175 @@
 
 20. Đáp án: D – keep + object + alive. · Trọng tâm: keep alive
 
-## Bài 16. Điền từ theo chữ cái đầu (phần 1)
+## Bài 16. Kết hợp từ (phần 1)
+
+1. Đáp án: A – “Brought up by”. · Trọng tâm: vocabulary – by
+
+2. Đáp án: B – “Have roots in”. · Trọng tâm: vocabulary – roots
+
+3. Đáp án: C – “Take pride in”. · Trọng tâm: vocabulary – in
+
+4. Đáp án: A – “Belong” = feel part of. · Trọng tâm: vocabulary – belong
+
+5. Đáp án: D – “Promote awareness”. · Trọng tâm: vocabulary – promote
+
+6. Đáp án: C – “Hand down”. · Trọng tâm: vocabulary – down
+
+7. Đáp án: B – “Rely on”. · Trọng tâm: vocabulary – on
+
+8. Đáp án: C – “Cut off”. · Trọng tâm: vocabulary – off
+
+9. Đáp án: B – “Equal rights”. · Trọng tâm: vocabulary – rights
+
+10. Đáp án: C – “Celebrate a festival”. · Trọng tâm: vocabulary – celebrates
+
+11. Đáp án: D – “Show respect”. · Trọng tâm: vocabulary – show
+
+12. Đáp án: B – “A widening gap”. · Trọng tâm: vocabulary – widening
+
+13. Đáp án: D – “Bring together”. · Trọng tâm: vocabulary – together
+
+14. Đáp án: D – “Look down on”. · Trọng tâm: vocabulary – on
+
+15. Đáp án: B – “Bridge the gap”. · Trọng tâm: vocabulary – bridge
+
+16. Đáp án: A – “In need”. · Trọng tâm: vocabulary – need
+
+17. Đáp án: B – “Home to”. · Trọng tâm: vocabulary – to
+
+18. Đáp án: D – “Make a contribution”. · Trọng tâm: vocabulary – make
+
+19. Đáp án: D – “Conform to”. · Trọng tâm: vocabulary – to
+
+20. Đáp án: B – “Give in to”. · Trọng tâm: vocabulary – to
+
+21. Đáp án: A – “Make friends”. · Trọng tâm: vocabulary – make
+
+22. Đáp án: C – “Look after” = care for. · Trọng tâm: vocabulary – look after
+
+23. Đáp án: A – “Fit in”. · Trọng tâm: vocabulary – in
+
+24. Đáp án: C – “Strike a balance”. · Trọng tâm: vocabulary – strike
+
+25. Đáp án: C – “Die out”. · Trọng tâm: vocabulary – out
+
+## Bài 17. Dạng từ (phần 1)
+
+1. Đáp án: C – A participle follows “feel”. · Trọng tâm: vocabulary – alienated
+
+2. Đáp án: A – An adjective modifies “changes”. · Trọng tâm: vocabulary – demographic
+
+3. Đáp án: D – An adjective modifies “person”. · Trọng tâm: vocabulary – charitable
+
+4. Đáp án: C – A noun is the subject. · Trọng tâm: vocabulary – tolerance
+
+5. Đáp án: A – An adjective follows “very”. · Trọng tâm: vocabulary – superstitious
+
+6. Đáp án: B – An adjective follows “are”. · Trọng tâm: vocabulary – hospitable
+
+7. Đáp án: B – An adjective follows “very”. · Trọng tâm: vocabulary – diverse
+
+8. Đáp án: B – An adjective follows “is”. · Trọng tâm: vocabulary – customary
+
+9. Đáp án: B – An adverb modifies “populated”. · Trọng tâm: vocabulary – predominantly
+
+10. Đáp án: C – An adjective modifies “images”. · Trọng tâm: vocabulary – stereotypical
+
+11. Đáp án: D – A noun follows “the”. · Trọng tâm: vocabulary – integration
+
+12. Đáp án: A – An adverb modifies “shared”. · Trọng tâm: vocabulary – unequally
+
+13. Đáp án: A – A noun follows “the”. · Trọng tâm: vocabulary – revival
+
+14. Đáp án: A – An adjective follows “more”. · Trọng tâm: vocabulary – individualistic
+
+15. Đáp án: A – An adjective follows “be”. · Trọng tâm: vocabulary – mutual
+
+16. Đáp án: A – A noun is needed. · Trọng tâm: vocabulary – acceptance
+
+17. Đáp án: C – A verb follows “to”. · Trọng tâm: vocabulary – discriminate
+
+18. Đáp án: C – An adjective follows “very”. · Trọng tâm: vocabulary – traditional
+
+19. Đáp án: C – An adjective is needed. · Trọng tâm: vocabulary – inclusive
+
+20. Đáp án: A – An adverb modifies “treated”. · Trọng tâm: vocabulary – equally
+
+21. Đáp án: D – An adjective modifies “society”. · Trọng tâm: vocabulary – multicultural
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+1. Đáp án: B – Folklore. · Trọng tâm: vocabulary – folklore
+
+2. Đáp án: A – Assimilation loses difference. · Trọng tâm: vocabulary – assimilation
+
+3. Đáp án: A – Emigrate = leave. · Trọng tâm: vocabulary – emigrate
+
+4. Đáp án: B – Expatriate. · Trọng tâm: vocabulary – expatriate
+
+5. Đáp án: D – Elite. · Trọng tâm: vocabulary – elite
+
+6. Đáp án: B – A taboo. · Trọng tâm: vocabulary – taboo
+
+7. Đáp án: C – Heirloom. · Trọng tâm: vocabulary – heirloom
+
+8. Đáp án: C – Mainstream. · Trọng tâm: vocabulary – mainstream
+
+9. Đáp án: A – Norm. · Trọng tâm: vocabulary – norm
+
+10. Đáp án: A – “Solitude” means being alone. · Trọng tâm: vocabulary – solidarity
+
+11. Đáp án: A – Hierarchy. · Trọng tâm: vocabulary – hierarchy
+
+12. Đáp án: D – Collectivism. · Trọng tâm: vocabulary – collectivism
+
+13. Đáp án: D – Stereotype. · Trọng tâm: vocabulary – stereotype
+
+14. Đáp án: B – Discrimination is an action. · Trọng tâm: vocabulary – discrimination
+
+15. Đáp án: B – Prejudice. · Trọng tâm: vocabulary – prejudice
+
+16. Đáp án: D – Social mobility. · Trọng tâm: vocabulary – social mobility
+
+17. Đáp án: C – Etiquette. · Trọng tâm: vocabulary – etiquette
+
+18. Đáp án: D – Underprivileged. · Trọng tâm: vocabulary – underprivileged
+
+19. Đáp án: B – Segregation. · Trọng tâm: vocabulary – segregation
+
+20. Đáp án: A – Altruism. · Trọng tâm: vocabulary – altruism
+
+21. Đáp án: D – Demographics. · Trọng tâm: vocabulary – demographics
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+1. Đáp án: C – Marginalise. · Trọng tâm: vocabulary – precise paraphrase
+
+2. Đáp án: D – Close-knit. · Trọng tâm: vocabulary – precise paraphrase
+
+3. Đáp án: C – Erode = wear away. · Trọng tâm: vocabulary – precise paraphrase
+
+4. Đáp án: B – Upward mobility. · Trọng tâm: vocabulary – precise paraphrase
+
+5. Đáp án: D – Integration keeps identity. · Trọng tâm: vocabulary – newcomers integrate
+
+6. Đáp án: D – “The vast majority”. · Trọng tâm: vocabulary – precise paraphrase
+
+7. Đáp án: C – Gender equality. · Trọng tâm: vocabulary – precise paraphrase
+
+8. Đáp án: C – Revive. · Trọng tâm: vocabulary – precise paraphrase
+
+9. Đáp án: D – Generation gap. · Trọng tâm: vocabulary – precise paraphrase
+
+10. Đáp án: D – Tolerance. · Trọng tâm: vocabulary – precise paraphrase
+
+11. Đáp án: B – Peer pressure. · Trọng tâm: vocabulary – precise paraphrase
+
+12. Đáp án: A – Voluntary. · Trọng tâm: vocabulary – voluntary work
+
+13. Đáp án: B – Homogenised = uniform. · Trọng tâm: vocabulary – precise paraphrase
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 1. Đáp án: custom
 
@@ -672,7 +840,7 @@
 
 20. Đáp án: community
 
-## Bài 17. Điền từ theo chữ cái đầu (phần 2)
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
 1. Đáp án: inequality
 
@@ -713,3 +881,169 @@
 19. Đáp án: authentic
 
 20. Đáp án: cuisine
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+1. Đáp án: society
+
+2. Đáp án: community
+
+3. Đáp án: identity
+
+4. Đáp án: culture
+
+5. Đáp án: subculture
+
+6. Đáp án: minority
+
+7. Đáp án: majority
+
+8. Đáp án: citizen
+
+9. Đáp án: immigrant
+
+10. Đáp án: emigrate
+
+11. Đáp án: expatriate
+
+12. Đáp án: Neighbourliness
+
+13. Đáp án: custom
+
+14. Đáp án: tradition
+
+15. Đáp án: ritual
+
+16. Đáp án: ceremony
+
+17. Đáp án: value
+
+18. Đáp án: belief
+
+19. Đáp án: taboo
+
+20. Đáp án: superstition
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+1. Đáp án: folklore
+
+2. Đáp án: heritage
+
+3. Đáp án: norm
+
+4. Đáp án: convention
+
+5. Đáp án: generation gap
+
+6. Đáp án: Filial piety
+
+7. Đáp án: assimilate
+
+8. Đáp án: integrate
+
+9. Đáp án: adapt
+
+10. Đáp án: preserve
+
+11. Đáp án: erode
+
+12. Đáp án: revive
+
+13. Đáp án: globalise
+
+14. Đáp án: urbanise
+
+15. Đáp án: homogenise
+
+16. Đáp án: evolve
+
+17. Đáp án: Inequality
+
+18. Đáp án: poverty
+
+19. Đáp án: discrimination
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+1. Đáp án: prejudice
+
+2. Đáp án: stereotype
+
+3. Đáp án: exclusion
+
+4. Đáp án: Segregation
+
+5. Đáp án: Loneliness
+
+6. Đáp án: marginalise
+
+7. Đáp án: alienation
+
+8. Đáp án: volunteer
+
+9. Đáp án: charity
+
+10. Đáp án: solidarity
+
+11. Đáp án: cohesion
+
+12. Đáp án: Tolerance
+
+13. Đáp án: diversity
+
+14. Đáp án: inclusion
+
+15. Đáp án: civic
+
+16. Đáp án: altruism
+
+17. Đáp án: mutual
+
+18. Đáp án: Collectivism
+
+19. Đáp án: individualism
+
+20. Đáp án: hierarchy
+
+## Bài 25. Điền từ theo chữ cái đầu (phần 6)
+
+1. Đáp án: hospitality
+
+2. Đáp án: upbringing
+
+3. Đáp án: population
+
+4. Đáp án: Demographic
+
+5. Đáp án: neighbourhood
+
+6. Đáp án: ethnicity
+
+7. Đáp án: Gender equality
+
+8. Đáp án: social mobility
+
+9. Đáp án: middle class
+
+10. Đáp án: elite
+
+11. Đáp án: underprivileged
+
+12. Đáp án: welfare
+
+13. Đáp án: Homelessness
+
+14. Đáp án: crime rate
+
+15. Đáp án: Peer pressure
+
+16. Đáp án: celebrity
+
+17. Đáp án: consumerism
+
+18. Đáp án: Modernisation
+
+19. Đáp án: mainstream
+
+20. Đáp án: heirloom

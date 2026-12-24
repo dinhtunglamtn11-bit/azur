@@ -630,7 +630,175 @@
 
 20. Đáp án: C – fixed phrase. · Trọng tâm: drive / ride
 
-## Bài 16. Điền từ theo chữ cái đầu (phần 1)
+## Bài 16. Kết hợp từ (phần 1)
+
+1. Đáp án: B – “Held up” = delayed. · Trọng tâm: vocabulary – up
+
+2. Đáp án: C – “Go through customs”. · Trọng tâm: vocabulary – through
+
+3. Đáp án: D – “Within reach”. · Trọng tâm: vocabulary – reach
+
+4. Đáp án: D – “Take a trip”. · Trọng tâm: vocabulary – take
+
+5. Đáp án: B – “Set off”. · Trọng tâm: vocabulary – set
+
+6. Đáp án: D – “Due to”. · Trọng tâm: vocabulary – due
+
+7. Đáp án: B – “Look forward to”. · Trọng tâm: vocabulary – to
+
+8. Đáp án: A – “Stuck in traffic”. · Trọng tâm: vocabulary – in
+
+9. Đáp án: C – “By train”: no article. · Trọng tâm: vocabulary – by
+
+10. Đáp án: A – A diversion is an alternative route. · Trọng tâm: vocabulary – diversion
+
+11. Đáp án: C – “Book a flight”. · Trọng tâm: vocabulary – book
+
+12. Đáp án: D – “Apply for”. · Trọng tâm: vocabulary – for
+
+13. Đáp án: D – “Get off the bus”. · Trọng tâm: vocabulary – off
+
+14. Đáp án: A – “Behind schedule”. · Trọng tâm: vocabulary – behind
+
+15. Đáp án: D – “Exceed the limit”. · Trọng tâm: vocabulary – exceeding
+
+16. Đáp án: A – “Travel light” = little luggage. · Trọng tâm: vocabulary – light
+
+17. Đáp án: B – “Take in the view”. · Trọng tâm: vocabulary – take
+
+18. Đáp án: B – Uncountable. · Trọng tâm: vocabulary – luggage
+
+19. Đáp án: B – “Break down”. · Trọng tâm: vocabulary – down
+
+20. Đáp án: C – “Take off”. · Trọng tâm: vocabulary – off
+
+21. Đáp án: B – “Go on a tour”. · Trọng tâm: vocabulary – on
+
+22. Đáp án: D – “Show around”. · Trọng tâm: vocabulary – around
+
+23. Đáp án: C – “Fasten a seat belt”. · Trọng tâm: vocabulary – fasten
+
+24. Đáp án: D – “Get into a car/taxi”. · Trọng tâm: vocabulary – into
+
+25. Đáp án: C – “Worth a visit”. · Trọng tâm: vocabulary – visit
+
+## Bài 17. Dạng từ (phần 1)
+
+1. Đáp án: A – A noun is needed. · Trọng tâm: vocabulary – attraction
+
+2. Đáp án: D – An adjective modifies “sites”. · Trọng tâm: vocabulary – historic
+
+3. Đáp án: D – An adjective follows the object. · Trọng tâm: vocabulary – charming
+
+4. Đáp án: D – A past participle follows “was”. · Trọng tâm: vocabulary – overbooked
+
+5. Đáp án: B – A noun follows “the”. · Trọng tâm: vocabulary – collision
+
+6. Đáp án: A – An adjective follows “very”. · Trọng tâm: vocabulary – scenic
+
+7. Đáp án: D – An adjective follows “very”. · Trọng tâm: vocabulary – hospitable
+
+8. Đáp án: D – An adjective is needed. · Trọng tâm: vocabulary – unreliable
+
+9. Đáp án: C – A verb follows “can”. · Trọng tâm: vocabulary – accommodate
+
+10. Đáp án: B – An adjective follows “is”. · Trọng tâm: vocabulary – accessible
+
+11. Đáp án: D – “Customs officers”. · Trọng tâm: vocabulary – customs
+
+12. Đáp án: B – A noun is needed. · Trọng tâm: vocabulary – destination
+
+13. Đáp án: B – The scenery causes the feeling. · Trọng tâm: vocabulary – breathtaking
+
+14. Đáp án: C – A noun follows “the”. · Trọng tâm: vocabulary – remoteness
+
+15. Đáp án: A – A noun follows “our”. · Trọng tâm: vocabulary – departure
+
+16. Đáp án: C – A verb follows “will”. · Trọng tâm: vocabulary – connect
+
+17. Đáp án: B – A noun is needed. · Trọng tâm: vocabulary – transportation
+
+18. Đáp án: C – An adjective follows “be”. · Trọng tâm: vocabulary – disruptive
+
+19. Đáp án: C – An adverb modifies “handles”. · Trọng tâm: vocabulary – efficiently
+
+20. Đáp án: B – An adjective modifies “problems”. · Trọng tâm: vocabulary – logistical
+
+21. Đáp án: C – A noun is the object. · Trọng tâm: vocabulary – mobility
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+1. Đáp án: D – Expedition. · Trọng tâm: vocabulary – expedition
+
+2. Đáp án: D – Overtourism. · Trọng tâm: vocabulary – overtourism
+
+3. Đáp án: A – Boarding pass. · Trọng tâm: vocabulary – boarding pass
+
+4. Đáp án: C – “Isle” means island. · Trọng tâm: vocabulary – aisle
+
+5. Đáp án: A – Itinerary. · Trọng tâm: vocabulary – itinerary
+
+6. Đáp án: A – Rush hour. · Trọng tâm: vocabulary – rush hour
+
+7. Đáp án: C – Collision. · Trọng tâm: vocabulary – collision
+
+8. Đáp án: A – Stopover. · Trọng tâm: vocabulary – stopover
+
+9. Đáp án: B – Platform. · Trọng tâm: vocabulary – platform
+
+10. Đáp án: A – Wanderlust. · Trọng tâm: vocabulary – wanderlust
+
+11. Đáp án: C – Expressway. · Trọng tâm: vocabulary – expressway
+
+12. Đáp án: A – Excursion. · Trọng tâm: vocabulary – excursion
+
+13. Đáp án: C – Disembark. · Trọng tâm: vocabulary – disembark
+
+14. Đáp án: B – Freight. · Trọng tâm: vocabulary – freight
+
+15. Đáp án: D – Homestay. · Trọng tâm: vocabulary – homestay
+
+16. Đáp án: D – Overbook. · Trọng tâm: vocabulary – overbook
+
+17. Đáp án: D – Roundabout. · Trọng tâm: vocabulary – roundabout
+
+18. Đáp án: A – Fare. · Trọng tâm: vocabulary – fare
+
+19. Đáp án: A – Ecotourism. · Trọng tâm: vocabulary – ecotourism
+
+20. Đáp án: A – Visa. · Trọng tâm: vocabulary – visa
+
+21. Đáp án: A – Jet lag. · Trọng tâm: vocabulary – jet lag
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+1. Đáp án: B – Homesick. · Trọng tâm: vocabulary – precise paraphrase
+
+2. Đáp án: A – Scenic. · Trọng tâm: vocabulary – precise paraphrase
+
+3. Đáp án: C – Return = round trip. · Trọng tâm: vocabulary – precise paraphrase
+
+4. Đáp án: B – Set off. · Trọng tâm: vocabulary – precise paraphrase
+
+5. Đáp án: A – Off the beaten track. · Trọng tâm: vocabulary – precise paraphrase
+
+6. Đáp án: C – Jet lag. · Trọng tâm: vocabulary – precise paraphrase
+
+7. Đáp án: D – Freight = goods. · Trọng tâm: vocabulary – precise paraphrase
+
+8. Đáp án: C – Detour. · Trọng tâm: vocabulary – precise paraphrase
+
+9. Đáp án: C – Off-season. · Trọng tâm: vocabulary – precise paraphrase
+
+10. Đáp án: B – Accessible. · Trọng tâm: vocabulary – precise paraphrase
+
+11. Đáp án: B – Delayed. · Trọng tâm: vocabulary – precise paraphrase
+
+12. Đáp án: A – Congestion. · Trọng tâm: vocabulary – precise paraphrase
+
+13. Đáp án: B – Break down. · Trọng tâm: vocabulary – precise paraphrase
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 1. Đáp án: journey
 
@@ -672,7 +840,7 @@
 
 20. Đáp án: Pedestrians
 
-## Bài 17. Điền từ theo chữ cái đầu (phần 2)
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
 1. Đáp án: lane
 
@@ -712,4 +880,168 @@
 
 19. Đáp án: mile
 
-20. Đáp án: lift
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+1. Đáp án: lift
+
+2. Đáp án: destination
+
+3. Đáp án: itinerary
+
+4. Đáp án: excursion
+
+5. Đáp án: expedition
+
+6. Đáp án: voyage
+
+7. Đáp án: stopover
+
+8. Đáp án: layover
+
+9. Đáp án: round trip
+
+10. Đáp án: departure
+
+11. Đáp án: arrival
+
+12. Đáp án: delay
+
+13. Đáp án: Jet lag
+
+14. Đáp án: Tourism
+
+15. Đáp án: sightseeing
+
+16. Đáp án: attraction
+
+17. Đáp án: resort
+
+18. Đáp án: Accommodation
+
+19. Đáp án: homestay
+
+20. Đáp án: hostel
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+1. Đáp án: souvenir
+
+2. Đáp án: backpacker
+
+3. Đáp án: package holiday
+
+4. Đáp án: off-season
+
+5. Đáp án: peak season
+
+6. Đáp án: Ecotourism
+
+7. Đáp án: Overtourism
+
+8. Đáp án: off the beaten track
+
+9. Đáp án: vehicle
+
+10. Đáp án: railway
+
+11. Đáp án: underground
+
+12. Đáp án: tram
+
+13. Đáp án: ferry
+
+14. Đáp án: coach
+
+15. Đáp án: freight
+
+16. Đáp án: cargo
+
+17. Đáp án: container ship
+
+18. Đáp án: carriage
+
+19. Đáp án: aisle
+
+20. Đáp án: luggage
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+1. Đáp án: Traffic congestion
+
+2. Đáp án: rush hour
+
+3. Đáp án: commuter
+
+4. Đáp án: pedestrian
+
+5. Đáp án: fare
+
+6. Đáp án: toll
+
+7. Đáp án: timetable
+
+8. Đáp án: route
+
+9. Đáp án: road safety
+
+10. Đáp án: speed limit
+
+11. Đáp án: breakdown
+
+12. Đáp án: collision
+
+13. Đáp án: embark
+
+14. Đáp án: disembark
+
+15. Đáp án: board
+
+16. Đáp án: set off
+
+17. Đáp án: check in
+
+18. Đáp án: overbook
+
+19. Đáp án: get stuck
+
+## Bài 25. Điền từ theo chữ cái đầu (phần 6)
+
+1. Đáp án: scenic
+
+2. Đáp án: remote
+
+3. Đáp án: passport
+
+4. Đáp án: visa
+
+5. Đáp án: boarding pass
+
+6. Đáp án: customs
+
+7. Đáp án: immigration
+
+8. Đáp án: currency
+
+9. Đáp án: exchange rate
+
+10. Đáp án: Travel insurance
+
+11. Đáp án: guidebook
+
+12. Đáp án: landmark
+
+13. Đáp án: terminal
+
+14. Đáp án: platform
+
+15. Đáp án: expressway
+
+16. Đáp án: roundabout
+
+17. Đáp án: emissions
+
+18. Đáp án: logistics
+
+19. Đáp án: detour
+
+20. Đáp án: wanderlust

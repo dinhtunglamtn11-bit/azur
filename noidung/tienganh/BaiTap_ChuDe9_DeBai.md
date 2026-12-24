@@ -1830,7 +1830,495 @@ B. My neighbour gave a lift me to the station.
 C. My neighbour gave me a lift to the station.
 D. My neighbour made me a lift to the station.
 
-## Bài 16. Điền từ theo chữ cái đầu (phần 1)
+## Bài 16. Kết hợp từ (phần 1)
+
+Câu 1: We were held ___ at customs.
+A. off
+B. up
+C. over to
+D. on
+
+Câu 2: We had to go ___ customs before collecting our bags.
+A. out of
+B. across of
+C. through
+D. along of
+
+Câu 3: The hotel is within easy ___ of the beach.
+A. touch
+B. arrival
+C. access to
+D. reach
+
+Câu 4: We decided to ___ a trip to Sapa.
+A. have out
+B. do
+C. make up
+D. take
+
+Câu 5: Let us ___ off early to avoid the crowds.
+A. put
+B. set
+C. lay
+D. take up
+
+Câu 6: The flight was cancelled ___ to the storm.
+A. thanks of
+B. owing of
+C. because
+D. due
+
+Câu 7: We are looking forward ___ the holiday.
+A. for
+B. to
+C. on
+D. at
+
+Câu 8: The bus was stuck ___ traffic.
+A. in
+B. on
+C. at
+D. by
+
+Câu 9: We travelled ___ train to Hue.
+A. with
+B. on
+C. by
+D. in
+
+Câu 10: The road is closed, so follow the ___.
+A. diversion
+B. distraction
+C. division
+D. dimension
+
+Câu 11: You should ___ your flight early.
+A. reserve up
+B. keep
+C. book
+D. order in
+
+Câu 12: You must apply ___ a visa in advance.
+A. on
+B. at
+C. to
+D. for
+
+Câu 13: We got ___ the bus at the market.
+A. down of
+B. out from
+C. away
+D. off
+
+Câu 14: The train was running ___ schedule.
+A. behind
+B. below
+C. back of
+D. after of
+
+Câu 15: The driver was fined for ___ the speed limit.
+A. preceding
+B. succeeding
+C. proceeding
+D. exceeding
+
+Câu 16: I always travel ___.
+A. light
+B. small
+C. lightly weight
+D. thin
+
+Câu 17: We stopped to ___ in the view.
+A. bring
+B. take
+C. catch up
+D. get out
+
+Câu 18: The airline lost my ___.
+A. a luggage
+B. luggage
+C. baggages
+D. luggages
+
+Câu 19: My car broke ___ on the motorway.
+A. out
+B. down
+C. up
+D. off
+
+Câu 20: The plane took ___ on time.
+A. out
+B. away
+C. off
+D. up
+
+Câu 21: She went ___ a tour of the old quarter.
+A. to
+B. on
+C. in
+D. at
+
+Câu 22: The guide showed us ___ the citadel.
+A. across of
+B. about of
+C. along to
+D. around
+
+Câu 23: Passengers must ___ their seat belts.
+A. faster
+B. fast
+C. fasten
+D. fix up
+
+Câu 24: She got ___ the taxi and waved.
+A. on to
+B. onto
+C. in to of
+D. into
+
+Câu 25: The village is well worth a ___.
+A. to visit
+B. visiting it
+C. visit
+D. visitor
+
+## Bài 17. Dạng từ (phần 1)
+
+Câu 1: The museum is a major tourist ___.
+A. attraction
+B. attractive
+C. attract
+D. attractively
+
+Câu 2: The town has many ___ sites.
+A. history
+B. historian
+C. historically
+D. historic
+
+Câu 3: Visitors find the old town ___.
+A. charm
+B. charmed
+C. charmingly
+D. charming
+
+Câu 4: The flight was ___.
+A. overbooking
+B. overbooks
+C. overbook
+D. overbooked
+
+Câu 5: The ___ between the two lorries caused delays.
+A. collisive
+B. collision
+C. colliding of
+D. collide
+
+Câu 6: The road through the hills is very ___.
+A. scenic
+B. scenically
+C. scenery
+D. scene
+
+Câu 7: The staff were very ___.
+A. hospitality
+B. hospital
+C. hospitably
+D. hospitable
+
+Câu 8: Poor roads make delivery ___.
+A. unreliability
+B. unreliably
+C. unrely
+D. unreliable
+
+Câu 9: The hotel can ___ 300 guests.
+A. accommodated
+B. accommodating
+C. accommodate
+D. accommodation
+
+Câu 10: The city is ___ by boat.
+A. accessibility
+B. accessible
+C. accessing
+D. access
+
+Câu 11: ___ officers checked our bags.
+A. Custom
+B. Customary
+C. Customer
+D. Customs
+
+Câu 12: The island is a popular ___ for divers.
+A. destiny
+B. destination
+C. destined
+D. destinate
+
+Câu 13: The scenery was ___.
+A. breathtaken
+B. breathtaking
+C. breath-taker
+D. breathing
+
+Câu 14: The ___ of the village keeps it quiet.
+A. remote
+B. remoter
+C. remoteness
+D. remotely
+
+Câu 15: Our ___ was delayed by an hour.
+A. departure
+B. departed
+C. departing of
+D. depart
+
+Câu 16: The new line will ___ the two towns.
+A. connectivity
+B. connection
+C. connect
+D. connective
+
+Câu 17: Public ___ should be cheap.
+A. transporter
+B. transportation
+C. transportable
+D. transport's of
+
+Câu 18: Mass tourism can be ___ to local life.
+A. disruptively
+B. disrupt
+C. disruptive
+D. disruption
+
+Câu 19: The port handles goods ___.
+A. efficacy
+B. efficient
+C. efficiently
+D. efficiency
+
+Câu 20: The delay caused ___ problems.
+A. logistics of
+B. logistical
+C. logistically
+D. logistician
+
+Câu 21: The new road improves ___.
+A. mobile
+B. mobilely
+C. mobility
+D. mobilise
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+Câu 1: Which word means a long journey with a purpose such as research?
+A. errand
+B. commute
+C. excursion
+D. expedition
+
+Câu 2: Which word means too many visitors damaging a place?
+A. sightseeing
+B. ecotourism
+C. package tourism
+D. overtourism
+
+Câu 3: Which word means the card that lets you get on a plane?
+A. boarding pass
+B. passport
+C. itinerary
+D. visa
+
+Câu 4: Which word means a passage between rows of seats?
+A. isle
+B. platform
+C. aisle
+D. lane
+
+Câu 5: Which word means a planned route and list of places for a trip?
+A. itinerary
+B. timetable of a school
+C. invoice
+D. inventory
+
+Câu 6: Which word means the busiest time of day on the roads?
+A. rush hour
+B. happy hour
+C. off-season
+D. peak season
+
+Câu 7: Which word means an accident where vehicles hit each other?
+A. collusion
+B. collection
+C. collision
+D. coalition
+
+Câu 8: Which word means a short stop between two parts of a journey by air?
+A. stopover
+B. takeover
+C. turnover
+D. pullover
+
+Câu 9: Which word means the area at a station where you wait for a train?
+A. carriage
+B. platform
+C. terminal of a ship
+D. aisle
+
+Câu 10: Which word means a strong wish to travel?
+A. wanderlust
+B. homesickness
+C. wonderland
+D. jet lag
+
+Câu 11: Which word means a wide fast road with limited entry points?
+A. lane
+B. alley
+C. expressway
+D. footpath
+
+Câu 12: Which word means a short trip made for pleasure, often from a base?
+A. excursion
+B. expedition to the pole
+C. migration
+D. voyage around the world
+
+Câu 13: Which word means to get off a ship or plane?
+A. embark
+B. check in
+C. disembark
+D. board
+
+Câu 14: Which word means goods carried by ship, train or lorry?
+A. fare
+B. freight
+C. fright
+D. flight
+
+Câu 15: Which word means a place to stay in a local family's house?
+A. resort
+B. motel
+C. hostel
+D. homestay
+
+Câu 16: Which word means to sell more seats than exist?
+A. overtake
+B. overload a lorry
+C. overcharge
+D. overbook
+
+Câu 17: Which word means a circular junction where traffic goes round?
+A. cul-de-sac
+B. flyover
+C. crossroads with lights
+D. roundabout
+
+Câu 18: Which word means the money paid to travel on a bus?
+A. fare
+B. fine
+C. fair
+D. fee for school
+
+Câu 19: Which word means travel that supports nature and local people?
+A. ecotourism
+B. a cruise package
+C. sightseeing
+D. mass tourism
+
+Câu 20: Which word means official permission to enter a country?
+A. visa
+B. ticket stub
+C. voucher
+D. passport photo
+
+Câu 21: Which word means tiredness after flying across time zones?
+A. jet lag
+B. motion sickness
+C. sunstroke
+D. altitude
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+Câu 1: Which keeps the meaning of "I missed home while away"?
+A. I felt house-proud.
+B. I felt homesick.
+C. I felt travel-sick.
+D. I felt jet-lagged.
+
+Câu 2: Which keeps the meaning of "The route has beautiful views"?
+A. It is a scenic route.
+B. It is a scenery route.
+C. It is a scene route.
+D. It is a sightseeing road way.
+
+Câu 3: Which keeps the meaning of "a ticket there and back"?
+A. a one-way ticket
+B. a single ticket
+C. a return ticket
+D. a turnaround fee
+
+Câu 4: Which keeps the meaning of "Our trip began at dawn"?
+A. We set in at dawn.
+B. We set off at dawn.
+C. We set back at dawn.
+D. We set up at dawn.
+
+Câu 5: Which keeps the meaning of "far from the usual tourist places"?
+A. off the beaten track
+B. behind the times
+C. over the hill
+D. on the fast track
+
+Câu 6: Which keeps the meaning of "Flying makes me unwell for days across time zones"?
+A. I suffer badly from layover.
+B. I suffer badly from jet set.
+C. I suffer badly from jet lag.
+D. I suffer badly from delay.
+
+Câu 7: Which keeps the meaning of "Goods are increasingly moved by rail"?
+A. Rail fare is growing.
+B. Rail timetables are growing.
+C. Rail passengers are shrinking.
+D. Rail freight is growing.
+
+Câu 8: Which keeps the meaning of "We went a longer way round"?
+A. We took a stopover.
+B. We took a shortcut.
+C. We took a detour.
+D. We took a lift.
+
+Câu 9: Which keeps the meaning of "Hotels are cheaper when few people visit"?
+A. Rates drop in the peak season.
+B. Rates drop in rush hour.
+C. Rates drop in the off-season.
+D. Rates drop at check-in.
+
+Câu 10: Which keeps the meaning of "a place people can reach easily"?
+A. an acceptable destination
+B. an accessible destination
+C. an excessive destination
+D. an assessable destination
+
+Câu 11: Which keeps the meaning of "The train arrived later than planned"?
+A. The train was detoured by time.
+B. The train was delayed.
+C. The train was deleted.
+D. The train was delivered.
+
+Câu 12: Which keeps the meaning of "Roads are jammed every morning"?
+A. There is daily morning congestion.
+B. There is daily morning conversion.
+C. There is daily morning collision.
+D. There is daily morning construction.
+
+Câu 13: Which keeps the meaning of "The bus stopped working"?
+A. The bus broke up.
+B. The bus broke down.
+C. The bus broke out.
+D. The bus broke in.
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 Câu 1: The train jour___ took two hours.
 
@@ -1872,7 +2360,7 @@ Câu 19: Exhaust emis___ pollute the air.
 
 Câu 20: Pedes___ should use the pavement.
 
-## Bài 17. Điền từ theo chữ cái đầu (phần 2)
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
 Câu 1: The city added a cycle la___.
 
@@ -1912,4 +2400,168 @@ Câu 18: The storm disru___ shipping.
 
 Câu 19: The cargo bike covers the last mi___.
 
-Câu 20: Can you give me a li___ to town?
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+Câu 1: Can you give me a li___ to town?
+
+Câu 2: Da Lat is a favourite des___.
+
+Câu 3: Our iti___ includes three cities.
+
+Câu 4: The hotel offers a boat exc___.
+
+Câu 5: The exp___ reached the cave.
+
+Câu 6: The voy___ took three weeks.
+
+Câu 7: We had a sto___ in Bangkok.
+
+Câu 8: A six-hour lay___ gave us time to eat.
+
+Câu 9: A rou___ tr___ costs less.
+
+Câu 10: Check your dep___ gate.
+
+Câu 11: You can buy a SIM card on arr___.
+
+Câu 12: Fog caused a two-hour del___.
+
+Câu 13: Je___ la___ kept me awake.
+
+Câu 14: Tou___ employs many locals.
+
+Câu 15: We spent a day sig___.
+
+Câu 16: The night market is a major att___.
+
+Câu 17: The res___ has a private beach.
+
+Câu 18: Acc___ is cheap off season.
+
+Câu 19: A hom___ lets you share family meals.
+
+Câu 20: The hos___ has shared rooms.
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+Câu 1: I bought a wooden sou___.
+
+Câu 2: Each bac___ carried one bag.
+
+Câu 3: A pac___ hol___ includes flights and hotel.
+
+Câu 4: Prices fall in the off___.
+
+Câu 5: Rooms sell out in pe___ sea___.
+
+Câu 6: Eco___ can fund forest protection.
+
+Câu 7: Ove___ crowds the old town.
+
+Câu 8: The village is of___ th___ bea___ tra___.
+
+Câu 9: Every veh___ must be registered.
+
+Câu 10: The old rai___ follows the coast.
+
+Câu 11: The und___ is fastest at rush hour.
+
+Câu 12: The tr___ runs every five minutes.
+
+Câu 13: A fer___ crosses the river.
+
+Câu 14: The night coa___ is cheaper than the train.
+
+Câu 15: Most fre___ moves by sea.
+
+Câu 16: The car___ was unloaded at night.
+
+Câu 17: A con___ sh___ carries thousands of boxes.
+
+Câu 18: We sat in the last car___.
+
+Câu 19: I asked for an ais___ seat.
+
+Câu 20: My lug___ was overweight.
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+Câu 1: Tra___ con___ wastes fuel.
+
+Câu 2: Buses are packed at ru___ ho___.
+
+Câu 3: A com___ may ride two buses.
+
+Câu 4: A ped___ crossed at the lights.
+
+Câu 5: The fa___ is lower for students.
+
+Câu 6: The expressway charges a to___.
+
+Câu 7: The tim___ changes on Sundays.
+
+Câu 8: This rou___ passes the university.
+
+Câu 9: Helmets are central to ro___ saf___.
+
+Câu 10: The spe___ lim___ is 50 near schools.
+
+Câu 11: A bre___ blocked one lane.
+
+Câu 12: Fog led to a col___.
+
+Câu 13: Passengers emb___ at Gate 4.
+
+Câu 14: Please dis___ by the rear door.
+
+Câu 15: We boa___ in ten minutes.
+
+Câu 16: We se___ of___ before dawn.
+
+Câu 17: You can che___ in___ a day early.
+
+Câu 18: Airlines sometimes ove___.
+
+Câu 19: We may ge___ stu___ on the bridge.
+
+## Bài 25. Điền từ theo chữ cái đầu (phần 6)
+
+Câu 1: We took the sce___ road home.
+
+Câu 2: The school is in a rem___ valley.
+
+Câu 3: My pas___ expires next year.
+
+Câu 4: You need a vi___ to enter.
+
+Câu 5: Keep your boa___ pa___ ready.
+
+Câu 6: Declare food at cus___.
+
+Câu 7: The queue at imm___ was long.
+
+Câu 8: Change money into local cur___.
+
+Câu 9: The airport exc___ ra___ is poor.
+
+Câu 10: Tra___ ins___ covers lost bags.
+
+Câu 11: The gui___ lists cheap cafés.
+
+Câu 12: The tower is a city lan___.
+
+Câu 13: Buses stop at each ter___.
+
+Câu 14: The train leaves from pla___ two.
+
+Câu 15: The exp___ halves the journey.
+
+Câu 16: Turn right at the rou___.
+
+Câu 17: Electric buses cut emi___.
+
+Câu 18: Good log___ lowers costs.
+
+Câu 19: Roadworks forced a det___.
+
+Câu 20: Old maps gave him wan___.

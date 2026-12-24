@@ -1830,7 +1830,495 @@ B. Fans keep alive to the rivalry by songs.
 C. Fans keep the rivalry lively alive by songs.
 D. Fans keep the rivalry alive with songs.
 
-## Bài 16. Điền từ theo chữ cái đầu (phần 1)
+## Bài 16. Kết hợp từ (phần 1)
+
+Câu 1: She was brought up ___ her grandparents.
+A. by
+B. from
+C. of
+D. with to
+
+Câu 2: The festival has its ___ in farming.
+A. branches
+B. roots
+C. seeds of it
+D. stems
+
+Câu 3: They take pride ___ their dialect.
+A. for
+B. of
+C. in
+D. at
+
+Câu 4: He feels he does not ___ anywhere.
+A. belong
+B. belong to it of
+C. own
+D. possess
+
+Câu 5: Schools should ___ awareness of other cultures.
+A. provoke
+B. prolong
+C. promise
+D. promote
+
+Câu 6: The custom has been handed ___ for centuries.
+A. out
+B. off
+C. down
+D. over to of
+
+Câu 7: The charity relies ___ donations.
+A. to
+B. on
+C. of
+D. in
+
+Câu 8: The elderly are often cut ___ from society.
+A. away
+B. down
+C. off
+D. out to
+
+Câu 9: The law gives everyone equal ___.
+A. righteousness
+B. rights
+C. right of it
+D. rightness
+
+Câu 10: The village still ___ the old festival.
+A. commends
+B. praises up
+C. celebrates
+D. congratulates
+
+Câu 11: Young people should ___ respect to the elderly.
+A. tell
+B. do
+C. make
+D. show
+
+Câu 12: The gap between rich and poor is ___.
+A. wide-opening
+B. widening
+C. wider going
+D. broadly
+
+Câu 13: The festival brings people ___.
+A. along with of
+B. on
+C. with
+D. together
+
+Câu 14: We should not look down ___ manual workers.
+A. in
+B. to
+C. at
+D. on
+
+Câu 15: The project aims to ___ the gap between generations.
+A. break to
+B. bridge
+C. brick
+D. bring
+
+Câu 16: The charity helps people in ___.
+A. need
+B. needy
+C. needing
+D. want of it
+
+Câu 17: The city is home ___ many cultures.
+A. with
+B. to
+C. for
+D. of
+
+Câu 18: Migrants often ___ contributions to the economy.
+A. do
+B. give up
+C. take
+D. make
+
+Câu 19: Many young people conform ___ group pressure.
+A. with to
+B. for
+C. at
+D. to
+
+Câu 20: Many youths give in ___ peer pressure.
+A. at
+B. to
+C. for
+D. with
+
+Câu 21: The club helps newcomers ___ friends.
+A. make
+B. do
+C. take
+D. have up
+
+Câu 22: We all have a duty to ___ our parents.
+A. look for
+B. look up
+C. look after
+D. look into
+
+Câu 23: It is not easy to fit ___ to a new town.
+A. in
+B. up
+C. at
+D. on
+
+Câu 24: It is hard to ___ a balance between old and new.
+A. beat
+B. knock
+C. strike
+D. punch
+
+Câu 25: Some traditions are dying ___.
+A. down to
+B. off of
+C. out
+D. away from
+
+## Bài 17. Dạng từ (phần 1)
+
+Câu 1: Many feel ___ from their neighbours.
+A. alienating of
+B. alienation
+C. alienated
+D. alien
+
+Câu 2: The survey tracked ___ changes.
+A. demographic
+B. demographically
+C. demography
+D. democrat
+
+Câu 3: She is a ___ person who helps everyone.
+A. charity
+B. charitably
+C. chariot
+D. charitable
+
+Câu 4: ___ is vital in a mixed society.
+A. Tolerate
+B. Tolerant
+C. Tolerance
+D. Tolerable
+
+Câu 5: The family is very ___ and avoids number thirteen.
+A. superstitious
+B. superior
+C. superstitiously
+D. superstition
+
+Câu 6: People here are ___ to strangers.
+A. hospital
+B. hospitable
+C. hospitality
+D. hospitalise
+
+Câu 7: Our city is very ___.
+A. diversify
+B. diverse
+C. diversity
+D. diversely
+
+Câu 8: It is ___ to bow to elders there.
+A. customarily
+B. customary
+C. customer
+D. custom
+
+Câu 9: The town is ___ populated by farmers.
+A. predominance
+B. predominantly
+C. predominant
+D. predominate
+
+Câu 10: The advert relies on ___ images.
+A. stereotyping to
+B. stereotypically
+C. stereotypical
+D. stereotype of
+
+Câu 11: The ___ of newcomers takes time.
+A. integrated
+B. integral
+C. integrate
+D. integration
+
+Câu 12: The wealth is ___ shared.
+A. unequally
+B. unequalled
+C. unequal
+D. inequality
+
+Câu 13: The ___ of the craft surprised everyone.
+A. revival
+B. reviving of
+C. revived
+D. revive
+
+Câu 14: Society has become more ___.
+A. individualistic
+B. individual's
+C. individually
+D. individualism
+
+Câu 15: Respect should be ___.
+A. mutual
+B. mutuality
+C. mute
+D. mutually
+
+Câu 16: Workers seek ___ in a new country.
+A. acceptance
+B. accept
+C. acceptable
+D. accepting of
+
+Câu 17: The law makes it illegal to ___.
+A. discriminating of
+B. discriminatory
+C. discriminate
+D. discrimination
+
+Câu 18: The village is very ___.
+A. tradition
+B. traditionally
+C. traditional
+D. traditionalist of
+
+Câu 19: The club is open and ___.
+A. inclusion
+B. inclusively
+C. inclusive
+D. include
+
+Câu 20: They were treated ___.
+A. equally
+B. equality
+C. equalise
+D. equal
+
+Câu 21: Britain is a ___ society.
+A. multiculture
+B. multiculturalism
+C. multiculturally
+D. multicultural
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+Câu 1: Which word means stories and beliefs passed down by ordinary people?
+A. forecast
+B. folklore
+C. folklife museum
+D. footnote
+
+Câu 2: Which word means becoming so like the majority that differences vanish?
+A. assimilation
+B. segregation
+C. celebration
+D. integration
+
+Câu 3: Which word means to leave your country to settle elsewhere?
+A. emigrate
+B. immigrate to here
+C. evacuate
+D. migrate seasonally
+
+Câu 4: Which word means a person living outside their home country, often for work?
+A. refugee camp
+B. expatriate
+C. tourist
+D. patriot
+
+Câu 5: Which word means a small group with the most power or wealth?
+A. electorate
+B. minority language
+C. middle class
+D. elite
+
+Câu 6: Which word means something not done or said because it offends?
+A. trend
+B. taboo
+C. tradition
+D. tattoo
+
+Câu 7: Which word means a valued object passed down in a family?
+A. heritage site
+B. souvenir
+C. heirloom
+D. antique shop
+
+Câu 8: Which word means belonging to the ideas most people accept?
+A. marginal
+B. obscure
+C. mainstream
+D. radical
+
+Câu 9: Which word means a way of behaving accepted as standard?
+A. norm
+B. form
+C. nerve
+D. term
+
+Câu 10: Which word means unity based on shared concern?
+A. solidarity
+B. solitude
+C. solidity
+D. sincerity
+
+Câu 11: Which word means a system ranking people by status?
+A. hierarchy
+B. harmony
+C. anarchy
+D. monarchy only
+
+Câu 12: Which word means putting the group's interest before the individual's?
+A. individualism
+B. egoism
+C. capitalism
+D. collectivism
+
+Câu 13: Which word means a fixed, oversimplified idea about a group?
+A. archetype of a machine
+B. prototype
+C. standard
+D. stereotype
+
+Câu 14: Which word means unfair treatment of a group?
+A. distinction
+B. discrimination
+C. description
+D. discretion
+
+Câu 15: Which word means an opinion formed before knowing the facts?
+A. precedent
+B. prejudice
+C. preference
+D. premise
+
+Câu 16: Which word means the ability to move to a higher social class?
+A. social security
+B. social media
+C. social norm
+D. social mobility
+
+Câu 17: Which word means the unwritten rules of polite behaviour?
+A. etymology
+B. edict
+C. etiquette
+D. ethics code
+
+Câu 18: Which word means poorer and with fewer chances than others?
+A. overprivileged
+B. privileged
+C. underrated
+D. underprivileged
+
+Câu 19: Which word means keeping groups apart?
+A. integration
+B. segregation
+C. aggregation
+D. congregation
+
+Câu 20: Which word means caring for others with no gain for oneself?
+A. altruism
+B. materialism
+C. ambition
+D. egoism
+
+Câu 21: Which word means statistics about who makes up a population?
+A. diagrams
+B. democracy
+C. dynamics of crowds
+D. demographics
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+Câu 1: Which keeps the meaning of "The poorest are ignored"?
+A. The poorest are memorised.
+B. The poorest are mobilised.
+C. The poorest are marginalised.
+D. The poorest are maximised.
+
+Câu 2: Which keeps the meaning of "a community whose members know and help each other"?
+A. a close-minded community
+B. a closed-down community
+C. a nearby community
+D. a close-knit community
+
+Câu 3: Which keeps the meaning of "Old customs are slowly disappearing"?
+A. Traditions are being evoked.
+B. Traditions are being revived.
+C. Traditions are being eroded.
+D. Traditions are being preserved.
+
+Câu 4: Which keeps the meaning of "People can rise above their parents' class"?
+A. There is downward social mobility.
+B. There is upward social mobility.
+C. There is social segregation.
+D. There is social exclusion.
+
+Câu 5: Which keeps the meaning of "Newcomers join local life while keeping their own culture"?
+A. Newcomers assimilate completely.
+B. Newcomers emigrate.
+C. Newcomers segregate.
+D. Newcomers integrate.
+
+Câu 6: Which keeps the meaning of "Most people agree"?
+A. The vast minority agree.
+B. The majority of person agrees.
+C. The most of people agree.
+D. The vast majority agree.
+
+Câu 7: Which keeps the meaning of "Women and men get the same chances"?
+A. There is gender role.
+B. There is gender equity gap.
+C. There is gender equality.
+D. There is gender bias.
+
+Câu 8: Which keeps the meaning of "bring an old craft back to life"?
+A. survive a traditional craft
+B. revise a traditional craft
+C. revive a traditional craft
+D. reverse a traditional craft
+
+Câu 9: Which keeps the meaning of "Parents and children see things differently"?
+A. There is a gender gap.
+B. There is a pay gap.
+C. There is a gap year.
+D. There is a generation gap.
+
+Câu 10: Which keeps the meaning of "People accept other religions"?
+A. There is religious tradition only.
+B. There is religious prejudice.
+C. There is religious segregation.
+D. There is religious tolerance.
+
+Câu 11: Which keeps the meaning of "Friends push him to smoke"?
+A. He is under pear pressure.
+B. He is under peer pressure.
+C. He is under blood pressure.
+D. He is under parental care.
+
+Câu 12: Which keeps the meaning of "giving time without pay"?
+A. voluntary work
+B. paid labour
+C. involuntary work
+D. temporary work
+
+Câu 13: Which keeps the meaning of "Every town is starting to look the same"?
+A. Towns are becoming harmonious.
+B. Towns are becoming homogenised.
+C. Towns are becoming hierarchical.
+D. Towns are becoming diverse.
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 Câu 1: Bringing fruit to a host is a local cus___.
 
@@ -1872,7 +2360,7 @@ Câu 19: Be res___ to your elders.
 
 Câu 20: Festivals build a sense of comm___.
 
-## Bài 17. Điền từ theo chữ cái đầu (phần 2)
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
 Câu 1: Unequal access to schools deepens ineq___.
 
@@ -1913,3 +2401,169 @@ Câu 18: The government should subs___ small theatres.
 Câu 19: Tourists look for an auth___ experience.
 
 Câu 20: Local cui___ reflects the climate.
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+Câu 1: A fair soc___ protects the weak.
+
+Câu 2: The whole com___ joined the clean-up.
+
+Câu 3: Language is part of our ide___.
+
+Câu 4: Food says much about a cul___.
+
+Câu 5: Skateboarding became a sub___.
+
+Câu 6: The school supports each min___ group.
+
+Câu 7: The maj___ voted to keep the market.
+
+Câu 8: Every cit___ has a duty to obey the law.
+
+Câu 9: The imm___ opened a small bakery.
+
+Câu 10: Many young people emi___ for work.
+
+Câu 11: She is an exp___ teaching in Hue.
+
+Câu 12: Nei___ fades in tall blocks.
+
+Câu 13: It is a cus___ to bring fruit.
+
+Câu 14: The family keeps the tra___ of Tet cakes.
+
+Câu 15: The wedding rit___ begins at dawn.
+
+Câu 16: The opening cer___ was short.
+
+Câu 17: Respect is a core val___.
+
+Câu 18: It is a common bel___ that sons must lead.
+
+Câu 19: Pointing with chopsticks is a tab___.
+
+Câu 20: A broken mirror is linked to a sup___.
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+Câu 1: The tale comes from mountain fol___.
+
+Câu 2: The old town is our her___.
+
+Câu 3: Queuing is the no___ here.
+
+Câu 4: By con___, guests arrive early.
+
+Câu 5: Phones widen the gen___ ga___.
+
+Câu 6: Fil___ pie___ shapes care for parents.
+
+Câu 7: Newcomers may ass___ and lose their language.
+
+Câu 8: Clubs help newcomers int___.
+
+Câu 9: Students must ada___ to city life.
+
+Câu 10: Festivals help pre___ old songs.
+
+Câu 11: Screens may ero___ oral storytelling.
+
+Câu 12: Young designers rev___ silk weaving.
+
+Câu 13: Brands glo___ taste.
+
+Câu 14: Villages urb___ within a decade.
+
+Câu 15: Chain stores may hom___ high streets.
+
+Câu 16: Manners evo___ with each age.
+
+Câu 17: Ine___ limits children's chances.
+
+Câu 18: Some families cannot escape pov___.
+
+Câu 19: The law bans dis___ at work.
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+Câu 1: Travel can reduce pre___.
+
+Câu 2: Adverts often repeat a ste___.
+
+Câu 3: Poverty can lead to exc___.
+
+Câu 4: Seg___ kept groups apart.
+
+Câu 5: Lon___ affects many older people.
+
+Câu 6: Poor planning can mar___ the elderly.
+
+Câu 7: Migrants may feel ali___.
+
+Câu 8: I vol___ at a shelter.
+
+Câu 9: The cha___ delivers meals.
+
+Câu 10: Neighbours showed sol___ after the flood.
+
+Câu 11: Local markets support coh___.
+
+Câu 12: Tol___ lets differences coexist.
+
+Câu 13: The city's div___ shows in its food.
+
+Câu 14: Ramps support the inc___ of wheelchair users.
+
+Câu 15: Voting is a civ___ duty.
+
+Câu 16: Giving blood is an act of alt___.
+
+Câu 17: Trust needs mut___ respect.
+
+Câu 18: Col___ puts the group first.
+
+Câu 19: Urban life may encourage ind___.
+
+Câu 20: Age sets a hie___ at the table.
+
+## Bài 25. Điền từ theo chữ cái đầu (phần 6)
+
+Câu 1: The village is known for its hos___.
+
+Câu 2: Her upb___ taught her modesty.
+
+Câu 3: The pop___ is ageing.
+
+Câu 4: Dem___ shifts affect schools.
+
+Câu 5: Children play across the nei___.
+
+Câu 6: The survey asked about eth___.
+
+Câu 7: Gen___ equ___ benefits everyone.
+
+Câu 8: Education drives soc___ mob___.
+
+Câu 9: The mid___ cla___ buys more.
+
+Câu 10: A small eli___ held the land.
+
+Câu 11: The club helps und___ youths.
+
+Câu 12: The state protects child wel___.
+
+Câu 13: Hom___ has many causes.
+
+Câu 14: Lighting lowered the cri___ ra___.
+
+Câu 15: Pe___ pre___ shapes fashion.
+
+Câu 16: A cel___ opened the fair.
+
+Câu 17: Holidays now fuel con___.
+
+Câu 18: Mod___ changed village life.
+
+Câu 19: Vegetarian food is now mai___.
+
+Câu 20: The ring is a family hei___.

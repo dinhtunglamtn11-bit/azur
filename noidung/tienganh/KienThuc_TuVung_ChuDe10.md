@@ -1,19 +1,126 @@
 # Chủ đề 10: Family and Relationships
 
-## 1. Core vocabulary
+## 1. Core vocabulary (word, meaning, collocation, example, word family)
+
+### Family members and structures
+
+| Word | Nghĩa | Collocations | Example | Word family |
+|---|---|---|---|---|
+| relative (n) | họ hàng | a distant relative | A relative lent us a room. | relate (v) |
+| sibling (n) | anh chị em ruột | an older sibling | Each sibling has a household task. | – |
+| spouse (n) | vợ hoặc chồng | a supportive spouse | Her spouse works nights. | spousal (adj) |
+| offspring (n) | con cái (trang trọng) | produce offspring | Parents want their offspring to do well. | – |
+| guardian (n) | người giám hộ | a legal guardian | A guardian must sign the form. | guardianship (n) |
+| ancestor (n) | tổ tiên | honour ancestors | We light incense for each ancestor. | ancestral (adj), ancestry (n) |
+| descendant (n) | hậu duệ | a direct descendant | He is a descendant of a scholar. | descend (v) |
+| in-laws (n) | nhà chồng, nhà vợ | live with in-laws | She gets on well with her in-laws. | – |
+| only child (n) | con một | grow up as an only child | An only child may get more attention. | – |
+| single parent (n) | cha/mẹ đơn thân | a single-parent household | A single parent often juggles two roles. | – |
+| nuclear family (n) | gia đình hạt nhân | a nuclear family | A nuclear family has parents and children. | – |
+| extended family (n) | gia đình nhiều thế hệ | the extended family | The extended family gathers at Tet. | – |
+| household (n) | hộ gia đình | a single-person household | The average household is shrinking. | – |
+
+### Parenting
+
+| Word | Nghĩa | Collocations | Example | Word family |
+|---|---|---|---|---|
+| upbringing (n) | sự nuôi dạy | a strict upbringing | My upbringing taught me to save. | bring up (v) |
+| nurture (v) | nuôi dưỡng | nurture a child | Parents nurture confidence. | nurture (n), nurturing (adj) |
+| raise (v) | nuôi nấng | raise children | They raise three sons. | – |
+| adopt (v) | nhận con nuôi | adopt a child | The couple hope to adopt. | adoption (n), adoptive (adj) |
+| foster (v) | nhận nuôi tạm | foster children | They foster children for a few months. | foster (adj) |
+| discipline (v) | rèn kỷ luật | discipline a child | It is better to discipline calmly. | discipline (n) |
+| spoil (v) | làm hư vì chiều | spoil a child | Grandparents often spoil the baby. | spoilt (adj) |
+| pamper (v) | cưng chiều | pamper children | Do not pamper him too much. | – |
+| overprotective (adj) | bảo bọc quá mức | overprotective parents | Overprotective parents limit independence. | overprotect (v) |
+| authoritarian (adj) | độc đoán | an authoritarian father | An authoritarian style allows no debate. | authority (n) |
+| permissive (adj) | dễ dãi | a permissive approach | A permissive home has few rules. | permit (v) |
+| supportive (adj) | luôn ủng hộ | a supportive family | A supportive mother listens first. | support (v, n) |
+| role model (n) | tấm gương | a positive role model | Fathers can be a role model. | – |
+| chore (n) | việc nhà | household chores | My chore is washing up. | – |
+| curfew (n) | giờ giới nghiêm về nhà | set a curfew | My curfew was ten o'clock. | – |
+| pocket money (n) | tiền tiêu vặt | give pocket money | Weekly pocket money teaches budgeting. | – |
+
+### Relationships
+
+| Word | Nghĩa | Collocations | Example | Word family |
+|---|---|---|---|---|
+| bond (n) | sự gắn kết | a strong bond | Shared meals build a bond. | bond (v) |
+| rapport (n) | sự hòa hợp | build a rapport | The stepfather slowly built a rapport. | – |
+| intimacy (n) | sự thân mật | emotional intimacy | Long talks create intimacy. | intimate (adj) |
+| affection (n) | tình cảm trìu mến | show affection | Some fathers rarely show affection. | affectionate (adj) |
+| companionship (n) | sự bầu bạn | offer companionship | A pet offers companionship. | companion (n) |
+| trust (n) | lòng tin | earn trust | Honesty helps build trust. | trustworthy (adj) |
+| loyalty (n) | lòng trung thành | family loyalty | Loyalty keeps friends close. | loyal (adj) |
+| acquaintance (n) | người quen sơ | a casual acquaintance | He is an acquaintance, not a friend. | – |
+| confidant (n) | người bạn tâm giao | a trusted confidant | My sister is my closest confidant. | confide (v) |
+| get on with (v) | hòa thuận với | get on with someone | I get on with my brother now. | – |
+| fall out with (v) | cãi nhau, giận nhau | fall out with a friend | Do not fall out with him over money. | falling-out (n) |
+| make up (v) | làm hòa | kiss and make up | The sisters soon make up. | – |
+| look up to (v) | kính trọng, noi theo | look up to someone | Children look up to older siblings. | – |
+| take after (v) | giống (cha mẹ) | take after your mother | I take after my father. | – |
+| drift apart (v) | dần xa cách | friends drift apart | Old classmates often drift apart. | – |
+| confide in (v) | tâm sự với | confide in a friend | She can confide in her aunt. | confidence (n) |
+
+### Life events
+
+| Word | Nghĩa | Collocations | Example | Word family |
+|---|---|---|---|---|
+| marriage (n) | hôn nhân | a happy marriage | Their marriage lasted fifty years. | marry (v), marital (adj) |
+| engagement (n) | đính hôn | announce an engagement | The engagement was announced at Tet. | engaged (adj) |
+| wedding (n) | đám cưới | a wedding reception | The wedding took place in her village. | wed (v) |
+| divorce (n) | ly hôn | file for divorce | The divorce affected the children. | divorce (v), divorced (adj) |
+| separation (n) | ly thân, chia cách | a period of separation | Long separation strains a couple. | separate (v) |
+| childhood (n) | tuổi thơ | a happy childhood | I spent my childhood by the river. | childish (adj), childlike (adj) |
+| adolescence (n) | tuổi vị thành niên | during adolescence | Conflict often peaks in adolescence. | adolescent (n, adj) |
+| adulthood (n) | tuổi trưởng thành | reach adulthood | Cooking is useful in adulthood. | adult (n, adj) |
+| old age (n) | tuổi già | in old age | Children support parents in old age. | – |
+| birth rate (n) | tỷ lệ sinh | a falling birth rate | The birth rate has dropped in cities. | – |
+
+### Care and society
+
+| Word | Nghĩa | Collocations | Example | Word family |
+|---|---|---|---|---|
+| childcare (n) | chăm sóc trẻ | affordable childcare | Good childcare helps mothers work. | – |
+| elderly care (n) | chăm sóc người già | provide elderly care | Elderly care falls on daughters in many homes. | – |
+| dependant (n) | người phụ thuộc | a financial dependant | Each dependant reduces my tax. | depend (v), dependent (adj) |
+| breadwinner (n) | trụ cột gia đình | the sole breadwinner | He is the sole breadwinner. | – |
+| homemaker (n) | người nội trợ | a full-time homemaker | A homemaker does unpaid work. | – |
+| gender role (n) | vai trò giới | traditional gender roles | Gender role ideas are changing. | – |
+| independence (n) | sự tự lập | encourage independence | Cooking builds independence. | independent (adj) |
+| emotional support (n) | hỗ trợ tinh thần | provide emotional support | Families give emotional support in hard times. | – |
+| generation (n) | thế hệ | the younger generation | Each generation has its own habits. | generational (adj) |
+| reunion (n) | buổi đoàn tụ | a family reunion | Tet is a time of reunion. | reunite (v) |
+| filial (adj) | thuộc bổn phận làm con | filial duty | Caring for parents is a filial duty. | – |
+
+### More words for relationships
+
+| Word | Nghĩa | Collocations | Example | Word family |
+|---|---|---|---|---|
+| relationship (n) | mối quan hệ | a close relationship | We have a good relationship. | relate (v) |
+| friendship (n) | tình bạn | a lasting friendship | Their friendship began at school. | friendly (adj) |
+| partner (n) | bạn đời, bạn đồng hành | a business partner | She lives with her partner. | partnership (n) |
+| conflict (n) | xung đột | resolve a conflict | A rota can reduce conflict. | conflict (v) |
+| compromise (n) | sự thỏa hiệp | reach a compromise | We found a compromise on bedtime. | compromise (v) |
+| quarrel (n) | cãi vã | have a quarrel | A quarrel over money lasted days. | quarrel (v) |
+| reconciliation (n) | hòa giải | seek reconciliation | A letter led to reconciliation. | reconcile (v) |
+| forgiveness (n) | sự tha thứ | ask for forgiveness | Forgiveness takes time. | forgive (v), forgiving (adj) |
+| jealousy (n) | sự ghen tị | sibling jealousy | A new baby may cause jealousy. | jealous (adj) |
+| rivalry (n) | sự ganh đua | sibling rivalry | Rivalry can push children to try. | rival (n, v) |
+| favouritism (n) | sự thiên vị | show favouritism | Favouritism hurts other children. | favour (v) |
+| neglect (n) | sự bỏ bê | child neglect | The dog suffered from neglect. | neglect (v), neglectful (adj) |
+| obligation (n) | nghĩa vụ | family obligations | He sends money out of obligation. | oblige (v) |
+| resemblance (n) | sự giống nhau | a strong resemblance | There is a resemblance between the cousins. | resemble (v) |
+| temperament (n) | tính khí | a calm temperament | The twins differ in temperament. | temperamental (adj) |
+| empathy (n) | sự đồng cảm | show empathy | Empathy helps parents listen. | empathise (v) |
+| estranged (adj) | xa lạ, cắt đứt quan hệ | an estranged father | He is estranged from his brother. | estrangement (n) |
+| inseparable (adj) | không thể tách rời | become inseparable | As children they were inseparable. | – |
+
+### Also in this topic
 
 | Word / phrase | Nghĩa tiếng Việt | Use it like this |
 |---|---|---|
-| nuclear / extended family | gia đình hạt nhân / gia đình nhiều thế hệ, họ hàng | live in an extended family |
-| sibling / relative / in-laws | anh chị em ruột / họ hàng / nhà vợ, nhà chồng | get on with the in-laws |
-| upbringing | sự nuôi dạy | a strict upbringing |
-| breadwinner | trụ cột kinh tế | the main breadwinner |
-| filial | hiếu thảo (thuộc bổn phận con cái) | filial duty |
-| empathy / sympathy | đồng cảm / thương cảm | show empathy |
 | sensible / sensitive | biết suy xét / nhạy cảm | a sensible choice; sensitive about |
-| overprotective / lenient | bảo bọc quá mức / dễ dãi | lenient parents |
-| acquaintance / confidant | người quen sơ / người tâm giao | a close confidant |
-| household / family | hộ gia đình (cùng nhà) / gia đình (huyết thống) | household income |
 
 ## 2. Phrasal verbs and idioms
 

@@ -18,7 +18,7 @@ export const examFile = (cap, de) => `noidung/thicuoi/HSK${cap}_De${de}.md`;
 export const finalDeck = (cap) => `hsk-Cuoi${cap}`;
 export const finalCap = (deck) => Number(/^hsk-Cuoi(\d)$/.exec(deck)?.[1]) || 0;
 // dòng kết quả của một đề; 'hsk/…' để Thống kê hiện được tên và lọc đúng tiếng
-const resultDeck = (cap, de) => `hsk/HSK ${cap} · đề ${de}`;
+export const resultDeck = (cap, de) => `hsk/HSK ${cap} · đề ${de}`;
 
 export function parseFinal(md) {
   const out = [];

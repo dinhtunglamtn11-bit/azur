@@ -630,7 +630,175 @@
 
 20. Đáp án: D – block. · Trọng tâm: veto
 
-## Bài 16. Điền từ theo chữ cái đầu (phần 1)
+## Bài 16. Kết hợp từ (phần 1)
+
+1. Đáp án: B – “Take measures”. · Trọng tâm: vocabulary – take
+
+2. Đáp án: D – “Levy on”. · Trọng tâm: vocabulary – on
+
+3. Đáp án: B – “Comply with”. · Trọng tâm: vocabulary – with
+
+4. Đáp án: A – “Call for”. · Trọng tâm: vocabulary – for
+
+5. Đáp án: B – “Run for election”. · Trọng tâm: vocabulary – for
+
+6. Đáp án: C – “Committed to”. · Trọng tâm: vocabulary – to
+
+7. Đáp án: B – “Met with”. · Trọng tâm: vocabulary – with
+
+8. Đáp án: A – “Spend on”. · Trọng tâm: vocabulary – on
+
+9. Đáp án: B – “Sign a treaty”. · Trọng tâm: vocabulary – signed
+
+10. Đáp án: C – “Come into force”. · Trọng tâm: vocabulary – force
+
+11. Đáp án: B – “Take to court”. · Trọng tâm: vocabulary – to
+
+12. Đáp án: C – “Cast a vote”. · Trọng tâm: vocabulary – cast
+
+13. Đáp án: C – “Start a petition”. · Trọng tâm: vocabulary – start
+
+14. Đáp án: A – “Law and order”. · Trọng tâm: vocabulary – order
+
+15. Đáp án: A – “Hold accountable”. · Trọng tâm: vocabulary – accountable
+
+16. Đáp án: B – “Roll out” = introduce. · Trọng tâm: vocabulary – out
+
+17. Đáp án: B – “Come to power”. · Trọng tâm: vocabulary – power
+
+18. Đáp án: D – “Pass a law”. · Trọng tâm: vocabulary – pass
+
+19. Đáp án: C – “Apply to”. · Trọng tâm: vocabulary – to
+
+20. Đáp án: C – “Under pressure”. · Trọng tâm: vocabulary – under pressure
+
+21. Đáp án: B – “Give priority to”. · Trọng tâm: vocabulary – give
+
+22. Đáp án: A – “Open to”. · Trọng tâm: vocabulary – to
+
+23. Đáp án: D – “Reach a decision”. · Trọng tâm: vocabulary – reach
+
+24. Đáp án: B – “Impose a ban”. · Trọng tâm: vocabulary – imposed
+
+25. Đáp án: A – “Take office”. · Trọng tâm: vocabulary – take
+
+## Bài 17. Dạng từ (phần 1)
+
+1. Đáp án: D – An adjective follows “was”. · Trọng tâm: vocabulary – constitutional
+
+2. Đáp án: A – An adjective follows “remain”. · Trọng tâm: vocabulary – independent
+
+3. Đáp án: A – An adjective follows “and”. · Trọng tâm: vocabulary – bureaucratic
+
+4. Đáp án: D – A noun is the subject. · Trọng tâm: vocabulary – consultation
+
+5. Đáp án: B – An adverb modifies “acted”. · Trọng tâm: vocabulary – unlawfully
+
+6. Đáp án: A – A verb follows “to”. · Trọng tâm: vocabulary – abolish
+
+7. Đáp án: D – A plural noun is needed. · Trọng tâm: vocabulary – regulations
+
+8. Đáp án: C – An adjective modifies “powers”. · Trọng tâm: vocabulary – regulatory
+
+9. Đáp án: A – A noun is the subject. · Trọng tâm: vocabulary – governance
+
+10. Đáp án: A – An adjective follows “are”. · Trọng tâm: vocabulary – mandatory
+
+11. Đáp án: B – An adjective modifies “reform”. · Trọng tâm: vocabulary – electoral
+
+12. Đáp án: C – An adverb modifies “unpopular”. · Trọng tâm: vocabulary – politically
+
+13. Đáp án: A – An adjective follows “as”. · Trọng tâm: vocabulary – democratic
+
+14. Đáp án: D – A participle modifies “official”. · Trọng tâm: vocabulary – elected
+
+15. Đáp án: D – A noun follows “the”. · Trọng tâm: vocabulary – implementation
+
+16. Đáp án: A – An adjective modifies “skill”. · Trọng tâm: vocabulary – diplomatic
+
+17. Đáp án: B – A plural noun. · Trọng tâm: vocabulary – authorities
+
+18. Đáp án: C – A noun follows “government's”. · Trọng tâm: vocabulary – intervention
+
+19. Đáp án: B – A noun follows “stricter”. · Trọng tâm: vocabulary – enforcement
+
+20. Đáp án: C – A noun follows “lacks”. · Trọng tâm: vocabulary – transparency
+
+21. Đáp án: B – People are “protesters”. · Trọng tâm: vocabulary – protesters
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+1. Đáp án: C – Treaty. · Trọng tâm: vocabulary – treaty
+
+2. Đáp án: D – Loophole. · Trọng tâm: vocabulary – loophole
+
+3. Đáp án: D – A bill becomes an act. · Trọng tâm: vocabulary – bill
+
+4. Đáp án: D – Electorate. · Trọng tâm: vocabulary – electorate
+
+5. Đáp án: C – Civil servant. · Trọng tâm: vocabulary – civil servant
+
+6. Đáp án: C – Spokesperson. · Trọng tâm: vocabulary – spokesperson
+
+7. Đáp án: B – Amend. · Trọng tâm: vocabulary – amend
+
+8. Đáp án: C – Census ≠ consensus. · Trọng tâm: vocabulary – census
+
+9. Đáp án: C – Coalition. · Trọng tâm: vocabulary – coalition
+
+10. Đáp án: D – Accountability. · Trọng tâm: vocabulary – accountability
+
+11. Đáp án: D – Referendum. · Trọng tâm: vocabulary – referendum
+
+12. Đáp án: C – Mandate. · Trọng tâm: vocabulary – mandate
+
+13. Đáp án: D – Manifesto. · Trọng tâm: vocabulary – manifesto
+
+14. Đáp án: A – Red tape. · Trọng tâm: vocabulary – red tape
+
+15. Đáp án: B – Sanction. · Trọng tâm: vocabulary – sanction
+
+16. Đáp án: B – Curfew. · Trọng tâm: vocabulary – curfew
+
+17. Đáp án: A – Lobby. · Trọng tâm: vocabulary – lobby
+
+18. Đáp án: A – Petition. · Trọng tâm: vocabulary – petition
+
+19. Đáp án: C – Constituency. · Trọng tâm: vocabulary – constituency
+
+20. Đáp án: A – Repeal. · Trọng tâm: vocabulary – repeal
+
+21. Đáp án: C – Devolve. · Trọng tâm: vocabulary – devolve
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+1. Đáp án: D – Abolish = scrap. · Trọng tâm: vocabulary – precise paraphrase
+
+2. Đáp án: C – Implement. · Trọng tâm: vocabulary – precise paraphrase
+
+3. Đáp án: C – Revenue = income. · Trọng tâm: vocabulary – tax revenue
+
+4. Đáp án: D – Tenure. · Trọng tâm: vocabulary – precise paraphrase
+
+5. Đáp án: D – Alliance. · Trọng tâm: vocabulary – precise paraphrase
+
+6. Đáp án: B – Prioritise. · Trọng tâm: vocabulary – precise paraphrase
+
+7. Đáp án: A – Subsidise. · Trọng tâm: vocabulary – precise paraphrase
+
+8. Đáp án: A – Intervene. · Trọng tâm: vocabulary – precise paraphrase
+
+9. Đáp án: D – Corruption. · Trọng tâm: vocabulary – precise paraphrase
+
+10. Đáp án: D – Compliance. · Trọng tâm: vocabulary – precise paraphrase
+
+11. Đáp án: B – Protest. · Trọng tâm: vocabulary – precise paraphrase
+
+12. Đáp án: D – Consult. · Trọng tâm: vocabulary – precise paraphrase
+
+13. Đáp án: A – “Take effect”. · Trọng tâm: vocabulary – precise paraphrase
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 1. Đáp án: policy
 
@@ -672,7 +840,7 @@
 
 20. Đáp án: out
 
-## Bài 17. Điền từ theo chữ cái đầu (phần 2)
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
 1. Đáp án: turnout
 
@@ -713,3 +881,173 @@
 19. Đáp án: privatise
 
 20. Đáp án: grassroots
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+1. Đáp án: government
+
+2. Đáp án: authority
+
+3. Đáp án: parliament
+
+4. Đáp án: ministry
+
+5. Đáp án: cabinet
+
+6. Đáp án: council
+
+7. Đáp án: policymaker
+
+8. Đáp án: civil servant
+
+9. Đáp án: official
+
+10. Đáp án: electorate
+
+11. Đáp án: constituency
+
+12. Đáp án: judiciary
+
+13. Đáp án: policy
+
+14. Đáp án: Legislation
+
+15. Đáp án: bill
+
+16. Đáp án: regulation
+
+17. Đáp án: reform
+
+18. Đáp án: initiative
+
+19. Đáp án: scheme
+
+20. Đáp án: measure
+
+21. Đáp án: implement
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+1. Đáp án: enforce
+
+2. Đáp án: repeal
+
+3. Đáp án: amend
+
+4. Đáp án: loophole
+
+5. Đáp án: Red tape
+
+6. Đáp án: taxation
+
+7. Đáp án: Public spending
+
+8. Đáp án: allocate
+
+9. Đáp án: fund
+
+10. Đáp án: subsidise
+
+11. Đáp án: budget
+
+12. Đáp án: revenue
+
+13. Đáp án: welfare
+
+14. Đáp án: public service
+
+15. Đáp án: privatise
+
+16. Đáp án: infrastructure
+
+17. Đáp án: Austerity
+
+18. Đáp án: democracy
+
+19. Đáp án: election
+
+20. Đáp án: ballot
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+1. Đáp án: referendum
+
+2. Đáp án: mandate
+
+3. Đáp án: campaign
+
+4. Đáp án: lobby
+
+5. Đáp án: consultation
+
+6. Đáp án: transparency
+
+7. Đáp án: accountability
+
+8. Đáp án: Corruption
+
+9. Đáp án: scrutiny
+
+10. Đáp án: Law enforcement
+
+11. Đáp án: civil liberties
+
+12. Đáp án: Censorship
+
+13. Đáp án: intervention
+
+14. Đáp án: prioritise
+
+15. Đáp án: tackle
+
+16. Đáp án: impose
+
+17. Đáp án: abolish
+
+18. Đáp án: incentivise
+
+19. Đáp án: sanction
+
+20. Đáp án: compliance
+
+## Bài 25. Điền từ theo chữ cái đầu (phần 6)
+
+1. Đáp án: bureaucratic
+
+2. Đáp án: devolve
+
+3. Đáp án: constitution
+
+4. Đáp án: decree
+
+5. Đáp án: court
+
+6. Đáp án: Diplomacy
+
+7. Đáp án: treaty
+
+8. Đáp án: alliance
+
+9. Đáp án: opposition
+
+10. Đáp án: coalition
+
+11. Đáp án: tenure
+
+12. Đáp án: spokesperson
+
+13. Đáp án: census
+
+14. Đáp án: quota
+
+15. Đáp án: grant
+
+16. Đáp án: fine
+
+17. Đáp án: curfew
+
+18. Đáp án: protest
+
+19. Đáp án: petition
+
+20. Đáp án: Governance

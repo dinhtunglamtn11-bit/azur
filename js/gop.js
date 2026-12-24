@@ -9,7 +9,9 @@ export function keyOf(type, row) {
   if (type === 'xem') return `v:${row}`;
   if (row.type === 'thuong') return `t:${day(row.at)}:${row.qid}:${row.xu}`;
   if (row.type === 'chuyen') return `c:${row.code}:${row.refunded ? 1 : 0}`;
-  return `h:${row.at}`;
+  if (row.type === 'thuongbo') return `b:${row.chau}:${row.lan}`; // mỗi mốc chỉ thưởng một lần dù nhận trên hai máy
+  if (row.type === 'gem') return `g:${row.ly}`;
+  return `${row.type === 'hoan' ? 'h' : row.type}:${row.at}`;
 }
 
 // local: { luot, xu, so, xoa: { mã: lúc bỏ lưu }, xem: [ô đã mở] } -> Map mã -> [loại, dòng]
@@ -25,7 +27,7 @@ export function facts({ luot, xu, so, xoa, xem }) {
 }
 
 // Một câu chỉ được thưởng một lần mỗi ngày, kể cả khi làm trên hai máy.
-const coinKey = (r) => (r.type === 'thuong' ? `t:${day(r.at)}:${r.qid}` : r.type === 'chuyen' ? `c:${r.code}` : `h:${r.at}`);
+const coinKey = (r) => (r.type === 'thuong' ? `t:${day(r.at)}:${r.qid}` : r.type === 'chuyen' ? `c:${r.code}` : r.type === 'thuongbo' ? `b:${r.chau}:${r.lan}` : r.type === 'gem' ? `g:${r.ly}` : `${r.type === 'hoan' ? 'h' : r.type}:${r.at}`);
 
 // Máy này phải ghi thêm gì khi nhận các dòng từ máy khác.
 export function plan(local, incoming) {

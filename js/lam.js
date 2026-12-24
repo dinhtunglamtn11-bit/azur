@@ -6,8 +6,9 @@ import { markdown, esc, inline } from './md.js';
 import { record } from './kho.js';
 import { beep } from './am.js';
 import { speak, hush, noVoice, chiChu } from './doc.js';
+import { play as docThoai, stopLR } from './lr.js';
 import { burst, banner } from './fx.js';
-import { openPad, closePad, answerPad, writable } from './viet.js';
+import { writeIn, openPad, closePad, answerPad, writable } from './viet.js';
 import { saveButton } from './so.js';
 
 let state = null;
@@ -22,17 +23,18 @@ const shuffle = (a) => {
 };
 
 export function startQuiz(box, { deck, list, back, mix, exam, he, full, retry, onDone }) {
-  let qs = mix || get('tron') === 'bat' ? shuffle(list) : list;
+  // câu cùng một đoạn nghe phải đi liền nhau nên không trộn
+  let qs = (mix || get('tron') === 'bat') && !list.some((e) => e.item.doan) ? shuffle(list) : list;
   const max = exam || full ? 0 : Number(get('socau'));
   if (max) qs = qs.slice(0, max);
   const minutes = exam || full ? 0 : Number(get('dongho'));
   clearInterval(state?.timer);
-  state = { box, deck, back, exam, he, qs, at: 0, done: [], combo: 0, retry, onDone, instant: retry || get('cham') === 'ngay', end: minutes ? Date.now() + minutes * 60000 : 0 };
+  state = { heard: new Set(), box, deck, back, exam, he, qs, at: 0, done: [], combo: 0, retry, onDone, instant: retry || get('cham') === 'ngay', end: minutes ? Date.now() + minutes * 60000 : 0 };
   if (state.end) state.timer = setInterval(tick, 500);
   question();
 }
 
-export function stopQuiz() { clearInterval(state?.timer); state = null; hush(); closePad(); }
+export function stopQuiz() { clearInterval(state?.timer); state = null; stopLR(); hush(); closePad(); }
 
 const left = () => Math.max(0, state.end - Date.now());
 const clockText = () => `${Math.floor(left() / 60000)}:${String(Math.floor(left() / 1000) % 60).padStart(2, '0')}`;
@@ -48,10 +50,31 @@ const RATES = [['0.6', 'Chậm'], ['0.85', 'Vừa'], ['1.1', 'Nhanh']];
 const listenBox = () => `<div class="listen"><button class="play" aria-label="Nghe"><span></span><span></span><span></span><b>${glyph('phat')}</b></button>
   <div class="chips rates">${RATES.map(([v, t]) => `<button class="chip ${get('tocdo') === v ? 'on' : ''}" data-rate="${v}">${t}</button>`).join('')}</div><p class="hint say-note"></p></div>`;
 
+// bài nghe một lần: phát được tiếng rồi thì khóa nút cho mọi câu của đoạn đó
+const daNghe = (q) => Boolean(q.listen.once && !state.retry && state.heard.has(q.listen.text));
+function khoaNghe(box) {
+  box.querySelector('.play').disabled = true;
+  box.querySelector('.say-note').textContent = 'Đã nghe (chỉ một lần).';
+}
+
 function play(q) {
   const box = state?.box.querySelector('.listen');
-  if (!box) return;
+  if (!box || daNghe(q)) return;
   const rate = Number(box.querySelector('.rates .on')?.dataset.rate || get('tocdo'));
+  if (q.listen.hoiThoai) {
+    const button = box.querySelector('.play');
+    const luot = state;
+    button.disabled = Boolean(q.listen.once);
+    docThoai(q.listen.text, () => {
+      luot.heard.add(q.listen.text);
+      button.classList.add('playing');
+    }, () => {
+      button.classList.remove('playing');
+      if (state === luot && daNghe(q) && box.isConnected) khoaNghe(box);
+      else button.disabled = false;
+    }, rate).then((ok) => { if (!ok) { button.disabled = false; box.querySelector('.say-note').textContent = noVoice('en'); } });
+    return;
+  }
   speak(q.listen.type === 'tu' ? chiChu(q.listen.text) : q.listen.text, q.listen.lang, rate, (s) => {
     box.querySelector('.play').classList.toggle('playing', s === 'start');
     if (s === 'none') box.querySelector('.say-note').textContent = noVoice(q.listen.lang);
@@ -87,18 +110,21 @@ function question() {
   const tableOnly = q.kind === 'match' && item.passage.split('\n').every((l) => !l.trim() || l.trim().startsWith('|'));
   const context = item.passage && !tableOnly && !q.listen
     ? `<article class="card md passage">${markdown(item.passage)}</article>` : '';
+  if (q.kind === 'viet') body = '<div class="slot"></div>';
   state.box.innerHTML = `${bar()}
     <p class="hint">${state.combo > 1 ? `<span class="combo">Liên tiếp ×${state.combo}</span> ` : ''}${[section.kind, section.num].filter(Boolean).join(' ')}. ${esc(section.title)}</p>
     <div class="quiz ${context ? 'two' : ''}">${context}
     <section class="card ask">
       ${item.guide ? `<p class="hint">${esc(item.guide)}</p>` : ''}
+      ${item.bang ? `<p class="bang">${esc(item.bang)}</p>` : ''}
+      ${item.truoc ? `<p class="hint doan">${esc(item.truoc)}</p>` : ''}
       <p class="stem">${esc(q.text).replace(/\*\*(.+?)\*\*/g, '<u>$1</u>').replace(/\n/g, '<br>')}</p>
-      ${q.kind === 'match' || q.kind === 'mau' ? '' : saveButton(state.qs[state.at].deck || state.deck, item.id)}
+      ${['match', 'mau', 'viet'].includes(q.kind) ? '' : saveButton(state.qs[state.at].deck || state.deck, item.id)}
       ${multi ? '<p class="hint">Chọn nhiều đáp án</p>' : ''}
       ${q.listen ? listenBox() : ''}
       <div class="answers">${body}</div>
       <div class="foot"><div class="feedback" aria-live="polite"></div>
-      <button class="big" id="main">${q.kind === 'mau' ? 'Xem đáp án mẫu' : 'Trả lời'}</button></div>
+      <button class="big" id="main">${q.kind === 'mau' ? 'Xem đáp án mẫu' : q.kind === 'viet' ? 'Bỏ qua chữ này' : 'Trả lời'}</button></div>
     </section></div>`;
 
   const $ = (s) => [...state.box.querySelectorAll(s)];
@@ -124,7 +150,14 @@ function question() {
   }));
   if (q.kind === 'fill') handwriting(q);
   if (q.kind === 'match') playBoard(q);
+  if (q.kind === 'viet') {
+    const at = state.done.length;
+    const luot = state;
+    // đã bỏ qua hoặc đã rời màn thì nét viết muộn không tính nữa
+    writeIn(state.box.querySelector('.slot'), writable(q.word), (ok) => { if (state === luot && !state.answered && state.done.length === at) xongViet(ok); });
+  }
   if (q.listen) {
+    if (daNghe(q)) khoaNghe(state.box.querySelector('.listen'));
     $('.play')[0].addEventListener('click', () => play(q));
     $('.rates button').forEach((b) => b.addEventListener('click', () => {
       $('.rates button').forEach((x) => x.classList.toggle('on', x === b));
@@ -229,10 +262,29 @@ function readGiven(q) {
   return '';
 }
 
+// chữ viết được chấm theo nét, không có nút trả lời
+function xongViet(ok) {
+  const entry = state.qs[state.at];
+  const { item, section, q } = entry;
+  state.done.push({ ...entry, given: [], ok });
+  record({ qid: item.id, deck: entry.deck || state.deck, sec: section.key, kind: 'viet', given: '', ok, he: state.he });
+  state.combo = ok ? state.combo + 1 : 0;
+  if (state.retry && !ok) state.qs.push(entry);
+  if (!state.instant) { next(); return; }
+  state.answered = true;
+  state.box.querySelector('.slot').innerHTML = `<p class="word" lang="zh">${esc(q.word)}</p>`;
+  state.box.querySelector('.feedback').innerHTML = `<div class="verdict ${ok ? 'right' : 'wrong'}">${ok ? '★ Chính xác!' : '✖ Chưa đúng'}</div>`;
+  beep(ok ? [523, 659, 784, 1047] : [196, 147]);
+  const button = state.box.querySelector('#main');
+  button.textContent = state.at + 1 < state.qs.length ? 'Câu tiếp' : 'Xem kết quả';
+  button.focus({ preventScroll: true });
+}
+
 function submit() {
   const entry = state.qs[state.at];
   const { item, section, q } = entry;
   if (state.answered) { state.answered = false; next(); return; }
+  if (q.kind === 'viet') { xongViet(false); return; }
   const given = readGiven(q);
   const feedback = state.box.querySelector('.feedback');
   if (given === null) { feedback.innerHTML = '<p class="need">Bạn chưa trả lời.</p>'; return; }
@@ -266,7 +318,8 @@ function submit() {
     beep(ok ? [523, 659, 784, 1047] : [196, 147]);
     state.box.querySelector('.ask').classList.add(ok ? 'win' : 'miss');
   }
-  if (q.listen) feedback.insertAdjacentHTML('beforeend', `<p class="transcript"><small>Bạn vừa nghe:</small> ${esc(q.listen.text)}</p>`);
+  // đoạn còn câu phía sau thì chưa lộ lời thoại
+  if (q.listen && item.cuoi !== false) feedback.insertAdjacentHTML('beforeend', `<p class="transcript"><small>Bạn vừa nghe:</small> ${esc(q.listen.text)}</p>`);
   // chữ Hán trong đáp án thì mời viết lại cho nhớ
   const han = get('tieng') === 'Trung' && scored && q.kind === 'fill' && q.blanks.map((b) => b[0]).join('').match(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]+/u)?.[0];
   if (han) {
@@ -295,7 +348,7 @@ function result() {
   const stars = !scored.length ? 0 : ratio >= 0.9 ? 3 : ratio >= 0.7 ? 2 : ratio >= 0.4 ? 1 : 0;
   // câu sai nhiều lần trong một lượt chỉ liệt kê một lần
   const wrong = [...new Map(scored.filter((d) => !d.ok).map((d) => [d.q, d])).values()];
-  const given = (d) => (d.q.kind === 'match' ? d.given : d.q.kind === 'tf' ? (d.given === 'Đ' ? 'Đúng' : 'Sai') : d.given.join(d.q.kind === 'mc' ? ', ' : d.q.kind === 'order' ? (d.q.options ? ' – ' : ' ') : ' · '));
+  const given = (d) => (d.q.kind === 'viet' ? 'chưa viết được' : d.q.kind === 'match' ? d.given : d.q.kind === 'tf' ? (d.given === 'Đ' ? 'Đúng' : 'Sai') : d.given.join(d.q.kind === 'mc' ? ', ' : d.q.kind === 'order' ? (d.q.options ? ' – ' : ' ') : ' · '));
   state.box.innerHTML = `<header class="top"><a class="key" href="${state.back}" aria-label="Thoát">${glyph('dong')}</a><h1>Kết quả</h1><span class="key ghost"></span></header>
     <section class="card score">
       ${state.timeUp ? `<p class="bad">Hết giờ, còn ${state.timeUp} câu chưa làm.</p>` : ''}
@@ -312,6 +365,7 @@ function result() {
   }
   state.box.querySelector('#again')?.addEventListener('click', () => {
     const again = [...new Set(wrong.map((d) => state.qs.find((e) => e.item === d.item)))];
+    state.heard.clear();
     Object.assign(state, { qs: again, at: 0, done: [], combo: 0, exam: 0, timeUp: 0, answered: false });
     question();
   });

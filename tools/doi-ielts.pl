@@ -11,8 +11,8 @@ sub path { my $p = shift; utf8::encode($p); return $p }
 sub slurp { open my $f, '<:encoding(UTF-8)', path(shift) or die "doc: $!"; local $/; my $t = <$f>; $t =~ s/^\x{FEFF}//; $t =~ s/\r//g; return $t }
 sub spit { open my $f, '>:encoding(UTF-8)', path(shift) or die "ghi: $!"; print $f shift; close $f }
 
-my %LOAI = ('Context choice' => 'Chọn theo ngữ cảnh', 'Error diagnosis' => 'Tìm lỗi', 'New-topic transfer' => 'Vận dụng chủ đề mới');
-my @THU_TU = ('Context choice', 'Error diagnosis', 'New-topic transfer');
+my %LOAI = ('Context choice' => 'Chọn theo ngữ cảnh', 'Error diagnosis' => 'Tìm lỗi', 'New-topic transfer' => 'Vận dụng chủ đề mới', 'Collocation' => 'Kết hợp từ', 'Word form' => 'Dạng từ', 'Meaning in context' => 'Nghĩa trong câu', 'Precise paraphrase' => 'Diễn đạt lại');
+my @THU_TU = ('Context choice', 'Error diagnosis', 'New-topic transfer', 'Collocation', 'Word form', 'Meaning in context', 'Precise paraphrase');
 
 # chia đều thành các bài khoảng 20 câu
 sub chunks {
@@ -45,7 +45,7 @@ sub accept_words {
 
 my %TEN;
 my %recall;
-for my $n (4 .. 10) { $recall{$n} = "$in/2_GoiNho/GoiNho_ChuDe$n.md" }
+for my $n (1 .. 10) { $recall{$n} = "$in/2_GoiNho/GoiNho_ChuDe$n.md" }
 $recall{11} = "$in/2_GoiNho/GoiNho_TuSanXuat.md";
 
 my ($tong, $tg) = (0, 0);
@@ -105,7 +105,7 @@ for my $topic (1 .. 11) {
   spit("$out/BaiTap_ChuDe${topic}_LoiGiai.md", $giai);
 }
 
-for my $n (4 .. 10) {
+for my $n (1 .. 10) {
   my ($f) = do { my $g = path("$in/3_KienThuc"); map { my $x = $_; utf8::decode($x); $x } grep { /KienThuc_ChuDe${n}_/ } glob("\"$g/*.md\"") };
   my $text = slurp($f);
   $text =~ s/^# Topic \d+:.*$/# Chủ đề $n: $TEN{$n}/m;

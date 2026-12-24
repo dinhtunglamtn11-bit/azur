@@ -630,7 +630,175 @@
 
 20. Đáp án: B – paraphrase. · Trọng tâm: Speaking: buying time
 
-## Bài 16. Điền từ theo chữ cái đầu
+## Bài 16. Kết hợp từ (phần 1)
+
+1. Đáp án: C – “Suffer from”. · Trọng tâm: vocabulary – from
+
+2. Đáp án: A – “Take blood pressure”. · Trọng tâm: vocabulary – take
+
+3. Đáp án: A – “In plaster”. · Trọng tâm: vocabulary – plaster
+
+4. Đáp án: B – “Risk of”. · Trọng tâm: vocabulary – of
+
+5. Đáp án: C – “Rushed to hospital”. · Trọng tâm: vocabulary – to
+
+6. Đáp án: B – “Consult a doctor”. · Trọng tâm: vocabulary – consult
+
+7. Đáp án: B – “Pass out” = faint. · Trọng tâm: vocabulary – out
+
+8. Đáp án: A – “On a diet”. · Trọng tâm: vocabulary – on
+
+9. Đáp án: A – “Side effects”. · Trọng tâm: vocabulary – effects
+
+10. Đáp án: D – “Recover from”. · Trọng tâm: vocabulary – from
+
+11. Đáp án: A – “Prescribe”. · Trọng tâm: vocabulary – prescribed
+
+12. Đáp án: D – “On the mend” = recovering. · Trọng tâm: vocabulary – mend
+
+13. Đáp án: D – “Take your temperature”. · Trọng tâm: vocabulary – take
+
+14. Đáp án: B – “Susceptible to”. · Trọng tâm: vocabulary – to
+
+15. Đáp án: C – A disease “spreads”. · Trọng tâm: vocabulary – spreads
+
+16. Đáp án: B – “Keep at bay”. · Trọng tâm: vocabulary – bay
+
+17. Đáp án: B – “Twist an ankle”. · Trọng tâm: vocabulary – twisted
+
+18. Đáp án: C – “Give up”. · Trọng tâm: vocabulary – give up
+
+19. Đáp án: D – “Relieve pain”. · Trọng tâm: vocabulary – pain
+
+20. Đáp án: C – “Undergo an operation”. · Trọng tâm: vocabulary – undergo
+
+21. Đáp án: D – “Catch a cold”. · Trọng tâm: vocabulary – caught
+
+22. Đáp án: B – “Under the weather” = unwell. · Trọng tâm: vocabulary – weather
+
+23. Đáp án: A – A wound becomes “infected”. · Trọng tâm: vocabulary – infected
+
+24. Đáp án: D – “Get rest”. · Trọng tâm: vocabulary – get
+
+25. Đáp án: D – “Once a year”. · Trọng tâm: vocabulary – once
+
+## Bài 17. Dạng từ (phần 1)
+
+1. Đáp án: C – A noun follows “full”. · Trọng tâm: vocabulary – recovery
+
+2. Đáp án: C – An adjective follows “highly”. · Trọng tâm: vocabulary – infectious
+
+3. Đáp án: A – An adjective modifies “benefits”. · Trọng tâm: vocabulary – therapeutic
+
+4. Đáp án: B – A noun is the subject. · Trọng tâm: vocabulary – diagnosis
+
+5. Đáp án: A – An adjective modifies “advice”. · Trọng tâm: vocabulary – nutritional
+
+6. Đáp án: B – An adjective follows “is”. · Trọng tâm: vocabulary – detrimental
+
+7. Đáp án: D – An adjective modifies “approach”. · Trọng tâm: vocabulary – preventive
+
+8. Đáp án: B – A noun is the object. · Trọng tâm: vocabulary – immunity
+
+9. Đáp án: B – A noun is the object. · Trọng tâm: vocabulary – consultations
+
+10. Đáp án: A – An adjective modifies “health”. · Trọng tâm: vocabulary – mental
+
+11. Đáp án: C – An adjective follows “became”. · Trọng tâm: vocabulary – difficult
+
+12. Đáp án: C – A noun is the subject. · Trọng tâm: vocabulary – surgery
+
+13. Đáp án: D – An adjective modifies “facilities”. · Trọng tâm: vocabulary – medical
+
+14. Đáp án: D – An adjective follows “are”. · Trọng tâm: vocabulary – preventable
+
+15. Đáp án: B – A noun follows “the”. · Trọng tâm: vocabulary – likelihood
+
+16. Đáp án: C – An adjective follows “very”. · Trọng tâm: vocabulary – attentive
+
+17. Đáp án: A – A verb follows “to”. · Trọng tâm: vocabulary – deteriorate
+
+18. Đáp án: A – A noun is needed. · Trọng tâm: vocabulary – donation
+
+19. Đáp án: A – An adjective follows “was”. · Trọng tâm: vocabulary – unbearable
+
+20. Đáp án: C – An adjective modifies “effect”. · Trọng tâm: vocabulary – harmful
+
+21. Đáp án: D – An adverb modifies “ill”. · Trọng tâm: vocabulary – seriously
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+1. Đáp án: D – Screening. · Trọng tâm: vocabulary – screening
+
+2. Đáp án: D – Dose. · Trọng tâm: vocabulary – dose
+
+3. Đáp án: B – Acute = sudden, severe. · Trọng tâm: vocabulary – acute
+
+4. Đáp án: C – Prescription. · Trọng tâm: vocabulary – prescription
+
+5. Đáp án: C – Referral. · Trọng tâm: vocabulary – referral
+
+6. Đáp án: A – Fatigue. · Trọng tâm: vocabulary – fatigue
+
+7. Đáp án: A – Aggravate = worsen. · Trọng tâm: vocabulary – aggravate
+
+8. Đáp án: D – Stigma. · Trọng tâm: vocabulary – stigma
+
+9. Đáp án: A – Outpatient. · Trọng tâm: vocabulary – outpatient
+
+10. Đáp án: C – Susceptible. · Trọng tâm: vocabulary – susceptible
+
+11. Đáp án: C – Longevity. · Trọng tâm: vocabulary – longevity
+
+12. Đáp án: A – Donor. · Trọng tâm: vocabulary – donor
+
+13. Đáp án: D – A sprain stretches ligaments. · Trọng tâm: vocabulary – sprain
+
+14. Đáp án: B – Anaesthetic. · Trọng tâm: vocabulary – anaesthetic
+
+15. Đáp án: C – Abstain = refrain. · Trọng tâm: vocabulary – abstain
+
+16. Đáp án: A – A pandemic is worldwide. · Trọng tâm: vocabulary – pandemic
+
+17. Đáp án: B – Nausea. · Trọng tâm: vocabulary – nausea
+
+18. Đáp án: A – Chronic = long-term. · Trọng tâm: vocabulary – chronic condition
+
+19. Đáp án: D – Mortality = deaths. · Trọng tâm: vocabulary – mortality
+
+20. Đáp án: A – Contagious. · Trọng tâm: vocabulary – contagious
+
+21. Đáp án: A – A fracture is a break. · Trọng tâm: vocabulary – fracture
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+1. Đáp án: B – Sedentary = sitting. · Trọng tâm: vocabulary – precise paraphrase
+
+2. Đáp án: D – Moderation = limits. · Trọng tâm: vocabulary – precise paraphrase
+
+3. Đáp án: B – Prevention = stopping. · Trọng tâm: vocabulary – precise paraphrase
+
+4. Đáp án: D – “Life expectancy”. · Trọng tâm: vocabulary – precise paraphrase
+
+5. Đáp án: C – Deprivation = lack. · Trọng tâm: vocabulary – sleep deprivation
+
+6. Đáp án: C – Hereditary = passed on in genes. · Trọng tâm: vocabulary – precise paraphrase
+
+7. Đáp án: B – Ageing population. · Trọng tâm: vocabulary – precise paraphrase
+
+8. Đáp án: C – Alleviate = ease. · Trọng tâm: vocabulary – precise paraphrase
+
+9. Đáp án: D – Curable. · Trọng tâm: vocabulary – precise paraphrase
+
+10. Đáp án: D – Universal = for all. · Trọng tâm: vocabulary – precise paraphrase
+
+11. Đáp án: C – First aid. · Trọng tâm: vocabulary – first aid
+
+12. Đáp án: B – Detrimental = harmful. · Trọng tâm: vocabulary – precise paraphrase
+
+13. Đáp án: B – “Sustain an injury”. · Trọng tâm: vocabulary – precise paraphrase
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
 
 1. Đáp án: symptom
 
@@ -674,10 +842,176 @@
 
 21. Đáp án: from
 
-22. Đáp án: provides
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
 
-23. Đáp án: outbreak
+1. Đáp án: provides
 
-24. Đáp án: have
+2. Đáp án: outbreak
 
-25. Đáp án: has
+3. Đáp án: have
+
+4. Đáp án: has
+
+5. Đáp án: disease
+
+6. Đáp án: illness
+
+7. Đáp án: disorder
+
+8. Đáp án: infection
+
+9. Đáp án: virus
+
+10. Đáp án: epidemic
+
+11. Đáp án: pandemic
+
+12. Đáp án: symptom
+
+13. Đáp án: fever
+
+14. Đáp án: Fatigue
+
+15. Đáp án: nausea
+
+16. Đáp án: migraine
+
+17. Đáp án: hypertension
+
+18. Đáp án: asthma
+
+19. Đáp án: diagnosis
+
+20. Đáp án: treatment
+
+21. Đáp án: therapy
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+1. Đáp án: surgery
+
+2. Đáp án: prescription
+
+3. Đáp án: medication
+
+4. Đáp án: antibiotic
+
+5. Đáp án: Vaccination
+
+6. Đáp án: check-up
+
+7. Đáp án: Screening
+
+8. Đáp án: Rehabilitation
+
+9. Đáp án: referral
+
+10. Đáp án: ward
+
+11. Đáp án: outpatient
+
+12. Đáp án: Prevention
+
+13. Đáp án: hygiene
+
+14. Đáp án: immune system
+
+15. Đáp án: balanced diet
+
+16. Đáp án: Physical activity
+
+17. Đáp án: sedentary
+
+18. Đáp án: overweight
+
+19. Đáp án: addictive
+
+20. Đáp án: abstain
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+1. Đáp án: Sleep deprivation
+
+2. Đáp án: Moderation
+
+3. Đáp án: well-being
+
+4. Đáp án: life expectancy
+
+5. Đáp án: mortality
+
+6. Đáp án: stress
+
+7. Đáp án: anxiety
+
+8. Đáp án: Depression
+
+9. Đáp án: counselling
+
+10. Đáp án: Mindfulness
+
+11. Đáp án: Stigma
+
+12. Đáp án: resilience
+
+13. Đáp án: Healthcare
+
+14. Đáp án: Health insurance
+
+15. Đáp án: Public health
+
+16. Đáp án: practitioner
+
+17. Đáp án: specialist
+
+18. Đáp án: waiting list
+
+19. Đáp án: chronic
+
+20. Đáp án: contagious
+
+21. Đáp án: curable
+
+## Bài 24. Điền từ theo chữ cái đầu (phần 5)
+
+1. Đáp án: alleviate
+
+2. Đáp án: aggravate
+
+3. Đáp án: recover
+
+4. Đáp án: injury
+
+5. Đáp án: wound
+
+6. Đáp án: fracture
+
+7. Đáp án: allergy
+
+8. Đáp án: dose
+
+9. Đáp án: painkiller
+
+10. Đáp án: anaesthetic
+
+11. Đáp án: blood pressure
+
+12. Đáp án: cholesterol
+
+13. Đáp án: Obesity
+
+14. Đáp án: Malnutrition
+
+15. Đáp án: organ
+
+16. Đáp án: donor
+
+17. Đáp án: paramedic
+
+18. Đáp án: first aid
+
+19. Đáp án: emergency
+
+20. Đáp án: longevity
+
+21. Đáp án: ageing population

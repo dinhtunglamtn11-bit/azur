@@ -635,3 +635,343 @@
 19. Đáp án: A – Acknowledges both aims. · Trọng tâm: job-ready / employability
 
 20. Đáp án: B – economical: thrifty; economic: financial. · Trọng tâm: economic / economical
+
+## Bài 16. Kết hợp từ (phần 1)
+
+1. Đáp án: D – “Carry out research”. · Trọng tâm: vocabulary – carry out
+
+2. Đáp án: B – “Get full marks”. · Trọng tâm: vocabulary – got
+
+3. Đáp án: D – “Take notes”. · Trọng tâm: vocabulary – take
+
+4. Đáp án: A – “Sit through” = endure to the end. · Trọng tâm: vocabulary – through
+
+5. Đáp án: C – “Give a lecture”. · Trọng tâm: vocabulary – gave
+
+6. Đáp án: C – “Meet requirements”. · Trọng tâm: vocabulary – meet
+
+7. Đáp án: B – “Hand in”. · Trọng tâm: vocabulary – hand
+
+8. Đáp án: B – A candidate “takes” an exam. · Trọng tâm: vocabulary – take
+
+9. Đáp án: C – “Arouse curiosity”. · Trọng tâm: vocabulary – arouse
+
+10. Đáp án: C – “Emphasis on”. · Trọng tâm: vocabulary – on
+
+11. Đáp án: B – “Good at”. · Trọng tâm: vocabulary – at
+
+12. Đáp án: D – “Pay attention”. · Trọng tâm: vocabulary – pay
+
+13. Đáp án: D – “Catch up on”. · Trọng tâm: vocabulary – catch
+
+14. Đáp án: B – “Expel from”. · Trọng tâm: vocabulary – from
+
+15. Đáp án: A – “Fall behind”. · Trọng tâm: vocabulary – fall
+
+16. Đáp án: A – “Broaden your vocabulary”. · Trọng tâm: vocabulary – broaden
+
+17. Đáp án: A – “By heart”. · Trọng tâm: vocabulary – heart
+
+18. Đáp án: C – “Do homework”. · Trọng tâm: vocabulary – do
+
+19. Đáp án: C – “Encourage someone to”. · Trọng tâm: vocabulary – encourage
+
+20. Đáp án: A – “Keep up with”. · Trọng tâm: vocabulary – up
+
+21. Đáp án: A – “Make a mistake”. · Trọng tâm: vocabulary – made
+
+22. Đáp án: D – “Enrol on a course”. · Trọng tâm: vocabulary – enrol on
+
+23. Đáp án: B – “Obtain a degree”. · Trọng tâm: vocabulary – obtain
+
+24. Đáp án: A – “Discourage from”. · Trọng tâm: vocabulary – from
+
+25. Đáp án: C – “Impose a ban”. · Trọng tâm: vocabulary – impose
+
+## Bài 17. Dạng từ (phần 1)
+
+1. Đáp án: D – “Unprepared for” = not ready. · Trọng tâm: vocabulary – unprepared
+
+2. Đáp án: D – “Anxiety” = strong worry. · Trọng tâm: vocabulary – anxiety
+
+3. Đáp án: B – “Comprehension” = understanding. · Trọng tâm: vocabulary – comprehension
+
+4. Đáp án: A – “Absorbed in” = giving it all her attention. · Trọng tâm: vocabulary – absorbed
+
+5. Đáp án: C – “Implementation” = putting it into practice. · Trọng tâm: vocabulary – implementation
+
+6. Đáp án: D – “Effective” = gets results. “Efficient” would mean little time or money is wasted. · Trọng tâm: vocabulary – effective
+
+7. Đáp án: D – “Beneficial to” = good for. “Beneficent” describes generous people. · Trọng tâm: vocabulary – beneficial
+
+8. Đáp án: C – “Participation in”; we say “attendance at”. · Trọng tâm: vocabulary – participation
+
+9. Đáp án: B – “Sufficiently” = enough. · Trọng tâm: vocabulary – sufficiently
+
+10. Đáp án: D – “Engaging” causes interest; “engaged/engrossed” describe the person feeling it. · Trọng tâm: vocabulary – engaging
+
+11. Đáp án: B – “An improvement on”. “Progress” and “growth” do not take “a” here. · Trọng tâm: vocabulary – improvement
+
+12. Đáp án: B – “An explanation of why”. · Trọng tâm: vocabulary – explanation
+
+13. Đáp án: D – “Suitable for”. · Trọng tâm: vocabulary – suitable
+
+14. Đáp án: A – They supply their own drive. · Trọng tâm: vocabulary – self-motivated
+
+15. Đáp án: C – Only “reputation” takes “a” here. · Trọng tâm: vocabulary – reputation
+
+16. Đáp án: B – “Equally marked” would mean everyone gets the same mark. · Trọng tâm: vocabulary – fairly
+
+17. Đáp án: A – We “broaden access”. · Trọng tâm: vocabulary – broaden
+
+18. Đáp án: A – “Competitiveness” = how hard it is to win a place. · Trọng tâm: vocabulary – competitiveness
+
+19. Đáp án: D – “Cannot work without” = essential. · Trọng tâm: vocabulary – indispensable
+
+20. Đáp án: C – “Involvement in” = taking part. · Trọng tâm: vocabulary – involvement
+
+21. Đáp án: C – People feel “motivated”; things are “motivating”. · Trọng tâm: vocabulary – motivated
+
+## Bài 18. Nghĩa trong câu (phần 1)
+
+1. Đáp án: B – “Numeracy” = everyday number skill. · Trọng tâm: vocabulary – numeracy
+
+2. Đáp án: A – He achieves less than he could. · Trọng tâm: vocabulary – underachiever
+
+3. Đáp án: A – Memory without understanding. · Trọng tâm: vocabulary – rote learning
+
+4. Đáp án: C – “Comprehensive” = complete. · Trọng tâm: vocabulary – comprehensive
+
+5. Đáp án: A – “Aptitude for” = natural ability. · Trọng tâm: vocabulary – aptitude
+
+6. Đáp án: B – “Elective” = chosen, not required. · Trọng tâm: vocabulary – elective
+
+7. Đáp án: A – A prospectus advertises a university and its courses. · Trọng tâm: vocabulary – prospectus
+
+8. Đáp án: C – An apprenticeship is long, paid trade training; an internship is a short placement. · Trọng tâm: vocabulary – apprenticeship
+
+9. Đáp án: D – An award for achievement. · Trọng tâm: vocabulary – scholarship
+
+10. Đáp án: A – A dissertation is extended independent research. · Trọng tâm: vocabulary – dissertation
+
+11. Đáp án: D – A mentor guides. · Trọng tâm: vocabulary – mentor
+
+12. Đáp án: B – Staying away without permission. · Trọng tâm: vocabulary – truancy
+
+13. Đáp án: C – “Comprehensible” = possible to understand. · Trọng tâm: vocabulary – comprehensible
+
+14. Đáp án: D – A prerequisite must come first. · Trọng tâm: vocabulary – prerequisite
+
+15. Đáp án: C – Half of an academic year. · Trọng tâm: vocabulary – semester
+
+16. Đáp án: C – Small-group teaching. · Trọng tâm: vocabulary – tutorial
+
+17. Đáp án: D – A transcript records all marks. · Trọng tâm: vocabulary – transcript
+
+18. Đáp án: A – A former student. · Trọng tâm: vocabulary – alumnus
+
+19. Đáp án: D – Orderly behaviour, not the penalty for breaking it. · Trọng tâm: vocabulary – discipline
+
+20. Đáp án: B – Outside the set course. · Trọng tâm: vocabulary – extracurricular
+
+## Bài 19. Diễn đạt lại (phần 1)
+
+1. Đáp án: A – “Disadvantaged” describes people. · Trọng tâm: vocabulary – precise paraphrase
+
+2. Đáp án: D – Inclusive = open to all. · Trọng tâm: vocabulary – precise paraphrase
+
+3. Đáp án: C – Must = compulsory. · Trọng tâm: vocabulary – precise paraphrase
+
+4. Đáp án: B – Continuous = throughout. · Trọng tâm: vocabulary – precise paraphrase
+
+5. Đáp án: C – “Excel at”. · Trọng tâm: vocabulary – precise paraphrase
+
+6. Đáp án: B – Distance learning. · Trọng tâm: vocabulary – precise paraphrase
+
+7. Đáp án: B – By heart = memorise. · Trọng tâm: vocabulary – precise paraphrase
+
+8. Đáp án: D – Lifelong = whole life. · Trọng tâm: vocabulary – precise paraphrase
+
+9. Đáp án: A – Drop out = leave unfinished. · Trọng tâm: vocabulary – precise paraphrase
+
+10. Đáp án: B – Hands-on = practical. · Trọng tâm: vocabulary – hands-on learning
+
+11. Đáp án: B – Feedback = comments. · Trọng tâm: vocabulary – precise paraphrase
+
+12. Đáp án: C – Employability = ability to get work. · Trọng tâm: vocabulary – precise paraphrase
+
+13. Đáp án: A – Grasp = understand. · Trọng tâm: vocabulary – precise paraphrase
+
+## Bài 20. Điền từ theo chữ cái đầu (phần 1)
+
+1. Đáp án: curriculum
+
+2. Đáp án: syllabus
+
+3. Đáp án: kindergarten
+
+4. Đáp án: Primary education
+
+5. Đáp án: secondary school
+
+6. Đáp án: higher education
+
+7. Đáp án: vocational
+
+8. Đáp án: academic
+
+9. Đáp án: compulsory
+
+10. Đáp án: elective
+
+11. Đáp án: boarding school
+
+12. Đáp án: campus
+
+13. Đáp án: enrol
+
+14. Đáp án: graduate
+
+15. Đáp án: drop out
+
+16. Đáp án: pupil
+
+17. Đáp án: undergraduate
+
+18. Đáp án: postgraduate
+
+19. Đáp án: lecturer
+
+20. Đáp án: tutor
+
+21. Đáp án: mentor
+
+## Bài 21. Điền từ theo chữ cái đầu (phần 2)
+
+1. Đáp án: peer
+
+2. Đáp án: principal
+
+3. Đáp án: pedagogy
+
+4. Đáp án: instruction
+
+5. Đáp án: acquire
+
+6. Đáp án: grasp
+
+7. Đáp án: retain
+
+8. Đáp án: memorise
+
+9. Đáp án: revise
+
+10. Đáp án: comprehension
+
+11. Đáp án: critical thinking
+
+12. Đáp án: Rote learning
+
+13. Đáp án: attention span
+
+14. Đáp án: motivate
+
+15. Đáp án: engage
+
+16. Đáp án: discipline
+
+17. Đáp án: assessment
+
+18. Đáp án: coursework
+
+19. Đáp án: assignment
+
+20. Đáp án: dissertation
+
+21. Đáp án: deadline
+
+## Bài 22. Điền từ theo chữ cái đầu (phần 3)
+
+1. Đáp án: grade
+
+2. Đáp án: transcript
+
+3. Đáp án: Attendance
+
+4. Đáp án: plagiarism
+
+5. Đáp án: cheat
+
+6. Đáp án: pass
+
+7. Đáp án: fail
+
+8. Đáp án: excel
+
+9. Đáp án: underachieve
+
+10. Đáp án: Tuition
+
+11. Đáp án: scholarship
+
+12. Đáp án: bursary
+
+13. Đáp án: student loan
+
+14. Đáp án: Literacy
+
+15. Đáp án: numeracy
+
+16. Đáp án: inclusive
+
+17. Đáp án: disadvantaged
+
+18. Đáp án: gap year
+
+19. Đáp án: employability
+
+20. Đáp án: qualification
+
+## Bài 23. Điền từ theo chữ cái đầu (phần 4)
+
+1. Đáp án: internship
+
+2. Đáp án: apprenticeship
+
+3. Đáp án: lifelong
+
+4. Đáp án: seminar
+
+5. Đáp án: tutorial
+
+6. Đáp án: semester
+
+7. Đáp án: module
+
+8. Đáp án: credit
+
+9. Đáp án: faculty
+
+10. Đáp án: alumnus
+
+11. Đáp án: feedback
+
+12. Đáp án: rubric
+
+13. Đáp án: aptitude
+
+14. Đáp án: diligence
+
+15. Đáp án: truancy
+
+16. Đáp án: bullying
+
+17. Đáp án: extracurricular
+
+18. Đáp án: interactive
+
+19. Đáp án: hands-on
+
+20. Đáp án: Self-study
+
+21. Đáp án: Distance learning

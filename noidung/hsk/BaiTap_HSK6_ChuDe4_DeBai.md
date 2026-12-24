@@ -470,1452 +470,1452 @@
 
 ## Bài 3. Viết chữ Hán cho các pinyin sau. (459 từ)
 
-1. gāncuì
-2. lòu
-3. dàimǎ
-4. huàzhuāng
-5. shǐshū
-6. jùliè
-7. chùchù
-8. sǎomiáo
-9. chuánshòu
-10. jiǎnruò
-11. cōngmáng
-12. tiáojié
-13. shìlì
-14. chūyú
-15. yǐnfā
-16. jìqiǎo
-17. hēikè
-18. jú
-19. wānqū
-20. yìn
-21. wénkē
-22. guóhuà
-23. yídào
-24. jīzhàn
-25. chuánrǎn
-26. gǔjì
-27. chūrù
-28. zhìlì
-29. shēngchéng
-30. lùzhì
-31. chūchǎng
-32. biānxiě
-33. zhǎnpǐn
-34. zìdòngjiàshǐ
-35. xínghào
-36. chōuxiàng
-37. jìlùpiàn
-38. wénjù
-39. tángzhuāng
-40. ǒuxiàng
-41. xiānmíng
-42. chéngqiānshàngwàn
-43. lù
-44. gōngzhònghào
-45. shūxiě
-46. xūnǐxiànshí
-47. shùzìhuà
-48. qíjiān
-49. lóudào
-50. chā
-51. yùgàopiàn
-52. huíbào
-53. jìyì
-54. shuǐmò
-55. yíxiàng
-56. jīngzhǔn
-57. gāngbǐ
-58. chéngjiāo
-59. jiūfēn
-60. gù
-61. huáng
-62. érkē
-63. yǎnzòu
-64. táicí
-65. jiāyǐ
-66. jīngměi
-67. jìngtóu
-68. cìxiù
-69. jièzhù
-70. xīngqǐ
-71. duōcáiduōyì
-72. chūbù
-73. tiānwén
-74. gǔwǔ
-75. guānlián
-76. dòuzhēng
-77. jīngquè
-78. shǐliào
-79. dàshùjù
-80. shìlì
-81. fāngyán
-82. yàome
-83. xīnméitǐ
-84. diǎnjī
-85. déyǐ
-86. dǎzhàng
-87. yúnjìsuàn
-88. shǐshī
-89. xísú
-90. jùlèbù
-91. yúqíng
-92. píyǐng
-93. gāocéng
-94. mónǐ
-95. zhǐhuī
-96. biānjí
-97. èryǎnghuàtàn
-98. jīngzhì
-99. zhǔzhāng
-100. gēchàng
-101. chóubèi
-102. xiàzài
-103. kuàijié
-104. fánghuǒqiáng
-105. cǐkè
-106. zhǔyǎn
-107. zhuànkè
-108. shíhuà
-109. diǎnlǐ
-110. chuánshū
-111. wénmíng
-112. yuánsù
-113. jīyù
-114. qǔ
-115. lùxiàng
-116. huángdì
-117. wǔshī
-118. zhǔliú
-119. qiàdàng
-120. mǔyǔ
-121. hòuqī
-122. diǎnxíng
-123. zhèngshí
-124. bèifèn
-125. wángzǐ
-126. gōngzhǔ
-127. diǎnrán
-128. diànfànguō
-129. chéngxù
-130. xiàngsheng
-131. wúrénjī
-132. biānjù
-133. gǎojiàn
-134. biān
+1. yǒujī
+2. miǎn
+3. jīngzhì
+4. guǐdào
+5. zhǔdǎo
+6. gēchàng
+7. qíjiān
+8. tòumíng
+9. chuánchéng
+10. fǎngtán
+11. bàokān
+12. liúliàng
+13. fāngyán
+14. cèlüè
+15. miáoxiě
+16. shùnjiān
+17. dàshùjù
+18. bèifèn
+19. gōng
+20. chuángǎnqì
+21. mǔyǔ
+22. liúchéng
+23. gāngbǐ
+24. xiāngchà
+25. suǒ
+26. gōngzhǔ
+27. chūbù
+28. táocí
+29. yíxiàng
+30. nèikē
+31. dònghuà
+32. wénmíng
+33. gāochāo
+34. piàofáng
+35. wǎngsù
+36. qíquán
+37. yuèqì
+38. jiāmì
+39. yìrén
+40. chuánrǎn
+41. míngē
+42. xìqǔ
+43. dài
+44. fánghuǒqiáng
+45. wānqū
+46. lǜhuà
+47. piànmiàn
+48. jìn'ér
+49. yāsuō
+50. huíbào
+51. shùzìhuà
+52. gāoxīnjìshù
+53. jiāyǐ
+54. chūchǎng
+55. jīngquè
+56. duìchèn
+57. diǎnxíng
+58. cháodài
+59. liànjiē
+60. zìdòngjiàshǐ
+61. gǔchéng
+62. tāshi
+63. réngjiù
+64. fādiàn
+65. biānjù
+66. gǔwǔ
+67. yàome
+68. xūnǐxiànshí
+69. róuruǎn
+70. jùliè
+71. zhìlì
+72. xièzài
+73. juécè
+74. jìqiǎo
+75. pípá
+76. miáohuì
+77. dǎjī
+78. dòuzhēng
+79. tiānwén
+80. shīrén
+81. yíchuán
+82. chūděng
+83. shèxiàngtóu
+84. biānchéng
+85. diànlì
+86. mínsú
+87. màncháng
+88. rèsōu
+89. chòng
+90. qiǎngpò
+91. tú'àn
+92. diǎnjī
+93. zhànjù
+94. huàzhuāng
+95. dǎjiāodao
+96. lùzhì
+97. kǎogǔ
+98. shùmù
+99. cháoliú
+100. niànshū
+101. shǐliào
+102. xiànrù
+103. jīngměi
+104. dòngjī
+105. gòuzào
+106. piāo
+107. gǎozi
+108. gǔzhèn
+109. wǔshī
+110. diǎnrán
+111. xiàgōngfu
+112. xiāngchuán
+113. huángdì
+114. jǐngzhuī
+115. bǎn
+116. qípáo
+117. chóngjiàn
+118. lùxiàng
+119. zhuànkè
+120. jiěmì
+121. qīngxī
+122. gǔrén
+123. èrhú
+124. yǐnrù
+125. shíhuà
+126. zàoshēng
+127. shūmiàn
+128. jīyù
+129. ǒuxiàng
+130. bǔxí
+131. qǐshì
+132. fēiyí
+133. pínlǜ
+134. chuánshū
 135. zìmù
-136. fāguāng
-137. huàshí
-138. yùyán
-139. dízi
-140. kǎpiàn
-141. dìdao
-142. pèngzhuàng
-143. túbiǎo
-144. la
-145. yǐnrù
-146. pínlǜ
-147. jiéqìng
-148. wǔlóng
-149. shàngchuán
-150. yuánxiāo
-151. diànyuán
-152. liúliàng
-153. huìbào
-154. xièzài
-155. lèyú
-156. chōngshí
-157. píngtái
-158. xūnǐ
-159. shén
-160. jiénéng
-161. kuāndài
-162. yōuhuà
-163. xiāngchuán
-164. dàng'àn
-165. chuízhí
-166. tūfā
-167. mǎtóu
-168. shùmù
-169. gōngxiào
-170. xǐjù
-171. yányǔ
-172. qíquán
-173. dāngmiàn
-174. chéng
-175. wényì
-176. shíjī
-177. qiǎngpò
-178. jiěmì
-179. tòumíng
-180. tāshi
-181. shù
-182. shèxiàngtóu
-183. yǐngzi
-184. tòulù
-185. yìmúyíyàng
-186. miào
-187. pèiyīn
-188. chèn
-189. bǔxí
-190. kèhùduān
-191. tōngxìn
-192. yīnjié
-193. yīn
-194. yǐwǎng
-195. bǎituō
-196. jìnhuà
-197. miáoxiě
-198. zhā
-199. zàisān
-200. yuèqì
-201. piāo
-202. diǎngù
-203. cǎifǎng
-204. zàoxíng
-205. xuánzhuǎn
-206. míngliàng
-207. piànmiàn
-208. jiǎnhuà
-209. xiānglián
-210. duǎnshìpín
-211. jiēlián
-212. gǔzhēng
-213. lì
-214. yíchuán
-215. shīrén
-216. qūkuàiliàn
-217. chuánzhēn
-218. bō
-219. jùqíng
-220. suìshu
-221. kuǎnshì
-222. xiàngliàn
-223. zhēnglùn
-224. fǎngtán
-225. zhūduō
-226. cháoliú
-227. yāsuō
-228. èrhú
-229. shénqí
-230. shǒuyìng
-231. yánshēn
-232. dòngjī
-233. yúlùn
-234. wénhuàyíchǎn
-235. chuánchéng
-236. dàoshì
-237. bīngmǎyǒng
-238. xiānyàn
-239. xiǎn
-240. bàoshè
-241. chóngjiàn
-242. yánxù
-243. jiāmì
-244. gémìng
-245. báibái
-246. jìn'ér
-247. xiàgōngfu
-248. yuèqǔ
-249. bàndǎotǐ
-250. qiánghuà
-251. xùshù
-252. shīgē
-253. fú
-254. zàoshēng
-255. gāochāo
-256. wǎng
-257. gǔdiǎn
-258. suànfǎ
-259. píngshū
-260. zhǔjué
-261. zhǔdǎo
-262. dònghuà
-263. yíshì
-264. juǎn
-265. shǎndiàn
-266. hòuzhě
-267. chuántǒng
-268. chūděng
-269. jiézòu
-270. wénwù
-271. quánchéng
-272. gǔrén
-273. hǎnjiàn
-274. wèihé
-275. bǎnběn
-276. gùzhàng
-277. èliè
-278. dǎjiāodao
-279. sàngshī
-280. juàn
-281. bōzhǒng
-282. mínjiān
-283. niánhuà
-284. miàohuì
-285. sùzào
-286. chéngyǔ
-287. dòngmàn
-288. xiànrù
-289. juécè
-290. sīchóu
-291. sìhéyuàn
-292. piàofáng
-293. fādiàn
-294. mínzhǔ
-295. réngjiù
-296. shēngjí
-297. qǐshì
-298. jiǎnzhǐ
-299. tú'àn
-300. wéndàng
-301. gōng
-302. chángnián
-303. chuándá
-304. gùgōng
-305. zhìnéngshǒujī
-306. jīzhì
-307. yíqì
-308. yǒujī
-309. shūmiàn
-310. liúlǎnqì
-311. duōyuán
-312. bǎn
-313. yǐn
-314. shèxiàng
-315. cìshù
-316. jíbiàn
-317. fúhào
-318. lán
-319. túxiàng
-320. shùnjiān
-321. cángpǐn
-322. héchéng
-323. mínyáo
-324. yìrén
-325. chēnghào
-326. gǔchéng
-327. ànlì
-328. cì
-329. róuruǎn
-330. huàtǒng
-331. miǎn
-332. biànjié
-333. rónghuà
-334. duìyìng
-335. zhànjù
-336. zhāng
-337. biānchéng
-338. dǎjī
-339. piāo
-340. zhìnéng
-341. shàngyìng
-342. kūnqǔ
-343. jìnshì
-344. qīngxī
-345. shénhuà
-346. dēnghuì
-347. guī
-348. xìqǔ
-349. dìngyì
-350. chāoyuè
-351. jiācháng
-352. yímín
-353. tōnghuà
-354. mófǎng
-355. huìhuà
-356. fánshì
-357. jiànjiē
-358. gāoxīnjìshù
-359. zhǎntīng
-360. pēn
-361. guǐdào
-362. diànlì
-363. piànkè
-364. mùlù
-365. chòng
-366. gǔzhèn
-367. jiē
-368. zhǐgù
-369. chuángǎnqì
-370. yízhǐ
-371. liúchéng
-372. bàokān
-373. xiàngqí
-374. bǔ
-375. tiējìn
-376. xīnpiàn
-377. màncháng
-378. chángduǎn
-379. jīxiè
-380. zhāntiē
-381. mínsù
-382. chāichú
-383. wēijī
-384. táocí
-385. yǐncáng
-386. rìyè
-387. fēiyí
-388. xiàxiàn
-389. kǎogǔ
-390. qiàqià
-391. zìyánzìyǔ
-392. wénxiàn
-393. miáohuì
-394. jiājù
-395. bózhǔ
-396. zìméitǐ
-397. píndào
-398. gǎibiān
-399. xīnyǐng
-400. móxíng
-401. chéngxiàn
-402. tóutiáo
-403. pínfán
-404. shūhuà
-405. hàozhào
-406. mótèr
-407. shǔpiàn
-408. bēijù
-409. tīngqǔ
-410. duìchèn
-411. cè
-412. liánwǎng
-413. wǎnglái
-414. yànzhèngmǎ
-415. shūjí
-416. cèlüè
-417. liànjiē
-418. wǎngsù
-419. qǐyuán
-420. shīcí
-421. wéiqí
-422. qípáo
-423. zhùzuò
-424. zōngyì
-425. dēnglù
-426. lóngzhōu
-427. shìtú
-428. cháodài
-429. bùcéng
-430. nèikē
-431. yú
-432. rèsōu
-433. fěnsī
-434. kēhuàn
-435. zhān
-436. jùběn
-437. mànhuà
-438. suǒ
-439. mínsú
-440. tónghuà
-441. dài
-442. gǎozi
-443. wǎnghóng
-444. tīnghuà
-445. zhōngyāng
-446. jǐngzhuī
-447. shíshàng
-448. niànshū
-449. pípá
-450. lǜhuà
-451. xiāngchà
-452. wùliánwǎng
-453. zhǔbō
-454. dànmù
-455. míngē
-456. zhǎnchū
-457. mòmò
-458. gòuzào
-459. chéngxiào
+136. duōyuán
+137. qǔ
+138. lù
+139. yánxù
+140. niánhuà
+141. liúlǎnqì
+142. huàshí
+143. jiǎnhuà
+144. guānlián
+145. biānxiě
+146. tōnghuà
+147. xiàzài
+148. yímín
+149. la
+150. hàozhào
+151. jiézòu
+152. lóudào
+153. mǎtóu
+154. tīngqǔ
+155. jīngzhǔn
+156. wǎnghóng
+157. qūkuàiliàn
+158. zàoxíng
+159. shuǐmò
+160. huàtǒng
+161. lòu
+162. xínghào
+163. bǎituō
+164. yìn
+165. zhāntiē
+166. cè
+167. kuǎnshì
+168. rìyè
+169. zhǔyǎn
+170. duìyìng
+171. chéngjiāo
+172. shìtú
+173. xiǎn
+174. jiénéng
+175. chuánzhēn
+176. dāngmiàn
+177. mínyáo
+178. jiājù
+179. mótèr
+180. chūyú
+181. bēijù
+182. guī
+183. mónǐ
+184. chéngyǔ
+185. shīcí
+186. tiējìn
+187. wǔlóng
+188. gǎojiàn
+189. zhūduō
+190. zhāng
+191. yìmúyíyàng
+192. cìxiù
+193. shǔpiàn
+194. wénhuàyíchǎn
+195. shūhuà
+196. yuánxiāo
+197. yánshēn
+198. dàng'àn
+199. shēngchéng
+200. wéndàng
+201. sǎomiáo
+202. gù
+203. hòuzhě
+204. zìyánzìyǔ
+205. mínzhǔ
+206. suìshu
+207. wénxiàn
+208. chéngxù
+209. yúlùn
+210. shǎndiàn
+211. qiánghuà
+212. gāncuì
+213. dìdao
+214. bǔ
+215. jìlùpiàn
+216. chūrù
+217. gǎibiān
+218. dàimǎ
+219. shìlì
+220. fúhào
+221. zhā
+222. dìngyì
+223. chōngshí
+224. duǎnshìpín
+225. xiānmíng
+226. wēijī
+227. pèngzhuàng
+228. yànzhèngmǎ
+229. lì
+230. shìlì
+231. jīzhì
+232. dànmù
+233. kēhuàn
+234. chéngqiānshàngwàn
+235. xīnméitǐ
+236. jiànjiē
+237. táicí
+238. déyǐ
+239. gǔzhēng
+240. héchéng
+241. chā
+242. shàngchuán
+243. jiēlián
+244. jìnhuà
+245. huáng
+246. huìhuà
+247. yǐncáng
+248. pèiyīn
+249. yíshì
+250. tángzhuāng
+251. zhǎnpǐn
+252. pínfán
+253. shíjī
+254. jùběn
+255. píyǐng
+256. yuèqǔ
+257. dēnglù
+258. kūnqǔ
+259. yīnjié
+260. gǔjì
+261. xīngqǐ
+262. mànhuà
+263. yúqíng
+264. xiàngliàn
+265. dòngmàn
+266. chángnián
+267. shēngjí
+268. yùyán
+269. chāoyuè
+270. duōcáiduōyì
+271. jiācháng
+272. jìnshì
+273. shūxiě
+274. bīngmǎyǒng
+275. xuánzhuǎn
+276. hòuqī
+277. píngshū
+278. bàndǎotǐ
+279. míngliàng
+280. móxíng
+281. zhǔzhāng
+282. xiàxiàn
+283. zhùzuò
+284. wúrénjī
+285. xiàngsheng
+286. zhǔliú
+287. kuàijié
+288. tóutiáo
+289. miào
+290. mínsù
+291. wénwù
+292. xùshù
+293. zhèngshí
+294. zhēnglùn
+295. yíqì
+296. biānjí
+297. chuántǒng
+298. kèhùduān
+299. fāguāng
+300. jīzhàn
+301. gāocéng
+302. wèihé
+303. tòulù
+304. bózhǔ
+305. piànkè
+306. èliè
+307. cángpǐn
+308. cì
+309. zhǔbō
+310. qiàqià
+311. jìngtóu
+312. diànyuán
+313. túbiǎo
+314. shíshàng
+315. chángduǎn
+316. jiéqìng
+317. chuízhí
+318. lèyú
+319. gémìng
+320. diǎngù
+321. diànfànguō
+322. fánshì
+323. tónghuà
+324. wéiqí
+325. diǎnlǐ
+326. dízi
+327. jiǎnzhǐ
+328. chèn
+329. zhōngyāng
+330. yúnjìsuàn
+331. chéng
+332. yǐwǎng
+333. báibái
+334. zhǎntīng
+335. bǎnběn
+336. chōuxiàng
+337. shǐshī
+338. xūnǐ
+339. quánchéng
+340. yányǔ
+341. cōngmáng
+342. guóhuà
+343. qǐyuán
+344. xiānglián
+345. lóngzhōu
+346. túxiàng
+347. wénjù
+348. shù
+349. yuánsù
+350. wǎng
+351. sìhéyuàn
+352. suànfǎ
+353. shénqí
+354. lán
+355. hēikè
+356. huìbào
+357. xísú
+358. jìyì
+359. bō
+360. jùlèbù
+361. hǎnjiàn
+362. gùzhàng
+363. gōngzhònghào
+364. zhìnéng
+365. fú
+366. juàn
+367. juǎn
+368. píngtái
+369. píndào
+370. tiáojié
+371. cǐkè
+372. xīnyǐng
+373. gùgōng
+374. rónghuà
+375. shàngyìng
+376. kuāndài
+377. jiūfēn
+378. yízhǐ
+379. sàngshī
+380. tōngxìn
+381. wùliánwǎng
+382. shén
+383. sīchóu
+384. shǐshū
+385. zhǔjué
+386. jiǎnruò
+387. zìméitǐ
+388. chāichú
+389. biān
+390. biànjié
+391. xiàngqí
+392. chóubèi
+393. yōuhuà
+394. chēnghào
+395. jīxiè
+396. zhǎnchū
+397. jú
+398. gǔdiǎn
+399. shūjí
+400. dǎzhàng
+401. piāo
+402. zhān
+403. érkē
+404. tīnghuà
+405. tūfā
+406. mòmò
+407. cìshù
+408. gōngxiào
+409. wénkē
+410. xǐjù
+411. chùchù
+412. shǒuyìng
+413. pēn
+414. chuándá
+415. wǎnglái
+416. qiàdàng
+417. yùgàopiàn
+418. wángzǐ
+419. jiē
+420. chéngxiào
+421. miàohuì
+422. èryǎnghuàtàn
+423. dēnghuì
+424. chuánshòu
+425. yǐngzi
+426. yǎnzòu
+427. shénhuà
+428. mùlù
+429. zōngyì
+430. mófǎng
+431. yǐnfā
+432. bùcéng
+433. bàoshè
+434. yīn
+435. zàisān
+436. cǎifǎng
+437. zhìnéngshǒujī
+438. xīnpiàn
+439. jùqíng
+440. liánwǎng
+441. shīgē
+442. yú
+443. dàoshì
+444. yídào
+445. sùzào
+446. jièzhù
+447. jíbiàn
+448. chéngxiàn
+449. wényì
+450. yǐn
+451. zhǐgù
+452. shèxiàng
+453. ànlì
+454. zhǐhuī
+455. kǎpiàn
+456. xiānyàn
+457. mínjiān
+458. bōzhǒng
+459. fěnsī
 
 ## Bài 4. Viết nghĩa tiếng Việt của các từ sau. (459 từ)
 
-1. 垂直
-2. 模特儿
-3. 诸多
-4. 碰撞
-5. 符号
-6. 遗传
-7. 传统
-8. 上传
-9. 便捷
-10. 昆曲
-11. 网
-12. 号召
-13. 数目
-14. 贴近
-15. 地道
-16. 局
-17. 一模一样
-18. 调节
-19. 斗争
-20. 档案
-21. 书面
-22. 成效
-23. 加密
-24. 史诗
-25. 描写
-26. 频道
-27. 故宫
-28. 典礼
-29. 展品
-30. 古镇
-31. 恶劣
-32. 只顾
-33. 对称
-34. 艺人
-35. 出入
-36. 传承
-37. 发电
-38. 上映
-39. 联网
-40. 内科
-41. 闻名
-42. 皮影
-43. 配音
-44. 打仗
-45. 宽带
-46. 绘画
-47. 呈现
-48. 寓言
-49. 考古
-50. 网红
-51. 塑造
-52. 曲
-53. 诗歌
-54. 民歌
-55. 念书
-56. 动机
-57. 成交
-58. 民间
-59. 案例
-60. 减弱
-61. 著作
-62. 关联
-63. 策略
-64. 镜头
-65. 结
-66. 仪式
-67. 丝绸
-68. 非遗
-69. 简化
-70. 刺绣
-71. 相传
-72. 陷入
-73. 刺
-74. 儿科
-75. 起源
-76. 立
-77. 访谈
-78. 公主
-79. 机械
-80. 通话
-81. 浏览器
-82. 章
-83. 芯片
-84. 启事
-85. 传达
-86. 频率
-87. 听话
-88. 藏品
-89. 机制
-90. 听取
-91. 报社
-92. 节庆
-93. 往来
-94. 时机
-95. 势力
-96. 罕见
-97. 解密
-98. 无人机
-99. 高新技术
-100. 仪器
-101. 区块链
-102. 证实
-103. 打交道
-104. 透明
-105. 登录
-106. 采访
-107. 音节
-108. 半导体
-109. 薯片
-110. 节奏
-111. 免
-112. 电力
-113. 典型
-114. 潮流
-115. 加以
-116. 长短
-117. 流量
-118. 默默
-119. 民主
-120. 栏
-121. 舞狮
-122. 延续
-123. 版
-124. 引
-125. 相连
-126. 诗词
-127. 传授
-128. 飘
-129. 编辑
-130. 多元
-131. 播
-132. 古城
-133. 文艺
-134. 云计算
-135. 影子
-136. 纠纷
-137. 象棋
+1. 内科
+2. 采访
+3. 技巧
+4. 闪电
+5. 不曾
+6. 踏实
+7. 年画
+8. 浮
+9. 古镇
+10. 神奇
+11. 绿化
+12. 卡片
+13. 稿件
+14. 对称
+15. 史料
+16. 艺人
+17. 发光
+18. 网速
+19. 配音
+20. 得以
+21. 只顾
+22. 二胡
+23. 电源
+24. 加以
+25. 戏曲
+26. 曲
+27. 啦
+28. 主角
+29. 乐于
+30. 链接
+31. 神
+32. 联网
+33. 下线
+34. 势力
+35. 朝代
+36. 兴起
+37. 相连
+38. 隐藏
+39. 古筝
+40. 电饭锅
+41. 露
+42. 再三
+43. 仪器
+44. 于
+45. 岁数
+46. 著作
+47. 优化
+48. 主播
+49. 舞龙
+50. 鼓舞
+51. 录制
+52. 平台
+53. 绘画
+54. 书画
+55. 通话
+56. 简化
+57. 备份
+58. 演奏
+59. 编程
+60. 初步
+61. 公众号
+62. 影子
+63. 算法
+64. 纠纷
+65. 智力
+66. 加密
+67. 书籍
+68. 要么
+69. 化石
+70. 新颖
+71. 展出
+72. 鲜明
+73. 摄像
+74. 引
+75. 改编
+76. 目录
+77. 民间
+78. 传真
+79. 视力
+80. 刺
+81. 电力
+82. 精美
+83. 以往
+84. 流程
+85. 齐全
+86. 革命
+87. 编剧
+88. 指挥
+89. 遗传
+90. 自媒体
+91. 黄
+92. 薯片
+93. 日夜
+94. 趁
+95. 仪式
+96. 数字化
+97. 旗袍
+98. 皇帝
+99. 上传
+100. 芯片
+101. 卸载
+102. 家常
+103. 启事
+104. 流量
+105. 版本
+106. 冲
+107. 智能手机
+108. 成交
+109. 号召
+110. 扫描
+111. 恶劣
+112. 史书
+113. 听取
+114. 发电
+115. 调节
+116. 一向
+117. 念书
+118. 妙
+119. 诸多
+120. 民谣
+121. 飘
+122. 龙舟
+123. 粘
+124. 镜头
+125. 热搜
+126. 图像
+127. 颈椎
+128. 楼道
+129. 决策
+130. 诗歌
+131. 书面
+132. 诗词
+133. 塑造
+134. 恰当
+135. 时机
+136. 兵马俑
+137. 对应
 138. 乐曲
-139. 白白
-140. 自媒体
-141. 二胡
-142. 干脆
-143. 扫描
-144. 精美
-145. 相差
-146. 漫长
-147. 出于
-148. 一道
-149. 悲剧
-150. 童话
-151. 匆忙
-152. 卡片
-153. 轨道
-154. 一向
-155. 压缩
-156. 优化
-157. 片面
-158. 科幻
-159. 票房
-160. 日夜
-161. 主张
-162. 录制
-163. 改编
-164. 舆情
-165. 旋转
-166. 神话
-167. 再三
-168. 传真
-169. 版本
-170. 话筒
-171. 占据
-172. 编剧
-173. 舆论
-174. 唐装
-175. 主演
-176. 遗址
-177. 高层
-178. 趁
-179. 神奇
-180. 文科
-181. 编程
-182. 因
-183. 指挥
-184. 频繁
-185. 陶瓷
-186. 楼道
-187. 打击
-188. 侧
-189. 智力
-190. 剧本
-191. 以往
-192. 古人
-193. 粉丝
-194. 图案
-195. 项链
-196. 有机
-197. 于
-198. 印
-199. 文档
-200. 兴起
-201. 露
-202. 稿子
-203. 啦
-204. 数字化
-205. 旗袍
-206. 顾
-207. 争论
-208. 传输
-209. 物联网
-210. 节能
-211. 书籍
-212. 踏实
-213. 稿件
-214. 化石
-215. 综艺
-216. 处处
-217. 精致
-218. 录像
-219. 琵琶
-220. 偶像
-221. 其间
-222. 回报
-223. 全程
-224. 接连
-225. 不曾
-226. 中央
-227. 扎
-228. 间接
-229. 归
-230. 民俗
-231. 自动驾驶
-232. 齐全
-233. 网速
-234. 定义
-235. 公众号
-236. 摆脱
-237. 出场
-238. 自言自语
-239. 电源
+139. 文具
+140. 重建
+141. 机制
+142. 码头
+143. 占据
+144. 言语
+145. 倒是
+146. 陶瓷
+147. 动漫
+148. 恰恰
+149. 即便
+150. 凡是
+151. 竖
+152. 打交道
+153. 自言自语
+154. 漫长
+155. 头条
+156. 笛子
+157. 后者
+158. 剪纸
+159. 漂
+160. 节奏
+161. 透露
+162. 大数据
+163. 皮影
+164. 近视
+165. 文科
+166. 图表
+167. 童话
+168. 扎
+169. 故宫
+170. 动机
+171. 剧情
+172. 次数
+173. 编辑
+174. 中央
+175. 版
+176. 清晰
+177. 成千上万
+178. 多才多艺
+179. 非遗
+180. 下功夫
+181. 舞狮
+182. 精确
+183. 强迫
+184. 起源
+185. 云计算
+186. 定义
+187. 快捷
+188. 史诗
+189. 播种
+190. 主演
+191. 借助
+192. 符号
+193. 叉
+194. 古迹
+195. 藏品
+196. 立
+197. 斗争
+198. 证实
+199. 延续
+200. 基站
+201. 有机
+202. 高超
+203. 当面
+204. 地道
+205. 争论
+206. 长短
+207. 档案
+208. 浏览器
+209. 轨道
+210. 典型
+211. 模拟
+212. 诗人
+213. 待
+214. 垂直
+215. 宽带
+216. 印
+217. 栏
+218. 古典
+219. 网红
+220. 成
+221. 后期
+222. 台词
+223. 透明
+224. 考古
+225. 充实
+226. 常年
+227. 传统
+228. 传输
+229. 编
+230. 相传
+231. 民宿
+232. 功效
+233. 此刻
+234. 智能
+235. 客户端
+236. 通信
+237. 回报
+238. 听话
+239. 筹备
 240. 移民
-241. 篆刻
-242. 乐于
-243. 强化
-244. 动画
-245. 歌唱
-246. 合成
-247. 颈椎
-248. 剧烈
-249. 称号
-250. 模拟
-251. 习俗
-252. 主导
-253. 进而
-254. 神
-255. 头条
-256. 精确
-257. 虚拟现实
-258. 冲
-259. 字幕
-260. 技巧
-261. 进化
-262. 主角
-263. 粘贴
-264. 主播
-265. 透露
-266. 构造
-267. 弯曲
-268. 视力
-269. 智能手机
-270. 隐藏
-271. 型号
-272. 下载
-273. 年画
-274. 舞龙
-275. 编
-276. 造型
-277. 借助
-278. 母语
-279. 编写
-280. 点击
-281. 戏曲
-282. 高超
-283. 主流
-284. 描绘
-285. 所
-286. 文化遗产
-287. 成千上万
-288. 剪纸
-289. 强迫
-290. 博主
-291. 龙舟
-292. 革命
-293. 朝代
-294. 决策
-295. 民谣
-296. 乐器
-297. 鼓舞
-298. 古典
-299. 叙述
-300. 诗人
-301. 实话
-302. 升级
-303. 清晰
-304. 拆除
-305. 粘
-306. 元宵
-307. 摄像头
-308. 充实
-309. 闪电
-310. 文献
-311. 功效
-312. 补习
-313. 相声
-314. 纪录片
-315. 为何
-316. 试图
-317. 古筝
-318. 四合院
-319. 时尚
-320. 黄
-321. 精准
-322. 报刊
-323. 此刻
-324. 款式
-325. 重建
-326. 后者
-327. 热搜
-328. 俱乐部
-329. 待
-330. 客户端
-331. 鲜艳
-332. 备份
-333. 宫
-334. 化妆
-335. 水墨
-336. 突发
-337. 流程
-338. 方言
-339. 捕
-340. 仍旧
-341. 鲜明
-342. 点燃
-343. 围棋
-344. 柔软
-345. 灯会
-346. 模仿
-347. 初等
-348. 叉
-349. 算法
-350. 元素
-351. 史书
-352. 丧失
-353. 弹幕
-354. 链接
-355. 岁数
-356. 皇帝
-357. 得以
-358. 传染
-359. 笛子
-360. 恰当
-361. 生成
-362. 要么
-363. 典故
-364. 预告片
-365. 露
-366. 国画
-367. 首映
-368. 即便
-369. 成
-370. 故障
-371. 凡是
-372. 码头
-373. 绿化
-374. 成语
-375. 平台
-376. 电饭锅
-377. 浮
-378. 史料
-379. 短视频
-380. 代码
-381. 天文
-382. 验证码
-383. 当面
-384. 倒是
-385. 危机
-386. 钢笔
-387. 机遇
-388. 喜剧
-389. 智能
-390. 初步
-391. 评书
-392. 文具
-393. 下线
-394. 书画
-395. 瞬间
-396. 加剧
-397. 对应
-398. 汇报
-399. 次数
-400. 言语
-401. 传感器
-402. 抽象
-403. 下功夫
-404. 播种
-405. 延伸
-406. 目录
-407. 新媒体
-408. 台词
-409. 古迹
-410. 大数据
-411. 漫画
-412. 通信
-413. 二氧化碳
-414. 恰恰
-415. 动漫
-416. 展厅
-417. 噪声
-418. 演奏
-419. 常年
-420. 竖
-421. 显
-422. 漂
-423. 剧情
-424. 超越
-425. 多才多艺
-426. 家常
-427. 近视
-428. 兵马俑
-429. 书写
-430. 筹备
-431. 片刻
-432. 后期
-433. 融化
-434. 图表
-435. 明亮
-436. 模型
-437. 虚拟
-438. 基站
-439. 技艺
-440. 喷
-441. 发光
-442. 引入
-443. 摄像
-444. 程序
-445. 快捷
-446. 卷
-447. 展出
-448. 妙
-449. 民宿
-450. 防火墙
-451. 新颖
-452. 引发
-453. 文物
-454. 王子
-455. 图像
-456. 卷
-457. 黑客
-458. 庙会
-459. 卸载
+241. 音节
+242. 文化遗产
+243. 陷入
+244. 丝绸
+245. 传达
+246. 机遇
+247. 节庆
+248. 国画
+249. 古城
+250. 公主
+251. 俱乐部
+252. 间接
+253. 传承
+254. 片面
+255. 验证码
+256. 型号
+257. 关联
+258. 王子
+259. 强化
+260. 延伸
+261. 半导体
+262. 悲剧
+263. 主导
+264. 贴近
+265. 故障
+266. 钢笔
+267. 碰撞
+268. 寓言
+269. 舆情
+270. 天文
+271. 出入
+272. 神话
+273. 处处
+274. 文艺
+275. 民主
+276. 相差
+277. 压缩
+278. 上映
+279. 评书
+280. 网
+281. 展厅
+282. 动画
+283. 局
+284. 突发
+285. 古人
+286. 引发
+287. 乐器
+288. 博主
+289. 项链
+290. 传染
+291. 干脆
+292. 补习
+293. 粉丝
+294. 摄像头
+295. 款式
+296. 元宵
+297. 高层
+298. 字幕
+299. 生成
+300. 罕见
+301. 模型
+302. 解密
+303. 加剧
+304. 典礼
+305. 刺绣
+306. 出于
+307. 技艺
+308. 报刊
+309. 琵琶
+310. 点击
+311. 进化
+312. 文档
+313. 为何
+314. 白白
+315. 纪录片
+316. 虚拟
+317. 汇报
+318. 鲜艳
+319. 科幻
+320. 二氧化碳
+321. 代码
+322. 相声
+323. 票房
+324. 引入
+325. 打击
+326. 民歌
+327. 新媒体
+328. 超越
+329. 文献
+330. 书写
+331. 主流
+332. 粘贴
+333. 试图
+334. 旋转
+335. 民俗
+336. 案例
+337. 描写
+338. 庙会
+339. 瞬间
+340. 漫画
+341. 减弱
+342. 虚拟现实
+343. 象棋
+344. 因
+345. 节能
+346. 遗址
+347. 实话
+348. 自动驾驶
+349. 默默
+350. 片刻
+351. 精致
+352. 所
+353. 报社
+354. 元素
+355. 预告片
+356. 数目
+357. 偶像
+358. 传感器
+359. 成语
+360. 拆除
+361. 稿子
+362. 其间
+363. 明亮
+364. 露
+365. 侧
+366. 物联网
+367. 丧失
+368. 模特儿
+369. 打仗
+370. 文物
+371. 一道
+372. 出场
+373. 进而
+374. 描绘
+375. 儿科
+376. 传授
+377. 仍旧
+378. 抽象
+379. 点燃
+380. 称号
+381. 弯曲
+382. 合成
+383. 习俗
+384. 综艺
+385. 构造
+386. 呈现
+387. 剧烈
+388. 篆刻
+389. 典故
+390. 频繁
+391. 喷
+392. 柔软
+393. 昆曲
+394. 高新技术
+395. 频率
+396. 噪声
+397. 剧本
+398. 弹幕
+399. 展品
+400. 闻名
+401. 升级
+402. 宫
+403. 时尚
+404. 防火墙
+405. 母语
+406. 黑客
+407. 匆忙
+408. 一模一样
+409. 结
+410. 播
+411. 精准
+412. 顾
+413. 编写
+414. 无人机
+415. 歌唱
+416. 短视频
+417. 灯会
+418. 策略
+419. 卷
+420. 四合院
+421. 喜剧
+422. 唐装
+423. 潮流
+424. 图案
+425. 首映
+426. 舆论
+427. 叙述
+428. 多元
+429. 化妆
+430. 下载
+431. 话筒
+432. 显
+433. 登录
+434. 造型
+435. 章
+436. 往来
+437. 频道
+438. 围棋
+439. 模仿
+440. 摆脱
+441. 卷
+442. 录像
+443. 免
+444. 水墨
+445. 全程
+446. 访谈
+447. 主张
+448. 成效
+449. 便捷
+450. 程序
+451. 方言
+452. 初等
+453. 捕
+454. 危机
+455. 归
+456. 区块链
+457. 机械
+458. 融化
+459. 接连
 
 ## Bài 5. Viết chữ Hán và pinyin cho các từ có nghĩa sau. (459 từ)
 
-1. Truyện tranh, tranh biếm họa
-2. Thơ ca, bài thơ
-3. Kết nối mạng
-4. Khoa nội, nội khoa
-5. Phiến diện, một chiều
-6. Cờ tướng
-7. Bay, phấp phới
-8. lái xe tự động
-9. di sản văn hóa
-10. Cái sau, người sau
-11. Di cư, di dân
-12. Định nghĩa
-13. Đa tài đa nghệ, đa tài
-14. hiện vật triển lãm
-15. Màu vàng
-16. múa lân
-17. Vẫn, vẫn như cũ
-18. Giao dịch thành công, chốt đơn
-19. Mục lục, danh mục
-20. Chỉ lo, chỉ chú ý đến
-21. Thời cơ, cơ hội
-22. Triều đại
-23. Chủ trương, đề xuất
-24. Nén, ép
-25. Chuyện thường ngày trong nhà, việc nhà
-26. Liên tiếp, nối liền
-27. Mô phỏng, bắt chước
-28. Kéo dài, vươn ra
-29. Trước mặt, trực tiếp
-30. Hiệu quả, thành quả
-31. doanh thu phòng vé
-32. Bản thảo, bản nháp
-33. Bỏ công sức, dồn tâm sức
-34. Hiếm thấy, hiếm có
-35. Truyền thụ, truyền dạy
-36. Ca khúc, bài hát
-37. tài khoản công khai
-38. Quét
-39. giải mã
-40. Phương ngôn, tiếng địa phương
-41. Nhịp điệu, tiết tấu
-42. Lặng lẽ, âm thầm
-43. Giảm bớt, yếu đi
-44. Phàm là, hễ là
-45. Hoàng tử
-46. điện thoại thông minh
-47. Đâm, chích (động từ)
-48. Ép buộc, cưỡng ép
-49. Rõ ràng, rõ nét
-50. Chỉ huy, điều khiển
-51. Rơi vào, lâm vào
-52. Số, số lượng
-53. Ngắt kết nối, thoát mạng
-54. Hàng nghìn hàng vạn, vô số
-55. Đợi, chờ
-56. Xoay, xoay tròn
-57. đàn tranh
-58. Quanh năm, nhiều năm liền
-59. Tuổi, số tuổi
-60. Kết, ra
-61. Tần suất, tần số
-62. Trở về
-63. Dọc, thẳng đứng
-64. Dòng chính, chủ lưu
-65. Sáng sủa, sáng ngời
-66. người hâm mộ
-67. Truyền tải, truyền dẫn
-68. Tiếp tục, kéo dài
-69. Đan, bện
-70. Đứng trước động từ tạo cụm danh từ
-71. Nổi, trôi nổi (động từ)
-72. Chênh lệch, cách nhau
-73. Diễn tấu, biểu diễn
-74. Hoặc là... hoặc là
-75. gỡ cài đặt
-76. Dán
-77. điển tích
-78. Xây dựng lại, tái thiết
-79. phỏng vấn
-80. Liên kết, kết nối
-81. nhà thơ
-82. quốc họa
-83. Đúng, chính
-84. binh mã dũng
-85. Lẩm bẩm một mình, tự nói một mình
-86. Thần tượng
-87. Biên tập
-88. Có thể, để có thể
-89. Rõ ràng, nổi bật
-90. Trung ương
-91. Sách vở, sách
-92. Uổng công, vô ích
-93. Ở, tại
-94. Vui lòng, sẵn lòng
-95. Chứng thực, xác nhận
-96. cổ trấn
-97. Người mẫu
-98. Dẫn chương trình, phát sóng trực tiếp
-99. đàn tỳ bà
-100. Lúc này, giờ phút này
-101. tứ hợp viện
-102. phòng triển lãm
-103. Khoai tây chiên lát
-104. Thị lực
-105. Truyền thông mới, phương tiện truyền thông mới
-106. công chiếu
-107. tải xuống
-108. thần thoại
-109. Bắt, tóm
-110. Cái bóng, hình bóng
-111. Hợp thành, tổng hợp
-112. dư luận
-113. Nháy mắt, khoảnh khắc
-114. Phiên bản, bản
-115. Mất đi, đánh mất
-116. bán dẫn
-117. Di tích cổ, di tích lịch sử
-118. Thử, có ý định
-119. Bản thảo, bài gửi đăng
-120. Nồi cơm điện
-121. Đứng
-122. bình luận bay
-123. Đâm, chích (động từ)
-124. Tươi sáng, rực rỡ
-125. mã hóa
-126. Thế lực
-127. Nhiều, rất nhiều
-128. Đưa vào, du nhập
-129. Lưu lượng
-130. sử sách
-131. Thu, ghi
-132. Kêu gọi, hiệu triệu
-133. Công nghệ cao
-134. Tinh xảo, đẹp đẽ
-135. Hàng rào, lan can
-136. Trong suốt
-137. Biểu đồ, đồ thị
-138. Rồi, rồi đấy
-139. Tiếng ồn
-140. Thẻ, tấm thiệp
-141. múa rối bóng
-142. Xưa nay, trước giờ vẫn
-143. Hài kịch
-144. lời thoại
-145. cảm biến
-146. múa rồng
-147. Tiện lợi và nhanh chóng
-148. tải lên
-149. Tiến hành, thực hiện
-150. Chương
-151. Trừu tượng
-152. phim tài liệu
-153. côn khúc
-154. Tiến hóa
-155. Tết Nguyên Tiêu
-156. Cơ hội, thời cơ
-157. Bắt nguồn, khởi nguồn
-158. Nặn, đắp
-159. Thẳng góc, vuông góc
-160. Hoạt hình và truyện tranh, anime
-161. Động cơ, động lực
-162. Trước đây, ngày trước
-163. Dỡ bỏ, phá dỡ
-164. Tranh chấp, xích mích
-165. Truyền đạt, chuyển đạt
-166. Phát điện
-167. Vì sao, tại sao
-168. Hiện ra, thể hiện
-169. cắt giấy
-170. Văn kiện, tài liệu
-171. Nói chuyện điện thoại, gọi điện
-172. Thông báo, mẩu tin
-173. Làm cách mạng
-174. Hoa văn, họa tiết
-175. Phỏng vấn
-176. Gây ra, dẫn đến
-177. Khoa học viễn tưởng
-178. Chủ đạo, dẫn dắt
-179. Kỹ xảo, kỹ năng
-180. chuỗi khối
-181. Mới mẻ, độc đáo
-182. sáo
-183. Cuộn, cuốn
-184. Lắng nghe, nghe
-185. Bến tàu, bến cảng
-186. Hoàng đế
-187. Nhờ vào, dựa vào
-188. dân ca
-189. Do, vì
-190. Ra quyết sách, đưa ra quyết định
-191. trạm gốc
-192. Bằng văn bản
-193. Mẫu mã, kiểu
-194. Một phần mười, thành
-195. Đa dạng, đa nguyên
-196. Đánh trận, chiến tranh
-197. Truyền thừa, kế thừa và truyền lại
-198. Nghệ sĩ
-199. Lại, ngược lại
-200. tranh Tết
-201. Giống hệt nhau, y hệt
-202. Ra sân, lên sân khấu
-203. Vội vàng, hấp tấp
-204. Tuyệt diệu, hay
-205. Vượt qua, vượt lên
-206. Thư họa
-207. thủy mặc
-208. Đọc sách, học
-209. Báo cáo
-210. Nghiên cứu khảo cổ
-211. Đốt sống cổ
-212. Tia chớp
-213. Quay video, ghi hình
-214. Dây chuyền, vòng cổ
-215. Câu lạc bộ
-216. đoạn phim giới thiệu
-217. Lời nói, ngôn ngữ
-218. Chính gốc, chính tông
-219. đàn nhị
-220. Cao siêu, điêu luyện
-221. Lễ, nghi lễ
-222. Chăm sóc, quan tâm
-223. Toàn bộ hành trình, suốt quá trình
-224. Số hóa
-225. lập trình
-226. Danh hiệu, tên gọi
-227. Nhanh chóng, nhanh gọn
-228. Công hiệu, hiệu quả
-229. Văn vật, di vật văn hóa
-230. Lộ ra, để lộ
-231. Cổ vũ, khích lệ
-232. Tiết kiệm năng lượng
-233. Tinh xảo, tinh tế
-234. Khoa nhi
-235. Nổi lên, dấy lên
-236. Máy móc, thiết bị đo
-237. Bản nhạc, khúc nhạc
-238. Thời trang, mốt
-239. gốm sứ
-240. Bộc lộ, để lộ
-241. Tạo hình, nặn
-242. Thơ ca, thơ từ
-243. Qua lại, giao thiệp
-244. Trình duyệt
-245. Đầy đủ, đủ cả
-246. Báo chí
-247. Lời nói thật, sự thật
-248. Trào lưu, xu hướng
-249. dữ liệu lớn
-250. chip
-251. tư liệu lịch sử
-252. Quay phim, ghi hình
-253. lụa
-254. lễ hội
-255. Chiếm, chiếm cứ
-256. tốc độ mạng
-257. Máy móc, cơ khí
-258. Cong, quanh co
-259. Dài đằng đẵng, lâu dài
-260. Phát sáng, tỏa sáng
-261. Chưa từng
-262. Cùng nhau
-263. Dẫn, dắt
-264. Giai đoạn cuối, thời kỳ sau
-265. Thành ngữ
-266. Công chúa
-267. Hình ảnh, hình ảnh đồ họa
-268. Bước đầu, sơ bộ
-269. Mô hình
-270. Mềm mại, mềm
-271. Điện lực
-272. Phụ đề
-273. Liên lạc, thông tin liên lạc
-274. sườn xám
-275. bình thư
-276. khắc triện
-277. mã nguồn
-278. nâng cấp
-279. Kể lại, thuật lại
-280. Tương ứng
-281. Nhạc cụ
-282. Kịch bản
-283. Ví dụ thực tế, trường hợp điển hình
-284. Cờ vây
-285. Nguồn điện
-286. Điều tiết, điều chỉnh
-287. Trí lực, trí tuệ
-288. Châm lửa, đốt
-289. Đấu tranh
-290. Vẽ tranh, hội họa
-291. Trong khoảng thời gian đó, trong lúc đó
-292. Chính xác, chuẩn xác
-293. Tác phẩm, trước tác
-294. Nghe lời, vâng lời
-295. Quy trình, trình tự
-296. Nhiều lần, hết lần này đến lần khác
-297. Đường ray
-298. Sơ cấp, sơ đẳng
-299. Nối liền, liên kết với nhau
-300. Bản fax, máy fax
-301. Đơn giản hóa, giản hóa
-302. Tạo thành, sinh ra
-303. mã xác thực
-304. Ngày đêm, suốt ngày đêm
-305. Văn nghệ, văn học nghệ thuật
-306. hiện vật sưu tầm
-307. hội chùa
-308. Tồi tệ, xấu xa
-309. Tươi tắn, sặc sỡ
-310. Ký hiệu, dấu hiệu
-311. Che giấu, giấu kín
-312. Cơ chế
-313. Chính xác, tinh xác
-314. Độ dài, chiều dài
-315. phim hoạt hình
-316. Cái nĩa, cái xiên
-317. blogger
-318. biên kịch
-319. Thần kỳ, kỳ diệu
-320. Hồ sơ, tư liệu lưu trữ
-321. cốt truyện
-322. Hóa thạch
-323. Hướng về, quay về
-324. Tương truyền, truyền lại
-325. Giao thiệp, tiếp xúc
-326. ngụ ngôn
-327. đường trang
-328. Cận thị
-329. ứng dụng người dùng
-330. Nhà nghỉ dân dã, nhà dân cho khách thuê ở
-331. Nhân lúc, thừa dịp
-332. thêu
-333. sao lưu
-334. Phủ xanh, trồng cây xanh
-335. Trù bị, chuẩn bị
-336. Thường xuyên, liên tục
-337. Phong phú, đầy đủ
-338. Ống kính
-339. Miễn, miễn trừ
-340. Biên soạn, soạn thảo
-341. Nhấp, nhấn
-342. Thỏa đáng, thích hợp
-343. Dân gian
-344. Trang điểm
-345. Cho dù, dù cho
-346. Nổi tiếng, nổi danh
-347. chương trình
-348. Báo đáp, đền đáp
-349. Tranh luận, tranh cãi
-350. Tan chảy, tan ra
-351. Gián tiếp
-352. Thoát khỏi, vứt bỏ
-353. Micro
-354. Cấu tạo, cấu trúc
-355. Hành lang
-356. tin tặc
-357. Nguyên tố
-358. Nổi, trôi nổi (động từ)
-359. thuật toán
-360. Đánh, tấn công
-361. Thần, thần thánh
-362. Miêu tả, mô tả
-363. Âm tiết
-364. Điển hình, hình mẫu
-365. tin hàng đầu
-366. Ca hát
-367. Bên, cạnh
-368. nền tảng
-369. Phun, xịt
-370. Cổ điển
-371. thuyền rồng
-372. Quyển, tập
-373. Gieo hạt, gieo giống
-374. Viết
-375. Truyện cổ tích, đồng thoại
-376. Đối xứng
-377. Bản in, phiên bản
-378. Văn bản, tài liệu
-379. Mô phỏng, giả lập
-380. máy bay không người lái
-381. tường lửa
-382. Vững vàng, chắc chắn
-383. sử thi
-384. Số lần, tần suất
-385. Một lát, chốc lát
-386. điện toán đám mây
-387. Nguy cơ, khủng hoảng
-388. Cải biên, chuyển thể
-389. Khối khoa học xã hội, ban xã hội
-390. Tăng thêm, trở nên gay gắt
-391. ảo
-392. Liên quan, liên kết
-393. Văn phòng phẩm, dụng cụ học tập
-394. người nổi tiếng trên mạng
-395. Đóng vai chính
-396. Tăng cường, củng cố
-397. Tiết lộ, để lộ
-398. hội đèn lồng
-399. Vai chính, nhân vật chính
-400. Kỹ nghệ, tay nghề
-401. trưng bày
-402. Kênh, tần số
-403. Bi kịch
-404. Tòa soạn báo
-405. Nghi thức, lễ
-406. di sản văn hóa phi vật thể
-407. Áp sát, gần sát
-408. Sự cố, trục trặc
-409. Bút máy
-410. Hữu cơ
-411. Va chạm, đâm vào nhau
-412. truyền thông cá nhân
-413. Kịch liệt, dữ dội
-414. Thiên văn
-415. băng thông rộng
-416. video ngắn
-417. cổ thành
-418. Ra vào
-419. Cung điện
-420. Khắp nơi, mọi nơi
-421. truyền thống
-422. thông minh
-423. xu hướng tìm kiếm
-424. công chiếu đầu tiên
-425. Dân chủ, nền dân chủ
-426. đăng nhập
-427. Tối ưu hoá
-428. Con dấu
-429. Xuất phát từ, do
-430. Gieo
-431. Dán, dính
-432. Di chỉ, phế tích
-433. Miêu tả, khắc họa
-434. Cố Cung
-435. tình hình dư luận
-436. Lưới
-437. Internet vạn vật
-438. Tiếp đó, rồi từ đó
-439. Khí CO2, đi-ô-xít các-bon
-440. Ván, hiệp
-441. Di truyền
-442. Phong tục, tập quán
-443. Bất ngờ xảy ra, đột ngột phát sinh
-444. lồng tiếng
-445. Hí khúc
-446. chương trình tạp kỹ
-447. Người xưa, cổ nhân
-448. Dân ca
-449. Phong tục dân gian
-450. Sách lược, chiến lược
-451. Tầng cao
-452. Truyền nhiễm, lây nhiễm
-453. thực tế ảo
-454. Dứt khoát, thẳng thắn
-455. Tấu hài
-456. Học thêm, học bổ túc
-457. Tiếng mẹ đẻ
-458. Camera, máy quay
-459. Kiểu dáng, mẫu mã
+1. Giống hệt nhau, y hệt
+2. Hình ảnh, hình ảnh đồ họa
+3. lái xe tự động
+4. Liên kết, kết nối
+5. Xưa nay, trước giờ vẫn
+6. Tươi tắn, sặc sỡ
+7. Hoa văn, họa tiết
+8. Nổi, trôi nổi (động từ)
+9. Chính gốc, chính tông
+10. Đa dạng, đa nguyên
+11. phòng triển lãm
+12. nền tảng
+13. Có thể, để có thể
+14. Ví dụ thực tế, trường hợp điển hình
+15. Cải biên, chuyển thể
+16. bán dẫn
+17. Trình duyệt
+18. Thần, thần thánh
+19. chương trình tạp kỹ
+20. Tiếp đó, rồi từ đó
+21. côn khúc
+22. hiện vật triển lãm
+23. Hoàng đế
+24. Tiếng ồn
+25. Mềm mại, mềm
+26. Lưu lượng
+27. Dân chủ, nền dân chủ
+28. trưng bày
+29. cảm biến
+30. Áp sát, gần sát
+31. Truyện tranh, tranh biếm họa
+32. Ống kính
+33. Bước đầu, sơ bộ
+34. Dân ca
+35. Kể lại, thuật lại
+36. Mô phỏng, giả lập
+37. khắc triện
+38. Phương ngôn, tiếng địa phương
+39. Hoặc là... hoặc là
+40. đàn tranh
+41. dân ca
+42. điển tích
+43. Tiết lộ, để lộ
+44. Liên lạc, thông tin liên lạc
+45. Nhịp điệu, tiết tấu
+46. Máy móc, cơ khí
+47. Giao thiệp, tiếp xúc
+48. Sáng sủa, sáng ngời
+49. Trong khoảng thời gian đó, trong lúc đó
+50. Gián tiếp
+51. Chiếm, chiếm cứ
+52. Dân gian
+53. Cổ điển
+54. Dòng chính, chủ lưu
+55. Ngắt kết nối, thoát mạng
+56. Báo cáo
+57. Khoa nội, nội khoa
+58. Biên tập
+59. sáo
+60. Mô phỏng, bắt chước
+61. Mất đi, đánh mất
+62. Cơ chế
+63. Lúc này, giờ phút này
+64. Kết nối mạng
+65. Ra quyết sách, đưa ra quyết định
+66. Đúng, chính
+67. đường trang
+68. nhà thơ
+69. lễ hội
+70. Tấu hài
+71. Hí khúc
+72. Học thêm, học bổ túc
+73. Điều tiết, điều chỉnh
+74. sử sách
+75. Dẫn chương trình, phát sóng trực tiếp
+76. Tết Nguyên Tiêu
+77. Động cơ, động lực
+78. Chủ đạo, dẫn dắt
+79. Thần kỳ, kỳ diệu
+80. Người mẫu
+81. Sơ cấp, sơ đẳng
+82. Phát sáng, tỏa sáng
+83. Quyển, tập
+84. Liên tiếp, nối liền
+85. lồng tiếng
+86. lập trình
+87. Truyền thụ, truyền dạy
+88. Tạo hình, nặn
+89. tư liệu lịch sử
+90. Đường ray
+91. Ép buộc, cưỡng ép
+92. truyền thông cá nhân
+93. Cận thị
+94. Tiến hóa
+95. Hiếm thấy, hiếm có
+96. Lẩm bẩm một mình, tự nói một mình
+97. Tinh xảo, tinh tế
+98. Câu lạc bộ
+99. Bộc lộ, để lộ
+100. Vẽ tranh, hội họa
+101. Gây ra, dẫn đến
+102. Chính xác, chuẩn xác
+103. chuỗi khối
+104. Chênh lệch, cách nhau
+105. bình thư
+106. thông minh
+107. Định nghĩa
+108. Diễn tấu, biểu diễn
+109. Chỉ huy, điều khiển
+110. Nặn, đắp
+111. Miêu tả, khắc họa
+112. Ở, tại
+113. sao lưu
+114. Tươi sáng, rực rỡ
+115. Mục lục, danh mục
+116. Phủ xanh, trồng cây xanh
+117. Qua lại, giao thiệp
+118. Tầng cao
+119. Thẻ, tấm thiệp
+120. Làm cách mạng
+121. Một phần mười, thành
+122. Bến tàu, bến cảng
+123. Bản thảo, bài gửi đăng
+124. Trào lưu, xu hướng
+125. gỡ cài đặt
+126. Phong phú, đầy đủ
+127. Biên soạn, soạn thảo
+128. đăng nhập
+129. Thoát khỏi, vứt bỏ
+130. Cao siêu, điêu luyện
+131. Mới mẻ, độc đáo
+132. Văn nghệ, văn học nghệ thuật
+133. Hiện ra, thể hiện
+134. Cái bóng, hình bóng
+135. Ca hát
+136. Vội vàng, hấp tấp
+137. Thành ngữ
+138. Tòa soạn báo
+139. Toàn bộ hành trình, suốt quá trình
+140. tranh Tết
+141. Đánh trận, chiến tranh
+142. Bắt, tóm
+143. Dài đằng đẵng, lâu dài
+144. Tương ứng
+145. công chiếu đầu tiên
+146. Hữu cơ
+147. phỏng vấn
+148. Thẳng góc, vuông góc
+149. Thu, ghi
+150. Do, vì
+151. thực tế ảo
+152. điện thoại thông minh
+153. trạm gốc
+154. Công chúa
+155. Công nghệ cao
+156. ảo
+157. múa rối bóng
+158. Hàng rào, lan can
+159. Trang điểm
+160. Kéo dài, vươn ra
+161. Di truyền
+162. Đánh, tấn công
+163. Nối liền, liên kết với nhau
+164. Nổi tiếng, nổi danh
+165. Âm tiết
+166. tình hình dư luận
+167. Bi kịch
+168. Kiểu dáng, mẫu mã
+169. Sách lược, chiến lược
+170. Ra vào
+171. Thời cơ, cơ hội
+172. Cong, quanh co
+173. Độ dài, chiều dài
+174. Tồi tệ, xấu xa
+175. Ván, hiệp
+176. Khoa học viễn tưởng
+177. Nguồn điện
+178. Thư họa
+179. Kịch bản
+180. Mô hình
+181. Ca khúc, bài hát
+182. Cho dù, dù cho
+183. Lưới
+184. Số hóa
+185. Xuất phát từ, do
+186. Chỉ lo, chỉ chú ý đến
+187. hội đèn lồng
+188. Đan, bện
+189. Di chỉ, phế tích
+190. Camera, máy quay
+191. Cuộn, cuốn
+192. Chủ trương, đề xuất
+193. Gieo hạt, gieo giống
+194. Bản fax, máy fax
+195. Bỏ công sức, dồn tâm sức
+196. Bản in, phiên bản
+197. Dây chuyền, vòng cổ
+198. Trừu tượng
+199. điện toán đám mây
+200. Đứng
+201. Hành lang
+202. Tăng thêm, trở nên gay gắt
+203. Cái nĩa, cái xiên
+204. Khí CO2, đi-ô-xít các-bon
+205. Hóa thạch
+206. binh mã dũng
+207. Bất ngờ xảy ra, đột ngột phát sinh
+208. Dán
+209. Phong tục, tập quán
+210. chương trình
+211. múa rồng
+212. Đâm, chích (động từ)
+213. Di cư, di dân
+214. Uổng công, vô ích
+215. Đâm, chích (động từ)
+216. Hàng nghìn hàng vạn, vô số
+217. Nhân lúc, thừa dịp
+218. Truyền thông mới, phương tiện truyền thông mới
+219. Phỏng vấn
+220. Nhiều lần, hết lần này đến lần khác
+221. Nghi thức, lễ
+222. tải xuống
+223. Trí lực, trí tuệ
+224. Rồi, rồi đấy
+225. Khoa nhi
+226. Chương
+227. thần thoại
+228. Phát điện
+229. Ký hiệu, dấu hiệu
+230. quốc họa
+231. Rõ ràng, rõ nét
+232. Thỏa đáng, thích hợp
+233. Cờ vây
+234. Va chạm, đâm vào nhau
+235. Tiếp tục, kéo dài
+236. Lộ ra, để lộ
+237. Xoay, xoay tròn
+238. Nén, ép
+239. Báo chí
+240. gốm sứ
+241. Thử, có ý định
+242. truyền thống
+243. video ngắn
+244. Dọc, thẳng đứng
+245. Tinh xảo, đẹp đẽ
+246. Cùng nhau
+247. Vì sao, tại sao
+248. Thơ ca, bài thơ
+249. Người xưa, cổ nhân
+250. cốt truyện
+251. Nổi lên, dấy lên
+252. Gieo
+253. Quy trình, trình tự
+254. Trung ương
+255. Bên, cạnh
+256. thuật toán
+257. Internet vạn vật
+258. thuyền rồng
+259. Kêu gọi, hiệu triệu
+260. Cấu tạo, cấu trúc
+261. chip
+262. Trước đây, ngày trước
+263. Điển hình, hình mẫu
+264. Nổi, trôi nổi (động từ)
+265. Nồi cơm điện
+266. Thần tượng
+267. tải lên
+268. cổ trấn
+269. Đầy đủ, đủ cả
+270. công chiếu
+271. Hài kịch
+272. đàn nhị
+273. Quay phim, ghi hình
+274. Truyền đạt, chuyển đạt
+275. Cung điện
+276. Biểu đồ, đồ thị
+277. Quay video, ghi hình
+278. Lời nói thật, sự thật
+279. Tối ưu hoá
+280. Hiệu quả, thành quả
+281. Tranh luận, tranh cãi
+282. Bản thảo, bản nháp
+283. mã nguồn
+284. tài khoản công khai
+285. tường lửa
+286. Thế lực
+287. Truyện cổ tích, đồng thoại
+288. Vai chính, nhân vật chính
+289. Nghiên cứu khảo cổ
+290. hội chùa
+291. Số lần, tần suất
+292. tứ hợp viện
+293. Di tích cổ, di tích lịch sử
+294. Tăng cường, củng cố
+295. Đấu tranh
+296. Phong tục dân gian
+297. Giảm bớt, yếu đi
+298. thêu
+299. Dán, dính
+300. Tuyệt diệu, hay
+301. Vững vàng, chắc chắn
+302. Phụ đề
+303. Khắp nơi, mọi nơi
+304. Hồ sơ, tư liệu lưu trữ
+305. Nghệ sĩ
+306. Số, số lượng
+307. Thời trang, mốt
+308. Trù bị, chuẩn bị
+309. tin tặc
+310. Cái sau, người sau
+311. Dẫn, dắt
+312. Thông báo, mẩu tin
+313. Dỡ bỏ, phá dỡ
+314. Báo đáp, đền đáp
+315. xu hướng tìm kiếm
+316. Sách vở, sách
+317. Chứng thực, xác nhận
+318. thủy mặc
+319. Mẫu mã, kiểu
+320. Lặng lẽ, âm thầm
+321. Tần suất, tần số
+322. Chăm sóc, quan tâm
+323. Micro
+324. Danh hiệu, tên gọi
+325. di sản văn hóa phi vật thể
+326. Văn bản, tài liệu
+327. Hoàng tử
+328. Đưa vào, du nhập
+329. Nguyên tố
+330. Tan chảy, tan ra
+331. cổ thành
+332. hiện vật sưu tầm
+333. Máy móc, thiết bị đo
+334. máy bay không người lái
+335. bình luận bay
+336. đoạn phim giới thiệu
+337. Giai đoạn cuối, thời kỳ sau
+338. Tiết kiệm năng lượng
+339. Vượt qua, vượt lên
+340. Lại, ngược lại
+341. sử thi
+342. Kỹ xảo, kỹ năng
+343. Hợp thành, tổng hợp
+344. Nhanh chóng, nhanh gọn
+345. Sự cố, trục trặc
+346. Đốt sống cổ
+347. Hoạt hình và truyện tranh, anime
+348. Viết
+349. Truyền thừa, kế thừa và truyền lại
+350. Bằng văn bản
+351. Nguy cơ, khủng hoảng
+352. Truyền tải, truyền dẫn
+353. Thị lực
+354. Phàm là, hễ là
+355. doanh thu phòng vé
+356. Kỹ nghệ, tay nghề
+357. ứng dụng người dùng
+358. Bay, phấp phới
+359. mã xác thực
+360. Điện lực
+361. Khoai tây chiên lát
+362. phim tài liệu
+363. lụa
+364. phim hoạt hình
+365. Miễn, miễn trừ
+366. tốc độ mạng
+367. Màu vàng
+368. Rơi vào, lâm vào
+369. Phiến diện, một chiều
+370. Đứng trước động từ tạo cụm danh từ
+371. Miêu tả, mô tả
+372. Văn vật, di vật văn hóa
+373. Đóng vai chính
+374. Đối xứng
+375. Tiếng mẹ đẻ
+376. Cố Cung
+377. Xây dựng lại, tái thiết
+378. Tạo thành, sinh ra
+379. dữ liệu lớn
+380. giải mã
+381. Liên quan, liên kết
+382. Ngày đêm, suốt ngày đêm
+383. Nháy mắt, khoảnh khắc
+384. Văn phòng phẩm, dụng cụ học tập
+385. mã hóa
+386. Nhờ vào, dựa vào
+387. Tác phẩm, trước tác
+388. cắt giấy
+389. Bút máy
+390. Trước mặt, trực tiếp
+391. Giao dịch thành công, chốt đơn
+392. Nhạc cụ
+393. Thiên văn
+394. Nghe lời, vâng lời
+395. Tiến hành, thực hiện
+396. đàn tỳ bà
+397. Tia chớp
+398. Vẫn, vẫn như cũ
+399. Hướng về, quay về
+400. Tuổi, số tuổi
+401. băng thông rộng
+402. Phun, xịt
+403. Trở về
+404. nâng cấp
+405. Phiên bản, bản
+406. Kênh, tần số
+407. Cơ hội, thời cơ
+408. Tranh chấp, xích mích
+409. Lời nói, ngôn ngữ
+410. Thơ ca, thơ từ
+411. Tiện lợi và nhanh chóng
+412. múa lân
+413. Thường xuyên, liên tục
+414. di sản văn hóa
+415. Nói chuyện điện thoại, gọi điện
+416. Công hiệu, hiệu quả
+417. tin hàng đầu
+418. Đọc sách, học
+419. Cổ vũ, khích lệ
+420. Kết, ra
+421. Con dấu
+422. Đợi, chờ
+423. Văn kiện, tài liệu
+424. Chuyện thường ngày trong nhà, việc nhà
+425. Chính xác, tinh xác
+426. Chưa từng
+427. người hâm mộ
+428. Đơn giản hóa, giản hóa
+429. dư luận
+430. Kịch liệt, dữ dội
+431. sườn xám
+432. Khối khoa học xã hội, ban xã hội
+433. blogger
+434. Truyền nhiễm, lây nhiễm
+435. Bắt nguồn, khởi nguồn
+436. Nhấp, nhấn
+437. Cờ tướng
+438. Lễ, nghi lễ
+439. Bản nhạc, khúc nhạc
+440. Ra sân, lên sân khấu
+441. biên kịch
+442. người nổi tiếng trên mạng
+443. Rõ ràng, nổi bật
+444. Đa tài đa nghệ, đa tài
+445. Nhiều, rất nhiều
+446. ngụ ngôn
+447. Châm lửa, đốt
+448. Trong suốt
+449. Lắng nghe, nghe
+450. Quét
+451. lời thoại
+452. Nhà nghỉ dân dã, nhà dân cho khách thuê ở
+453. Quanh năm, nhiều năm liền
+454. Che giấu, giấu kín
+455. Triều đại
+456. Một lát, chốc lát
+457. Tương truyền, truyền lại
+458. Dứt khoát, thẳng thắn
+459. Vui lòng, sẵn lòng
 
 ## Bài 6. Đánh dấu thanh điệu cho pinyin (chú ý biến điệu của 一 và 不 khi cần).
 
-1. chouxiang
-2. jielian
-3. sangshi
-4. chuanshou
-5. wenwu
-6. feiyi
-7. guzhen
-8. xianru
-9. shuzihua
-10. jiami
-11. jieqing
-12. dongman
-13. qipao
-14. congmang
-15. neike
-16. xiangsheng
-17. rengjiu
-18. chuanda
-19. xushu
-20. shenhua
-21. kehuan
-22. rouruan
-23. yuyan
-24. gancui
-25. piying
-26. jilupian
-27. nianhua
-28. tangzhuang
-29. yanzhengma
-30. danmu
-31. tiejin
-32. jixie
-33. jianzhi
-34. xiangqi
-35. dianran
-36. qiangpo
-37. yunjisuan
-38. moni
-39. dashuju
-40. zhongyang
-41. gouzao
-42. yanshen
-43. wenxian
-44. xianming
-45. toutiao
-46. changnian
-47. minsu
-48. shiliao
-49. chuantong
-50. houzhe
-51. jiqiao
-52. churu
-53. touming
-54. wenke
-55. qiquan
-56. zhenglun
-57. yichuan
-58. huazhuang
-59. daji
-60. wangzi
+1. yanxu
+2. lianwang
+3. gucheng
+4. shumian
+5. changduan
+6. zhuyan
+7. sichou
+8. xiaxian
+9. chuchang
+10. jingzhui
+11. zhuanke
+12. matou
+13. kaogu
+14. qiadang
+15. tangzhuang
+16. zhuzuo
+17. lianjie
+18. donghua
+19. guzhen
+20. dianli
+21. suanfa
+22. dianxing
+23. caifang
+24. fanshi
+25. zhanchu
+26. moter
+27. wanghong
+28. jinshi
+29. muyu
+30. zhudao
+31. fangtan
+32. dongman
+33. heike
+34. zaisan
+35. pengzhuang
+36. dianli
+37. bozhu
+38. houqi
+39. erke
+40. bozhong
+41. shuxie
+42. baokan
+43. jieqing
+44. yimin
+45. quancheng
+46. taici
+47. tiejin
+48. zhantie
+49. liuliang
+50. liulanqi
+51. tuxiang
+52. jiyu
+53. gouzao
+54. shangchuan
+55. buxi
+56. shengji
+57. diangu
+58. kapian
+59. chengjiao
+60. chudeng
 
 ## Bài 7. Nối từ ở cột trái với nghĩa đúng ở cột phải (viết chữ cái tương ứng).
 
@@ -1923,690 +1923,690 @@
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 解密 | A. giải mã |
-| 2. 古城 | B. tường lửa |
-| 3. 防火墙 | C. cổ thành |
-| 4. 听话 | D. dân ca |
-| 5. 围棋 | E. Hình ảnh, hình ảnh đồ họa |
-| 6. 民谣 | F. Điển hình, hình mẫu |
-| 7. 图像 | G. Cờ vây |
-| 8. 宽带 | H. băng thông rộng |
-| 9. 罕见 | I. Nghe lời, vâng lời |
-| 10. 典型 | J. Hiếm thấy, hiếm có |
+| 1. 清晰 | A. Phàm là, hễ là |
+| 2. 相声 | B. Đúng, chính |
+| 3. 凡是 | C. Đọc sách, học |
+| 4. 灯会 | D. Bến tàu, bến cảng |
+| 5. 念书 | E. Khắp nơi, mọi nơi |
+| 6. 码头 | F. Sách lược, chiến lược |
+| 7. 漫画 | G. Truyện tranh, tranh biếm họa |
+| 8. 处处 | H. hội đèn lồng |
+| 9. 恰恰 | I. Rõ ràng, rõ nét |
+| 10. 策略 | J. Tấu hài |
 
 **Nhóm 2**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 要么 | A. đường trang |
-| 2. 长短 | B. Độ dài, chiều dài |
-| 3. 神话 | C. Vui lòng, sẵn lòng |
-| 4. 证实 | D. Dỡ bỏ, phá dỡ |
-| 5. 唐装 | E. thần thoại |
-| 6. 首映 | F. Hoặc là... hoặc là |
-| 7. 歌唱 | G. công chiếu đầu tiên |
-| 8. 超越 | H. Vượt qua, vượt lên |
-| 9. 拆除 | I. Ca hát |
-| 10. 乐于 | J. Chứng thực, xác nhận |
+| 1. 透露 | A. Quay video, ghi hình |
+| 2. 扫描 | B. Báo đáp, đền đáp |
+| 3. 录像 | C. Nối liền, liên kết với nhau |
+| 4. 笛子 | D. Quét |
+| 5. 充实 | E. Tiết lộ, để lộ |
+| 6. 栏 | F. Trào lưu, xu hướng |
+| 7. 款式 | G. sáo |
+| 8. 相连 | H. Hàng rào, lan can |
+| 9. 潮流 | I. Kiểu dáng, mẫu mã |
+| 10. 回报 | J. Phong phú, đầy đủ |
 
 **Nhóm 3**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 凡是 | A. Phiến diện, một chiều |
-| 2. 笛子 | B. Phàm là, hễ là |
-| 3. 旋转 | C. Công hiệu, hiệu quả |
-| 4. 实话 | D. Tồi tệ, xấu xa |
-| 5. 公主 | E. Xoay, xoay tròn |
-| 6. 恶劣 | F. sáo |
-| 7. 中央 | G. Ngắt kết nối, thoát mạng |
-| 8. 功效 | H. Công chúa |
-| 9. 片面 | I. Trung ương |
-| 10. 下线 | J. Lời nói thật, sự thật |
+| 1. 鲜明 | A. Cổ vũ, khích lệ |
+| 2. 匆忙 | B. cảm biến |
+| 3. 民歌 | C. Chăm sóc, quan tâm |
+| 4. 传感器 | D. Chưa từng |
+| 5. 间接 | E. Tươi sáng, rực rỡ |
+| 6. 卸载 | F. gỡ cài đặt |
+| 7. 不曾 | G. Dân ca |
+| 8. 卷 | H. Gián tiếp |
+| 9. 顾 | I. Vội vàng, hấp tấp |
+| 10. 鼓舞 | J. Quyển, tập |
 
 **Nhóm 4**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 优化 | A. Nháy mắt, khoảnh khắc |
-| 2. 藏品 | B. Thơ ca, thơ từ |
-| 3. 压缩 | C. Truyền thụ, truyền dạy |
-| 4. 主张 | D. Tối ưu hoá |
-| 5. 诗词 | E. trưng bày |
-| 6. 智力 | F. Nén, ép |
-| 7. 展出 | G. Chủ trương, đề xuất |
-| 8. 瞬间 | H. Rơi vào, lâm vào |
-| 9. 传授 | I. Trí lực, trí tuệ |
-| 10. 陷入 | J. hiện vật sưu tầm |
+| 1. 版本 | A. Nguồn điện |
+| 2. 皮影 | B. Lưới |
+| 3. 网 | C. sử sách |
+| 4. 典礼 | D. Thẻ, tấm thiệp |
+| 5. 电源 | E. Lẩm bẩm một mình, tự nói một mình |
+| 6. 史书 | F. Phiên bản, bản |
+| 7. 卡片 | G. Lễ, nghi lễ |
+| 8. 自言自语 | H. Có thể, để có thể |
+| 9. 节能 | I. Tiết kiệm năng lượng |
+| 10. 得以 | J. múa rối bóng |
 
 **Nhóm 5**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 常年 | A. Kỹ nghệ, tay nghề |
-| 2. 白白 | B. Quanh năm, nhiều năm liền |
-| 3. 智能 | C. thông minh |
-| 4. 技巧 | D. cổ trấn |
-| 5. 闪电 | E. Tia chớp |
-| 6. 技艺 | F. Uổng công, vô ích |
-| 7. 古筝 | G. Kỹ xảo, kỹ năng |
-| 8. 当面 | H. Tiết lộ, để lộ |
-| 9. 古镇 | I. đàn tranh |
-| 10. 透露 | J. Trước mặt, trực tiếp |
+| 1. 印 | A. Con dấu |
+| 2. 证实 | B. tư liệu lịch sử |
+| 3. 出场 | C. Người mẫu |
+| 4. 影子 | D. Chính xác, chuẩn xác |
+| 5. 艺人 | E. Công chúa |
+| 6. 精准 | F. Cái bóng, hình bóng |
+| 7. 史料 | G. Ra sân, lên sân khấu |
+| 8. 公主 | H. Chứng thực, xác nhận |
+| 9. 强化 | I. Tăng cường, củng cố |
+| 10. 模特儿 | J. Nghệ sĩ |
 
 **Nhóm 6**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 筹备 | A. Liên quan, liên kết |
-| 2. 移民 | B. trạm gốc |
-| 3. 多才多艺 | C. Di cư, di dân |
-| 4. 关联 | D. Cận thị |
-| 5. 动画 | E. Trù bị, chuẩn bị |
-| 6. 近视 | F. phim hoạt hình |
-| 7. 书画 | G. Khí CO2, đi-ô-xít các-bon |
-| 8. 二氧化碳 | H. Văn bản, tài liệu |
-| 9. 基站 | I. Thư họa |
-| 10. 文档 | J. Đa tài đa nghệ, đa tài |
+| 1. 喜剧 | A. mã hóa |
+| 2. 引发 | B. thần thoại |
+| 3. 实话 | C. Nhấp, nhấn |
+| 4. 点击 | D. Thu, ghi |
+| 5. 加密 | E. Thần, thần thánh |
+| 6. 结 | F. Kết, ra |
+| 7. 录制 | G. Gây ra, dẫn đến |
+| 8. 乐于 | H. Hài kịch |
+| 9. 神 | I. Lời nói thật, sự thật |
+| 10. 神话 | J. Vui lòng, sẵn lòng |
 
 **Nhóm 7**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 图表 | A. Văn kiện, tài liệu |
-| 2. 生成 | B. Đốt sống cổ |
-| 3. 归 | C. công chiếu |
-| 4. 以往 | D. mã xác thực |
-| 5. 节庆 | E. Tạo thành, sinh ra |
-| 6. 上映 | F. Vẽ tranh, hội họa |
-| 7. 文献 | G. lễ hội |
-| 8. 验证码 | H. Biểu đồ, đồ thị |
-| 9. 颈椎 | I. Trở về |
-| 10. 绘画 | J. Trước đây, ngày trước |
+| 1. 上传 | A. Miễn, miễn trừ |
+| 2. 功效 | B. tải lên |
+| 3. 演奏 | C. Tầng cao |
+| 4. 争论 | D. Số lần, tần suất |
+| 5. 免 | E. Văn vật, di vật văn hóa |
+| 6. 次数 | F. Tranh luận, tranh cãi |
+| 7. 文物 | G. Thị lực |
+| 8. 高层 | H. Công hiệu, hiệu quả |
+| 9. 漫长 | I. Diễn tấu, biểu diễn |
+| 10. 视力 | J. Dài đằng đẵng, lâu dài |
 
 **Nhóm 8**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 非遗 | A. hội chùa |
-| 2. 科幻 | B. Tác phẩm, trước tác |
-| 3. 型号 | C. phim tài liệu |
-| 4. 史诗 | D. Chương |
-| 5. 章 | E. Bỏ công sức, dồn tâm sức |
-| 6. 庙会 | F. Mẫu mã, kiểu |
-| 7. 策略 | G. sử thi |
-| 8. 著作 | H. Khoa học viễn tưởng |
-| 9. 下功夫 | I. Sách lược, chiến lược |
-| 10. 纪录片 | J. di sản văn hóa phi vật thể |
+| 1. 摄像 | A. Câu lạc bộ |
+| 2. 元宵 | B. Mô phỏng, bắt chước |
+| 3. 技艺 | C. ứng dụng người dùng |
+| 4. 二胡 | D. đàn nhị |
+| 5. 客户端 | E. Quy trình, trình tự |
+| 6. 俱乐部 | F. Kỹ nghệ, tay nghề |
+| 7. 多才多艺 | G. Nhanh chóng, nhanh gọn |
+| 8. 快捷 | H. Quay phim, ghi hình |
+| 9. 模仿 | I. Tết Nguyên Tiêu |
+| 10. 流程 | J. Đa tài đa nghệ, đa tài |
 
 **Nhóm 9**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 书面 | A. Lưu lượng |
-| 2. 露 | B. Lộ ra, để lộ |
-| 3. 成效 | C. blogger |
-| 4. 诗人 | D. Bằng văn bản |
-| 5. 化石 | E. Hóa thạch |
-| 6. 流量 | F. Hiệu quả, thành quả |
-| 7. 博主 | G. Thoát khỏi, vứt bỏ |
-| 8. 摆脱 | H. Va chạm, đâm vào nhau |
-| 9. 快捷 | I. nhà thơ |
-| 10. 碰撞 | J. Nhanh chóng, nhanh gọn |
+| 1. 二氧化碳 | A. Ngày đêm, suốt ngày đêm |
+| 2. 高超 | B. Làm cách mạng |
+| 3. 革命 | C. Cao siêu, điêu luyện |
+| 4. 水墨 | D. Rơi vào, lâm vào |
+| 5. 粉丝 | E. người hâm mộ |
+| 6. 歌唱 | F. thủy mặc |
+| 7. 四合院 | G. bán dẫn |
+| 8. 半导体 | H. tứ hợp viện |
+| 9. 陷入 | I. Khí CO2, đi-ô-xít các-bon |
+| 10. 日夜 | J. Ca hát |
 
 **Nhóm 10**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 琵琶 | A. Nhờ vào, dựa vào |
-| 2. 相声 | B. Tấu hài |
-| 3. 借助 | C. đàn tỳ bà |
-| 4. 虚拟 | D. Cùng nhau |
-| 5. 一道 | E. Thẳng góc, vuông góc |
-| 6. 地道 | F. Chính gốc, chính tông |
-| 7. 神 | G. Thẻ, tấm thiệp |
-| 8. 捕 | H. Bắt, tóm |
-| 9. 卡片 | I. ảo |
-| 10. 垂直 | J. Thần, thần thánh |
+| 1. 智能手机 | A. thêu |
+| 2. 乐曲 | B. điện thoại thông minh |
+| 3. 刺绣 | C. Nguy cơ, khủng hoảng |
+| 4. 危机 | D. Giảm bớt, yếu đi |
+| 5. 减弱 | E. Uổng công, vô ích |
+| 6. 趁 | F. lời thoại |
+| 7. 局 | G. Bản nhạc, khúc nhạc |
+| 8. 白白 | H. Ván, hiệp |
+| 9. 台词 | I. Nhân lúc, thừa dịp |
+| 10. 电饭锅 | J. Nồi cơm điện |
 
 **Nhóm 11**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 升级 | A. Giai đoạn cuối, thời kỳ sau |
-| 2. 弯曲 | B. Đúng, chính |
-| 3. 恰恰 | C. Chăm sóc, quan tâm |
-| 4. 漫长 | D. thuật toán |
-| 5. 算法 | E. nâng cấp |
-| 6. 配音 | F. Dài đằng đẵng, lâu dài |
-| 7. 日夜 | G. Ngày đêm, suốt ngày đêm |
-| 8. 顾 | H. Tạo hình, nặn |
-| 9. 造型 | I. lồng tiếng |
-| 10. 后期 | J. Cong, quanh co |
+| 1. 侧 | A. Tạo hình, nặn |
+| 2. 造型 | B. Công nghệ cao |
+| 3. 偶像 | C. Đợi, chờ |
+| 4. 高新技术 | D. Bên, cạnh |
+| 5. 剧烈 | E. Di cư, di dân |
+| 6. 初等 | F. Kịch liệt, dữ dội |
+| 7. 薯片 | G. Sơ cấp, sơ đẳng |
+| 8. 移民 | H. Khoai tây chiên lát |
+| 9. 听取 | I. Lắng nghe, nghe |
+| 10. 待 | J. Thần tượng |
 
 **Nhóm 12**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 有机 | A. Thơ ca, bài thơ |
-| 2. 进化 | B. Phụ đề |
-| 3. 主流 | C. Truyền đạt, chuyển đạt |
-| 4. 陶瓷 | D. Tiến hóa |
-| 5. 斗争 | E. Đấu tranh |
-| 6. 传达 | F. Dòng chính, chủ lưu |
-| 7. 平台 | G. Quay phim, ghi hình |
-| 8. 字幕 | H. nền tảng |
-| 9. 诗歌 | I. Hữu cơ |
-| 10. 摄像 | J. gốm sứ |
+| 1. 字幕 | A. Một phần mười, thành |
+| 2. 纠纷 | B. Truyền thụ, truyền dạy |
+| 3. 皇帝 | C. Mô phỏng, giả lập |
+| 4. 成 | D. Hướng về, quay về |
+| 5. 模拟 | E. Hoàng đế |
+| 6. 大数据 | F. Dòng chính, chủ lưu |
+| 7. 算法 | G. dữ liệu lớn |
+| 8. 冲 | H. Tranh chấp, xích mích |
+| 9. 传授 | I. thuật toán |
+| 10. 主流 | J. Phụ đề |
 
 **Nhóm 13**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 传染 | A. Nói chuyện điện thoại, gọi điện |
-| 2. 无人机 | B. Truyền nhiễm, lây nhiễm |
-| 3. 加以 | C. Câu lạc bộ |
-| 4. 打击 | D. Đánh, tấn công |
-| 5. 相差 | E. Chênh lệch, cách nhau |
-| 6. 天文 | F. Kiểu dáng, mẫu mã |
-| 7. 俱乐部 | G. máy bay không người lái |
-| 8. 曲 | H. Tiến hành, thực hiện |
-| 9. 款式 | I. Thiên văn |
-| 10. 通话 | J. Ca khúc, bài hát |
+| 1. 型号 | A. Bản in, phiên bản |
+| 2. 点燃 | B. Tiếp đó, rồi từ đó |
+| 3. 古镇 | C. Trở về |
+| 4. 诗歌 | D. Mẫu mã, kiểu |
+| 5. 进而 | E. cổ trấn |
+| 6. 版 | F. Châm lửa, đốt |
+| 7. 归 | G. Tiến hóa |
+| 8. 下功夫 | H. Nặn, đắp |
+| 9. 塑造 | I. Thơ ca, bài thơ |
+| 10. 进化 | J. Bỏ công sức, dồn tâm sức |
 
 **Nhóm 14**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 言语 | A. lái xe tự động |
-| 2. 描写 | B. Đưa vào, du nhập |
-| 3. 自动驾驶 | C. Lời nói, ngôn ngữ |
-| 4. 往来 | D. Miêu tả, mô tả |
-| 5. 决策 | E. Qua lại, giao thiệp |
-| 6. 引 | F. Quét |
-| 7. 引入 | G. Dẫn, dắt |
-| 8. 扫描 | H. Liên tiếp, nối liền |
-| 9. 黑客 | I. tin tặc |
-| 10. 接连 | J. Ra quyết sách, đưa ra quyết định |
+| 1. 补习 | A. Nhiều, rất nhiều |
+| 2. 主张 | B. thuyền rồng |
+| 3. 构造 | C. Bản thảo, bản nháp |
+| 4. 往来 | D. Cấu tạo, cấu trúc |
+| 5. 诸多 | E. Chủ trương, đề xuất |
+| 6. 虚拟现实 | F. Đứng |
+| 7. 立 | G. Học thêm, học bổ túc |
+| 8. 龙舟 | H. Cơ chế |
+| 9. 稿子 | I. Qua lại, giao thiệp |
+| 10. 机制 | J. thực tế ảo |
 
 **Nhóm 15**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 版 | A. binh mã dũng |
-| 2. 鼓舞 | B. Tòa soạn báo |
-| 3. 报社 | C. tư liệu lịch sử |
-| 4. 充实 | D. Số, số lượng |
-| 5. 皮影 | E. múa rối bóng |
-| 6. 数目 | F. Hiện ra, thể hiện |
-| 7. 兵马俑 | G. Phong phú, đầy đủ |
-| 8. 史料 | H. Cổ vũ, khích lệ |
-| 9. 呈现 | I. Bản in, phiên bản |
-| 10. 录像 | J. Quay video, ghi hình |
+| 1. 常年 | A. Nghi thức, lễ |
+| 2. 摆脱 | B. Thoát khỏi, vứt bỏ |
+| 3. 报刊 | C. Vai chính, nhân vật chính |
+| 4. 仪式 | D. Liên kết, kết nối |
+| 5. 链接 | E. Phủ xanh, trồng cây xanh |
+| 6. 绿化 | F. Quanh năm, nhiều năm liền |
+| 7. 钢笔 | G. Kịch bản |
+| 8. 剧本 | H. Tiếp tục, kéo dài |
+| 9. 主角 | I. Bút máy |
+| 10. 延续 | J. Báo chí |
 
 **Nhóm 16**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 四合院 | A. Một phần mười, thành |
-| 2. 恰当 | B. Thỏa đáng, thích hợp |
-| 3. 粉丝 | C. Cuộn, cuốn |
-| 4. 时机 | D. đăng nhập |
-| 5. 登录 | E. Hài kịch |
-| 6. 成 | F. Thời cơ, cơ hội |
-| 7. 丝绸 | G. sườn xám |
-| 8. 旗袍 | H. người hâm mộ |
-| 9. 卷 | I. lụa |
-| 10. 喜剧 | J. tứ hợp viện |
+| 1. 出于 | A. Tòa soạn báo |
+| 2. 编程 | B. lập trình |
+| 3. 非遗 | C. người nổi tiếng trên mạng |
+| 4. 传真 | D. Bản fax, máy fax |
+| 5. 报社 | E. ngụ ngôn |
+| 6. 频繁 | F. tranh Tết |
+| 7. 年画 | G. Xuất phát từ, do |
+| 8. 岁数 | H. Tuổi, số tuổi |
+| 9. 寓言 | I. di sản văn hóa phi vật thể |
+| 10. 网红 | J. Thường xuyên, liên tục |
 
 **Nhóm 17**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 艺人 | A. Nhạc cụ |
-| 2. 评书 | B. Trình duyệt |
-| 3. 仪式 | C. Nghi thức, lễ |
-| 4. 为何 | D. bình thư |
-| 5. 塑造 | E. Lặng lẽ, âm thầm |
-| 6. 联网 | F. Hí khúc |
-| 7. 默默 | G. Kết nối mạng |
-| 8. 戏曲 | H. Vì sao, tại sao |
-| 9. 乐器 | I. Nghệ sĩ |
-| 10. 浏览器 | J. Nặn, đắp |
+| 1. 验证码 | A. chip |
+| 2. 一向 | B. tin hàng đầu |
+| 3. 初步 | C. cốt truyện |
+| 4. 芯片 | D. Tăng thêm, trở nên gay gắt |
+| 5. 头条 | E. lễ hội |
+| 6. 节庆 | F. Dán |
+| 7. 粘贴 | G. Bước đầu, sơ bộ |
+| 8. 剧情 | H. Hiệu quả, thành quả |
+| 9. 成效 | I. Xưa nay, trước giờ vẫn |
+| 10. 加剧 | J. mã xác thực |
 
 **Nhóm 18**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 定义 | A. Lẩm bẩm một mình, tự nói một mình |
-| 2. 习俗 | B. Dân gian |
-| 3. 王子 | C. Định nghĩa |
-| 4. 自言自语 | D. Phong tục, tập quán |
-| 5. 云计算 | E. Truyện cổ tích, đồng thoại |
-| 6. 二胡 | F. Kịch bản |
-| 7. 机制 | G. điện toán đám mây |
-| 8. 民间 | H. đàn nhị |
-| 9. 剧本 | I. Hoàng tử |
-| 10. 童话 | J. Cơ chế |
+| 1. 叉 | A. Nguyên tố |
+| 2. 机械 | B. Sách vở, sách |
+| 3. 文化遗产 | C. Cái nĩa, cái xiên |
+| 4. 书籍 | D. di sản văn hóa |
+| 5. 兵马俑 | E. Viết |
+| 6. 斗争 | F. Đấu tranh |
+| 7. 平台 | G. Máy móc, cơ khí |
+| 8. 琵琶 | H. nền tảng |
+| 9. 书写 | I. đàn tỳ bà |
+| 10. 元素 | J. binh mã dũng |
 
 **Nhóm 19**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 即便 | A. tranh Tết |
-| 2. 编程 | B. tải xuống |
-| 3. 下载 | C. Văn vật, di vật văn hóa |
-| 4. 动漫 | D. Cho dù, dù cho |
-| 5. 话筒 | E. Ký hiệu, dấu hiệu |
-| 6. 编 | F. Micro |
-| 7. 年画 | G. Hoạt hình và truyện tranh, anime |
-| 8. 诸多 | H. Đan, bện |
-| 9. 符号 | I. Nhiều, rất nhiều |
-| 10. 文物 | J. lập trình |
+| 1. 数目 | A. Đa dạng, đa nguyên |
+| 2. 古人 | B. công chiếu |
+| 3. 精致 | C. Số, số lượng |
+| 4. 多元 | D. Tiến hành, thực hiện |
+| 5. 加以 | E. Tinh xảo, tinh tế |
+| 6. 上映 | F. Độ dài, chiều dài |
+| 7. 描写 | G. Dọc, thẳng đứng |
+| 8. 长短 | H. Miêu tả, mô tả |
+| 9. 唐装 | I. Người xưa, cổ nhân |
+| 10. 竖 | J. đường trang |
 
 **Nhóm 20**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 编写 | A. Hồ sơ, tư liệu lưu trữ |
-| 2. 叉 | B. Cái nĩa, cái xiên |
-| 3. 印 | C. Con dấu |
-| 4. 妙 | D. Đơn giản hóa, giản hóa |
-| 5. 民主 | E. Phát sáng, tỏa sáng |
-| 6. 简化 | F. Dân chủ, nền dân chủ |
-| 7. 听取 | G. Biên soạn, soạn thảo |
-| 8. 档案 | H. Tuyệt diệu, hay |
-| 9. 发光 | I. sử sách |
-| 10. 史书 | J. Lắng nghe, nghe |
+| 1. 引 | A. Trung ương |
+| 2. 啦 | B. Số hóa |
+| 3. 摄像头 | C. Rồi, rồi đấy |
+| 4. 图表 | D. Liên lạc, thông tin liên lạc |
+| 5. 数字化 | E. Biểu đồ, đồ thị |
+| 6. 通信 | F. Đưa vào, du nhập |
+| 7. 中央 | G. hiện vật triển lãm |
+| 8. 考古 | H. Nghiên cứu khảo cổ |
+| 9. 展品 | I. Dẫn, dắt |
+| 10. 引入 | J. Camera, máy quay |
 
 **Nhóm 21**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 流程 | A. Miễn, miễn trừ |
-| 2. 精确 | B. Chính xác, tinh xác |
-| 3. 票房 | C. Tan chảy, tan ra |
-| 4. 占据 | D. Chính xác, chuẩn xác |
-| 5. 精准 | E. Chiếm, chiếm cứ |
-| 6. 免 | F. Thị lực |
-| 7. 竖 | G. doanh thu phòng vé |
-| 8. 视力 | H. Dọc, thẳng đứng |
-| 9. 融化 | I. Kể lại, thuật lại |
-| 10. 叙述 | J. Quy trình, trình tự |
+| 1. 借助 | A. bình thư |
+| 2. 自动驾驶 | B. Điện lực |
+| 3. 传染 | C. Ra quyết sách, đưa ra quyết định |
+| 4. 决策 | D. hội chùa |
+| 5. 电力 | E. Nhờ vào, dựa vào |
+| 6. 公众号 | F. Truyền nhiễm, lây nhiễm |
+| 7. 曲 | G. lái xe tự động |
+| 8. 评书 | H. Ca khúc, bài hát |
+| 9. 倒是 | I. tài khoản công khai |
+| 10. 庙会 | J. Lại, ngược lại |
 
 **Nhóm 22**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 隐藏 | A. phòng triển lãm |
-| 2. 模拟 | B. Tươi tắn, sặc sỡ |
-| 3. 灯会 | C. Mô phỏng, giả lập |
-| 4. 摄像头 | D. Đánh trận, chiến tranh |
-| 5. 热搜 | E. Che giấu, giấu kín |
-| 6. 展厅 | F. hội đèn lồng |
-| 7. 遗传 | G. xu hướng tìm kiếm |
-| 8. 踏实 | H. Camera, máy quay |
-| 9. 鲜艳 | I. Vững vàng, chắc chắn |
-| 10. 打仗 | J. Di truyền |
+| 1. 朝代 | A. Bắt nguồn, khởi nguồn |
+| 2. 抽象 | B. Cờ vây |
+| 3. 超越 | C. Tạo thành, sinh ra |
+| 4. 书画 | D. Phỏng vấn |
+| 5. 于 | E. Thư họa |
+| 6. 起源 | F. Ở, tại |
+| 7. 访谈 | G. Trừu tượng |
+| 8. 围棋 | H. Vượt qua, vượt lên |
+| 9. 生成 | I. máy bay không người lái |
+| 10. 无人机 | J. Triều đại |
 
 **Nhóm 23**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 延伸 | A. Phát điện |
-| 2. 轨道 | B. Hoàng đế |
-| 3. 强化 | C. Thu, ghi |
-| 4. 皇帝 | D. Đợi, chờ |
-| 5. 录制 | E. Giao thiệp, tiếp xúc |
-| 6. 打交道 | F. Đường ray |
-| 7. 发电 | G. Ống kính |
-| 8. 镜头 | H. Kéo dài, vươn ra |
-| 9. 突发 | I. Tăng cường, củng cố |
-| 10. 待 | J. Bất ngờ xảy ra, đột ngột phát sinh |
+| 1. 因 | A. Khoa nhi |
+| 2. 动画 | B. Micro |
+| 3. 相传 | C. giải mã |
+| 4. 儿科 | D. Do, vì |
+| 5. 鲜艳 | E. Tương truyền, truyền lại |
+| 6. 话筒 | F. Vẽ tranh, hội họa |
+| 7. 绘画 | G. Dân gian |
+| 8. 解密 | H. Tươi tắn, sặc sỡ |
+| 9. 民间 | I. phim hoạt hình |
+| 10. 主导 | J. Chủ đạo, dẫn dắt |
 
 **Nhóm 24**
 
 | Từ | Nghĩa |
 |---|---|
-| 1. 出入 | A. Thần tượng |
-| 2. 神奇 | B. chip |
-| 3. 芯片 | C. chương trình tạp kỹ |
-| 4. 岁数 | D. Di tích cổ, di tích lịch sử |
-| 5. 母语 | E. Tiếng mẹ đẻ |
-| 6. 综艺 | F. Ra vào |
-| 7. 偶像 | G. Thần kỳ, kỳ diệu |
-| 8. 古迹 | H. dư luận |
-| 9. 舆论 | I. Tuổi, số tuổi |
-| 10. 减弱 | J. Giảm bớt, yếu đi |
+| 1. 纪录片 | A. Cuộn, cuốn |
+| 2. 典故 | B. chương trình |
+| 3. 云计算 | C. điện toán đám mây |
+| 4. 智力 | D. Hoạt hình và truyện tranh, anime |
+| 5. 弯曲 | E. Cong, quanh co |
+| 6. 动漫 | F. Trí lực, trí tuệ |
+| 7. 程序 | G. phim tài liệu |
+| 8. 民谣 | H. Dây chuyền, vòng cổ |
+| 9. 卷 | I. dân ca |
+| 10. 项链 | J. điển tích |
 
 ## Bài 8. Chọn từ khác loại với các từ còn lại (khoanh tròn), giải thích ngắn gọn.
 
-1. A. 科幻   B. 仪器   C. 出入   D. 引入
-2. A. 听话   B. 恰当   C. 天文   D. 高超
-3. A. 势力   B. 书籍   C. 听话   D. 戏曲
-4. A. 弯曲   B. 点击   C. 描绘   D. 闻名
-5. A. 抽象   B. 喷   C. 待   D. 试图
-6. A. 恶劣   B. 便捷   C. 清晰   D. 楼道
-7. A. 构造   B. 图像   C. 试图   D. 重建
-8. A. 抽象   B. 地道   C. 卡片   D. 新颖
-9. A. 齐全   B. 精准   C. 诸多   D. 视力
-10. A. 丧失   B. 古典   C. 神奇   D. 对称
-11. A. 宫   B. 兴起   C. 图案   D. 势力
-12. A. 融化   B. 快捷   C. 抽象   D. 地道
-13. A. 踏实   B. 漫长   C. 打仗   D. 片面
-14. A. 传授   B. 透明   C. 初等   D. 鲜明
-15. A. 喜剧   B. 报刊   C. 地道   D. 危机
-16. A. 传输   B. 描绘   C. 摄像头   D. 相传
-17. A. 文具   B. 电力   C. 喷   D. 图表
-18. A. 发光   B. 多元   C. 描写   D. 粘贴
-19. A. 调节   B. 悲剧   C. 相传   D. 扎
-20. A. 发电   B. 歌唱   C. 强迫   D. 电饭锅
-21. A. 汇报   B. 电饭锅   C. 乐于   D. 点击
-22. A. 罕见   B. 调节   C. 片面   D. 匆忙
-23. A. 匆忙   B. 漫长   C. 地道   D. 报社
-24. A. 片面   B. 二氧化碳   C. 匆忙   D. 柔软
-25. A. 号召   B. 简化   C. 结   D. 次数
-26. A. 颈椎   B. 鲜明   C. 图表   D. 机制
-27. A. 家常   B. 强迫   C. 露   D. 点击
-28. A. 模仿   B. 乐曲   C. 成语   D. 古迹
-29. A. 证实   B. 天文   C. 薯片   D. 字幕
-30. A. 鲜明   B. 诸多   C. 此刻   D. 剧烈
+1. A. 清晰   B. 妙   C. 得以   D. 漫长
+2. A. 构造   B. 出入   C. 悲剧   D. 俱乐部
+3. A. 匆忙   B. 民俗   C. 齐全   D. 初步
+4. A. 称号   B. 试图   C. 超越   D. 结
+5. A. 鲜艳   B. 围棋   C. 民俗   D. 噪声
+6. A. 近视   B. 漫长   C. 诸多   D. 民俗
+7. A. 新颖   B. 精致   C. 播   D. 神奇
+8. A. 柔软   B. 引入   C. 摆脱   D. 透露
+9. A. 听话   B. 踏实   C. 弯曲   D. 模型
+10. A. 目录   B. 公主   C. 筹备   D. 影子
+11. A. 戏曲   B. 突发   C. 引发   D. 往来
+12. A. 引发   B. 通话   C. 模特儿   D. 延续
+13. A. 透露   B. 恰当   C. 听话   D. 剧烈
+14. A. 中央   B. 遗传   C. 歌唱   D. 减弱
+15. A. 相连   B. 乐于   C. 模仿   D. 恰当
+16. A. 仪式   B. 漫画   C. 稿子   D. 呈现
+17. A. 初步   B. 次数   C. 弯曲   D. 初等
+18. A. 公主   B. 码头   C. 加剧   D. 卡片
+19. A. 喷   B. 摄像头   C. 下线   D. 补习
+20. A. 对称   B. 柔软   C. 新媒体   D. 频繁
+21. A. 打仗   B. 引入   C. 罕见   D. 待
+22. A. 古典   B. 近视   C. 文献   D. 便捷
+23. A. 透明   B. 露   C. 初步   D. 罕见
+24. A. 诸多   B. 高超   C. 镜头   D. 恰当
+25. A. 透明   B. 码头   C. 长短   D. 动漫
+26. A. 粘   B. 露   C. 漂   D. 瞬间
+27. A. 栏   B. 数目   C. 薯片   D. 精美
+28. A. 引发   B. 构造   C. 碰撞   D. 码头
+29. A. 引   B. 呈现   C. 传达   D. 有机
+30. A. 古典   B. 片面   C. 近视   D. 俱乐部
 
 ## Bài 9. Xếp các từ sau vào đúng cột từ loại (danh từ / động từ / tính từ / phó từ – từ khác).
 
-**Danh sách 1:** 功效、超越、塑造、古迹、明亮、客户端、配音、元宵、高超、上映、趁、精准、叙述、后期、舞狮、短视频、科幻、所、相连、初步、传统、强迫、罕见、啦
+**Danh sách 1:** 融化、当面、打击、水墨、多元、古人、链接、弹幕、片刻、扫描、初等、引发、进而、智力、书画、年画、传承、默默、兴起、频繁、成语、精准、古典、生成
 
-**Danh sách 2:** 精美、于、借助、优化、笛子、博主、不曾、只顾、虚拟、民俗、兴起、刺绣、俱乐部、有机、相连、悲剧、下载、出入、匆忙、进化、鲜明、此刻、编程、下线
+**Danh sách 2:** 流程、恰恰、念书、透露、网速、默默、影子、化石、凡是、鲜明、中央、主角、频繁、内科、恰当、升级、待、偶像、描写、丧失、近视、压缩、齐全、数字化
 
-**Danh sách 3:** 二氧化碳、汇报、热搜、虚拟、精致、联网、机遇、图像、进化、寓言、扎、对称、卡片、神奇、白白、打交道、卸载、减弱、倒是、防火墙、新颖、编剧、听取、构造
+**Danh sách 3:** 关联、便捷、浮、局、明亮、趁、进而、近视、播种、模型、传统、优化、透露、档案、典礼、编程、言语、地道、旗袍、舞龙、书画、精美、文档、解密
 
 # PHẦN C2. ÔN TẬP TỪ VỰNG HSK 1 – HSK 5
 
 ## Bài 10. Viết pinyin và nghĩa tiếng Việt của các từ HSK 1 sau.
 
-1. 上
-2. 汽车
-3. 中
-4. 地图
-5. 快
-6. 地
-7. 上边
-8. 车票
-9. 飞
-10. 医院
-11. 里
-12. 右边
-13. 东边
-14. 下车
-15. 这些
-16. 那些
-17. 右
-18. 进去
-19. 里边
-20. 出去
-21. 飞机
-22. 西边
-23. 开车
-24. 左
-25. 马路
-26. 走
-27. 地方
-28. 门口
-29. 来
-30. 请进
+1. 门票
+2. 票
+3. 走路
+4. 路上
+5. 旁边
+6. 北边
+7. 外边
+8. 在
+9. 怎么
+10. 好玩儿
+11. 地点
+12. 门口
+13. 那边
+14. 图书馆
+15. 机票
+16. 哪儿
+17. 出去
+18. 站
+19. 中
+20. 西
+21. 到
+22. 这儿
+23. 机场
+24. 西边
+25. 远
+26. 东
+27. 车上
+28. 坐下
+29. 下车
+30. 里边
 
 ## Bài 11. Viết pinyin và nghĩa tiếng Việt của các từ HSK 2 sau.
 
-1. 占
-2. 快点儿
-3. 入口
-4. 大门
-5. 快要
-6. 米
-7. 那样
-8. 平安
-9. 就要
-10. 旅行
-11. 一直
-12. 带
-13. 公路
-14. 接下来
-15. 西北
-16. 走过
-17. 那么
-18. 多久
-19. 游客
-20. 自行车
-21. 东北
-22. 公共汽车
-23. 碰到
-24. 东方
-25. 留
-26. 停车场
-27. 经过
-28. 靠
-29. 离开
-30. 出租车
-31. 租
-32. 到处
-33. 停
-34. 西方
-35. 站住
-36. 向
-37. 公里
-38. 为什么
-39. 离
-40. 带来
+1. 安全
+2. 直接
+3. 里头
+4. 停车
+5. 有人
+6. 道路
+7. 就要
+8. 过来
+9. 行人
+10. 当
+11. 公共汽车
+12. 停
+13. 站
+14. 船
+15. 出发
+16. 交通
+17. 座
+18. 当时
+19. 然后
+20. 问路
+21. 一直
+22. 以外
+23. 座位
+24. 怎样
+25. 东方
+26. 人口
+27. 接着
+28. 接
+29. 碰到
+30. 靠
+31. 西方
+32. 护照
+33. 方便
+34. 骑
+35. 带来
+36. 公路
+37. 出国
+38. 快要
+39. 进入
+40. 骑车
 
 ## Bài 12. Viết pinyin và nghĩa tiếng Việt của các từ HSK 3 sau.
 
-1. 艺术
-2. 剧场
-3. 评价
-4. 精彩
-5. 游戏
-6. 传
-7. 彩色
-8. 传来
-9. 演
-10. 观众
-11. 动人
-12. 图
-13. 人群
-14. 福
-15. 记者
-16. 作品
-17. 强烈
-18. 照
-19. 深入
-20. 舞台
-21. 演出
-22. 电视剧
-23. 初
-24. 宣布
-25. 普遍
-26. 各位
-27. 直到
-28. 特色
-29. 直播
-30. 读者
-31. 主持
-32. 收听
-33. 国庆
-34. 演员
+1. 文章
+2. 特色
+3. 广播
+4. 创作
+5. 声明
+6. 从前
+7. 古代
+8. 收音机
+9. 标题
+10. 深入
+11. 迷
+12. 文化
+13. 剧场
+14. 关注
+15. 作品
+16. 功夫
+17. 表演
+18. 古
+19. 丰富
+20. 录音
+21. 普及
+22. 写作
+23. 跳舞
+24. 播放
+25. 事实上
+26. 志愿
+27. 记录
+28. 杂志
+29. 观众
+30. 连续
+31. 电视台
+32. 邮票
+33. 调查
+34. 普遍
 35. 价值
-36. 近期
-37. 声明
-38. 美术
-39. 形象
-40. 内容
+36. 初
+37. 表明
+38. 电视剧
+39. 主持
+40. 举办
 
 ## Bài 13. Viết pinyin và nghĩa tiếng Việt của các từ HSK 4 sau.
 
-1. 互联网
-2. 首先
-3. 相同
-4. 举
-5. 丰富
-6. 技术
-7. 总结
-8. 活动
-9. 获奖
-10. 钢琴
-11. 发送
-12. 网页
-13. 区别
-14. 作家
+1. 多样
+2. 线下
+3. 转发
+4. 艺术
+5. 无聊
+6. 发出
+7. 此外
+8. 拍
+9. 大赛
+10. 文字
+11. 因此
+12. 小说
+13. 举办
+14. 祝
 15. 词语
-16. 举例
-17. 话剧
-18. 文章
-19. 而
-20. 剧院
-21. 使用
-22. 作品
-23. 内容
-24. 读者
-25. 引起
-26. 尤其
-27. 转发
-28. 文件
-29. 月饼
-30. 大赛
-31. 暂停
-32. 说明
-33. 翻译
-34. 网址
-35. 红包
-36. 结果
-37. 电视剧
-38. 之前
-39. 此外
-40. 叫作
+16. 之中
+17. 作文
+18. 弹
+19. 原因
+20. 举行
+21. 方式
+22. 无
+23. 例如
+24. 另
+25. 演唱
+26. 阅读
+27. 口语
+28. 多么
+29. 此次
+30. 各
+31. 使用
+32. 各个
+33. 提到
+34. 用来
+35. 活动
+36. 者
+37. 区别
+38. 连
+39. 视频
+40. 推出
 
 ## Bài 14. Viết pinyin và nghĩa tiếng Việt của các từ HSK 5 sau.
 
-1. 模范
-2. 便条
-3. 开幕式
-4. 答复
-5. 注视
-6. 相声
-7. 逻辑
-8. 沟通
-9. 声
-10. 硬件
-11. 动态
-12. 时事
-13. 喜剧
-14. 琴
-15. 数目
-16. 指标
-17. 评论
-18. 鼠标
-19. 展览
-20. 园林
-21. 签订
-22. 签约
-23. 签字
-24. 键盘
-25. 助手
-26. 热门
-27. 贺卡
-28. 模仿
-29. 剧本
-30. 文艺
-31. 朗读
-32. 转换
-33. 提倡
-34. 摄像
-35. 启动
-36. 公式
-37. 古老
-38. 辞典
-39. 发行
-40. 提示
+1. 签订
+2. 配套
+3. 戏
+4. 助手
+5. 模范
+6. 题材
+7. 学者
+8. 协议
+9. 摩托
+10. 专辑
+11. 化石
+12. 启事
+13. 硕士
+14. 动态
+15. 相声
+16. 查询
+17. 大纲
+18. 转换
+19. 用户
+20. 数目
+21. 专利
+22. 摄像机
+23. 助理
+24. 热门
+25. 散文
+26. 电子版
+27. 转向
+28. 传达
+29. 言语
+30. 拍摄
+31. 天文
+32. 扮演
+33. 模仿
+34. 朗读
+35. 软件
+36. 回报
+37. 协议书
+38. 启发
+39. 指示
+40. 漫画
 
 # PHẦN D. BÀI TẬP NGỮ PHÁP
 
 ## Bài 15. Chọn đáp án đúng điền vào chỗ trống. (Ghi chú [NP …] cho biết mục ngữ pháp HSK 6 liên quan.)
 
 **Câu 1:** 成功___偶然，而是长期努力的结果。   [NP 4.1]
-A. 并列
-B. 并非
-C. 并且
-D. 并存
+A. 并存
+B. 并且
+C. 并非
+D. 并列
 
 **Câu 2:** 他这样做___出于恶意，只是不太了解情况。   [NP 4.1]
-A. 并列
+A. 并且
 B. 并非
 C. 并存
-D. 并且
+D. 并列
 
 **Câu 3:** 这___个别现象，而是普遍存在的问题。   [NP 4.1]
-A. 并列
-B. 并非
-C. 并存
-D. 并且
+A. 并存
+B. 并且
+C. 并列
+D. 并非
 
 **Câu 4:** 传统文化___过时的东西，它仍然有现实意义。   [NP 4.1]
-A. 并列
-B. 并非
-C. 并且
-D. 并存
+A. 并非
+B. 并且
+C. 并存
+D. 并列
 
 **Câu 5:** 看到孩子落水，他___犹豫地跳了下去。   [NP 4.2]
-A. 毫非
-B. 毫没
-C. 不毫
-D. 毫不
+A. 毫不
+B. 不毫
+C. 毫没
+D. 毫非
 
 **Câu 6:** 他对这件事___在乎。   [NP 4.2]
-A. 毫不
-B. 毫非
-C. 不毫
+A. 毫非
+B. 不毫
+C. 毫不
 D. 毫没
 
 **Câu 7:** 这样的批评___道理，我不能接受。   [NP 4.2]
-A. 毫没
-B. 毫非
-C. 不毫
-D. 毫无
+A. 不毫
+B. 毫无
+C. 毫没
+D. 毫非
 
 **Câu 8:** 这个计划___新意，不可能吸引投资者。   [NP 4.2]
 A. 不毫
-B. 毫非
-C. 毫没
+B. 毫没
+C. 毫非
 D. 毫无
 
 **Câu 9:** 因为天气原因，航班取消了，我们___改变计划。   [NP 4.3]
-A. 不曾
-B. 不得不
+A. 不得不
+B. 不曾
 C. 不免
 D. 不宜
 
 **Câu 10:** 公司效益不好，他___辞职另找工作。   [NP 4.3]
-A. 不免
-B. 不得不
-C. 不曾
+A. 不曾
+B. 不免
+C. 不得不
 D. 不宜
 
 **Câu 11:** 考试期间，学生___携带手机进入考场。   [NP 4.3]
 A. 没得
-B. 无得
+B. 不得
 C. 非得
-D. 不得
+D. 无得
 
 **Câu 12:** 未经允许，任何人___擅自进入实验室。   [NP 4.3]
 A. 非得
 B. 无得
-C. 不得
-D. 没得
+C. 没得
+D. 不得
 
 **Câu 13:** 他出生___一个普通的农民家庭。   [NP 4.5]
-A. 于
+A. 与
 B. 以
-C. 与
+C. 于
 D. 从
 
 **Câu 14:** 这座城市位___长江的北岸。   [NP 4.5]
@@ -2616,262 +2616,262 @@ C. 从
 D. 与
 
 **Câu 15:** 本次大会将召开___下个月初。   [NP 4.5]
-A. 与
+A. 从
 B. 以
-C. 从
+C. 与
 D. 于
 
 **Câu 16:** 他的工作能力高___其他同事。   [NP 4.5]
-A. 从
+A. 于
 B. 与
-C. 以
-D. 于
+C. 从
+D. 以
 
 **Câu 17:** 他的事迹早已___世人所熟知。   [NP 4.6]
 A. 为
 B. 对
-C. 向
-D. 与
+C. 与
+D. 向
 
 **Câu 18:** 这个方案终于___大多数员工所接受。   [NP 4.6]
-A. 为
-B. 向
-C. 对
-D. 与
+A. 对
+B. 与
+C. 为
+D. 向
 
 **Câu 19:** 这种传统技艺已逐渐___人们所遗忘。   [NP 4.6]
-A. 为
-B. 向
+A. 与
+B. 为
 C. 对
-D. 与
+D. 向
 
 **Câu 20:** 他的才华___许多人所羡慕。   [NP 4.6]
-A. 为
+A. 与
 B. 对
 C. 向
-D. 与
+D. 为
 
 **Câu 21:** 很多人将教育___改变命运的重要途径。   [NP 4.7]
-A. 视为
-B. 认为
-C. 看见
-D. 成为
-
-**Câu 22:** 他将这次比赛___对自己的考验。   [NP 4.7]
-A. 视为
-B. 成为
-C. 认为
-D. 看见
-
-**Câu 23:** 老板将员工的健康___公司最重要的财富。   [NP 4.7]
 A. 成为
 B. 视为
+C. 看见
+D. 认为
+
+**Câu 22:** 他将这次比赛___对自己的考验。   [NP 4.7]
+A. 认为
+B. 看见
+C. 成为
+D. 视为
+
+**Câu 23:** 老板将员工的健康___公司最重要的财富。   [NP 4.7]
+A. 视为
+B. 看见
 C. 认为
-D. 看见
+D. 成为
 
 **Câu 24:** 苏州被___"东方威尼斯"。   [NP 4.8]
-A. 称为
-B. 称赞
-C. 称呼
+A. 称赞
+B. 称呼
+C. 称为
 D. 称重
 
 **Câu 25:** 景德镇因出产瓷器而被___"瓷都"。   [NP 4.8]
-A. 称重
-B. 称赞
-C. 称作
-D. 称呼
+A. 称作
+B. 称重
+C. 称呼
+D. 称赞
 
 **Câu 26:** 人们把大熊猫___"国宝"。   [NP 4.8]
-A. 称重
-B. 称赞
-C. 称呼
-D. 称为
+A. 称赞
+B. 称重
+C. 称为
+D. 称呼
 
 **Câu 27:** 中国的京剧被___东方艺术的瑰宝。   [NP 4.8]
-A. 称为
+A. 称赞
 B. 称呼
-C. 称赞
-D. 称重
+C. 称重
+D. 称为
 
 **Câu 28:** ___新闻报道，这次台风已经造成大量房屋损坏。   [NP 4.9]
 A. 为
-B. 把
+B. 据
 C. 对
-D. 据
+D. 把
 
 **Câu 29:** ___统计，全国网民人数已经超过十亿。   [NP 4.9]
-A. 把
-B. 为
-C. 对
-D. 据
+A. 为
+B. 把
+C. 据
+D. 对
 
 **Câu 30:** ___了解，这家博物馆下个月将对外开放。   [NP 4.9]
 A. 把
-B. 对
-C. 据
+B. 据
+C. 对
 D. 为
 
 **Câu 31:** ___说，那家饭馆的烤鸭特别好吃。   [NP 4.9]
-A. 对
-B. 把
-C. 据
+A. 据
+B. 对
+C. 把
 D. 为
 
 **Câu 32:** 我只负责联系客户，___价格，你们自己去谈吧。   [NP 4.10]
+A. 由于
+B. 所以
+C. 为了
+D. 至于
+
+**Câu 33:** 他的工作能力没有问题，___性格方面，还需要进一步了解。   [NP 4.10]
+A. 至于
+B. 所以
+C. 为了
+D. 由于
+
+**Câu 34:** 这次活动的时间已经定了，___地点，还在商量中。   [NP 4.10]
 A. 为了
 B. 至于
 C. 所以
 D. 由于
 
-**Câu 33:** 他的工作能力没有问题，___性格方面，还需要进一步了解。   [NP 4.10]
-A. 所以
-B. 为了
-C. 至于
-D. 由于
-
-**Câu 34:** 这次活动的时间已经定了，___地点，还在商量中。   [NP 4.10]
-A. 至于
-B. 为了
-C. 由于
-D. 所以
-
 **Câu 35:** 我们先解决资金问题，___其他细节，以后再说。   [NP 4.10]
 A. 所以
-B. 至于
-C. 为了
-D. 由于
+B. 为了
+C. 由于
+D. 至于
 
 **Câu 36:** 这位老人一生热爱教育，___桃李满天下。   [NP 4.11]
+A. 可是
+B. 可能
+C. 可谓
+D. 可以
+
+**Câu 37:** 他在短短三年内连续取得三项大奖，___成绩斐然。   [NP 4.11]
+A. 可以
+B. 可是
+C. 可能
+D. 可谓
+
+**Câu 38:** 这次展览规模之大，___前所未有。   [NP 4.11]
 A. 可以
 B. 可能
 C. 可谓
 D. 可是
 
-**Câu 37:** 他在短短三年内连续取得三项大奖，___成绩斐然。   [NP 4.11]
-A. 可能
-B. 可是
-C. 可以
-D. 可谓
-
-**Câu 38:** 这次展览规模之大，___前所未有。   [NP 4.11]
-A. 可以
-B. 可谓
-C. 可能
-D. 可是
-
 **Câu 39:** 这部电影的票房和口碑___双丰收。   [NP 4.11]
-A. 可谓
-B. 可是
+A. 可是
+B. 可谓
 C. 可以
 D. 可能
 
 **Câu 40:** 这座古桥建于一千年前，___建筑史上的奇迹。   [NP 4.12]
-A. 可惜
-B. 称赞
-C. 堪称
-D. 难免
-
-**Câu 41:** 他的书法作品___一绝。   [NP 4.12]
-A. 可惜
+A. 堪称
 B. 难免
-C. 堪称
-D. 称赞
-
-**Câu 42:** 这位演员的表演___完美。   [NP 4.12]
-A. 难免
-B. 可惜
-C. 称赞
-D. 堪称
-
-**Câu 43:** 这家企业的管理模式___行业典范。   [NP 4.12]
-A. 难免
-B. 堪称
 C. 称赞
 D. 可惜
 
+**Câu 41:** 他的书法作品___一绝。   [NP 4.12]
+A. 堪称
+B. 称赞
+C. 难免
+D. 可惜
+
+**Câu 42:** 这位演员的表演___完美。   [NP 4.12]
+A. 称赞
+B. 堪称
+C. 可惜
+D. 难免
+
+**Câu 43:** 这家企业的管理模式___行业典范。   [NP 4.12]
+A. 难免
+B. 称赞
+C. 可惜
+D. 堪称
+
 **Câu 44:** 这个行业里___能力出众的年轻人。   [NP 4.13]
-A. 不曾
-B. 不愿
+A. 不愿
+B. 不曾
 C. 不乏
 D. 不如
 
 **Câu 45:** 在历史上，___靠自学成才的人。   [NP 4.13]
 A. 不如
-B. 不乏
-C. 不曾
-D. 不愿
+B. 不愿
+C. 不乏
+D. 不曾
 
 **Câu 46:** 这座城市的街头___各种特色小吃。   [NP 4.13]
-A. 不如
-B. 不曾
-C. 不乏
-D. 不愿
+A. 不乏
+B. 不愿
+C. 不曾
+D. 不如
 
 **Câu 47:** 网络上___有价值的学习资源。   [NP 4.13]
 A. 不如
-B. 不曾
+B. 不乏
 C. 不愿
-D. 不乏
+D. 不曾
 
 **Câu 48:** 听了他的演讲，在场的人___为之感动。   [NP 4.14]
 A. 无非
-B. 毫无
-C. 无论
+B. 无论
+C. 毫无
 D. 无不
 
 **Câu 49:** 看到这样的美景，游客们___惊叹。   [NP 4.14]
-A. 毫无
-B. 无非
+A. 无非
+B. 无论
 C. 无不
-D. 无论
+D. 毫无
 
 **Câu 50:** 他的作品在国内外获奖，业内人士___称赞。   [NP 4.14]
-A. 毫无
-B. 无论
-C. 无非
-D. 无不
+A. 无不
+B. 无非
+C. 无论
+D. 毫无
 
 **Câu 51:** 听到比赛获胜的消息，全校师生___欢欣鼓舞。   [NP 4.14]
-A. 毫无
-B. 无不
-C. 无非
-D. 无论
+A. 无非
+B. 无论
+C. 毫无
+D. 无不
 
 **Câu 52:** 这家公司以客户满意___经营目标。   [NP 4.15]
-A. 在
+A. 是
 B. 为
-C. 有
-D. 是
+C. 在
+D. 有
 
 **Câu 53:** 这个地区的经济以农业___主。   [NP 4.15]
 A. 有
-B. 在
+B. 为
 C. 是
-D. 为
+D. 在
 
 **Câu 54:** 学校的教学以培养学生的能力___中心。   [NP 4.15]
-A. 是
+A. 在
 B. 有
-C. 在
-D. 为
+C. 为
+D. 是
 
 **Câu 55:** 这次展览以环保___主题。   [NP 4.15]
-A. 为
-B. 在
+A. 在
+B. 有
 C. 是
-D. 有
+D. 为
 
 **Câu 56:** 这份工作的月薪___我之前工作的两倍。   [NP 4.16]
-A. 相同
-B. 相当于
-C. 一般
+A. 相当于
+B. 一般
+C. 相同
 D. 相差
 
 **Câu 57:** 一杯咖啡的价格___一顿简单的午饭。   [NP 4.16]
 A. 相差
-B. 相同
-C. 一般
-D. 相当于
+B. 相当于
+C. 相同
+D. 一般
 
 **Câu 58:** 他的汉语水平___中等水平。   [NP 4.16]
 A. 相当于
@@ -2880,77 +2880,77 @@ C. 相差
 D. 相同
 
 **Câu 59:** 这个体育场的面积___十个足球场。   [NP 4.16]
-A. 相差
-B. 相当于
-C. 一般
-D. 相同
+A. 一般
+B. 相同
+C. 相差
+D. 相当于
 
 ## Bài 17. Sắp xếp các từ sau thành câu hoàn chỉnh.
 
-1. 并非 / 只是 / 了解 / 情况 / 出于 / 不太 / 他 / ， / 做 / 。 / 恶意 / 这样
-2. ， / 而是 / 。 / 普遍存在 / 问题 / 这 / 并非 / 的 / 个别现象
-3. 。 / 并非 / 的 / 文化 / 仍然 / 过时 / 传统 / ， / 它 / 有 / 东西 / 现实意义
-4. 是 / 的 / 。 / 网络 / 真实 / 都 / 上 / 的 / 信息 / 并非
-5. 毫不在乎 / 这件 / 。 / 他 / 事 / 对
-6. 的 / 我 / 不能 / ， / 毫无道理 / 接受 / 批评 / 。 / 这样
-7. ， / 新意 / 吸引 / 计划 / 不 / 毫无 / 可能 / 。 / 这个 / 投资者
-8. 他 / 。 / 的 / 自己 / 想法 / 毫不掩饰
-9. 工作 / 效益 / 不得不 / 。 / 不好 / 他 / 另 / 找 / 公司 / ， / 辞职
-10. 考试 / 不得 / 学生 / 期间 / 。 / 携带 / 进入 / ， / 手机 / 考场
-11. 进入 / 未经 / 允许 / ， / 。 / 实验室 / 任何人 / 不得 / 擅自
-12. 出国 / 生病 / 机会 / 的 / 。 / 母亲 / 她 / 的 / 为了 / 放弃 / 照顾 / 不得不 / ，
-13. 消息 / 都 / 感到 / 。 / 这个 / 意外 / 所有人 / 令
-14. 其中 / 明白 / 的 / 听 / 这话 / 道理 / 了 / ， / 他 / 了 / 。 / 便
-15. 道 / 没 / 他 / 问题 / ” / 着 / 笑 / 包在 / ： / ， / 身上 / 我 / 。 / “
-16. 将 / 。 / 学生 / 了 / 仔细 / 后发 / 批改 / 老师 / 作业 / 还给
-17. 。 / 这座 / 城市 / 长江 / 位于 / 北岸 / 的
-18. 月初 / 大会 / 召开 / 于 / 本次 / 将 / 。 / 下个
-19. 的 / 能力 / 其他 / 他 / 高于 / 工作 / 。 / 同事
-20. 做人 / 。 / 优点 / 发现 / 要 / 善于 / 的 / 别人
-21. 这个 / 员工 / 为 / 方案 / 接受 / 所 / 大多数 / 终于 / 。
-22. 技艺 / 已 / 所 / 人们 / 传统 / 这种 / 。 / 逐渐 / 为 / 遗忘
-23. 他 / 人 / 许多 / 的 / 才华 / 为 / 。 / 羡慕 / 所
-24. 为 / 观众 / 所 / 主题 / 。 / 的 / 喜爱 / 电影 / 这部
-25. 被 / 行为 / 这种 / 。 / 视为 / 违反规定
-26. 将 / 视为 / 他 / 。 / 这次 / 对 / 自己 / 考验 / 的 / 比赛
-27. 长城 / 象征 / 的 / 被 / 中华民族 / 。 / 视为
-28. 老板 / 将 / 财富 / 。 / 的 / 重要 / 员工 / 的 / 最 / 健康 / 视为 / 公司
-29. " / 。 / 出产 / 景德镇 / 瓷器 / 而 / 瓷都 / 因 / 被称作 / "
-30. 国宝 / 。 / 大熊猫 / 把 / " / 人们 / 称为 / "
-31. 被 / 京剧 / 中国 / 东方艺术 / 瑰宝 / 。 / 的 / 称为 / 的
-32. 这种 / 。 / 设备 / " / 硬盘 / 的 / 被 / 储存 / " / 称为 / 数据 / 用来
-33. 已经 / 超过 / 据统计 / 人数 / 全国 / 十亿 / ， / 。 / 网民
-34. ， / 了解 / 据 / 下个月 / 。 / 博物馆 / 将 / 对外开放 / 这家
-35. 饭馆 / 。 / 据说 / 烤鸭 / 特别 / 的 / 那 / 好吃 / ， / 家
-36. 分析 / 会 / 有所增加 / 专家 / 的 / 据 / 。 / 粮食产量 / ， / 今年
-37. 能力 / 至于 / 还 / 的 / 性格 / ， / 进一步 / 问题 / 需要 / 他 / 没有 / 。 / 方面 / 工作 / ， / 了解
-38. ， / 已经 / 还 / ， / 活动 / 这次 / 地点 / 在 / 。 / 至于 / 定 / 的 / 了 / 中 / 时间 / 商量
-39. 资金 / 先 / ， / 细节 / 以后 / 再说 / 问题 / 我们 / ， / 至于 / 解决 / 其他 / 。
-40. 他会 / 去 / ， / ， / 不 / 我 / 自己 / 至于 / 肯定 / 清楚 / 来 / 我 / 的 / 不会 / 会 / 。
-41. 可谓 / 。 / 取得 / 成绩斐然 / 在 / 三年 / 他 / 内 / 大奖 / 连续 / 短短 / 三项 / ，
-42. 之大 / ， / 展览 / 可谓 / 。 / 规模 / 这次 / 前所未有
-43. 和 / 电影 / 的 / 这部 / 可谓 / 双丰收 / 口碑 / 票房 / 。
-44. 之深 / 行家里手 / 了解 / 。 / 京剧 / 可谓 / 的 / ， / 他 / 对
-45. 书法作品 / 他 / 。 / 的 / 堪称一绝
-46. 表演 / 。 / 完美 / 演员 / 这位 / 堪称 / 的
-47. 企业 / 管理模式 / 堪称 / 行业 / 的 / 。 / 典范 / 这家
-48. 堪称 / 记忆力 / 惊人 / 。 / 他 / 的
-49. 在历史上 / ， / 人 / 的 / 自学成才 / 。 / 靠 / 不乏
-50. 街头 / 各种 / 特色小吃 / 城市 / 。 / 不乏 / 这座 / 的
-51. 资源 / 学习 / 的 / 价值 / 。 / 不乏 / 有 / 网络 / 上
-52. 社会名流 / 朋友 / 不乏 / 他 / 中 / 的 / 。
-53. 无不 / 看到 / ， / 这样 / 惊叹 / 的 / 游客 / 美景 / 们 / 。
-54. 在 / 。 / 他 / 的 / 称赞 / 获奖 / 无不 / ， / 国内外 / 业内人士 / 作品
-55. 比赛 / 听到 / 。 / 消息 / ， / 欢欣鼓舞 / 全校师生 / 的 / 无不 / 获胜
-56. 过 / 的 / 人 / 无不 / 对 / 他 / 他 / 的 / 印象 / 留下 / 。 / ， / 深刻 / 见 / 凡是
-57. 地区 / 为主 / 农业 / 。 / 经济 / 以 / 这个 / 的
-58. 为荣 / 为耻 / 弄虚作假 / 诚实 / ， / 。 / 以 / 我们 / 应该 / 以 / 守信
-59. 教学 / 以 / 的 / 为 / 中心 / 能力 / 。 / 培养 / 的 / 学生 / 学校
-60. 这次 / 环保 / 。 / 展览 / 为 / 主题 / 以
-61. 午饭 / 咖啡 / 一杯 / 的 / 价格 / 的 / 一顿 / 。 / 相当于 / 简单
-62. 的 / 中等水平 / 。 / 他 / 汉语 / 相当于 / 水平
-63. 。 / 相当于 / 足球场 / 体育场 / 十个 / 这个 / 面积 / 的
-64. 一年 / ， / 他 / 。 / 别人 / 相当于 / 看 / 阅读 / 书 / 五年 / 的 / 的 / 量
+1. 只是 / ， / 并非 / 恶意 / 他 / 出于 / 这样 / 情况 / 了解 / 不太 / 。 / 做
+2. 这 / 并非 / 普遍存在 / ， / 问题 / 而是 / 的 / 个别现象 / 。
+3. 传统 / 仍然 / 的 / 它 / 现实意义 / 文化 / 有 / 东西 / ， / 并非 / 。 / 过时
+4. 真实 / 。 / 都 / 并非 / 网络 / 上 / 信息 / 的 / 是 / 的
+5. 他 / 事 / 。 / 毫不在乎 / 对 / 这件
+6. 批评 / 接受 / 。 / 的 / 我 / 这样 / ， / 不能 / 毫无道理
+7. 。 / 新意 / 计划 / 投资者 / 不 / 这个 / 可能 / ， / 毫无 / 吸引
+8. 的 / 。 / 自己 / 想法 / 毫不掩饰 / 他
+9. 公司 / 找 / 不得不 / 另 / 他 / 不好 / 效益 / 。 / 工作 / ， / 辞职
+10. 考场 / 。 / 进入 / 携带 / 学生 / 不得 / 考试 / ， / 期间 / 手机
+11. ， / 任何人 / 允许 / 不得 / 未经 / 。 / 实验室 / 擅自 / 进入
+12. 生病 / ， / 的 / 母亲 / 照顾 / 为了 / 她 / 出国 / 。 / 不得不 / 放弃 / 的 / 机会
+13. 这个 / 消息 / 令 / 意外 / 都 / 所有人 / 感到 / 。
+14. 。 / 其中 / 明白 / 道理 / 听 / 这话 / 他 / ， / 便 / 了 / 了 / 的
+15. ” / 道 / 着 / 笑 / 身上 / ， / 我 / 问题 / ： / 包在 / 。 / “ / 他 / 没
+16. 批改 / 作业 / 将 / 仔细 / 。 / 后发 / 学生 / 了 / 老师 / 还给
+17. 北岸 / 这座 / 长江 / 的 / 城市 / 位于 / 。
+18. 月初 / 召开 / 下个 / 本次 / 。 / 将 / 大会 / 于
+19. 工作 / 能力 / 。 / 高于 / 其他 / 他 / 同事 / 的
+20. 。 / 的 / 善于 / 别人 / 优点 / 做人 / 要 / 发现
+21. 这个 / 方案 / 为 / 接受 / 大多数 / 员工 / 。 / 所 / 终于
+22. 已 / 。 / 所 / 为 / 这种 / 遗忘 / 人们 / 逐渐 / 传统 / 技艺
+23. 为 / 羡慕 / 他 / 才华 / 人 / 的 / 。 / 许多 / 所
+24. 的 / 喜爱 / 所 / 主题 / 为 / 这部 / 观众 / 。 / 电影
+25. 。 / 违反规定 / 视为 / 这种 / 行为 / 被
+26. 的 / 。 / 对 / 比赛 / 将 / 考验 / 他 / 这次 / 自己 / 视为
+27. 被 / 视为 / 的 / 长城 / 象征 / 中华民族 / 。
+28. 视为 / 财富 / 健康 / 最 / 重要 / 的 / 员工 / 将 / 的 / 老板 / 公司 / 。
+29. 被称作 / " / 因 / 瓷都 / " / 瓷器 / 。 / 景德镇 / 出产 / 而
+30. " / 。 / 称为 / 大熊猫 / 人们 / " / 国宝 / 把
+31. 称为 / 被 / 的 / 京剧 / 。 / 中国 / 东方艺术 / 的 / 瑰宝
+32. 这种 / 数据 / 设备 / 被 / 的 / 储存 / 硬盘 / 称为 / 。 / " / " / 用来
+33. 十亿 / ， / 据统计 / 全国 / 。 / 已经 / 网民 / 人数 / 超过
+34. 。 / 这家 / ， / 将 / 博物馆 / 了解 / 据 / 下个月 / 对外开放
+35. 饭馆 / 好吃 / 那 / 家 / 。 / 的 / 烤鸭 / ， / 据说 / 特别
+36. 据 / 粮食产量 / 有所增加 / 会 / 分析 / 专家 / 的 / 今年 / ， / 。
+37. 方面 / 的 / 需要 / ， / 了解 / ， / 性格 / 至于 / 没有 / 他 / 。 / 还 / 问题 / 能力 / 工作 / 进一步
+38. 中 / 了 / 在 / 这次 / 的 / ， / 。 / 地点 / 还 / 时间 / 商量 / 已经 / 至于 / ， / 定 / 活动
+39. 我们 / 先 / 问题 / 再说 / ， / 细节 / 其他 / 以后 / 至于 / 解决 / 资金 / 。 / ，
+40. 至于 / ， / 不 / 不会 / 。 / 他会 / 我 / 来 / 自己 / 的 / 清楚 / 去 / ， / 我 / 会 / 肯定
+41. 连续 / 短短 / 在 / 三年 / 三项 / 。 / 成绩斐然 / 内 / 他 / 取得 / 大奖 / ， / 可谓
+42. 展览 / 可谓 / 规模 / ， / 这次 / 前所未有 / 之大 / 。
+43. 票房 / 和 / 双丰收 / 这部 / 。 / 口碑 / 电影 / 可谓 / 的
+44. 行家里手 / 对 / 的 / 。 / 了解 / 之深 / 可谓 / 京剧 / 他 / ，
+45. 书法作品 / 他 / 的 / 。 / 堪称一绝
+46. 堪称 / 的 / 表演 / 演员 / 完美 / 这位 / 。
+47. 典范 / 管理模式 / 的 / 行业 / 企业 / 这家 / 。 / 堪称
+48. 堪称 / 的 / 他 / 惊人 / 记忆力 / 。
+49. 的 / 在历史上 / ， / 靠 / 不乏 / 。 / 人 / 自学成才
+50. 街头 / 城市 / 。 / 这座 / 的 / 不乏 / 特色小吃 / 各种
+51. 上 / 的 / 。 / 价值 / 学习 / 有 / 不乏 / 网络 / 资源
+52. 他 / 社会名流 / 。 / 不乏 / 中 / 朋友 / 的
+53. 的 / 无不 / 惊叹 / 美景 / 。 / 们 / ， / 看到 / 游客 / 这样
+54. 他 / 无不 / ， / 。 / 作品 / 在 / 获奖 / 国内外 / 的 / 称赞 / 业内人士
+55. 比赛 / ， / 听到 / 的 / 。 / 消息 / 获胜 / 欢欣鼓舞 / 无不 / 全校师生
+56. 见 / ， / 深刻 / 的 / 的 / 。 / 他 / 凡是 / 人 / 留下 / 对 / 印象 / 无不 / 过 / 他
+57. 以 / 农业 / 为主 / 。 / 这个 / 的 / 经济 / 地区
+58. 以 / ， / 为荣 / 以 / 应该 / 弄虚作假 / 我们 / 。 / 诚实 / 守信 / 为耻
+59. 培养 / 学生 / 的 / 为 / 中心 / 学校 / 。 / 教学 / 能力 / 以 / 的
+60. 主题 / 为 / 这次 / 。 / 以 / 展览 / 环保
+61. 简单 / 相当于 / 的 / 咖啡 / 一顿 / 的 / 。 / 一杯 / 价格 / 午饭
+62. 。 / 相当于 / 水平 / 他 / 中等水平 / 汉语 / 的
+63. 面积 / 。 / 体育场 / 十个 / 的 / 这个 / 足球场 / 相当于
+64. 的 / 看 / 五年 / 量 / 他 / 。 / 的 / 书 / 阅读 / 一年 / 别人 / ， / 相当于
 
 ## Bài 18. Mỗi câu sau có một lỗi sai. Tìm và sửa lại cho đúng.
 
@@ -2973,245 +2973,245 @@ D. 相同
 
 ## Bài 19. Chọn từ vựng HSK 6 thích hợp điền vào chỗ trống.
 
-**Câu 1:** 我们应该制定相应的法规，规范技术的发展，同时加强对___的科普教育，让人们既能享受技术带来的便利，又能保持清醒的判断力。
-A. 枕头
-B. 公众
-C. 童话
-D. 过后
+**Câu 1:** 景德镇因出产瓷器而被___"瓷都"。
+A. 称作
+B. 看重
+C. 发放
+D. 暴露
 
-**Câu 2:** 过去，每逢佳节，___都要贴春联、包饺子、赏月、吃粽子，一家人团聚在一起，气氛热闹而温馨。
-A. 未成年人
-B. 二氧化碳
-C. 家家户户
-D. 方方面面
+**Câu 2:** 导游：对，扫一下展品旁边的二维码就可以听到详细的___。
+A. 看待
+B. 讲解
+C. 解放
+D. 认错
 
-**Câu 3:** 我们应该制定相应的法规，规范技术的发展，同时加强对公众的___教育，让人们既能享受技术带来的便利，又能保持清醒的判断力。
-A. 科普
-B. 命名
-C. 开设
-D. 输出
+**Câu 3:** 他将这次比赛视为对自己的___。
+A. 争夺
+B. 占有
+C. 出场
+D. 考验
 
-**Câu 4:** 一方面，大量碎片化的信息让人难以深入思考；另一方面，有些内容为了追求___，夸大事实甚至传播谣言。
-A. 流量
-B. 隔壁
-C. 亲属
-D. 产地
+**Câu 4:** 成功并非偶然，而是长期努力的___。
+A. 绘画
+B. 突破
+C. 结果
+D. 警告
 
-**Câu 5:** 他的作品在国内外获奖，业内___无不称赞。
-A. 人士
-B. 股市
-C. 液体
-D. 心底
+**Câu 5:** 只有让传统与现代结合，___使节日焕发新的活力。
+A. 前者
+B. 要素
+C. 才能
+D. 乐器
 
-**Câu 6:** 很多人将教育视为改变命运的重要___。
-A. 途径
-B. 频道
-C. 现货
-D. 脚印
+**Câu 6:** 为了传承传统文化，不少学校和社区举办了剪纸、书法、包___等活动，让孩子们亲身体验。
+A. 灰尘
+B. 当天
+C. 桥梁
+D. 粽子
 
-**Câu 7:** 短视频内容短小、节奏快，很容易吸引观众的注意力，也为普通人提供了展示___的平台。
-A. 血型
-B. 元宵
-C. 才华
-D. 个体
+**Câu 7:** 然而，随着城市化的加快，一些节日习俗正在逐渐淡化，年轻人更愿意在假期出游，而不是回乡___。
+A. 团圆
+B. 检验
+C. 突破
+D. 备用
 
-**Câu 8:** 那我们订下午三点的___吧。
-A. 胶水
-B. 场次
-C. 材质
-D. 银牌
+**Câu 8:** 网络专家建议，观众要学会辨别信息的真假，不要轻易转发未经___的消息，同时合理控制看视频的时间，避免沉迷其中。
+A. 入选
+B. 证实
+C. 借助
+D. 航空
 
-**Câu 9:** 我不太喜欢特效太___的片子。
-A. 夸张
-B. 晴朗
-C. 惊讶
-D. 用心
-
-**Câu 10:** 导游：普通展品可以拍照，但不能使用闪光灯，珍贵___区域禁止拍照。
-A. 文物
-B. 奶粉
-C. 频率
-D. 酒精
-
-**Câu 11:** 只有让传统与现代结合，___使节日焕发新的活力。
-A. 才能
-B. 彩虹
-C. 进度
-D. 型号
-
-**Câu 12:** 有人担心，人工智能会取代大量的工作___，使一部分人失业；也有人担心，个人隐私可能会在不知不觉中被泄露。
-A. 海域
-B. 脂肪
-C. 厂家
-D. 岗位
-
-**Câu 13:** 然而，随着城市化的加快，一些节日___正在逐渐淡化，年轻人更愿意在假期出游，而不是回乡团圆。
-A. 液体
-B. 身心
-C. 习俗
-D. 技巧
-
-**Câu 14:** 这部电影的票房和口碑可谓双___。
-A. 丰收
-B. 观光
-C. 许可
-D. 求职
-
-**Câu 15:** 老板将员工的健康视为公司最重要的___。
-A. 财富
-B. 报刊
-C. 激情
-D. 代价
-
-**Câu 16:** 我们应该制定相应的___，规范技术的发展，同时加强对公众的科普教育，让人们既能享受技术带来的便利，又能保持清醒的判断力。
-A. 法规
-B. 窗口
-C. 房价
-D. 地形
-
-**Câu 17:** 因为天气原因，航班取消了，我们___不改变计划。
+**Câu 9:** 因为天气原因，航班取消了，我们___不改变计划。
 A. 不得
-B. 辅导
-C. 考核
-D. 减弱
+B. 循环
+C. 好学
+D. 供给
 
-**Câu 18:** 他的作品在国___获奖，业内人士无不称赞。
-A. 后者
-B. 内外
-C. 地形
-D. 花朵
+**Câu 10:** 这___育场的面积相当于十个足球场。
+A. 才能
+B. 个体
+C. 军人
+D. 制品
 
-**Câu 19:** 为了传承传统文化，不少学校和社区举办了剪纸、书法、包___等活动，让孩子们亲身体验。
-A. 患者
-B. 尺寸
-C. 粽子
-D. 事务
-
-**Câu 20:** 这种传统___已逐渐为人们所遗忘。
-A. 家属
-B. 层面
-C. 乐曲
-D. 技艺
-
-**Câu 21:** 有人担心，人工智能会取代大量的工作岗位，使一部分人失业；也有人担心，个人___可能会在不知不觉中被泄露。
-A. 信念
-B. 团体
-C. 火柴
-D. 隐私
-
-**Câu 22:** 只有让传统与现代结合，才能使节日焕发新的___。
-A. 活力
-B. 田径
-C. 机制
-D. 公众
-
-**Câu 23:** 这座城市的___不乏各种特色小吃。
-A. 公安
-B. 街头
-C. 口号
-D. 理念
-
-**Câu 24:** 这位老人一生热爱教育，可谓桃李满___。
-A. 智力
-B. 遗产
-C. 天下
-D. 游人
-
-**Câu 25:** 过去，每逢佳节，家家户户都要贴春联、包饺子、赏月、吃粽子，一家人团聚在一起，___热闹而温馨。
-A. 团体
-B. 气氛
-C. 能量
-D. 王子
-
-**Câu 26:** 小美：有一部新上映的___片，口碑特别好，票房已经破了十亿。
-A. 工序
-B. 科幻
-C. 国歌
-D. 嗓子
-
-**Câu 27:** 我们应该制定___的法规，规范技术的发展，同时加强对公众的科普教育，让人们既能享受技术带来的便利，又能保持清醒的判断力。
-A. 服用
-B. 委托
-C. 拜访
-D. 相应
-
-**Câu 28:** 然而，随着城市化的加快，一些节日习俗正在逐渐淡化，年轻人更愿意在假期___，而不是回乡团圆。
-A. 构造
-B. 涉及
-C. 出游
-D. 欺骗
-
-**Câu 29:** 为了___传统文化，不少学校和社区举办了剪纸、书法、包粽子等活动，让孩子们亲身体验。
-A. 托运
-B. 歌唱
-C. 持有
+**Câu 11:** 为了___传统文化，不少学校和社区举办了剪纸、书法、包粽子等活动，让孩子们亲身体验。
+A. 足以
+B. 奉献
+C. 维护
 D. 传承
 
-**Câu 30:** 网络专家建议，观众要学会辨别信息的真假，不要轻易转发未经___的消息，同时合理控制看视频的时间，避免沉迷其中。
-A. 试图
-B. 击败
-C. 分级
-D. 证实
+**Câu 12:** 有人担心，人工智能会___大量的工作岗位，使一部分人失业；也有人担心，个人隐私可能会在不知不觉中被泄露。
+A. 提取
+B. 出示
+C. 取代
+D. 突发
 
-**Câu 31:** 小美：导演是一位很有才华的年轻人，剧情很感人，不是___靠特效。
-A. 便捷
-B. 单纯
-C. 切实
-D. 柔软
+**Câu 13:** 然而，随着城市化的加快，一些节日习俗正在逐渐淡化，年轻人更愿意在假期___，而不是回乡团圆。
+A. 出游
+B. 参展
+C. 备用
+D. 消灭
 
-**Câu 32:** 网络专家建议，观众要___辨别信息的真假，不要轻易转发未经证实的消息，同时合理控制看视频的时间，避免沉迷其中。
-A. 寿命
-B. 地域
-C. 学会
-D. 草原
+**Câu 14:** 这部电影的票房和口碑可谓双___。
+A. 暴露
+B. 启动
+C. 分工
+D. 丰收
 
-**Câu 33:** 考试期间，学生不得___手机进入考场。
-A. 救助
-B. 突发
-C. 源于
-D. 携带
+**Câu 15:** 据新闻报道，这次台风已经造成大量房屋___。
+A. 发行
+B. 救助
+C. 损坏
+D. 扫描
 
-**Câu 34:** 据新闻报道，这次___已经造成大量房屋损坏。
-A. 事项
-B. 台风
+**Câu 16:** 老板将员工的健康视为公司最重要的___。
+A. 基金
+B. 财富
+C. 终身
+D. 相声
+
+**Câu 17:** 我们应该制定相应的___，规范技术的发展，同时加强对公众的科普教育，让人们既能享受技术带来的便利，又能保持清醒的判断力。
+A. 出入
+B. 步骤
 C. 法规
-D. 时机
+D. 贸易
 
-**Câu 35:** 这种用来___数据的设备被称为"硬盘"。
-A. 奉献
-B. 撤销
+**Câu 18:** 过去，每逢佳节，家家户户都要贴春联、包饺子、赏月、吃粽子，一家人团聚在一起，___热闹而温馨。
+A. 天文
+B. 方言
+C. 手法
+D. 气氛
+
+**Câu 19:** 景德镇因出产___而被称作"瓷都"。
+A. 概率
+B. 瓷器
+C. 国王
+D. 中央
+
+**Câu 20:** 短视频内容短小、节奏快，很容易吸引观众的注意力，也为普通人提供了展示___的平台。
+A. 才华
+B. 内外
+C. 公益
+D. 生态
+
+**Câu 21:** 有人担心，人工智能会取代大量的工作___，使一部分人失业；也有人担心，个人隐私可能会在不知不觉中被泄露。
+A. 房价
+B. 潮流
+C. 山顶
+D. 岗位
+
+**Câu 22:** 考试期间，学生不得___手机进入考场。
+A. 提示
+B. 自助
+C. 携带
+D. 配套
+
+**Câu 23:** 只有让传统与现代结合，才能使节日焕发新的___。
+A. 股市
+B. 活力
+C. 概率
+D. 稿子
+
+**Câu 24:** 我不太喜欢特效太___的片子。
+A. 夸张
+B. 天真
+C. 惊讶
+D. 寂寞
+
+**Câu 25:** 这种用来___数据的设备被称为"硬盘"。
+A. 发行
+B. 救助
 C. 储存
-D. 现存
+D. 滑冰
 
-**Câu 36:** 有人担心，人工智能会___大量的工作岗位，使一部分人失业；也有人担心，个人隐私可能会在不知不觉中被泄露。
-A. 模拟
-B. 取代
-C. 继承
-D. 勇于
+**Câu 26:** 他的作品在国___获奖，业内人士无不称赞。
+A. 档案
+B. 清晨
+C. 学员
+D. 内外
 
-**Câu 37:** 景德镇因出产瓷器而被___"瓷都"。
-A. 修订
-B. 发行
-C. 称作
-D. 封闭
+**Câu 27:** 那我们订下午三点的___吧。
+A. 海拔
+B. 场次
+C. 潜力
+D. 民俗
 
-**Câu 38:** 景德镇因出产___而被称作"瓷都"。
-A. 港口
-B. 科目
+**Câu 28:** 一方面，大量碎片化的信息让人难以深入思考；另一方面，有些内容为了追求___，夸大事实甚至传播谣言。
+A. 流量
+B. 专题
+C. 菊花
+D. 好感
+
+**Câu 29:** 网络专家建议，观众要___辨别信息的真假，不要轻易转发未经证实的消息，同时合理控制看视频的时间，避免沉迷其中。
+A. 学会
+B. 流量
+C. 政策
+D. 时速
+
+**Câu 30:** 这种传统___已逐渐为人们所遗忘。
+A. 文献
+B. 郊外
+C. 金融
+D. 技艺
+
+**Câu 31:** 导游：普通展品可以拍照，但不能使用闪光灯，珍贵___区域禁止拍照。
+A. 场合
+B. 文物
+C. 容量
+D. 学会
+
+**Câu 32:** 小美：导演是一位很有才华的年轻人，剧情很感人，不是___靠特效。
+A. 可口
+B. 天真
+C. 单纯
+D. 焦虑
+
+**Câu 33:** 我们应该制定相应的法规，规范技术的发展，同时加强对公众的___教育，让人们既能享受技术带来的便利，又能保持清醒的判断力。
+A. 轮流
+B. 考核
+C. 科普
+D. 往来
+
+**Câu 34:** 他的作品在国内外获奖，业内___无不称赞。
+A. 气氛
+B. 月球
+C. 面粉
+D. 人士
+
+**Câu 35:** 有人担心，人工智能会取代大量的工作岗位，使一部分人失业；也有人担心，个人___可能会在不知不觉中被泄露。
+A. 闪电
+B. 隐私
 C. 瓷器
-D. 仪器
+D. 老鼠
 
-**Câu 39:** 他将这次比赛视为对自己的___。
-A. 争论
-B. 考验
-C. 拜访
-D. 总计
+**Câu 36:** 据新闻报道，这次___已经造成大量房屋损坏。
+A. 台风
+B. 内衣
+C. 理科
+D. 纠纷
 
-**Câu 40:** 他的汉语水平相当于___水平。
-A. 中等
-B. 枯燥
-C. 快捷
-D. 清晰
+**Câu 37:** 他的汉语水平相当于___水平。
+A. 片面
+B. 中等
+C. 多元
+D. 严厉
+
+**Câu 38:** 短视频内容短小、___快，很容易吸引观众的注意力，也为普通人提供了展示才华的平台。
+A. 岁数
+B. 镜头
+C. 水面
+D. 节奏
+
+**Câu 39:** 过去，每逢佳节，___都要贴春联、包饺子、赏月、吃粽子，一家人团聚在一起，气氛热闹而温馨。
+A. 方方面面
+B. 未成年人
+C. 家家户户
+D. 二氧化碳
+
+**Câu 40:** 这位老人一生热爱教育，可谓桃李满___。
+A. 天下
+B. 高手
+C. 寿命
+D. 大地
 
 ## Bài 20. Ôn ngữ pháp HSK 5 và HSK 1 – HSK 4: chọn đáp án đúng.
 
@@ -3455,38 +3455,38 @@ Ví dụ: 他很努力，所以成绩很好。→ 他很努力，因此成绩很
 
 ## Bài 24. Chọn từ trong khung điền vào chỗ trống (mỗi từ dùng một lần, có từ thừa).
 
-**Khung từ:** 据  ·  堪称  ·  并非  ·  相当于  ·  不乏  ·  至于  ·  无不  ·  可谓  ·  为  ·  不得
+**Khung từ:** 称作  ·  毫不  ·  无不  ·  堪称  ·  不得不  ·  相当于  ·  为  ·  称为  ·  视为  ·  于
 
-1. 听了他的演讲，在场的人__为之感动。
-2. 这座城市的街头__各种特色小吃。
+1. 这位演员的表演__完美。
+2. 他对这件事__在乎。
+3. 看到这样的美景，游客们__惊叹。
+4. 这个体育场的面积__十个足球场。
+5. 他将这次比赛__对自己的考验。
+6. 这次展览以环保__主题。
+7. 因为天气原因，航班取消了，我们__改变计划。
+8. 中国的京剧被__东方艺术的瑰宝。
+
+**Khung từ:** 于  ·  为  ·  相当于  ·  至于  ·  据  ·  视为  ·  可谓  ·  无不  ·  堪称  ·  毫无
+
+1. 他的工作能力高__其他同事。
+2. 他对京剧的了解之深，__行家里手。
 3. 我们先解决资金问题，__其他细节，以后再说。
-4. 这次展览以环保__主题。
-5. 这__个别现象，而是普遍存在的问题。
-6. 这家企业的管理模式__行业典范。
-7. __统计，全国网民人数已经超过十亿。
-8. 这次展览规模之大，__前所未有。
+4. 他一年看的书，__别人五年的阅读量。
+5. 这个计划__新意，不可能吸引投资者。
+6. 很多人将教育__改变命运的重要途径。
+7. 听到比赛获胜的消息，全校师生__欢欣鼓舞。
+8. 这个地区的经济以农业__主。
 
-**Khung từ:** 并非  ·  毫不  ·  相当于  ·  不得  ·  视为  ·  称作  ·  可谓  ·  无不  ·  为  ·  至于
+**Khung từ:** 至于  ·  不得不  ·  堪称  ·  毫无  ·  并非  ·  据  ·  称作  ·  相当于  ·  于  ·  称为
 
-1. 这份工作的月薪__我之前工作的两倍。
-2. 听了他的演讲，在场的人__为之感动。
-3. 景德镇因出产瓷器而被__"瓷都"。
-4. 他这样做__出于恶意，只是不太了解情况。
-5. 这次展览以环保__主题。
-6. 他将这次比赛__对自己的考验。
-7. 这部电影的票房和口碑__双丰收。
-8. 他的工作能力没有问题，__性格方面，还需要进一步了解。
-
-**Khung từ:** 可谓  ·  不得不  ·  称为  ·  不得  ·  为  ·  至于  ·  毫不  ·  于  ·  据  ·  无不
-
-1. 这位老人一生热爱教育，__桃李满天下。
+1. 他的汉语水平__中等水平。
 2. __说，那家饭馆的烤鸭特别好吃。
-3. 这次展览以环保__主题。
+3. 我们先解决资金问题，__其他细节，以后再说。
 4. 人们把大熊猫__"国宝"。
-5. 他会不会来我不清楚，__我自己，肯定会去的。
-6. 他的工作能力高__其他同事。
-7. 凡是见过他的人，__对他留下深刻的印象。
-8. 看到孩子落水，他__犹豫地跳了下去。
+5. 因为天气原因，航班取消了，我们__改变计划。
+6. 成功__偶然，而是长期努力的结果。
+7. 这家企业的管理模式__行业典范。
+8. 他的工作能力高__其他同事。
 
 ## Bài 25. Nối vế câu ở cột trái với vế phù hợp ở cột phải.
 
@@ -3494,40 +3494,40 @@ Ví dụ: 他很努力，所以成绩很好。→ 他很努力，因此成绩很
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 他在短短三年内连续取得三项大奖， | A. 可谓成绩斐然。 |
-| 2. 据新闻报道， | B. 只是不太了解情况。 |
-| 3. 看到这样的美景， | C. 不可能吸引投资者。 |
-| 4. 他这样做并非出于恶意， | D. 这次台风已经造成大量房屋损坏。 |
-| 5. 公司效益不好， | E. 他不得不辞职另找工作。 |
-| 6. 他一年看的书， | F. 游客们无不惊叹。 |
-| 7. 在历史上， | G. 相当于别人五年的阅读量。 |
-| 8. 这个计划毫无新意， | H. 不乏靠自学成才的人。 |
+| 1. 考试期间， | A. 这次台风已经造成大量房屋损坏。 |
+| 2. 这位老人一生热爱教育， | B. 不乏靠自学成才的人。 |
+| 3. 听到比赛获胜的消息， | C. 学生不得携带手机进入考场。 |
+| 4. 这样的批评毫无道理， | D. 可谓桃李满天下。 |
+| 5. 我们应该以诚实守信为荣， | E. 我不能接受。 |
+| 6. 在历史上， | F. 以弄虚作假为耻。 |
+| 7. 这并非个别现象， | G. 而是普遍存在的问题。 |
+| 8. 据新闻报道， | H. 全校师生无不欢欣鼓舞。 |
 
 **Nhóm 2**
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 他的作品在国内外获奖， | A. 业内人士无不称赞。 |
-| 2. 他笑着道：“没问题， | B. 不乏靠自学成才的人。 |
-| 3. 考试期间， | C. 不可能吸引投资者。 |
-| 4. 这个计划毫无新意， | D. 这次台风已经造成大量房屋损坏。 |
-| 5. 在历史上， | E. 以弄虚作假为耻。 |
-| 6. 传统文化并非过时的东西， | F. 学生不得携带手机进入考场。 |
-| 7. 我们应该以诚实守信为荣， | G. 包在我身上。” |
-| 8. 据新闻报道， | H. 它仍然有现实意义。 |
+| 1. 为了照顾生病的母亲， | A. 这次台风已经造成大量房屋损坏。 |
+| 2. 这个计划毫无新意， | B. 不可能吸引投资者。 |
+| 3. 看到这样的美景， | C. 包在我身上。” |
+| 4. 成功并非偶然， | D. 游客们无不惊叹。 |
+| 5. 他笑着道：“没问题， | E. 可谓前所未有。 |
+| 6. 据新闻报道， | F. 相当于别人五年的阅读量。 |
+| 7. 他一年看的书， | G. 而是长期努力的结果。 |
+| 8. 这次展览规模之大， | H. 她不得不放弃出国的机会。 |
 
 **Nhóm 3**
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 凡是见过他的人， | A. 无不对他留下深刻的印象。 |
-| 2. 传统文化并非过时的东西， | B. 它仍然有现实意义。 |
-| 3. 公司效益不好， | C. 堪称建筑史上的奇迹。 |
-| 4. 他对京剧的了解之深， | D. 便明白了其中的道理。 |
-| 5. 他听了这话， | E. 不可能吸引投资者。 |
-| 6. 这个计划毫无新意， | F. 他不得不辞职另找工作。 |
-| 7. 这座古桥建于一千年前， | G. 今年的粮食产量会有所增加。 |
-| 8. 据专家分析， | H. 可谓行家里手。 |
+| 1. 他笑着道：“没问题， | A. 它仍然有现实意义。 |
+| 2. 凡是见过他的人， | B. 我不能接受。 |
+| 3. 考试期间， | C. 相当于别人五年的阅读量。 |
+| 4. 他在短短三年内连续取得三项大奖， | D. 包在我身上。” |
+| 5. 这样的批评毫无道理， | E. 这次台风已经造成大量房屋损坏。 |
+| 6. 传统文化并非过时的东西， | F. 无不对他留下深刻的印象。 |
+| 7. 他一年看的书， | G. 可谓成绩斐然。 |
+| 8. 据新闻报道， | H. 学生不得携带手机进入考场。 |
 
 ## Bài 26. Đọc bảng "三部电影对比" rồi trả lời câu hỏi.
 
@@ -3569,23 +3569,23 @@ Ví dụ: 他很努力，所以成绩很好。→ 他很努力，因此成绩很
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 你喜欢看什么电影？ | A. 我喜欢科幻片，特别是特效好的。 |
-| 2. 这个博物馆值得去吗？ | B. 有书法比赛、京剧表演和剪纸展览。 |
+| 1. 你喜欢看什么电影？ | A. 有书法比赛、京剧表演和剪纸展览。 |
+| 2. 这个博物馆值得去吗？ | B. 很值得，里面有很多珍贵的文物。 |
 | 3. 你经常用手机支付吗？ | C. 在应用商店搜索，点击下载就行。 |
 | 4. 这个软件怎么安装？ | D. 方便是方便，但容易沉迷。 |
-| 5. 你怎么看短视频？ | E. 很值得，里面有很多珍贵的文物。 |
-| 6. 你们学校的文化节有什么活动？ | F. 是啊，出门基本不带现金。 |
+| 5. 你怎么看短视频？ | E. 是啊，出门基本不带现金。 |
+| 6. 你们学校的文化节有什么活动？ | F. 我喜欢科幻片，特别是特效好的。 |
 
 **Bảng 2**
 
 | Cột trái | Cột phải |
 |---|---|
-| 1. 你在学什么乐器？ | A. 可能是大小写输错了。 |
-| 2. 这个密码为什么总是错？ | B. 因为故事情节吸引人，还能开阔视野。 |
-| 3. 你为什么喜欢读小说？ | C. 不会完全取代，但会改变很多职业。 |
-| 4. 你每天花多少时间上网？ | D. 剧情紧凑，演员的表演也很出色。 |
-| 5. 你觉得人工智能会取代人类吗？ | E. 我在学古筝，已经学了两年。 |
-| 6. 这部电视剧为什么这么火？ | F. 大概四五个小时。 |
+| 1. 你在学什么乐器？ | A. 因为故事情节吸引人，还能开阔视野。 |
+| 2. 这个密码为什么总是错？ | B. 剧情紧凑，演员的表演也很出色。 |
+| 3. 你为什么喜欢读小说？ | C. 我在学古筝，已经学了两年。 |
+| 4. 你每天花多少时间上网？ | D. 可能是大小写输错了。 |
+| 5. 你觉得人工智能会取代人类吗？ | E. 大概四五个小时。 |
+| 6. 这部电视剧为什么这么火？ | F. 不会完全取代，但会改变很多职业。 |
 
 ## Bài 29. Đọc bài sau và làm bài tập. Bài đọc 1：传统节日的传承
 
@@ -3793,84 +3793,84 @@ Ví dụ: 他很努力，所以成绩很好。→ 他很努力，因此成绩很
 
 ## Bài 35. Dịch các câu sau sang tiếng Việt. (80 câu)
 
-1. 老师将作业仔细批改后发还给了学生。
-2. 这份工作的月薪相当于我之前工作的两倍。
-3. 我只负责联系客户，至于价格，你们自己去谈吧。
-4. 这部电影的主题为观众所喜爱。
-5. 这位老人一生热爱教育，可谓桃李满天下。
-6. 据统计，全国网民人数已经超过十亿。
-7. 这次展览以环保为主题。
-8. 一杯咖啡的价格相当于一顿简单的午饭。
-9. 这次活动的时间已经定了，至于地点，还在商量中。
-10. 这个消息令所有人都感到意外。
-11. 听到比赛获胜的消息，全校师生无不欢欣鼓舞。
-12. 他听了这话，便明白了其中的道理。
-13. 据说，那家饭馆的烤鸭特别好吃。
-14. 他的朋友中不乏社会名流。
-15. 公司效益不好，他不得不辞职另找工作。
-16. 他将这次比赛视为对自己的考验。
-17. 成功并非偶然，而是长期努力的结果。
-18. 传统文化并非过时的东西，它仍然有现实意义。
-19. 这个地区的经济以农业为主。
-20. 本次大会将召开于下个月初。
-21. 这座城市的街头不乏各种特色小吃。
-22. 因为天气原因，航班取消了，我们不得不改变计划。
-23. 这种传统技艺已逐渐为人们所遗忘。
-24. 我们应该以诚实守信为荣，以弄虚作假为耻。
-25. 他的作品在国内外获奖，业内人士无不称赞。
-26. 他毫不掩饰自己的想法。
-27. 凡是见过他的人，无不对他留下深刻的印象。
-28. 这种用来储存数据的设备被称为"硬盘"。
-29. 学校的教学以培养学生的能力为中心。
-30. 这并非个别现象，而是普遍存在的问题。
-31. 这个行业里不乏能力出众的年轻人。
-32. 这座城市位于长江的北岸。
-33. 这家企业的管理模式堪称行业典范。
-34. 他会不会来我不清楚，至于我自己，肯定会去的。
-35. 看到孩子落水，他毫不犹豫地跳了下去。
+1. 因为天气原因，航班取消了，我们不得不改变计划。
+2. 看到这样的美景，游客们无不惊叹。
+3. 听到比赛获胜的消息，全校师生无不欢欣鼓舞。
+4. 据统计，全国网民人数已经超过十亿。
+5. 苏州被称为"东方威尼斯"。
+6. 这个计划毫无新意，不可能吸引投资者。
+7. 一杯咖啡的价格相当于一顿简单的午饭。
+8. 他出生于一个普通的农民家庭。
+9. 他将这次比赛视为对自己的考验。
+10. 看到孩子落水，他毫不犹豫地跳了下去。
+11. 学校的教学以培养学生的能力为中心。
+12. 凡是见过他的人，无不对他留下深刻的印象。
+13. 我们先解决资金问题，至于其他细节，以后再说。
+14. 这座城市位于长江的北岸。
+15. 他的朋友中不乏社会名流。
+16. 他会不会来我不清楚，至于我自己，肯定会去的。
+17. 他听了这话，便明白了其中的道理。
+18. 他的作品在国内外获奖，业内人士无不称赞。
+19. 这种用来储存数据的设备被称为"硬盘"。
+20. 网络上不乏有价值的学习资源。
+21. 公司效益不好，他不得不辞职另找工作。
+22. 据新闻报道，这次台风已经造成大量房屋损坏。
+23. 公司决定将总部迁到上海。
+24. 在历史上，不乏靠自学成才的人。
+25. 考试期间，学生不得携带手机进入考场。
+26. 这种传统技艺已逐渐为人们所遗忘。
+27. 这份工作的月薪相当于我之前工作的两倍。
+28. 景德镇因出产瓷器而被称作"瓷都"。
+29. 他的书法作品堪称一绝。
+30. 听了他的演讲，在场的人无不为之感动。
+31. 这次展览规模之大，可谓前所未有。
+32. 他的工作能力没有问题，至于性格方面，还需要进一步了解。
+33. 本次大会将召开于下个月初。
+34. 这座城市的街头不乏各种特色小吃。
+35. 这次活动的时间已经定了，至于地点，还在商量中。
 36. 据了解，这家博物馆下个月将对外开放。
-37. 他的工作能力没有问题，至于性格方面，还需要进一步了解。
-38. 苏州被称为"东方威尼斯"。
-39. 景德镇因出产瓷器而被称作"瓷都"。
-40. 据专家分析，今年的粮食产量会有所增加。
-41. 我们先解决资金问题，至于其他细节，以后再说。
-42. 他的汉语水平相当于中等水平。
-43. 未经允许，任何人不得擅自进入实验室。
-44. 他的书法作品堪称一绝。
-45. 这部电影的票房和口碑可谓双丰收。
-46. 老板将员工的健康视为公司最重要的财富。
-47. 他笑着道：“没问题，包在我身上。”
-48. 他的事迹早已为世人所熟知。
-49. 他的工作能力高于其他同事。
-50. 公司决定将总部迁到上海。
-51. 这次展览规模之大，可谓前所未有。
-52. 网络上的信息并非都是真实的。
-53. 他对京剧的了解之深，可谓行家里手。
-54. 他一年看的书，相当于别人五年的阅读量。
-55. 做人要善于发现别人的优点。
-56. 长城被视为中华民族的象征。
-57. 这个方案终于为大多数员工所接受。
-58. 这样的批评毫无道理，我不能接受。
-59. 这座古桥建于一千年前，堪称建筑史上的奇迹。
-60. 中国的京剧被称为东方艺术的瑰宝。
-61. 这种行为被视为违反规定。
-62. 这位演员的表演堪称完美。
-63. 考试期间，学生不得携带手机进入考场。
-64. 为了照顾生病的母亲，她不得不放弃出国的机会。
-65. 他对这件事毫不在乎。
-66. 他的才华为许多人所羡慕。
-67. 这家公司以客户满意为经营目标。
-68. 听了他的演讲，在场的人无不为之感动。
-69. 据新闻报道，这次台风已经造成大量房屋损坏。
-70. 他这样做并非出于恶意，只是不太了解情况。
-71. 他出生于一个普通的农民家庭。
-72. 很多人将教育视为改变命运的重要途径。
-73. 在历史上，不乏靠自学成才的人。
-74. 这个计划毫无新意，不可能吸引投资者。
-75. 看到这样的美景，游客们无不惊叹。
-76. 他在短短三年内连续取得三项大奖，可谓成绩斐然。
-77. 网络上不乏有价值的学习资源。
-78. 他的记忆力堪称惊人。
-79. 人们把大熊猫称为"国宝"。
-80. 这个体育场的面积相当于十个足球场。
+37. 这个方案终于为大多数员工所接受。
+38. 未经允许，任何人不得擅自进入实验室。
+39. 他毫不掩饰自己的想法。
+40. 他一年看的书，相当于别人五年的阅读量。
+41. 长城被视为中华民族的象征。
+42. 据说，那家饭馆的烤鸭特别好吃。
+43. 他的事迹早已为世人所熟知。
+44. 他的汉语水平相当于中等水平。
+45. 他对京剧的了解之深，可谓行家里手。
+46. 这个行业里不乏能力出众的年轻人。
+47. 这个体育场的面积相当于十个足球场。
+48. 这个地区的经济以农业为主。
+49. 他这样做并非出于恶意，只是不太了解情况。
+50. 很多人将教育视为改变命运的重要途径。
+51. 这次展览以环保为主题。
+52. 这种行为被视为违反规定。
+53. 这部电影的主题为观众所喜爱。
+54. 他的工作能力高于其他同事。
+55. 这样的批评毫无道理，我不能接受。
+56. 人们把大熊猫称为"国宝"。
+57. 我只负责联系客户，至于价格，你们自己去谈吧。
+58. 做人要善于发现别人的优点。
+59. 这位演员的表演堪称完美。
+60. 成功并非偶然，而是长期努力的结果。
+61. 中国的京剧被称为东方艺术的瑰宝。
+62. 我们应该以诚实守信为荣，以弄虚作假为耻。
+63. 这个消息令所有人都感到意外。
+64. 老板将员工的健康视为公司最重要的财富。
+65. 这部电影的票房和口碑可谓双丰收。
+66. 这并非个别现象，而是普遍存在的问题。
+67. 他的才华为许多人所羡慕。
+68. 据专家分析，今年的粮食产量会有所增加。
+69. 这位老人一生热爱教育，可谓桃李满天下。
+70. 他在短短三年内连续取得三项大奖，可谓成绩斐然。
+71. 他笑着道：“没问题，包在我身上。”
+72. 这家企业的管理模式堪称行业典范。
+73. 他的记忆力堪称惊人。
+74. 为了照顾生病的母亲，她不得不放弃出国的机会。
+75. 网络上的信息并非都是真实的。
+76. 这座古桥建于一千年前，堪称建筑史上的奇迹。
+77. 这家公司以客户满意为经营目标。
+78. 他对这件事毫不在乎。
+79. 传统文化并非过时的东西，它仍然有现实意义。
+80. 老师将作业仔细批改后发还给了学生。
 
