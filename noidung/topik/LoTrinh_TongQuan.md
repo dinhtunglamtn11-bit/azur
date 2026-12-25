@@ -6,13 +6,17 @@
 - Tốc độ chuẩn: 2 bài mỗi tuần; thêm 2 buổi cho mỗi bài ôn tích lũy và 3 buổi cho bài kiểm tra cuối giai đoạn
 - Mục tiêu chứng chỉ: TOPIK (Test of Proficiency in Korean – Kỳ thi năng lực tiếng Hàn)
 - Mốc đích của khóa: TOPIK I cấp 2 (khoảng 1.000 từ; xấp xỉ CEFR A2), tương đương HSK 3 (tiếng Trung) theo bản HSK 3.0 và nhiều bảng so sánh; một số bảng cũ của Hanban xếp HSK 3 ở B1, nên khóa này lấy A2 đầy đủ làm đích và chỉ mở rộng lên B1 khi có yêu cầu riêng
+- Mốc mở rộng (giả định, có thể đổi): giai đoạn 3 đạt TOPIK II cấp 3 (B1); giai đoạn 4 đạt TOPIK II cấp 4 (B1+ đến B2 mức đầu)
+- Lưu ý về vốn từ: bảng từ của giai đoạn 3 và 4 cộng lại chưa đủ vốn từ thường được khuyên cho mức B1–B2; cần đọc và nghe thêm ngoài bài
 - Ghi chú: Đã có sẵn tài liệu "Nền tảng đọc và phát âm tiếng Hàn Quốc"; giai đoạn 0 bám sát tài liệu đó và có thể dùng lại nội dung.
 
 ## 2. Tổng quan thời lượng
 - Giai đoạn 0 – Chữ viết và phát âm (Hangul): 8 bài, khoảng 31 buổi, khoảng 6 tuần
 - Giai đoạn 1 – Nền tảng TOPIK I cấp 1–2: 30 bài, khoảng 107 buổi, khoảng 18 tuần
 - Giai đoạn 2 – TOPIK I cấp 2 hoàn chỉnh (A2): 30 bài, khoảng 107 buổi, khoảng 18 tuần
-- Tổng cộng: khoảng 42 tuần (khoảng 9.7 tháng) nếu giữ đúng nhịp
+- Giai đoạn 3 – TOPIK II cấp 3 (B1): 30 bài, khoảng 107 buổi, khoảng 18 tuần
+- Giai đoạn 4 – TOPIK II cấp 4 (B1+ đến B2 mức đầu): 30 bài, khoảng 107 buổi, khoảng 18 tuần
+- Tổng cộng đến hết giai đoạn 4: khoảng 78 tuần (khoảng 18.0 tháng) nếu giữ đúng nhịp
 
 ## 3. Mục tiêu đo được và tiêu chí qua cửa theo giai đoạn
 - Giai đoạn 0 – Chữ viết và phát âm (Hangul)
@@ -31,6 +35,18 @@
   + Dùng định ngữ, điều kiện, lý do, dự định, kính ngữ cơ bản
   + Đọc hiểu đoạn 5–8 câu và thông báo đơn giản
   + Làm đúng từ 85% bài kiểm tra cuối giai đoạn và đề luyện TOPIK I
+- Giai đoạn 3 – TOPIK II cấp 3 (B1)
+  + Dùng đúng khoảng 60 mẫu ngữ pháp trung cấp: đuôi liên kết, trích dẫn gián tiếp, bị động, sai khiến
+  + Học thêm khoảng 480 từ trong bảng từ (16 từ mỗi bài), chưa kể từ gặp trong đoạn văn
+  + Đọc hiểu đoạn 80–150 chữ và bài dài kiểu TOPIK II; nghe hiểu thông báo và hội thoại đời thường
+  + Viết đoạn 200–300 chữ theo câu 53 TOPIK II, có số liệu và văn phong -(ㄴ/는)다
+  + Làm đúng từ 85% bài kiểm tra cuối giai đoạn
+- Giai đoạn 4 – TOPIK II cấp 4 (B1+ đến B2 mức đầu)
+  + Dùng đúng khoảng 45 mẫu ngữ pháp văn viết và nghị luận
+  + Học thêm khoảng 480 từ, gồm chủ đề xã hội, kinh tế, môi trường, logistics, cùng thành ngữ và tục ngữ
+  + Đọc bài báo ngắn, nghe phỏng vấn và thảo luận 2–3 phút
+  + Viết bài nghị luận 600–700 chữ theo câu 54 TOPIK II
+  + Làm đúng từ 85% bài kiểm tra cuối giai đoạn
 
 ## 4. Lịch tuần mẫu (45 phút mỗi ngày)
 - Thứ 2: bài mới, buổi 1 (lý thuyết 20 phút, thẻ ghi nhớ 25 phút)

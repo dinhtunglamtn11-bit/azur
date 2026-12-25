@@ -11,7 +11,13 @@ export const hash = (x, y, s = 0) => {
 };
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
 export const dither = (x, y) => (BAYER[((y & 3) << 2) | (x & 3)] + 0.5) / 16 - 0.5;
-const rgb = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+// tranh gọi set() hàng triệu lần: mỗi mã màu chỉ đọc một lần rồi nhớ lại
+const DA_DOC = new Map();
+const rgb = (c) => {
+  let v = DA_DOC.get(c);
+  if (!v) DA_DOC.set(c, (v = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16))));
+  return v;
+};
 
 export function surface(w = W, h = H) {
   const data = new Uint8ClampedArray(w * h * 4);
@@ -21,15 +27,18 @@ export function surface(w = W, h = H) {
       x |= 0; y |= 0;
       if (x < 0 || y < 0 || x >= w || y >= h) return;
       const i = (y * w + x) * 4;
-      const [r, g, b] = typeof c === 'string' ? rgb(c) : c;
-      data[i] = r; data[i + 1] = g; data[i + 2] = b; data[i + 3] = 255;
+      const v = typeof c === 'string' ? rgb(c) : c;
+      data[i] = v[0]; data[i + 1] = v[1]; data[i + 2] = v[2]; data[i + 3] = 255;
     },
     rect(x, y, rw, rh, c) { for (let j = 0; j < rh; j++) for (let i = 0; i < rw; i++) this.set(x + i, y + j, c); },
     has: (x, y) => x >= 0 && y >= 0 && x < w && y < h && data[(y * w + x) * 4 + 3] > 0,
     onto(target) {
       for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
         const i = (y * w + x) * 4;
-        if (data[i + 3]) target.set(x, y, [data[i], data[i + 1], data[i + 2]]);
+        if (data[i + 3] && x < target.w && y < target.h) {
+          const j = (y * target.w + x) * 4, d = target.data;
+          d[j] = data[i]; d[j + 1] = data[i + 1]; d[j + 2] = data[i + 2]; d[j + 3] = 255;
+        }
       }
     },
     // viền tối 1 điểm quanh hình để tách khỏi nền
@@ -160,3 +169,6 @@ export function live(canvas, def, say = () => {}) {
     requestAnimationFrame(loop);
   }
 }
+
+// tên chặng của vườn HSKK: để ở đây thì màn HSKK hiện được ngay mà chưa cần nạp vuon.js
+export const vuonName = (p) => (p < 0.015 ? 'Đất mới' : p < 0.2 ? 'Nảy mầm' : p < 0.45 ? 'Vươn cành' : p < 0.8 ? 'Hé nở' : 'Nở rộ');

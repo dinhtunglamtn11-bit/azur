@@ -1,5 +1,6 @@
 // Ví xu và mã chuyển xu sang AVION.
 import { XU } from './cauhinh.js';
+import { boCua } from './xubo.js';
 import { fnv1a } from './docfile.js';
 import { all, add, put } from './kho.js';
 import { THE_GIA, rutThe, theTheo, canManh, giaBan, tuiManh, boChau, daVe, rutKyQuan, kyQuanDaCo } from './the.js';
@@ -35,10 +36,11 @@ export function newNonce(used = new Set()) {
 
 // Số xu cho một lượt đúng (0 là không được). Không giới hạn theo ngày.
 export function rewardFor(row, rand = Math.random) {
-  // tập viết tự chốt nên không tính xu
-  if (!row.ok || row.self || ['viet', 'kiemtra', 'thi'].includes(row.kind)) return 0;
-  if (rand() >= XU.xacSuat) return 0;
-  const base = XU.it + Math.floor(rand() * (XU.nhieu - XU.it + 1));
+  // dòng 'kiemtra', 'thi' chỉ ghi kết quả cả bài; từng câu trong bài đã được thưởng riêng
+  if (!row.ok || ['kiemtra', 'thi'].includes(row.kind)) return 0;
+  let du = rand() * 100;
+  let base = 1;
+  while (base < XU.tile.length && du >= XU.tile[base - 1]) du -= XU.tile[base++ - 1];
   // bài ở sảnh mang sẵn hệ số theo số sao
   const times = row.he || (row.exam ? XU.heSoThi : ['fill', 'order', 'match'].includes(row.kind) ? XU.heSoKho : 1);
   return base * times;
@@ -66,12 +68,9 @@ export const inTurn = (work) => {
 };
 
 export const reward = (row) => inTurn(async () => {
-  const today = day(row.at);
-  const mine = (await all('xu')).filter((r) => r.type === 'thuong' && day(r.at) === today);
-  // mỗi câu chỉ thưởng một lần một ngày
-  if (mine.some((r) => r.qid === row.qid)) return 0;
   const xu = rewardFor(row);
-  if (xu) await add('xu', { type: 'thuong', xu, qid: row.qid, at: row.at });
+  const bo = boCua(row.deck, row.ng);
+  if (xu) await add('xu', { type: 'thuong', xu, qid: row.qid, at: row.at, ...(bo ? { bo } : {}) });
   return xu;
 });
 

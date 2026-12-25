@@ -1,5 +1,6 @@
 // Hình tiến độ của Thương mại (bến cảng) và IELTS (hải đăng). Khung 320 điểm cho nét mịn.
 import { hash, dither, surface, gradient, sprite, GULL } from './canh.js';
+import { TROI_BUOI, MAY_BUOI, nhuom, thienThe } from './buoi.js';
 
 const S = 320;
 const clamp = (v) => Math.max(0, Math.min(1, v));
@@ -239,14 +240,17 @@ function junk() {
   return s.canvas();
 }
 
-function harborBack() {
+function harborBack(buoi) {
   const s = surface(S, S);
-  gradient(s, ['#3f86cc', '#57a0da', '#7cbce6', '#a9d8ee', '#d6ecee', '#fbe8c4', '#fdd7a0'], 210);
-  for (let y = -34; y <= 34; y++) for (let x = -34; x <= 34; x++) { // mặt trời và quầng
+  const doi = buoi !== 0;
+  gradient(s, doi ? TROI_BUOI[buoi] : ['#3f86cc', '#57a0da', '#7cbce6', '#a9d8ee', '#d6ecee', '#fbe8c4', '#fdd7a0'], 210);
+  if (doi) thienThe(s, buoi, 262, buoi === 1 ? 132 : 70, 150, 17);
+  else   for (let y = -34; y <= 34; y++) for (let x = -34; x <= 34; x++) { // mặt trời và quầng
     const d = Math.hypot(x, y);
     if (d < 17) s.set(262 + x, 132 + y, d < 13 ? '#fffbe0' : '#ffe9a0');
     else if (d < 34 && dither(x, y) > (d - 25) / 18) s.set(262 + x, 132 + y, '#ffeebc');
   }
+  const troi = doi ? s.data.slice() : null;
   hills(s, 158, 30, 46, 1.4, ['#b4cbe0', '#a2bcd6', '#b0c8dc', '#c9dbe4'], 214);
   hills(s, 186, 16, 34, 4.2, ['#8db8b4', '#76a6a4', '#88b4ae', '#a8c8bc'], 224);
   // thành phố xa
@@ -260,11 +264,12 @@ function harborBack() {
   }
   hills(s, 220, 5, 14, 2, ['#6fa463', '#5a8f55', '#4e8050'], 234);
   for (let y = 214; y < S; y++) for (let x = 0; x < S; x++) s.set(x, y < 228 ? -1 : y, y === 228 ? '#d6f2f4' : pick(['#6cc0d8', '#46a2c4', '#2f85ae', '#226a94', '#1a5478'], ((y - 228) / (S - 228)) * 4.4 + dither(x, y) * 0.9));
+  nhuom(s, 0, buoi, troi);
   return s.canvas();
 }
 
 // topics: tiến độ từng chủ đề; passed: chủ đề đã qua kiểm tra (mỗi cái một lá cờ)
-export function harborScene(topics, passed = [], names = []) {
+export function harborScene(topics, passed = [], names = [], buoi = 0) {
   const total = avg(topics);
   const stage = harborStage(total);
   const s = surface(S, S);
@@ -280,6 +285,7 @@ export function harborScene(topics, passed = [], names = []) {
   for (const x of stage >= 2 ? [72, 154] : [24, 150]) { s.rect(x, QUAY - 40, 2, 40, '#2a2230'); s.rect(x - 2, QUAY - 3, 6, 3, '#2a2230'); block(s, x - 3, QUAY - 48, 8, 9, ['#2a2230', '#fff6c8', '#ffd766', '#d9a441']); s.rect(x - 4, QUAY - 50, 10, 2, '#2a2230'); }
   if (stage >= 4) gantry(s);
   const boxes = cargo(s, topics, passed);
+  nhuom(s, 0, buoi);
   const image = s.canvas();
   const ship = cargoShip(), boat = junk();
   const scratch = document.createElement('canvas');
@@ -287,21 +293,21 @@ export function harborScene(topics, passed = [], names = []) {
   const sg = scratch.getContext('2d');
   const lamps = stage >= 2 ? [88, 100, 134, 146] : [];
   const walkers = Array.from({ length: Math.min(3, stage) }, (_, i) => ({ speed: 7 + i * 4, offset: i * 61, color: ['#d9483b', '#3f7fc4', '#57a83c'][i] }));
-  let horn = 0, night = false;
+  let horn = 0, night = buoi === 2;
   return {
     w: S, h: S,
-    back: harborBack(),
+    back: harborBack(buoi),
     layer: image,
     ground: WATER,
     sway: 0,
     clouds: [
-      { image: cloud(2, 96, ['#ffffff', '#f4fbfd', '#dcedf6', '#c4dcec']), x: 20, y: 10, speed: 2.4 },
-      { image: cloud(7, 72, ['#ffffff', '#f4fbfd', '#dcedf6', '#c4dcec']), x: 190, y: 38, speed: 1.6 },
-      { image: cloud(11, 56, ['#fff6e4', '#fdeed0', '#f4dcc0', '#e4c8b8']), x: 330, y: 70, speed: 3.2 },
+      { image: cloud(2, 96, buoi ? MAY_BUOI[buoi] : ['#ffffff', '#f4fbfd', '#dcedf6', '#c4dcec']), x: 20, y: 10, speed: 2.4 },
+      { image: cloud(7, 72, buoi ? MAY_BUOI[buoi] : ['#ffffff', '#f4fbfd', '#dcedf6', '#c4dcec']), x: 190, y: 38, speed: 1.6 },
+      { image: cloud(11, 56, buoi ? MAY_BUOI[buoi] : ['#fff6e4', '#fdeed0', '#f4dcc0', '#e4c8b8']), x: 330, y: 70, speed: 3.2 },
     ],
     under(g, t) {
       mirror(g, image, WATER, t, 0.36);
-      g.fillStyle = 'rgba(255,240,180,.55)'; // vệt nắng trên nước
+      g.fillStyle = buoi === 2 ? 'rgba(190,210,255,.4)' : 'rgba(255,240,180,.55)'; // vệt nắng trên nước
       for (let i = 0; i < 18; i++) { const w = 4 + ((i * 7) % 14); g.fillRect(Math.round(262 - w / 2 + Math.sin(t * 2 + i) * 6), WATER + i * 4, w, 1); }
     },
     over(g, t) {
@@ -328,7 +334,7 @@ export function harborScene(topics, passed = [], names = []) {
         g.fillStyle = '#ffd447'; g.fillRect(x + dx, y + 12, 1, 4);
       }
       if (night) {
-        g.fillStyle = 'rgba(14,20,60,.42)'; g.fillRect(0, 0, S, S);
+        if (buoi !== 2) { g.fillStyle = 'rgba(14,20,60,.42)'; g.fillRect(0, 0, S, S); } // đêm thật thì cảnh đã tối sẵn
         for (const [x, y, w, h] of lit) { g.fillStyle = hash(x, y, 3) > 0.2 ? '#ffdf7a' : '#c9963c'; g.fillRect(x, y, w, h); g.fillStyle = '#5a3018'; g.fillRect(x + (w >> 1), y, 1, h); }
       }
       if (stage >= 4) { // móc cẩu kéo thùng
@@ -375,9 +381,13 @@ const SEA = 228; // đường chân trời
 const CX = 184, FOOT = 232, STOREY = 19; // tâm tháp, chân tháp, cao một tầng
 const half = (y) => 30 - ((FOOT - y) / (FLOORS * STOREY)) * 13;
 
-function lightBack() {
+function lightBack(buoi) {
   const s = surface(S, S);
-  gradient(s, ['#0f1440', '#1c2260', '#352f78', '#5c3f88', '#96508c', '#d46c84', '#f59a78', '#ffc98a'], SEA);
+  const doi = buoi !== 1;
+  gradient(s, doi ? TROI_BUOI[buoi] : ['#0f1440', '#1c2260', '#352f78', '#5c3f88', '#96508c', '#d46c84', '#f59a78', '#ffc98a'], SEA);
+  if (doi) thienThe(s, buoi, 52, 52, 150, 16);
+  const troi = doi ? s.data.slice() : null;
+  if (!doi) {
   for (let i = 0; i < 130; i++) {
     const x = Math.floor(hash(i, 1, 31) * S), y = Math.floor(hash(i, 2, 31) * 120);
     s.set(x, y, hash(i, 3, 31) > 0.7 ? '#ffffff' : '#a8b0e8');
@@ -387,7 +397,8 @@ function lightBack() {
     if (inner && !cut) s.set(52 + x, 48 + y, (x + 6) ** 2 + (y - 4) ** 2 < 10 ? '#e8dca4' : '#fff6cc');
     else if (d > 17 && d < 30 && dither(x, y) > (d - 17) / 18) s.set(52 + x, 48 + y, '#3c3c7c');
   }
-  // dải mây chiều
+  }
+  if (buoi === 1) // dải mây chiều
   for (const [cy, len, x0, c] of [[132, 130, -10, ['#c4688c', '#8c4c84']], [160, 110, 190, ['#f08c80', '#b45c84']], [186, 150, 20, ['#ffb084', '#d67484']], [108, 70, 232, ['#7c4c90', '#5c3c7c']]]) {
     for (let x = 0; x < len; x++) {
       const thick = Math.round(Math.sin((x / len) * Math.PI) * 5 + Math.sin(x / 9) * 1.5);
@@ -396,6 +407,7 @@ function lightBack() {
   }
   hills(s, 218, 12, 30, 0.6, ['#8a5c8c', '#6c4a80', '#5c4074'], SEA);
   for (let y = SEA; y < S; y++) for (let x = 0; x < S; x++) s.set(x, y, y === SEA ? '#ffd9a0' : pick(['#c4748c', '#6c5490', '#3c4880', '#263668', '#182650'], ((y - SEA) / (S - SEA)) * 4.6 + dither(x, y) * 0.9));
+  nhuom(s, 1, buoi, troi);
   return s.canvas();
 }
 
@@ -491,7 +503,7 @@ function lighthouse(s, floors, lit) {
   }
 }
 
-export function lightScene(topics, passed = [], names = []) {
+export function lightScene(topics, passed = [], names = [], buoi = 1) {
   const total = avg(topics);
   const lit = topics.length > 0 && topics.every((_, i) => passed[i]);
   const floors = total < 0.015 ? 0 : Math.max(1, Math.floor(total * FLOORS));
@@ -499,6 +511,7 @@ export function lightScene(topics, passed = [], names = []) {
   const chimneys = [];
   island(s, floors, chimneys);
   lighthouse(s, floors, lit);
+  nhuom(s, 1, buoi);
   const image = s.canvas();
   const top = FOOT - floors * STOREY;
   const WATERLINE = 284;
@@ -512,16 +525,16 @@ export function lightScene(topics, passed = [], names = []) {
   };
   return {
     w: S, h: S,
-    back: lightBack(),
+    back: lightBack(buoi),
     layer: image,
     ground: WATERLINE,
     sway: 0,
     clouds: [
-      { image: cloud(3, 88, ['#d8849c', '#a86494', '#7c4c88', '#5c3c78']), x: 40, y: 72, speed: 2 },
-      { image: cloud(9, 60, ['#f8a890', '#d07c90', '#9c5c8c', '#74487c']), x: 230, y: 140, speed: 3 },
+      { image: cloud(3, 88, buoi !== 1 ? MAY_BUOI[buoi] : ['#d8849c', '#a86494', '#7c4c88', '#5c3c78']), x: 40, y: 72, speed: 2 },
+      { image: cloud(9, 60, buoi !== 1 ? MAY_BUOI[buoi] : ['#f8a890', '#d07c90', '#9c5c8c', '#74487c']), x: 230, y: 140, speed: 3 },
     ],
     under(g, t) {
-      for (let i = 0; i < 9; i++) if (Math.sin(t * 2 + i * 1.9) > 0.75) { g.fillStyle = '#ffffff'; const x = Math.floor(hash(i, 5, 31) * S), y = Math.floor(hash(i, 6, 31) * 100); g.fillRect(x - 2, y, 5, 1); g.fillRect(x, y - 2, 1, 5); }
+      for (let i = 0; i < 9; i++) if (buoi && Math.sin(t * 2 + i * 1.9) > 0.75) { g.fillStyle = '#ffffff'; const x = Math.floor(hash(i, 5, 31) * S), y = Math.floor(hash(i, 6, 31) * 100); g.fillRect(x - 2, y, 5, 1); g.fillRect(x, y - 2, 1, 5); }
       if (lit && beamOn) { // hai luồng sáng quét vòng
         const a = Math.cos(t * 0.7), y = top - 17;
         for (const dir of [1, -1]) {

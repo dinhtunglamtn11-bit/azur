@@ -18,6 +18,9 @@ export function describeFile({ muc, file }) {
   // IELTS chia theo kỹ năng
   const k = base.match(/^IELTS_ChuDe(\d+)_(Listening|Reading|Writing|Speaking)_/);
   if (k) return { muc, nhom: k[2], so: +k[1], laTaiLieu: false };
+  // bài ôn tích lũy: ôn 4 bài, đứng ngay sau bài cuối trong 4 bài đó
+  const on = base.match(/^BaiTap_S(\d+)_R(\d+)/);
+  if (on) return { muc, nhom: `Giai đoạn ${on[1]}`, so: on[2] * 4 + 0.5, on: +on[2], laTaiLieu: false, ten: `Ôn tập bài ${on[2] * 4 - 3}–${on[2] * 4}` };
   // Hàn, Nhật, Pháp: S = giai đoạn, L = bài
   const s = base.match(/^(BaiTap|LyThuyet|TheTu)_S(\d+)_L(\d+)/);
   if (s) return { muc, nhom: `Giai đoạn ${s[2]}`, so: +s[3], laTaiLieu: s[1] !== 'BaiTap' };
@@ -36,7 +39,7 @@ export function buildDecks(list) {
     if (entry.muc === 'hskk') continue; // HSKK có màn riêng (hskk.js)
     const d = describeFile(entry);
     const id = `${d.muc}-${d.nhom}-${d.so || entry.file}`.replace(/\s+/g, '');
-    if (!decks.has(id)) decks.set(id, { id, muc: d.muc, nhom: d.nhom, so: d.so, ten: d.ten, files: [] });
+    if (!decks.has(id)) decks.set(id, { id, muc: d.muc, nhom: d.nhom, so: d.so, on: d.on, ten: d.ten, files: [] });
     if (!decks.get(id).ten && entry.dau) decks.get(id).ten = titleFromText(entry.dau);
     decks.get(id).files.push({ path: `noidung/${entry.muc}/${entry.file}`, name: entry.file, laTaiLieu: d.laTaiLieu });
   }

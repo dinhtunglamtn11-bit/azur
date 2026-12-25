@@ -20,11 +20,18 @@ import { stageName, stageIndex } from './js/cay.js';
 import { buildExam, gradeEntry } from './js/thi.js';
 import { buildPath, isTopicOpen, splitLong } from './js/lotrinh.js';
 import { schedule, resolve } from './js/onlai.js';
-import { planDay, studyDays, levelsOn, wordsOfDay, dayPower } from './js/lich.js';
-import { makeCode, readCode, newNonce, rewardFor, balance, avBalance } from './js/xu.js';
+import { planDay, studyDays, levelsOn, wordsOfDay, noiTiep, dayPower } from './js/lich.js';
+import { makeCode, readCode, newNonce, rewardFor, balance, avBalance, day } from './js/xu.js';
 import { CHAU, THE, THE_GIA, canManh, rutThe, tuiManh, chiTiet, daVe, theCuaChau, boChau, phanTruyen } from './js/the.js';
 import { stats, backup, readBackup } from './js/thongke.js';
 import { XU, BAI } from './js/cauhinh.js';
+import { boCua, xuBo, ngocBo } from './js/xubo.js';
+import { QUAY_BO, rutLa, tinhManh, tuiBo, viBo, giuBan, soBan, banThua, thieuLa, daThue, phanThuong } from './js/bobai.js';
+import { LA } from './js/bobai-ds.js';
+import { MAU_BO } from './js/bobai-mo.js';
+import { TONG, chuThich } from './js/bobai-quay.js';
+import { veTruoc, matSau, banner } from './js/bobai-hinh.js';
+import { ketQua as luatDau } from './js/dau/kiemthu.js';
 import { loadStrokes, medians, gradeStrokes } from './js/netchu.js';
 
 const out = document.getElementById('out');
@@ -188,16 +195,43 @@ check('truyện: số đoạn chữ, pinyin, dịch khớp nhau', truyen.flat().
 check('truyện: mã câu không trùng', new Set(truyen.flatMap((l, i) => tr.storySections(i + 1, l)).flatMap((s) => s.qs.map((x) => x.item.id))).size, 547);
 const ck = await import('./js/cuoikhoa.js');
 const cuoi = [];
-for (const [cap, n] of Object.entries(ck.SO_DE)) for (let de = 1; de <= n; de++) cuoi.push(ck.finalSection(+cap, de, ck.parseFinal(await (await fetch(ck.examFile(+cap, de), { cache: 'no-store' })).text())));
+for (const [cap, n] of Object.entries(ck.SO_DE).filter(([c]) => /^\d$/.test(c))) for (let de = 1; de <= n; de++) cuoi.push(ck.finalSection(+cap, de, ck.parseFinal(await (await fetch(ck.examFile(+cap, de), { cache: 'no-store' })).text())));
 const cuoiQs = cuoi.flatMap((s) => s.qs);
-check('cuối khóa: đủ 45 đề, 6221 câu', [cuoi.length, cuoiQs.length], [45, 6221]);
+check('cuối khóa: đủ 45 đề, 9651 câu', [cuoi.length, cuoiQs.length], [45, 9651]);
 check('cuối khóa: đáp án nằm trong lựa chọn, không lựa chọn nào trùng', cuoiQs.filter((x) => !x.q.options.some((o) => o.key === x.q.keys[0]) || new Set(x.q.options.map((o) => o.text)).size !== x.q.options.length).length, 0);
 check('cuối khóa: câu đọc hiểu nào cũng có bài đọc', cuoi.filter((s) => s.qs.filter((x) => x.item.passage).length < 4).length, 0);
-check('cuối khóa: mã câu không trùng', new Set(cuoiQs.map((x) => x.item.id)).size, 6221);
+check('cuối khóa: mã câu không trùng', new Set(cuoiQs.map((x) => x.item.id)).size, 9651);
 const ketQuaDe = [{ kind: 'thi', deck: 'hsk/HSK 1 · đề 1', given: '150/170', ok: true }, { kind: 'thi', deck: 'hsk/HSK 1 · đề 2', given: '100/170', ok: false }];
 const dung = ck.standing(ketQuaDe, 1);
 check('cuối khóa: đỗ, trượt, chưa làm', dung.map((x) => [x.tried, x.passed]), [[true, true], [true, false], [false, false], [false, false], [false, false]]);
 check('cuối khóa: ưu tiên đề chưa làm rồi tới đề trượt', [ck.pickFinal(dung, () => 0), ck.pickFinal(dung.map((x) => ({ ...x, tried: true, passed: x.de !== 2 })), () => 0)], [3, 2]);
+const deNN = [];
+for (const [ma, n] of Object.entries(ck.SO_DE).filter(([c]) => !/^\d$/.test(c))) for (let de = 1; de <= n; de++) {
+  const file = ck.examFile(ck.capOf(ma), de);
+  const raw = await (await fetch(file, { cache: 'no-store' })).text();
+  const data = file.endsWith('.json') ? JSON.parse(raw) : null;
+  deNN.push({ ma, open: data?.open.length || 0, s: ck.finalSection(ck.capOf(ma), de, data ? data.qs : ck.parseFinal(raw)) });
+}
+const nnQs = deNN.flatMap((d) => d.s.qs);
+const maNN = nnQs.flatMap((x) => (x.q.kind === 'match' ? x.q.left.map((l) => l.id) : [x.item.id]));
+// đáp án mẫu của từng câu phải được chấm là đúng
+const mau = (q) => (q.kind === 'mc' ? q.keys[0] : q.kind === 'tf' ? q.value : q.kind === 'fill' ? q.blanks.map((b) => b[0]) : q.kind === 'match' ? q.left.map((l) => l.key) : null);
+const xep = (q) => { let con = q.accept[0].replace(/[\s\p{P}]/gu, ''); const ra = []; while (con) { const k = q.tokens.findIndex((t, i) => !ra.includes(i) && con.startsWith(t.replace(/[\s\p{P}]/gu, ''))); if (k < 0) return []; ra.push(k); con = con.slice(q.tokens[k].replace(/[\s\p{P}]/gu, '').length); } return ra; };
+check('đề Hàn, Nhật, Pháp: 33 đề, 6600 câu, mã không trùng', [deNN.length, nnQs.length, new Set(maNN).size === maNN.length], [33, 6600, true]);
+check('đề Hàn, Nhật, Pháp: đáp án trong file được chấm đúng', nnQs.filter((x) => !ck.dung(x.q, x.q.kind === 'order' ? xep(x.q) : mau(x.q))).map((x) => x.item.id).slice(0, 5), []);
+check('đề Hàn, Nhật, Pháp: bài luyện thêm có 20 đề tự luận, mã bộ đọc ngược đúng', [...deNN.filter((d) => ck.laThem(d.ma)).map((d) => d.open), ck.SO_DE['topik-3'], ck.datCua('topik-3'), ck.finalCap(ck.finalDeck('jlpt-3t')), ck.nhomOf('delf-3t')], [20, 20, 20, 5, 0.8, 'jlpt-3t', 'Giai đoạn 3']);
+const { gemDat } = await import('./js/gem.js');
+{
+  const thi = (deck, at, ok = true) => ({ kind: 'thi', ok, at, deck, qid: 'x' });
+  const t = new Date(2026, 11, 27, 9).getTime();
+  const rows = [thi('hsk/HSK 1 · đề 1', t), thi('hsk/HSK 1 · đề 1', t + 86400000), thi('jlpt/JLPT giai đoạn 2 · đề 3', t), thi('hsk/HSK 1 · đề 2', t, false), thi('jlpt/JLPT giai đoạn 3 luyện thêm · đề 1', t), thi('hsk/HSK 1', t)];
+  const g = gemDat(rows).filter((m) => m.ly.startsWith('de-lan:'));
+  const n = ngocBo(rows, '20260101');
+  const cu = ngocBo(rows.map((r) => ({ ...r, at: r.at - 40 * 86400000 })), '20250101');
+  const tron = [{ ...thi('delf/DELF giai đoạn 2 · đề 1', t), given: '200/200' }, { ...thi('delf/DELF giai đoạn 2 · đề 2', t), given: '199/200' }];
+  check('đề kết khóa: đúng hết thì gấp đôi Gem và ngọc', [gemDat(tron).filter((m) => m.ly.startsWith('de-lan:')).map((m) => m.gem), ngocBo(tron, '20260101').phap - ngocBo(tron.map((r) => ({ ...r, at: r.at - 40 * 86400000 })), '20250101').phap], [[40, 20], 50]);
+  check('đề kết khóa: mỗi lần đỗ 20 Gem và 20 ngọc; trượt, thi thử, luyện thêm thì không', [g.length, g[0]?.gem, n.trung - cu.trung, n.nhat - cu.nhat], [3, 20, 35, 15]);
+}
 const lrm = await import('./js/lr.js');
 const lay = async (p) => (await fetch(p, { cache: 'reload' })).text();
 const lrDem = { bai: 0, cau: 0, loi: [] };
@@ -213,7 +247,7 @@ for (const ky of ['Listening', 'Reading']) for (let dot = 1; dot <= lrm.DOT; dot
     if (/label/i.test(e.raw.dang || e.raw.limit) && !e.hinh) lrDem.loi.push(`${e.item.id}: thiếu sơ đồ`);
   }
 }
-check('IELTS nghe đọc: 200 bài, 1254 câu, đủ đáp án và sơ đồ', [lrDem.bai, lrDem.cau, lrDem.loi.slice(0, 5)], [200, 1254, []]);
+check('IELTS nghe đọc: 260 bài, 1661 câu, đủ đáp án và sơ đồ', [lrDem.bai, lrDem.cau, lrDem.loi.slice(0, 5)], [260, 1661, []]);
 check('IELTS điền từ: số viết chữ nhận cả chữ số', [lrm.asNumber('thirty-eight'), lrm.asNumber('two'), lrm.asNumber('glass')], ['38', '2', '']);
 check('IELTS đọc lời thoại: tách người nói và từng câu', lrm.lines('MARA: Fine. Osaka?\nThat is all.').map((x) => `${x.who}|${x.say}`), ['MARA|Fine.', 'MARA|Osaka?', '|That is all.']);
 const trua = new Date(2026, 11, 23, 12).getTime();
@@ -236,6 +270,14 @@ check('đồng bộ: gộp không nhân đôi', [gopA.luot.length, gopA.xuThem.l
 const S1 = { key: 'kho|tu-a', deck: 'kho', qid: 'tu-a', at: 100 };
 check('đồng bộ: bỏ lưu ở máy kia thì bỏ theo', [...gop(may({ so: [S1] }), [['xoa', { key: S1.key, at: 200 }]]).soBo], [S1.key]);
 check('đồng bộ: mục đã bỏ không sống lại, lưu lại sau thì có', [gop(may({ xoa: { [S1.key]: 200 } }), [['so', S1]]).so.size, gop(may({ xoa: { [S1.key]: 200 } }), [['so', { ...S1, at: 300 }]]).so.size], [0, 1]);
+const boThu = (tuong) => ({ tuong, xx: {}, la: {} });
+const mayA = may({ sao: { '0-0': 1, '0-1': 3 }, bodau: [{ i: 0, d: boThu('nhat'), at: 100 }, { i: 1, d: boThu('anh'), at: 900 }] });
+const mayB = may({ sao: { '0-0': 4 }, bodau: [{ i: 0, d: boThu('han'), at: 500 }, { i: 1, d: boThu('phap'), at: 200 }] });
+const sangB = gop(mayB, [...facts(mayA).values()]);
+const sangA = gop(mayA, [...facts(mayB).values()]);
+check('đồng bộ: sao chiến dịch cộng lại, bộ bài lấy bản sửa sau cùng', [sangB.sao, sangA.sao, [...sangB.bodau.values()].map((r) => r.i + r.d.tuong), [...sangA.bodau.values()].map((r) => r.i + r.d.tuong)], [{ '0-0': 5, '0-1': 3 }, { '0-0': 5 }, ['1anh'], ['0han']]);
+const coSan = readBackup(JSON.stringify(backup([], [], {}, 5, [], { sao: mayA.sao, bodau: mayA.bodau })));
+check('sao lưu giữ sao và bộ tự xây, file hỏng thì từ chối', [coSan.sao['0-1'], coSan.bodau.length, readBackup(JSON.stringify(backup([], [], {}, 5, [], { bodau: [{ i: 7 }] })))], [3, 2, null]);
 check('đồng bộ: nhiều dòng thì chia gói', packets(Array.from({ length: 5 }, (_, i) => ['luot', { at: i }]), 20).length > 1, true);
 const sec = { qs: questionsOf({ type: 'tracnghiem', title: '', items: [1, 2, 3, 4, 5].map((n) => ({ id: `c${n}`, text: 'x', options: [{ key: 'A', text: 'a' }, { key: 'B', text: 'b' }], answer: 'A' })) }) };
 check('bài đạt khi đúng 80% số câu', [sectionProgress(sec, new Set(['c1', 'c2', 'c3'])).passed, sectionProgress(sec, new Set(['c1', 'c2', 'c3', 'c4'])).passed], [false, true]);
@@ -292,6 +334,26 @@ check('lịch: đủ câu sai thì chiếm 84/120', p8.length, 84);
 const tu = [{ word: 'a' }, { word: 'b' }, { word: 'c' }, { word: 'd' }];
 check('từ của ngày: mỗi ngày 3 từ', [wordsOfDay(tu, 1).length, wordsOfDay(tu, 2).map((w) => w.word), wordsOfDay(tu, 3)], [3, ['d'], []]);
 check('lịch: từ của ngày đã học được đưa vào bài', planDay({ rows: [row(true, at(1))], words: tu, today: ngay(4) }).tests[0].items.filter((i) => i.qid.startsWith('tu-')).length, 3);
+const theoNhom = [{ word: 'a', nhom: 1 }, { word: 'b', nhom: 1 }, { word: 'c', nhom: 2 }];
+check('từ của ngày: theo nhóm ngày trong file', [wordsOfDay(theoNhom, 1).length, wordsOfDay(theoNhom, 2).map((w) => w.word)], [2, ['c']]);
+check('từ của ngày: hết file thì nối từ dự phòng, bỏ từ trùng', noiTiep(theoNhom, ['a', 'd', 'e', 'f', 'g'].map((word) => ({ word }))).slice(3).map((w) => `${w.word}${w.nhom}`), ['d3', 'e3', 'f3', 'g4']);
+for (const [ten, so] of [['anh', 270], ['trung', 240], ['han', 225], ['nhat', 225], ['phap', 225]]) {
+  const ngayTu = await (await fetch(`noidung/tungay/${ten}.json`, { cache: 'no-store' })).json();
+  const tat = ngayTu.flat();
+  check(`từ mỗi ngày ${ten}: 90 ngày, đủ từ, không trùng, đủ nghĩa`, [ngayTu.length, tat.length, new Set(tat.map((e) => e.w)).size, tat.filter((e) => !e.w || !e.m).length, ngayTu.filter((g) => g.length < 2 || g.length > 3).length], [90, so, so, 0, 0]);
+}
+const phapTu = (await (await fetch('noidung/tungay/phap.json', { cache: 'no-store' })).json()).flat();
+check('từ mỗi ngày: giống đực, cái không nằm ở ô cách đọc (kẻo câu nghe tưởng đồng âm)', [phapTu.filter((e) => e.p).length, phapTu.filter((e) => e.t).length > 0], [0, true]);
+{
+  const { chenLai, mucTu } = await import('./js/ontap.js');
+  const lam = (lan, tong, mau) => (mau ? `L${lan}*` : `L${lan}`);
+  const sai = chenLai(['b', 'c'], lam, 'sai');
+  check('viết lại: sai thì 5 lần liền, lần đầu có chữ mờ', sai, ['L1*', 'L2', 'L3', 'L4', 'L5', 'b', 'c']);
+  const quen = chenLai(['b', 'c', 'd'], lam, 'quen');
+  check('viết lại: quên thì 15 lần, ba chặng, giữa các chặng chen một câu', [quen.length, quen[5], quen[11], quen[17], quen.filter((x) => x.endsWith('*'))], [18, 'b', 'c', 'd', ['L1*', 'L6*', 'L11*']]);
+  check('viết lại: hết câu khác thì viết liền đủ 15', chenLai([], lam, 'quen').length, 15);
+  check('viết lại: quên nặng hơn sai', [mucTu(['dung', 'sai', 'quen']), mucTu(['dung', 'sai']), mucTu(['dung'])], ['quen', 'sai', 'dung']);
+}
 check('lịch: câu đã lưu được đưa vào bài', plan(3, { saved: [{ deck: 'd', qid: 'luu-rieng' }] }).tests[0].items.some((i) => i.qid === 'luu-rieng'), true);
 // ----- xu -----
 // ----- xu -----
@@ -300,19 +362,20 @@ check('mã xu đúng dạng và đọc lại được', [code.startsWith('CK1.25
 check('mã xu bị sửa thì không nhận', [readCode(code.replace('.25.', '.250.')), readCode(code.slice(0, -1)), readCode('CK1.0.20261222.ab12cd.x')], [null, null, null]);
 const nonces = new Set(Array.from({ length: 300 }, () => newNonce()));
 check('nonce 6 ký tự, không lặp', [nonces.size, [...nonces].every((n) => /^[a-z0-9]{6}$/.test(n))], [300, true]);
-check('xu: sai hoặc tự chấm thì không có', [rewardFor({ ok: false, kind: 'mc' }, () => 0), rewardFor({ ok: true, kind: 'viet' }, () => 0), rewardFor({ ok: true, kind: 'fill', self: true }, () => 0)], [0, 0, 0]);
-check('xu: câu khó, đề thi, bài ở sảnh được nhân', [rewardFor({ ok: true, kind: 'mc' }, () => 0), rewardFor({ ok: true, kind: 'fill' }, () => 0), rewardFor({ ok: true, kind: 'mc', exam: true }, () => 0), rewardFor({ ok: true, kind: 'fill', he: 8 }, () => 0), rewardFor({ ok: true, kind: 'mc' }, () => 0.99)], [XU.it, XU.it * XU.heSoKho, XU.it * XU.heSoThi, XU.it * 8, 0]);
+check('xu: sai và dòng kết quả cả bài thì không; tập viết, tự chấm vẫn có', [{ ok: false, kind: 'mc' }, { ok: true, kind: 'kiemtra' }, { ok: true, kind: 'thi' }, { ok: true, kind: 'viet' }, { ok: true, kind: 'fill', self: true }].map((r) => rewardFor(r, () => 0)), [0, 0, 0, 1, 2]);
+check('xu: câu khó, đề thi, bài ở sảnh được nhân', [{ ok: true, kind: 'mc' }, { ok: true, kind: 'fill' }, { ok: true, kind: 'mc', exam: true }, { ok: true, kind: 'mc', he: 8 }].map((r) => rewardFor(r, () => 0)), [1, 2, 3, 8]);
+check('xu: câu đúng nào cũng có 1-5 xu, càng nhiều càng hiếm', [0, 0.599, 0.6, 0.799, 0.8, 0.919, 0.92, 0.979, 0.98, 0.9999].map((x) => rewardFor({ ok: true, kind: 'mc' }, () => x)), [1, 1, 2, 2, 3, 3, 4, 4, 5, 5]);
 check('số dư cộng cả chuyển và hoàn', balance([{ xu: 10 }, { xu: -4 }, { xu: 4 }]), 10);
 // ----- thẻ sưu tầm -----
 check('thẻ: 5 châu, mỗi châu 32 thẻ chia 12-8-6-4-2, không trùng mã và tên', [CHAU.map((c) => [1, 2, 3, 4, 5].map((s) => theCuaChau(c.id).filter((t) => t.sao === s).length).join('-')), new Set(THE.map((t) => t.id)).size, new Set(THE.map((t) => t.ten)).size], [Array(5).fill('12-8-6-4-2'), 160, 160]);
 check('thẻ: thẻ đã vẽ có đủ truyện 3 phần, đủ 5 mức sao', [THE.filter(daVe).length, THE.filter(daVe).every((t) => t.truyen.length === 3), [1, 2, 3, 4, 5].every((s) => THE.some((t) => daVe(t) && t.sao === s))], [160, true, true]);
 const boVe = await import('./js/the-ve.js');
-check('thẻ: mỗi thẻ có truyện đều vẽ được, và không thừa hình', [boVe.cacTen().length, THE.filter(daVe).every((t) => boVe.veThe(t.ten)?.getAttribute('aria-label') === `Thẻ ${t.ten}`), ['a', 'u', 'p', 'm', 'd'].map((c) => theCuaChau(c).filter(daVe).length)], [160, true, [32, 32, 32, 32, 32]]);
+check('thẻ: mỗi thẻ có truyện đều vẽ được, và không thừa hình', [boVe.cacTen().filter((ten) => !LA.some((l) => l.ten === ten)).length, THE.filter(daVe).every((t) => boVe.veThe(t.ten)?.getAttribute('aria-label') === `Thẻ ${t.ten}`), ['a', 'u', 'p', 'm', 'd'].map((c) => theCuaChau(c).filter(daVe).length)], [160, true, [32, 32, 32, 32, 32]]);
 const lanRut = (...xs) => { let i = 0; return () => xs[i++] ?? 0; };
 check('thẻ: Coin chỉ ra 1-3 sao đúng tỉ lệ', [0, 0.41, 0.43, 0.75, 0.77, 0.999].map((x) => rutThe('coin', lanRut(x)).sao), [1, 1, 2, 2, 3, 3]);
 check('thẻ: Gem chỉ ra 4-5 sao, loại lạ thì không quay được', [rutThe('gem', lanRut(0)).sao, rutThe('gem', lanRut(0.69)).sao, rutThe('gem', lanRut(0.71)).sao, rutThe('x')], [4, 4, 5, null]);
 check('thẻ: rơi từ mọi châu', [...new Set([0, 0.2, 0.4, 0.6, 0.8, 0.999].map((x) => rutThe('coin', lanRut(0, x)).chau))].length, 5);
-const { gemDat } = await import('./js/gem.js');
+// gemDat đã nạp ở trên
 const { gemBalance } = await import('./js/xu.js');
 const { resultDeck } = await import('./js/cuoikhoa.js');
 const lucGem = (d) => new Date(2027, 0, d, 12).getTime();
@@ -331,7 +394,8 @@ const moiMon = (soIelts) => [['hsk-HSK1-1', 15], ['thuongmai-Chủđề-1', 15],
 check('gem: phải đúng đủ 15 câu mỗi môn HSK, BC, IELTS', [nv(moiMon(15), '20270101').includes('mon:20270101'), nv(moiMon(14), '20270101').includes('mon:20270101')], [true, false]);
 const kt = { qid: 'kt:x', deck: 'x', sec: 'kt', kind: 'kiemtra', ok: true, at: lucGem(2) };
 const deHsk = [1, 2, 3, 4, 5].map((i) => ({ qid: `c${i}`, deck: resultDeck(1, i), kind: 'thi', ok: true, at: lucGem(3) }));
-check('gem: bài chặng tính một lần, đỗ đủ đề mới được cả cấp, trước ngày bắt đầu thì không', [gemDat([kt, kt], '20270101'), gemDat(deHsk.slice(1), '20270101'), gemDat(deHsk, '20270101'), gemDat([kt, ...deHsk], '20270201')], [[{ ly: 'chang:x', gem: 3 }], [], [{ ly: 'hsk:1', gem: 15 }], []]);
+const chiCap = (ds) => ds.filter((m) => !m.ly.startsWith('de-lan:')); // thưởng từng đề kiểm ở phép thử khác
+check('gem: bài chặng tính một lần, đỗ đủ đề mới được cả cấp, trước ngày bắt đầu thì không', [gemDat([kt, kt], '20270101'), chiCap(gemDat(deHsk.slice(1), '20270101')), chiCap(gemDat(deHsk, '20270101')), chiCap(gemDat([kt, ...deHsk], '20270201'))], [[{ ly: 'chang:x', gem: 3 }], [], [{ ly: 'hsk:1', gem: 15 }], []]);
 check('gem: số dư không tính trùng mốc, quay thì trừ', gemBalance([{ type: 'gem', xu: 0, gem: 3, ly: 'a' }, { type: 'gem', xu: 0, gem: 3, ly: 'a' }, { type: 'gem', xu: 0, gem: 15, ly: 'b' }, { type: 'quay', xu: 0, gem: -5, manh: [] }, { type: 'thuong', xu: 2 }]), 13);
 const soThe = [{ type: 'thuong', xu: 100 }, { type: 'quay', xu: -30, manh: ['a-cu', 'a-cu', 'a-cu'] }, { type: 'quay', xu: -30, manh: ['a-cu', 'a-cu', 'a-ca'] }];
 check('thẻ: đếm mảnh, mảnh dư giữ lại', [tuiManh(soThe)['a-cu'], tuiManh(soThe)['a-ca'], canManh(THE[0])], [5, 1, 4]);
@@ -467,6 +531,223 @@ for (const deck of buildDecks(list)) {
   const giongMay = [{ name: 'Microsoft David' }, { name: 'Microsoft Zira' }, { name: 'Microsoft Mark' }];
   check('TOEIC nghe: nữ giọng nữ, nam giọng nam', ['WOMAN', 'MAN', 'MAN TWO'].map((w) => lrm.giong(w, giongMay, [w]).voice.name), ['Microsoft Zira', 'Microsoft David', 'Microsoft Mark']);
   check('TOEIC nghe: không ngắt câu ở số thập phân và p.m.', lrm.lines('MAN: It is 3.5 percent at 2 p.m. today.').map((x) => x.say), ['It is 3.5 percent at 2 p.m. today.']);
+}
+{
+  const { quaMoi } = await import('./js/gop.js');
+  const { balance, gemBalance } = await import('./js/xu.js');
+  const { GEM } = await import('./js/cauhinh.js');
+  const q = quaMoi(true, [], 5);
+  const BO_BAI = ['trung', 'anh', 'nhat', 'han', 'phap', 'nghe'];
+  check('quà người mới: 100 Coin, 15 Gem, một lần', [balance([q]), gemBalance([q]), quaMoi(true, [q]), quaMoi(false, [])], [100, 15, null, null]);
+  check('quà người mới: mỗi tộc bài 100 xu và 15 ngọc', [...new Set(BO_BAI.map((b) => `${viBo([q], [], b).xu}/${viBo([q], [], b).ngoc}`)), BO_BAI.length], ['100/15', 6]);
+  const { quaBu } = await import('./js/gop.js');
+  const cuoiNam = new Date(2026, 11, 26).getTime();
+  const bu = quaBu([{ at: cuoiNam }], [{ type: 'qua', xu: 100, gem: 10, ly: 'chaomung' }], 7);
+  check('tặng bù: chỉ phần còn thiếu, một lần; học từ sau hạn thì không', [bu.xu, bu.gem, bu.boXu, bu.boNgoc, quaBu([{ at: cuoiNam }], [bu]), quaBu([{ at: new Date(2027, 0, 5).getTime() }], []), quaBu([{ at: cuoiNam }], [q])], [0, 5, 100, 15, null, null, null]);
+  const hai = gop(may({ xu: [{ ...q, id: 1 }] }), [...facts(may({ xu: [quaMoi(true, [], 9)] })).values()]);
+  check('quà người mới: hai máy cùng nhận không nhân đôi', hai.xuThem.length, 0);
+  const lan = (at) => ['xu', { type: 'thuong', xu: 1, qid: 'q', at }];
+  const trong = { luot: [], xu: [], so: [], xoa: {}, xem: [] };
+  const sau = new Date(2026, 11, 27, 9).getTime();
+  const truoc = new Date(2026, 11, 20, 9).getTime();
+  check('xu: làm lại câu cũ, mỗi lần một dòng khi đồng bộ; dòng trước mốc vẫn một lần một ngày', [gop(trong, [lan(sau), lan(sau + 1000), lan(sau)]).xuThem.length, gop(trong, [lan(truoc), lan(truoc + 1000)]).xuThem.length], [2, 1]);
+  check('gem chuỗi đúng liên tiếp cần 20 câu', GEM.lien, 20);
+}
+{
+  check('xu bộ: đúng bộ theo bài, kho từ theo tiếng đang học', ['hsk-HSK1-1', 'hsk/HSK 1', 'thuongmai-1', 'hskk-So', 'toeic-1', 'tienganh-l01', 'jlpt-1', 'topik-1', 'delf-1'].map((d) => boCua(d)).concat(boCua('kho', 'Pháp'), boCua('kho'), boCua('la-1')), ['trung', 'trung', 'nghe', 'nghe', 'nghe', 'anh', 'nhat', 'han', 'phap', 'phap', '', '']);
+  const v = xuBo([{ type: 'thuong', xu: 3, bo: 'anh' }, { type: 'thuong', xu: 1, bo: 'anh' }, { type: 'thuong', xu: 2 }, { type: 'quay', xu: -30, manh: [] }]);
+  check('xu bộ: chỉ cộng Coin có ghi bộ, Coin cũ không tính', [v.anh, v.trung], [4, 0]);
+  const luc = (d, i = 0) => new Date(2027, 0, d, 9, 0, i).getTime();
+  const cau = (d, n, them = {}) => Array.from({ length: n }, (_, i) => ({ deck: 'jlpt-1', qid: `q${d}-${i}`, kind: 'mc', ok: true, at: luc(d, i), ...them }));
+  // 20 = lần đầu; 20 câu đúng liền: +1 (đủ 20 câu) +1 (liên tiếp)
+  check('ngọc bộ: lần đầu học, đủ 20 câu, đúng liên tiếp; bộ khác không được gì', [ngocBo(cau(1, 19)).nhat, ngocBo(cau(1, 20)).nhat, ngocBo(cau(1, 20)).trung], [20, 22, 0]);
+  check('ngọc bộ: bài mới từ 10 câu đúng 80% được một lần, dưới 80% thì không', [ngocBo(cau(1, 10, { sec: 's1' })).nhat, ngocBo([...cau(1, 10, { sec: 's1' }), ...cau(2, 10, { sec: 's1' })]).nhat, ngocBo(cau(1, 10, { sec: 's1' }).map((r, i) => ({ ...r, ok: i > 2 }))).nhat], [22, 22, 20]);
+  check('ngọc bộ: từ vựng 10 câu, đỗ chặng một lần, đủ 5 ngày học', [ngocBo(cau(1, 10).map((r, i) => ({ ...r, deck: 'kho', ng: 'Nhật', qid: `tu-${i}` }))).nhat, ngocBo([1, 2].map((d) => ({ deck: 'jlpt-1', qid: 'kt:jlpt-1', sec: 'kt', kind: 'kiemtra', ok: true, at: luc(d) }))).nhat, ngocBo([1, 2, 3, 4, 5].flatMap((d) => cau(d, 1))).nhat], [22, 5, 35]);
+  check('bộ bài: 6 bộ, 78 lá không trùng tên', [['trung', 'anh', 'nhat', 'han', 'phap', 'nghe'].map((b) => LA.filter((l) => l.bo === b).length), new Set(LA.map((l) => l.ten)).size], [[12, 13, 14, 12, 13, 14], 78]);
+  check('bộ bài: quay xu ra 1-3 sao, quay ngọc ra 4-5 sao, đúng bộ', [[0, 0.5, 0.999].map((x) => rutLa('nhat', 'xu', () => x).sao), [0, 0.999].map((x) => rutLa('nhat', 'ngoc', () => x).sao), rutLa('han', 'xu', () => 0.3).bo, QUAY_BO.chon], [[1, 2, 3], [4, 5], 'han', 6]);
+  const la1 = LA.find((l) => l.sao === 1);
+  const kq = tinhManh(Array(6).fill(la1), { [la1.id]: 3 });
+  check('bộ bài: đủ mảnh lần đầu được lá, đủ lần hai là bản thứ 2, không tự đổi', kq.map((m) => (m.moi ? 'moi' : m.ban)), ['moi', 0, 0, 0, 2, 0]);
+  const tuong = LA.find((l) => l.loai === 'Tướng');
+  const tui5 = { [la1.id]: 17, [tuong.id]: 24 };
+  check('bộ bài: giữ 3 bản (thủ lĩnh 1), bản thừa mới bán được', [giuBan(la1), giuBan(tuong), soBan(la1, tui5), banThua(la1, tui5), banThua(tuong, tui5) > 0, banThua(la1, { [la1.id]: 12 })], [3, 1, 4, 1, true, 0]);
+  check('bộ bài: bán trừ mảnh và cộng Xu AVION theo giá', [tuiBo([{ type: 'quaybo', xu: 0, manhBo: Array(16).fill(la1.id) }, { type: 'banbo', xu: 0, la: la1.id, manhBan: 4, av: 60 }])[la1.id], avBalance([{ type: 'banbo', xu: 0, av: 60 }]), QUAY_BO.ban], [12, 60, [60, 150, 360, 900, 2400]]);
+  const du3 = Object.fromEntries(LA.filter((l) => l.bo === 'nhat').map((l) => [l.id, 36]));
+  const thueSo = [{ type: 'thuong', xu: 50, bo: 'nhat' }, { type: 'thuebo', xu: 0, bo: 'nhat', tienXu: 30, ngay: '20261225', at: new Date(2026, 11, 25, 9).getTime() }];
+  thueSo[1].ngay = day(thueSo[1].at);
+  const ht = new Date(2026, 11, 25, 9).getTime();
+  const tong = (ds) => ds.reduce((n, p) => n + p.av, 0);
+  const daNhan = (ds) => ds.map((p) => ({ type: 'thuongdau', xu: 0, ...p }));
+  const lanDau = phanThuong([], { man: [0, 4], sao: [true, true, false], trum: true }, ht);
+  check('thưởng đấu: 250 mỗi sao mới, trùm thêm 1500, nhận một lần', [tong(lanDau), tong(phanThuong(daNhan(lanDau), { man: [0, 4], sao: [true, true, true], trum: true }, ht)), avBalance(daNhan(lanDau))], [2000, 250, 2000]);
+  const homNay = phanThuong([], { cap: 2 }, ht);
+  check('thưởng đấu: tự do chỉ trận đầu trong ngày, bot Khó trở lên', [tong(homNay), tong(phanThuong([], { cap: 1 }, ht)), tong(phanThuong(daNhan(homNay), { cap: 4 }, ht)), tong(phanThuong(daNhan(homNay), { cap: 2 }, ht + 864e5))], [250, 0, 0, 250]);
+  check('bộ bài: thuê 30 xu dùng trong ngày, đủ lá thì khỏi thuê', [thieuLa('nhat', du3), thieuLa('nhat', {}), xuBo(thueSo).nhat, daThue(thueSo, 'nhat', new Date(2026, 11, 25, 22).getTime()), daThue(thueSo, 'nhat', new Date(2026, 11, 26, 9).getTime()), daThue(thueSo, 'han', new Date(2026, 11, 25, 10).getTime()), Boolean(readBackup(JSON.stringify(backup([], thueSo, {}))))], [0, 14, 20, true, false, false, true]);
+  const so = [{ type: 'thuong', xu: 40, bo: 'nhat' }, { type: 'quaybo', xu: 0, bo: 'nhat', tienXu: 30, manhBo: [la1.id] }, { type: 'quaybo', xu: 0, bo: 'nhat', tienNgoc: 10, manhBo: [la1.id], av: 20 }];
+  check('bộ bài: mỗi bộ hai cặp màu (xu, ngọc), không bộ nào trùng màu', [Object.keys(MAU_BO).length, Object.values(MAU_BO).every((m) => m.xu.length === 2 && m.ngoc.length === 2), new Set(Object.values(MAU_BO).flatMap((m) => [m.xu[0], m.ngoc[0]])).size], [6, true, 12]);
+  check('màn quay: đủ 6 tộc có màu; dòng chữ dưới lá đúng mảnh, đủ bản, lá mới', [Object.keys(TONG).length, chuThich({ co: 3 }, 4), chuThich({ co: 6 }, 4), chuThich({ co: 8, ban: 2 }, 4), chuThich({ co: 4, moi: true, ban: 1 }, 4)], [6, '3/4 mảnh', '2/4 mảnh', 'Đủ bản thứ 2!', 'Lá mới!']);
+  check('gói thẻ: 78 lá, mã không trùng, bộ nào cũng đủ 1-5 sao', [LA.length, new Set(LA.map((l) => l.id)).size, ['trung', 'anh', 'nhat', 'han', 'phap', 'nghe'].every((b) => new Set(LA.filter((l) => l.bo === b).map((l) => l.sao)).size === 5)], [78, 78, true]);
+  check('gói thẻ: lá nào cũng có tranh, mặt sau và banner vẽ được', [LA.filter((l) => !veTruoc(l)).map((l) => l.ten), LA.map((l) => matSau(l)).length, ['trung', 'anh', 'nhat', 'han', 'phap', 'nghe'].flatMap((b) => [banner(b, 'xu').width, banner(b, 'ngoc').width]).length], [[], 78, 12]);
+  check('sàn đấu: bộ kiểm tra luật của gói thẻ', [luatDau.dat > 100, luatDau.hong, luatDau.thieu], [true, [], []]);
+  check('bộ bài: quay chỉ trừ ví của bộ, không đụng Coin, Gem và Bảo Các', [viBo(so, cau(1, 20), 'nhat'), balance(so), avBalance(so), tuiBo(so)[la1.id], Object.keys(tuiManh(so)).length, Boolean(readBackup(JSON.stringify(backup([], so, {}))))], [{ xu: 10, ngoc: 12 }, 40, 20, 2, 0, true]);
+  check('ngọc bộ: trước ngày mở và câu tự chấm không tính', [ngocBo(cau(1, 20), '20270201').nhat, ngocBo(cau(1, 20, { self: true })).nhat], [0, 0]);
+}
+{
+  // mã kiểm tra trong danh sách phải khớp file trên máy, lệch là máy đã cài không nhận bản sửa
+  const ds = await (await fetch('noidung/danhsach.json', { cache: 'no-store' })).json();
+  const ma = async (x) => {
+    const buf = await (await fetch(`noidung/${x.muc}/${encodeURIComponent(x.file)}`, { cache: 'no-store' })).arrayBuffer();
+    return [...new Uint8Array(await crypto.subtle.digest('SHA-1', buf))].map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 12);
+  };
+  const lech = [];
+  for (const x of ds) if ((await ma(x)) !== x.ma) lech.push(`${x.muc}/${x.file}`);
+  check('mã kiểm tra khớp nội dung (lệch thì chạy tools/tao-danh-sach.ps1)', lech, []);
+
+  // cài bản mới: chạy sw.js với kho giả, đếm xem phải tải những gì
+  const src = await (await fetch('sw.js', { cache: 'no-store' })).text();
+  const duong = (x) => `noidung/${x.muc}/${encodeURIComponent(x.file)}`;
+  const cai = async (kho) => {
+    const tai = [];
+    const mo = (ten) => {
+      if (!kho.has(ten)) kho.set(ten, new Map());
+      const m = kho.get(ten);
+      const nhan = async (req) => {
+        const url = typeof req === 'string' ? req : req.url.slice(new URL('.', location).href.length);
+        tai.push(url);
+        m.set(url, url === 'noidung/danhsach.json' ? new Response(JSON.stringify(ds)) : new Response('moi'));
+      };
+      return { add: nhan, addAll: async (l) => { for (const r of l) await nhan(r); }, put: async (u, r) => { m.set(u, r.clone()); }, match: async (u) => m.get(typeof u === 'string' ? u : u.url)?.clone(), keys: async () => [...m.keys()] };
+    };
+    const nghe = {};
+    let xong;
+    const mang = async () => new Response(JSON.stringify(ds));
+    new Function('self', 'caches', 'fetch', src)({ location, addEventListener: (n, f) => { nghe[n] = f; }, skipWaiting: async () => {} }, {
+      open: async (ten) => mo(ten),
+      keys: async () => [...kho.keys()],
+      match: async (u) => [...kho.values()].map((m) => m.get(u)).find(Boolean)?.clone(),
+    }, mang);
+    nghe.install({ waitUntil: (p) => { xong = p; } });
+    await xong;
+    return { tai, moi: [...kho.values()].at(-1) };
+  };
+  const banCu = (sua) => new Map([['azur-v0', new Map([
+    ['noidung/danhsach.json', new Response(JSON.stringify(ds.map((x, i) => (i === sua ? { ...x, ma: 'khac' } : x))))],
+    ...ds.map((x) => [duong(x), new Response('cu')]),
+    ['data/netchu/netchu.json', new Response('cu')],
+  ])]]);
+  const dau = await cai(new Map());
+  check('cài lần đầu: chưa tải bài nào', ds.filter((x) => dau.tai.includes(duong(x))).length, 0);
+  const lai = await cai(banCu(0));
+  check('cập nhật: chỉ tải bài đã đổi', ds.map(duong).filter((u) => lai.tai.includes(u)), [duong(ds[0])]);
+  check('cập nhật: bài không đổi chép từ bản cũ, không tải lại nét chữ', [await lai.moi.get(duong(ds[1])).text(), await lai.moi.get(duong(ds[0])).text(), lai.tai.includes('data/netchu/netchu.json')], ['cu', 'moi', false]);
+
+  // bộ bài tự xây: trộn tộc, máy đánh máy tới hết ván không lỗi
+  {
+    const B = await import('./js/bodau.js');
+    const { taoVan } = await import('./js/dau/luat.js');
+    const { taoBot } = await import('./js/dau/may.js');
+    const { du } = await import('./js/dau/du.js');
+    const { thieuBoDau } = await import('./js/bobai.js');
+    const toc = ['trung', 'anh', 'nhat', 'han', 'phap', 'nghe'];
+    check('xây bộ: 6 bộ mẫu hợp lệ, không thiếu màu xúc xắc', toc.map((b) => [B.hopLe(B.boMau(b)), B.thieuXX(B.boMau(b)).length]), toc.map(() => [true, 0]));
+    const cheo = { ...B.boMau('nhat'), tuong: 'han' };
+    check('xây bộ: lá riêng của tướng khác thì bộ không hợp lệ, đổi tướng thì bỏ ra', [B.hopLe(cheo), B.demLa(B.doiTuong(B.boMau('nhat'), 'han'))], [false, 27]);
+    check('xây bộ: chưa có mảnh nào thì thiếu tướng, 10 loại và linh thú', thieuBoDau(B.boMau('nhat'), {}), B.laCan(B.boMau('nhat')).length);
+    const { tocThieu } = await import('./js/bobai.js');
+    const tron = { ...B.boTrong('nhat'), la: {} };
+    for (const toc of ['trung', 'phap']) tron.la[B.goc(B.LA_CHON.find((x) => x.bo === toc && B.dungDuoc(x, 'nhat')))] = 3;
+    check('xây bộ: bộ trộn thiếu lá tộc nào thì phải thuê đúng tộc đó', tocThieu(tron, {}).map((x) => x.bo).sort(), ['nhat', 'phap', 'trung']);
+    let seed = 7;
+    const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    const loi = [];
+    let xong = 0;
+    for (let tran = 0; tran < 24; tran++) {
+      const tuong = toc[tran % 6];
+      const ds = B.LA_CHON.filter((x) => B.dungDuoc(x, tuong)).flatMap((x) => [B.goc(x), B.goc(x), B.goc(x)]);
+      const la = {};
+      for (let n = 0; n < 30; n++) { const [k] = ds.splice(Math.floor(rnd() * ds.length), 1); la[k] = (la[k] || 0) + 1; }
+      const xx = { N: 3, H: 3, E: 2, I: 2 };
+      try {
+        const v = taoVan({ bo: [tuong, toc[(tran + 1) % 6]], du, hat: 100 + tran, chonTay: [false, false], bai: [la, null], xxRieng: [B.xauXX({ xx }), null] });
+        const bot = taoBot(v, { cap: 1, hat: tran + 1, thoiGian: false });
+        let r = v.chay.next();
+        for (let n = 0; !r.done && n < 4000; n++) r = v.chay.next(bot(r.value));
+        if (v.st.xong) xong++;
+      } catch (e) { loi.push(`${tran} ${tuong}: ${e.message}`); }
+    }
+    check('xây bộ: 24 ván trộn tộc ngẫu nhiên chạy tới hết, không lỗi', [loi.slice(0, 3), xong], [[], 24]);
+  }
+
+  // chọn bài cần tải: bài mở khóa thêm DU bài kế, chỉ tiếng đang học
+  const { canTai, DU } = await import('./js/tai.js');
+  const { buildDecks } = await import('./js/thuvien.js');
+  const decks = buildDecks(ds);
+  const mucs = await (await fetch('noidung/muc.json')).json();
+  const hsk = decks.filter((d) => d.muc === 'hsk' && d.so);
+  const can = new Set(canTai({ decks, danhSach: ds, mucs, tieng: 'Trung', mo: new Set([hsk[0].id]), capMo: [1] }));
+  const coBo = (d) => d.files.every((f) => can.has(f.path));
+  check('tải trước: bài đang mở và 3 bài kế, bài khóa xa hơn thì chưa', [hsk.filter(coBo).length, hsk.slice(0, 1 + DU).every(coBo)], [1 + DU, true]);
+  check('tải trước: chỉ tiếng đang học, chỉ truyện và đề của cấp đã mở', [[...can].some((u) => /noidung\/(jlpt|topik|delf|tienganh|ielts)\//.test(u)), can.has('noidung/truyen/HSK1.md'), can.has('noidung/truyen/HSK2.md'), can.has('noidung/thicuoi/HSK1_De1.md'), can.has('noidung/thicuoi/HSK2_De1.md'), can.has('noidung/nguphap/HSK1_ChuDe1.txt')], [false, true, false, false, false, true]);
+  const nhat = new Set(canTai({ decks, danhSach: ds, mucs, tieng: 'Nhật', mo: new Set() }));
+  const bai = decks.filter((d) => d.muc === 'jlpt' && d.so);
+  check('tải trước: tiếng mới học chỉ có vài bài đầu', [bai.filter((d) => d.files.every((f) => nhat.has(f.path))).length, [...nhat].some((u) => u.includes('noidung/hsk/'))], [DU, false]);
+}
+{
+  { // cảnh tiến độ mới: file nào cũng nạp và dựng được
+    const { canhMoi } = await import('./js/canhmoi.js');
+    const khoa = [...(await (await fetch('js/canhmoi.js', { cache: 'reload' })).text()).matchAll(/^  '([^']+)':/gm)].map((m) => m[1]);
+    const rong = [];
+    for (const k of khoa) for (const n of [1, 35]) if ((await canhMoi(k))(0, Array(n).fill(0.5)).w !== 320) rong.push(k);
+    const { kieuTheoGio } = await import('./js/canhmoi.js');
+    const choNoi = await canhMoi('tienganh/Speaking');
+    check('cảnh mới: đổi kiểu theo giờ máy', [5, 6, 16, 17, 18, 19, 23].map((h) => choNoi.gio[kieuTheoGio(choNoi, h)]), [2, 0, 0, 1, 1, 2, 2]);
+    const { treeScene } = await import('./js/cay.js');
+    const { harborScene, lightScene } = await import('./js/ben.js');
+    const { vuonScene } = await import('./js/vuon.js');
+    const troiCua = (d) => d.back.getContext('2d').getImageData(2, 2, 1, 1).data.join();
+    const veCu = [(b) => treeScene(1, [1], 1, [], [], b), (b) => harborScene([1], [], [], b), (b) => lightScene([1], [], [], b), (b) => vuonScene('so', 1, b)];
+    const bk = await import('./backinh/man.js'); // mục tạm, xóa mục thì xóa cả khối này
+    const doc = async (p) => (await fetch(p)).text();
+    const bkBai = await bk.sections(doc);
+    const bkCau = bkBai.flatMap((x) => x.qs);
+    check('Bắc Kinh: đủ câu hỏi, mã không trùng, đáp án nằm trong lựa chọn', [bkCau.length, new Set(bkCau.map((x) => x.item.id)).size === bkCau.length, bkCau.every((x) => x.q.keys.every((k) => x.q.options.some((o) => o.key === k)))], [1410, true, true]);
+    check('Bắc Kinh: lựa chọn trong một câu không trùng nhau', bkCau.filter((x) => new Set(x.q.options.map((o) => o.text)).size !== x.q.options.length).map((x) => x.q.text), []);
+    check('cảnh cũ: ngày, chiều, đêm ra ba màu trời khác nhau', veCu.map((ve) => new Set([0, 1, 2].map((b) => troiCua(ve(b)))).size), [3, 3, 3, 3]);
+    check('cảnh mới: đủ 20 màn, dựng được với 1 và 35 phần', [khoa.length, rong], [20, []]);
+  }
+  const { canTai, khoCua } = await import('./js/tai.js');
+  const { buildDecks } = await import('./js/thuvien.js');
+  const { parseVocab } = await import('./js/tudien.js');
+  const ds = await (await fetch('noidung/danhsach.json', { cache: 'reload' })).json();
+  const mucs = await (await fetch('noidung/muc.json')).json();
+  const decks = buildDecks(ds);
+  const hsk1 = decks.filter((d) => d.muc === 'hsk' && d.nhom === 'HSK 1' && d.so);
+  const coBo = (can, d) => d.files.every((f) => can.has(f.path));
+  const n1 = decks.filter((d) => d.muc === 'jlpt' && d.nhom === 'Giai đoạn 1' && d.so);
+    const giua = new Set(canTai({ decks, danhSach: ds, mucs, tieng: 'Nhật', mo: new Set(n1.slice(0, 6).map((d) => d.id)) }));
+  check('tải trước: đang học bài 6 thì chỉ giữ bài 5 đến bài 9', n1.map((d, i) => (coBo(giua, d) ? i + 1 : 0)).filter(Boolean), [5, 6, 7, 8, 9]);
+  const giua2 = new Set(canTai({ decks, danhSach: ds, mucs, tieng: 'Trung', mo: new Set([hsk1[0].id]), capMo: [1] }));
+  const cuoiCap = new Set(canTai({ decks, danhSach: ds, mucs, tieng: 'Trung', mo: new Set(hsk1.map((d) => d.id)), capMo: [1] }));
+  check('tải trước: gần hết cấp thì mới lấy đề cuối khóa', cuoiCap.has('noidung/thicuoi/HSK1_De1.md'), true);
+  const anh = new Set(canTai({ decks, danhSach: ds, mucs, tieng: 'Anh', mo: new Set(), dot: { Listening: 3, Reading: 1 } }));
+  check('tải trước: IELTS Nghe chỉ đợt đang học và đợt kế', [1, 3, 4, 5].map((n) => anh.has(`noidung/ielts/Listening_B0${n}_Questions.md`)), [false, true, true, false]);
+  check('tải trước: HSK chỉ lấy bảng từ của cấp đang học', [...giua2].filter((u) => u.includes('khotu/hsk')), ['noidung/khotu/hsk-1.json']);
+  // bảng từ gộp phải giống hệt đọc từng file
+  const lech = [];
+  let soTu = 0;
+  for (const m of mucs.filter((x) => x.id !== 'hskk')) {
+    const khos = new Map();
+    for (const x of ds.filter((e) => e.muc === m.id && e.file.endsWith('.md'))) {
+      const path = `noidung/${x.muc}/${x.file}`;
+      const ten = khoCua(path);
+      if (!khos.has(ten)) khos.set(ten, await (await fetch(ten, { cache: 'reload' })).json());
+      const kho = khos.get(ten);
+      const dung = parseVocab(await (await fetch(path)).text()).map((e) => [e.word, e.pinyin, e.pos, e.meaning]);
+      soTu += dung.length;
+      if (JSON.stringify(dung) !== JSON.stringify(kho[path] || [])) lech.push(path);
+    }
+  }
+  check('bảng từ gộp: giống hệt đọc từng file (chạy tools/tao-danh-sach.ps1 nếu lệch)', [lech.length, lech.slice(0, 5), soTu > 1000], [0, [], true]);
 }
 window.ketQua = { total, fail, cau, co, report, dang, bo };
 out.insertAdjacentHTML('afterbegin', `<h2 class="${fail ? 'no' : 'ok'}">${total - fail}/${total} phép thử đạt</h2>`);

@@ -37,8 +37,16 @@ export function monthOf(today) {
 // Các bài ra vào ngày d của một tháng có `last` ngày.
 export const levelsOn = (d, last) => BAI.filter((b) => (b.cuoi ? d === last : b.khi.includes(d)));
 
-// 3 từ của ngày học thứ n.
-export const wordsOfDay = (words, n) => words.slice((n - 1) * TU_MOI_NGAY, n * TU_MOI_NGAY);
+// nhom: từ thuộc ngày học thứ mấy (theo file từ vựng, ngày 2 hoặc 3 từ). Không ghi thì cứ 3 từ một ngày.
+export const nhomCua = (w, i) => w.nhom ?? Math.floor(i / TU_MOI_NGAY) + 1;
+export const wordsOfDay = (words, n) => words.filter((w, i) => nhomCua(w, i) === n);
+
+// Hết từ trong file thì phát tiếp từ dự phòng (bỏ từ đã có), 3 từ một ngày.
+export function noiTiep(dau, them) {
+  const co = new Set(dau.map((w) => w.word));
+  const cuoi = dau.length ? nhomCua(dau[dau.length - 1], dau.length - 1) : 0;
+  return [...dau, ...them.filter((w) => !co.has(w.word)).map((w, i) => ({ ...w, nhom: cuoi + Math.floor(i / TU_MOI_NGAY) + 1 }))];
+}
 
 const shuffle = (a, rand) => a.map((x) => [rand(), x]).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
 
@@ -60,7 +68,7 @@ export function planDay({ rows, saved = [], words = [], wordDays, today = day(),
     seen.set(key, e);
   };
   for (const r of past) touch(r.deck, r.qid, day(r.at), r.at);
-  words.slice(0, given.length * TU_MOI_NGAY).forEach((w, i) => touch('kho', `tu-${w.word}`, given[Math.floor(i / TU_MOI_NGAY)], 0));
+  words.forEach((w, i) => { const g = nhomCua(w, i); if (g <= given.length) touch('kho', `tu-${w.word}`, given[g - 1], 0); });
   const wrong = mastery(past);
   const weak = new Set([...wrong.filter((e) => !e.done), ...saved.filter((s) => !s.qid.startsWith('viet-'))].map((e) => keyOf(e.deck, e.qid)));
   for (const s of saved) if (weak.has(keyOf(s.deck, s.qid))) touch(s.deck, s.qid, '', 0);

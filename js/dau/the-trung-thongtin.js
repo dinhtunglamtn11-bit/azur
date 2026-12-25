@@ -1,0 +1,58 @@
+// Thông tin kĩ năng BỘ 1 · Tiếng Trung. Mặt sau lá bài đọc chữ từ file này.
+// Luật đấu chưa chốt: sửa sao, công, máu, kĩ năng ở đây, không phải vẽ lại.
+//   ten      : phải trùng khớp tên đăng ký trong the-ve-trung.js (đổi tên thì đổi cả hai nơi)
+//   sao      : 1-5 (đề xuất, file Excel không ghi)
+//   cong/mau : null = lá không phải đơn vị, không có chỉ số
+//   hoiPhuc  : số sát thương được hồi (Recover trong Excel), null nếu không có
+//   gia      : giá khi chơi / khi kích hoạt
+//   goc      : tên lá tương ứng trong file Excel (Ashes Reborn), để đối chiếu
+export const THE_TRUNG = [
+  { ten: 'Chiến Thần Nhị Lang', bo: 'trung', sao: 5, loai: 'Tướng', cong: null, mau: 15, hoiPhuc: null,
+    kiNang: 'Thiên Nhãn Trảm', gia: '1 hành động phụ + bỏ 1 lá trên tay',
+    moTa: 'Chọn một người chơi, gây 1 sát thương lên một đơn vị của họ. Nếu họ không có đơn vị nào, gây 1 sát thương lên tướng của họ. Tướng không bị kiệt sức.',
+    oSanDau: 6, oPhep: 4, goc: 'Coal Roarkwin (Slash)' },
+  { ten: 'Thiết Tê Độc Giác', bo: 'trung', sao: 4, loai: 'Linh thú triệu hồi', cong: 7, mau: 4, hoiPhuc: 0,
+    kiNang: 'Húc Xuyên Trận', gia: 'Được gọi bằng Lệnh Bài Gọi Thú',
+    moTa: 'Đơn vị có máu từ 1 trở xuống không thể chặn hay đỡ đòn nó. Sau khi tấn công và hạ một đơn vị địch, gây 2 sát thương lên tướng của chủ đơn vị đó.',
+    goc: 'Iron Rhino' },
+  { ten: 'Bách Kiếm Phi Thiên', bo: 'trung', sao: 4, loai: 'Phép hành động · lá riêng của tướng', cong: null, mau: null, hoiPhuc: null,
+    kiNang: 'Mưa Kiếm', gia: '1 hành động chính + 2 xúc xắc cơ bản',
+    moTa: 'Gây 1 sát thương lên một tướng. Gây 1 sát thương lên tất cả đơn vị của đối thủ. Rút 1 lá.',
+    goc: 'One Hundred Blades' },
+  { ten: 'Cự Linh Thần Chùy', bo: 'trung', sao: 3, loai: 'Đồng minh', cong: 3, mau: 4, hoiPhuc: 2,
+    kiNang: 'Dư Chấn', gia: '1 hành động chính + 1 Lễ Nghi (mặt mạnh) + 1 Tự Nhiên (mặt lớp) + 1 cơ bản',
+    moTa: 'Sau khi tấn công và hạ một đơn vị địch, được gây 1 sát thương lên một đơn vị chỉ định. Cảnh giác: phản đòn không làm lá này kiệt sức.',
+    goc: 'Hammer Knight' },
+  { ten: 'Trống Trận Báo Thù', bo: 'trung', sao: 3, loai: 'Phép đặt sẵn', cong: null, mau: null, hoiPhuc: null,
+    kiNang: 'Hồi Trống Phục Hận', gia: 'Đặt: 1 hành động phụ + 1 Lễ Nghi (mặt lớp)',
+    moTa: 'Khi một đồng minh của bạn bị hạ, đặt 1 dấu lên lá này (tối đa 1). Dùng 1 hành động phụ, xoay lá, bỏ dấu: gây 1 sát thương lên một tướng.',
+    goc: 'Chant of Revenge' },
+  { ten: 'Lệnh Bài Gọi Thú', bo: 'trung', sao: 3, loai: 'Phép đặt sẵn', cong: null, mau: null, hoiPhuc: null,
+    kiNang: 'Triệu Thiết Tê', gia: 'Đặt: 1 hành động chính + 1 Tự Nhiên (mặt lớp)',
+    moTa: 'Dùng 1 hành động chính, xoay lá, trả 6 xúc xắc cơ bản: gọi 1 Thiết Tê Độc Giác ra sân. Có 2 bản lá này trên bàn phép: bớt 1 xúc xắc. Có 3 bản: bớt 2.',
+    goc: 'Summon Iron Rhino' },
+  { ten: 'Thợ Rèn Can Tương', bo: 'trung', sao: 2, loai: 'Đồng minh', cong: 2, mau: 2, hoiPhuc: 1,
+    kiNang: 'Thức Đêm Luyện Kiếm', gia: '1 hành động chính + 2 xúc xắc cơ bản',
+    moTa: 'Ở bước rút bài, bạn được rút thêm tối đa 2 lá. Kĩ năng vẫn hoạt động khi lá đang kiệt sức.',
+    goc: 'Iron Worker' },
+  { ten: 'Kim Chung Hộ Thể', bo: 'trung', sao: 2, loai: 'Phép phản ứng', cong: null, mau: null, hoiPhuc: null,
+    kiNang: 'Chuông Vàng Phản Chấn', gia: '1 Tự Nhiên (mặt mạnh)',
+    moTa: 'Dùng khi tướng của bạn đang đỡ đòn và bị đơn vị đánh gây sát thương. Chặn toàn bộ sát thương đó, rồi gây 1 sát thương lên đơn vị tấn công.',
+    goc: 'Cover' },
+  { ten: 'Đào Tiên Trợ Lực', bo: 'trung', sao: 2, loai: 'Phép đặt sẵn', cong: null, mau: null, hoiPhuc: null,
+    kiNang: 'Tiên Lực', gia: 'Đặt: 1 hành động chính + 1 Tự Nhiên và 1 Lễ Nghi (mặt lớp)',
+    moTa: 'Dùng 1 hành động phụ, xoay lá: một đơn vị được +2 công đến hết lượt. Nếu có đủ 3 bản lá này trên bàn phép, được thêm +1 công.',
+    goc: 'Strengthen' },
+  { ten: 'Thiết Chưởng', bo: 'trung', sao: 2, loai: 'Phép hành động', cong: null, mau: null, hoiPhuc: null,
+    kiNang: 'Chưởng Cận Thân', gia: '1 hành động chính + 1 Tự Nhiên (mặt mạnh)',
+    moTa: 'Chọn một đơn vị chưa kiệt sức của bạn: nó gây sát thương bằng công của mình lên một đơn vị khác. Sau đó đơn vị đã chọn nhận 1 dấu bị thương hoặc kiệt sức.',
+    goc: 'Close Combat' },
+  { ten: 'Tinh Vệ Ngậm Đá', bo: 'trung', sao: 1, loai: 'Đồng minh', cong: 0, mau: 1, hoiPhuc: 1,
+    kiNang: 'Thả Đá', gia: '1 hành động chính + 1 xúc xắc cơ bản',
+    moTa: 'Khi vào sân, được gây 1 sát thương lên một đơn vị khác.',
+    goc: 'Anchornaut' },
+  { ten: 'Thổ Nạp Dưỡng Khí', bo: 'trung', sao: 1, loai: 'Phép hành động', cong: null, mau: null, hoiPhuc: null,
+    kiNang: 'Tĩnh Tâm Vận Khí', gia: '1 hành động chính + 1 xúc xắc cơ bản',
+    moTa: 'Rút bài cho đến khi trên tay bạn có 2 lá.',
+    goc: 'Expand Energy' },
+];

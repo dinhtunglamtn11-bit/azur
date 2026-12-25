@@ -6,13 +6,17 @@
 - Tốc độ chuẩn: 2 bài mỗi tuần; thêm 2 buổi cho mỗi bài ôn tích lũy và 3 buổi cho bài kiểm tra cuối giai đoạn
 - Mục tiêu chứng chỉ: DELF (Diplôme d'études en langue française – Chứng chỉ tiếng Pháp), theo CEFR (Common European Framework of Reference for Languages – Khung tham chiếu ngôn ngữ chung châu Âu)
 - Mốc đích của khóa: DELF A2 (khoảng 1.200 từ; CEFR A2). DALF (C1, C2) nằm ngoài phạm vi khóa này, tương đương HSK 3 (tiếng Trung) theo bản HSK 3.0 và nhiều bảng so sánh; một số bảng cũ của Hanban xếp HSK 3 ở B1, nên khóa này lấy A2 đầy đủ làm đích và chỉ mở rộng lên B1 khi có yêu cầu riêng
+- Mốc mở rộng (giả định, có thể đổi): giai đoạn 3 đạt CEFR B1 (DELF B1); giai đoạn 4 đạt CEFR B2 mức đầu (DELF B2)
+- Lưu ý về vốn từ: bảng từ của giai đoạn 3 và 4 cộng lại chưa đủ vốn từ thường được khuyên cho mức B1–B2; cần đọc và nghe thêm ngoài bài
 - Ghi chú: Chưa có tài liệu nền tảng riêng; bài đầu tiên của giai đoạn 0 xây từ đầu.
 
 ## 2. Tổng quan thời lượng
 - Giai đoạn 0 – Chữ viết và phát âm: 6 bài, khoảng 23 buổi, khoảng 4 tuần
 - Giai đoạn 1 – CEFR A1 (DELF A1): 30 bài, khoảng 107 buổi, khoảng 18 tuần
 - Giai đoạn 2 – CEFR A2 (DELF A2): 30 bài, khoảng 107 buổi, khoảng 18 tuần
-- Tổng cộng: khoảng 40 tuần (khoảng 9.2 tháng) nếu giữ đúng nhịp
+- Giai đoạn 3 – CEFR B1 (DELF B1): 30 bài, khoảng 107 buổi, khoảng 18 tuần
+- Giai đoạn 4 – CEFR B2 mức đầu (DELF B2): 30 bài, khoảng 107 buổi, khoảng 18 tuần
+- Tổng cộng đến hết giai đoạn 4: khoảng 76 tuần (khoảng 17.6 tháng) nếu giữ đúng nhịp
 
 ## 3. Mục tiêu đo được và tiêu chí qua cửa theo giai đoạn
 - Giai đoạn 0 – Chữ viết và phát âm
@@ -30,6 +34,18 @@
   + Dùng imparfait, futur simple, conditionnel de politesse, đại từ tân ngữ, đại từ quan hệ cơ bản
   + Đọc hiểu tin nhắn, thông báo, email ngắn
   + Làm đúng từ 85% bài kiểm tra cuối giai đoạn (đạt mức CEFR A2)
+- Giai đoạn 3 – CEFR B1 (DELF B1)
+  + Dùng đúng các thì quá khứ, futur antérieur, conditionnel, subjonctif présent, đại từ kép, câu gián tiếp
+  + Học thêm khoảng 480 từ trong bảng từ (16 từ mỗi bài)
+  + Nghe hiểu thông báo, bản tin radio, phỏng vấn ngắn
+  + Viết thư trang trọng và bài luận 160 từ
+  + Làm đúng từ 85% bài kiểm tra cuối giai đoạn
+- Giai đoạn 4 – CEFR B2 mức đầu (DELF B2)
+  + Dùng đúng các cấu trúc nhượng bộ, nguyên nhân, hệ quả nâng cao, nominalisation, subjonctif passé
+  + Học thêm khoảng 480 từ, gồm chủ đề xã hội, kinh tế, môi trường, logistics và thành ngữ
+  + Đọc báo, nghe tranh luận 3–5 phút
+  + Viết bài luận lập luận 250 từ
+  + Làm đúng từ 85% bài kiểm tra cuối giai đoạn
 
 ## 4. Lịch tuần mẫu (45 phút mỗi ngày)
 - Thứ 2: bài mới, buổi 1 (lý thuyết 20 phút, thẻ ghi nhớ 25 phút)

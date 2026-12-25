@@ -1,9 +1,10 @@
 // Tự đồng bộ việc học qua Firebase. Máy vẫn là nơi lưu chính: mất mạng vẫn học, có mạng thì gộp.
 import { FIREBASE } from './dongbo-cauhinh.js';
-import { facts, plan, packets, keyOf } from './gop.js';
-import { all, put, del, addMany, onWrite } from './kho.js';
+import { facts, plan, packets, keyOf, quaMoi, quaBu } from './gop.js';
+import { all, put, del, add, addMany, onWrite } from './kho.js';
 import { tombs, saveTombs } from './so.js';
 import { seenSet, markSeen } from './lotrinh.js';
+import { docSao, docBoLuu, ghiSao, ghiBo } from './santien.js';
 
 const SDK = 'https://www.gstatic.com/firebasejs/12.10.0/';
 const FLAG = 'azur.dongbo';
@@ -48,7 +49,7 @@ function load() {
 
 const within = (work, ms = 30000) => Promise.race([work, new Promise((_, no) => setTimeout(() => no(new Error('cham')), ms))]);
 
-const readLocal = async () => ({ luot: await all('luot'), xu: await all('xu'), so: await all('so'), xoa: tombs(), xem: [...seenSet()] });
+const readLocal = async () => ({ luot: await all('luot'), xu: await all('xu'), so: await all('so'), xoa: tombs(), xem: [...seenSet()], sao: docSao(), bodau: docBoLuu() });
 
 async function apply(local, incoming) {
   const p = plan(local, incoming);
@@ -59,7 +60,9 @@ async function apply(local, incoming) {
   for (const key of p.soBo) await del('so', key);
   saveTombs(p.xoa);
   for (const id of p.xem) markSeen(id);
-  return p.luot.length + p.xuThem.length + p.xuSua.length + p.so.size + p.soBo.size + p.xem.length;
+  ghiSao(p.sao);
+  for (const r of p.bodau.values()) ghiBo(r.i, r.d, r.at);
+  return p.luot.length + p.xuThem.length + p.xuSua.length + p.so.size + p.soBo.size + p.xem.length + Object.keys(p.sao).length + p.bodau.size;
 }
 
 export async function sync() {
@@ -72,11 +75,17 @@ export async function sync() {
     const uid = user.uid;
     const box = f.collection(db, 'users', uid, 'goi');
     const meta = (await all('dongbo')).find((m) => m.uid === uid) || { uid, seen: 0, keys: [] };
+    // bản cũ đã lướt qua các loại dữ liệu nó chưa hiểu: đọc lại từ đầu một lần
+    if (meta.ban !== 2) { meta.seen = 0; meta.ban = 2; }
     const known = new Set(meta.keys);
     // lùi 2 phút phòng gói của máy kia ghi chậm; dòng đã có thì tự bỏ qua
     const snap = await within(f.getDocsFromServer(f.query(box, f.where('luc', '>', f.Timestamp.fromMillis(Math.max(0, meta.seen - 120000))), f.orderBy('luc'))));
     const incoming = snap.docs.flatMap((d) => JSON.parse(d.data().data));
-    const got = incoming.length ? await apply(await readLocal(), incoming) : 0;
+    let got = incoming.length ? await apply(await readLocal(), incoming) : 0;
+    const qua = quaMoi(snap.empty && !meta.seen && !meta.keys.length, await all('xu'));
+    if (qua) { await add('xu', qua); got += 1; }
+    const bu = quaBu(await all('luot'), await all('xu'));
+    if (bu) { await add('xu', bu); got += 1; }
     for (const [type, row] of incoming) known.add(keyOf(type, row));
     for (const d of snap.docs) meta.seen = Math.max(meta.seen, d.data().luc.toMillis());
     const mine = [...facts(await readLocal())].filter(([k]) => !known.has(k));
@@ -87,7 +96,7 @@ export async function sync() {
     }
     await put('dongbo', { ...meta, keys: [...known] });
     const now = new Date();
-    tell(`Đã đồng bộ lúc ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`);
+    tell(`${qua ? `Quà người mới: +${qua.xu} Coin, +${qua.gem} Gem. ` : ''}${bu ? `Quà tặng thêm: +${bu.xu} Coin, +${bu.gem} Gem, mỗi tộc bài +${bu.boXu} xu và +${bu.boNgoc} ngọc. ` : ''}Đã đồng bộ lúc ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`);
     if (got) changed();
   } catch (e) {
     tell(explain(e));
@@ -108,6 +117,7 @@ export function startSync(onChanged) {
   if (!FIREBASE) return;
   const wake = () => { if (on()) load().then(sync).catch((e) => tell(explain(e))); };
   onWrite((store) => { if (on() && store !== 'dongbo') later(); });
+  addEventListener('ocaso-doi', () => { if (on()) later(); });
   addEventListener('online', wake);
   document.addEventListener('visibilitychange', wake);
   wake();

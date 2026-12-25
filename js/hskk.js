@@ -6,8 +6,8 @@ import { speak, noVoice, chiChu } from './doc.js';
 import { saveButton } from './so.js';
 import { glyph } from './icons.js';
 import { record, answeredRight } from './kho.js';
-import { live } from './canh.js';
-import { vuonScene, vuonName } from './vuon.js';
+import { live, vuonName } from './canh.js';
+import { buoiTheoGio } from './buoi.js';
 import { sectionProgress } from './tiendo.js';
 
 export const CAP = [
@@ -228,7 +228,11 @@ export async function screen(text, [id, muc, n]) {
     o(`${home}/tap`, 'Bài tập', 'Trắc nghiệm có đáp án'),
     o(`${home}/de`, 'Đề nói', `Ghi âm và bài mẫu · xong ${td.de[0]}/${td.de[1]} đề`),
   ]).replace('<div class="list decks">', `${tranh}<div class="list decks">`);
-  return { html, bind: (main) => live(main.querySelector('.vuon canvas'), vuonScene(cap.id, td.p)) };
+  return { html, bind: async (main) => {
+    const canvas = main.querySelector('.vuon canvas');
+    const { vuonScene } = await import('./vuon.js'); // chỉ nạp khi mở HSKK
+    if (canvas.isConnected) live(canvas, vuonScene(cap.id, td.p, buoiTheoGio()));
+  } };
 }
 
 const loa = (say, ten = 'Nghe') => `<button type="button" class="chip" data-read="${esc(say)}">🔊 ${ten}</button>`;

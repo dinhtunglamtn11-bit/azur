@@ -1,0 +1,128 @@
+// Hình cho chiến dịch và hiệu ứng đợt 2: chân dung đối thủ, huy hiệu cấp độ, khóa, trùm, đạn phép, 10 hiệu ứng mới (48x48, 6 khung).
+import { layer, gieo, rnd, px, rect, ell, poly, line, sprite, veThe } from '../the-but.js';
+import { vong } from './the-ve-chung.js';
+
+export const HINH_MAN = [];
+const them = (nhom, ma, ten, w, h, ve, khung = 1) => HINH_MAN.push({ nhom, ma, ten, w, h, ve, khung });
+const xuat = (base, w, h) => {
+  const cv = document.createElement('canvas'); cv.width = w; cv.height = h;
+  const g = cv.getContext('2d');
+  base.forEach((c, i) => { const x = i % 64, y = Math.floor(i / 64); if (c && x < w && y < h) { g.fillStyle = c; g.fillRect(x, y, 1, 1); } });
+  return cv;
+};
+export function veMan(ma, t = 0) {
+  const p = HINH_MAN.find((x) => x.ma === ma);
+  if (!p) return null;
+  const base = layer(); sprite(base, null, () => {}); gieo(91);
+  p.ve(base, t % p.khung);
+  return xuat(base, p.w, p.h);
+}
+const toi = '#14101c';
+const sao = (x, y, r, c, tam = '#ffffff') => { line(x - r, y, x + r, y, c); line(x, y - r, x, y + r, c); px(x, y, tam); };
+const quanh = (n, r, pha, f, cx = 24, cy = 24) => { for (let i = 0; i < n; i++) { const a = pha + i * Math.PI * 2 / n; f(cx + Math.cos(a) * r, cy + Math.sin(a) * r, a, i); } };
+
+// chân dung đối thủ 34x34: cắt phần hình của một lá bất kì
+export function veChanDung(tenLa, vien = '#ffd978') {
+  const cv = document.createElement('canvas'); cv.width = 34; cv.height = 34; const g = cv.getContext('2d'), la = veThe(tenLa);
+  g.fillStyle = toi; g.fillRect(0, 0, 34, 34); g.fillStyle = vien; g.fillRect(1, 1, 32, 32); g.fillStyle = toi; g.fillRect(2, 2, 30, 30);
+  if (la) g.drawImage(la, 18, 18, 28, 28, 3, 3, 28, 28);
+  return cv;
+}
+
+/* ---------- bản đồ màn 16x16 ---------- */
+them('Bản đồ', 'khoa', 'Màn chưa mở', 16, 16, (b) => { sprite(b, toi, () => { vong(7.5, 5.5, 3.5, 4, '#a8a0c0', .02); rect(3, 7, 10, 7, '#786c98'); }); rect(4, 8, 8, 1, '#a8a0c0'); rect(7, 9, 2, 3, toi); });
+them('Bản đồ', 'trum', 'Màn trùm', 16, 16, (b) => { sprite(b, toi, () => { poly([[2, 4], [5, 7], [7.5, 2], [10, 7], [13, 4], [12, 11], [3, 11]], '#ffc828'); rect(3, 11, 10, 3, '#d88818'); }); px(7, 5, '#fff4b0'); rect(4, 12, 8, 1, '#ffe890'); for (const x of [5, 7, 10]) px(x, 12, '#e03048'); });
+them('Bản đồ', 'kiem', 'Vào trận', 16, 16, (b) => { sprite(b, toi, () => { line(3, 12, 12, 3, '#e8f0ff'); line(4, 12, 12, 4, '#a8b8d8'); line(12, 12, 3, 3, '#e8f0ff'); line(11, 12, 3, 4, '#a8b8d8'); line(2, 10, 5, 13, '#ffc828'); line(13, 10, 10, 13, '#ffc828'); }); });
+them('Bản đồ', 'goiy', 'Gợi ý', 16, 16, (b) => { sprite(b, toi, () => { ell(7.5, 6, 4.5, 4.5, '#ffe060'); rect(6, 10, 4, 2, '#ffe060'); rect(6, 12, 4, 2, '#a8a0c0'); }); px(6, 4, '#ffffff'); px(5, 5, '#ffffff'); line(6, 7, 9, 7, '#d89020'); });
+them('Bản đồ', 'loa', 'Bật tiếng', 16, 16, (b) => { sprite(b, toi, () => { rect(2, 6, 3, 4, '#c8d0e8'); poly([[5, 6], [9, 2], [9, 13], [5, 10]], '#ffffff'); line(11, 6, 11, 9, '#80d8ff'); line(13, 4, 13, 11, '#80d8ff'); }); });
+them('Bản đồ', 'cam', 'Tắt tiếng', 16, 16, (b) => { sprite(b, toi, () => { rect(2, 6, 3, 4, '#787090'); poly([[5, 6], [9, 2], [9, 13], [5, 10]], '#a098b8'); line(11, 6, 14, 9, '#ff5066'); line(14, 6, 11, 9, '#ff5066'); }); });
+them('Bản đồ', 'nhanh', 'Tốc độ', 16, 16, (b) => { sprite(b, toi, () => { poly([[2, 3], [8, 7.5], [2, 12]], '#70f0a0'); poly([[8, 3], [14, 7.5], [8, 12]], '#70f0a0'); }); });
+them('Bản đồ', 'menu', 'Menu', 16, 16, (b) => { sprite(b, toi, () => { for (const y of [3, 7, 11]) rect(2, y, 12, 2, '#f4f0ff'); }); });
+them('Bản đồ', 'nhacnen', 'Nhạc nền', 16, 16, (b) => { sprite(b, toi, () => { ell(4.5, 12, 2.5, 2, '#ff90c0'); ell(11.5, 10, 2.5, 2, '#ff90c0'); line(6, 12, 6, 3, '#ff90c0'); line(13, 10, 13, 2, '#ff90c0'); rect(6, 2, 8, 2, '#ffd0e4'); }); });
+them('Bản đồ', 'thuvien', 'Thư viện thẻ', 16, 16, (b) => { sprite(b, toi, () => { rect(2, 4, 7, 10, '#5a3898'); rect(4, 3, 7, 10, '#2f8fc0'); rect(7, 2, 7, 10, '#f4e8c8'); }); rect(8, 3, 5, 5, '#e87038'); rect(8, 9, 5, 1, '#8c6c48'); rect(8, 11, 3, 1, '#8c6c48'); });
+them('Bản đồ', 'lui', 'Hoàn tác', 16, 16, (b) => { sprite(b, toi, () => { rect(5, 4, 6, 2, '#ffd978'); rect(11, 5, 2, 7, '#ffd978'); rect(5, 11, 7, 2, '#ffd978'); poly([[6, 1], [6, 9], [1, 5]], '#ffd978'); }); });
+them('Bản đồ', 'lat', 'Lật mặt sau', 16, 16, (b) => { sprite(b, toi, () => { vong(7.5, 7.5, 5.5, 5.5, '#80d8ff', .05); rect(9, 0, 6, 5, toi); poly([[9, 1], [14, 4], [9, 6]], '#80d8ff'); }); rect(6, 5, 4, 6, '#f4e8c8'); });
+them('Bản đồ', 'phep', 'Phép đặt sẵn', 16, 16, (b) => { sprite(b, toi, () => { poly([[7.5, 1], [9.5, 5.5], [14, 7.5], [9.5, 9.5], [7.5, 14], [5.5, 9.5], [1, 7.5], [5.5, 5.5]], '#b088ff'); }); ell(7.5, 7.5, 1.6, 1.6, '#ffffff'); });
+them('Bản đồ', 'quan', 'Đơn vị', 16, 16, (b) => { sprite(b, toi, () => { ell(7.5, 5, 3, 3, '#ffd8a8'); poly([[2, 14], [3.5, 9], [11.5, 9], [13, 14]], '#d85040'); }); });
+them('Bản đồ', 'rut', 'Chồng rút', 16, 16, (b) => { sprite(b, toi, () => { rect(2, 2, 8, 11, '#2c6c90'); rect(5, 3, 8, 11, '#48b0d8'); }); rect(7, 5, 4, 7, '#a8e4f8'); });
+them('Bản đồ', 'bo', 'Chồng bỏ', 16, 16, (b) => { sprite(b, toi, () => { rect(3, 5, 10, 9, '#8890a8'); rect(2, 3, 12, 2, '#c8d0e0'); rect(6, 1, 4, 2, '#c8d0e0'); }); for (const x of [5, 8, 11]) line(x, 7, x, 12, '#586078'); });
+them('Bản đồ', 'goi', 'Quân triệu hồi', 16, 16, (b) => { sprite(b, toi, () => { vong(7.5, 11, 6, 2.6, '#c080ff', .05); poly([[7.5, 1], [11, 9], [4, 9]], '#80f0c0'); }); });
+// huy hiệu cấp độ: khiên với 1-5 vạch, màu nóng dần
+['#58a868', '#4888d8', '#d8a020', '#d85028', '#a030c0'].forEach((c, i) => them('Bản đồ', `cap-${i}`, `Cấp ${i + 1}`, 16, 16, (b) => {
+  sprite(b, toi, () => poly([[2, 2], [13, 2], [13, 8], [7.5, 14], [2, 8]], c)); line(3, 3, 12, 3, '#ffffff');
+  if (i === 4) { rect(5, 5, 6, 4, '#ffffff'); rect(6, 9, 4, 2, '#ffffff'); px(6, 7, toi); px(9, 7, toi); px(7, 10, toi); px(8, 10, toi); }
+  else for (let k = 0; k <= i; k++) { const x = 7.5 - i * 1.5 + k * 3; line(x, 6, x, 9, '#ffffff'); }
+}));
+
+/* ---------- đạn phép 16x16, 4 khung: bay từ lá đánh tới mục tiêu ---------- */
+const DAN = { N: ['#40c860', '#c0ffb0'], H: ['#f060a0', '#ffd8ec'], E: ['#e03848', '#ffb0a0'], I: ['#8068f0', '#d8d0ff'], K: ['#c8d8f0', '#ffffff'], Q: ['#ffb830', '#fff4b0'] };
+for (const [l, [c, s]] of Object.entries(DAN)) them('Đạn phép', `dan-${l}`, `Đạn ${l}`, 16, 16, (b, t) => {
+  const r = 4 + (t % 2);
+  if (l === 'K') { sprite(b, toi, () => { line(2, 13, 12, 3, c); line(3, 13, 13, 3, s); line(3, 10, 6, 13, '#ffc828'); }); return; }
+  sprite(b, null, () => { ell(7.5, 7.5, r + 1.5, r + 1.5, c); });
+  if (l === 'H') { ell(5.5, 6, 2.4, 2.4, s); ell(9.5, 6, 2.4, 2.4, s); poly([[3, 7], [12, 7], [7.5, 12]], s); }
+  else if (l === 'N') { poly([[7.5, 2], [12, 7.5], [7.5, 13], [3, 7.5]], s); line(7, 3, 7, 12, c); }
+  else ell(7.5, 7.5, r - 1.5, r - 1.5, s);
+  for (let i = 0; i < 4; i++) { const a = t * .8 + i * 1.57; px(7.5 + Math.cos(a) * 7, 7.5 + Math.sin(a) * 7, s); }
+}, 4);
+
+/* ---------- hiệu ứng đợt 2 48x48 ---------- */
+export const HIEU_UNG_2 = [
+  ['lua', 'Lửa', (t) => {
+    const cao = [10, 22, 34, 36, 26, 12][t];
+    for (let i = 0; i < 7; i++) { const x = 8 + i * 5.3, h = cao * (.55 + .45 * Math.sin(i * 2.1 + t * 1.7) ** 2); poly([[x - 5, 44], [x + 5, 44], [x + (i + t) % 3 - 1, 44 - h]], '#e84018'); }
+    for (let i = 0; i < 5; i++) { const x = 12 + i * 6, h = cao * (.35 + .35 * Math.sin(i * 1.7 + t * 2.3) ** 2); poly([[x - 4, 44], [x + 4, 44], [x, 44 - h]], '#ffa020'); }
+    ell(24, 43, 13, cao * .16, '#fff090'); for (let i = 0; i < 8; i++) px(8 + rnd() * 32, 40 - ((i * 6 + t * 7) % 36), i % 2 ? '#ffd040' : '#ff7020');
+  }],
+  ['bang', 'Băng', (t) => {
+    const r = [5, 12, 18, 19, 19, 20][t];
+    quanh(6, r, .5, (x, y, a) => { const k = t < 4 ? 1 : .6; poly([[x, y], [24 + Math.cos(a - .22) * r * .35, 24 + Math.sin(a - .22) * r * .35], [24 + Math.cos(a + .22) * r * .35, 24 + Math.sin(a + .22) * r * .35]], k === 1 ? '#b0ecff' : '#78b8d8'); line(24, 24, x, y, '#ffffff'); });
+    if (t < 4) { ell(24, 24, 5, 5, '#e8fbff'); quanh(6, r * .7, 0, (x, y) => sao(x, y, 1, '#80d8ff')); } else quanh(12, r, .2, (x, y) => px(x, y + t, '#ffffff'));
+  }],
+  ['set', 'Sét', (t) => {
+    if (t > 4) { quanh(8, 14, .3, (x, y) => px(x, 30 + (y - 24) * .5, '#ffe060')); return; }
+    const day = [2, 4, 3, 1, 1][t], P = [[26, 0], [17 + t, 16], [27, 18], [19, 32], [28, 33], [21, 44]];
+    for (let i = 0; i < 5; i++) for (let w = -day; w <= day; w++) line(P[i][0] + w, P[i][1], P[i + 1][0] + w, P[i + 1][1], Math.abs(w) > day / 2 ? '#ffc020' : '#ffffff');
+    vong(23, 43, 6 + t * 3, 2 + t * .7, '#ffe060', .08); if (t === 1) quanh(6, 19, .5, (x, y) => sao(x, y, 2, '#fff4a0'));
+  }],
+  ['gio', 'Lốc lá', (t) => {
+    for (let v = 0; v < 9; v++) { const y = 42 - v * 4.4, r = 4 + v * 1.9, a = v * .9 + t * 1.3; vong(24 + Math.sin(a) * 2, y, r, 2.2, v % 2 ? '#c8f0e0' : '#78c8b0', .12); }
+    for (let i = 0; i < 9; i++) { const a = i * 1.4 + t * 1.1, y = 42 - ((i * 5 + t * 6) % 40), r = 5 + (42 - y) * .4; const x = 24 + Math.cos(a) * r; ell(x, y, 2, 1, i % 3 ? '#58b848' : '#ff90b8'); }
+  }],
+  ['hon', 'Hồn bay lên', (t) => {
+    const y = 34 - t * 5, m = t < 4 ? '#d8e8ff' : '#90a0c8'; ell(24, y, 8 - t * .6, 8 - t * .6, m); poly([[16 + t, y], [32 - t, y], [27 + (t % 2) * 3, y + 15], [24, y + 10], [20 - (t % 2) * 2, y + 15]], m);
+    ell(21, y - 1, 1.5, 2, toi); ell(27, y - 1, 1.5, 2, toi); quanh(5, 14, t * .7, (x, yy) => px(x, yy, '#a8c8ff'), 24, y + 4);
+  }],
+  ['giang', 'Trùm giáng lâm', (t) => {
+    const w = [2, 7, 13, 14, 9, 3][t]; rect(24 - w, 0, w * 2, 44, '#ffd040'); rect(24 - w * .6, 0, w * 1.2, 44, '#fff4b0'); rect(24 - w * .25, 0, Math.max(1, w * .5), 44, '#ffffff');
+    vong(24, 43, 6 + t * 3, 2 + t * .8, '#ffb020', .05); for (let i = 0; i < 12; i++) px(6 + (i * 11) % 38, 42 - ((i * 7 + t * 8) % 42), i % 2 ? '#ffffff' : '#ffd040');
+    if (t >= 2 && t < 5) { poly([[15, 12], [19, 17], [24, 9], [29, 17], [33, 12], [31, 23], [17, 23]], '#e08818'); rect(17, 22, 14, 2, '#ffffff'); }
+  }],
+  ['long', 'Rồng cuộn', (t) => {
+    const n = [6, 14, 24, 30, 30, 18][t]; let hx = 24, hy = 24;
+    for (let i = 0; i < n; i++) { const a = i * .33 + t * .5, r = 5 + i * .5; const x = 24 + Math.cos(a) * r, y = 24 + Math.sin(a) * r * .85; ell(x, y, 3.2 - i * .03, 3.2 - i * .03, i % 3 ? '#30a878' : '#88f0c0'); hx = x; hy = y; }
+    if (t < 5) { ell(hx, hy, 4.5, 4, '#50d098'); px(hx - 1, hy - 1, '#ffffff'); px(hx + 2, hy - 1, '#ffffff'); line(hx - 3, hy - 4, hx - 5, hy - 8, '#ffe060'); line(hx + 3, hy - 4, hx + 5, hy - 8, '#ffe060'); }
+  }],
+  ['kiemvu', 'Mưa kiếm', (t) => {
+    for (let i = 0; i < 7; i++) { const x = 6 + i * 6, y = Math.min(38 - (i % 3) * 5, -10 + t * 13 + (i * 5) % 11); line(x, y - 11, x, y, '#ffffff'); line(x + 1, y - 11, x + 1, y, '#a8c0e8'); line(x - 2, y - 11, x + 3, y - 11, '#ffc828'); if (t >= 4) sao(x, y + 1, 2, '#ffe060'); }
+  }],
+  ['bongma', 'Bóng ma', (t) => {
+    const r = [6, 13, 18, 19, 16, 9][t]; quanh(9, r, t * .5, (x, y, a, i) => ell(x, y, 5 - (i % 2), 5 - (i % 2), i % 2 ? '#38205c' : '#503080')); ell(24, 24, r * .7, r * .7, '#241440');
+    if (t > 0 && t < 5) { poly([[15, 20], [22, 23], [16, 25]], '#ff4060'); poly([[33, 20], [26, 23], [32, 25]], '#ff4060'); for (let x = 17; x < 32; x += 3) line(x, 30, x + 1, 33, '#ffffff'); }
+  }],
+  ['hoahong', 'Hoa hồng nở', (t) => {
+    const r = [3, 7, 11, 13, 14, 15][t]; quanh(8, r, t * .15, (x, y, a, i) => ell(x, y, r * .42, r * .42, i % 2 ? '#e03868' : '#ff6890')); quanh(5, r * .5, .4, (x, y) => ell(x, y, r * .3, r * .3, '#c02050')); ell(24, 24, r * .22, r * .22, '#ffd0a0');
+    if (t > 2) for (let i = 0; i < 8; i++) ell(6 + (i * 13) % 38, (i * 9 + t * 7) % 46, 1.5, 1, '#ff90b0');
+  }],
+];
+for (const [ma, ten, ve] of HIEU_UNG_2) them('Hiệu ứng đợt 2', `hu-${ma}`, ten, 48, 48, (b, t) => sprite(b, toi, () => ve(t)), 6);
+
+// hiệu ứng riêng cho các lá đặc trưng (lá không có ở đây dùng bảng HIEU_UNG cũ)
+export const HIEU_UNG_RIENG = {
+  'Coal Roarkwin': 'set', 'One Hundred Blades': 'kiemvu', 'Iron Rhino': 'giang', 'Summon Iron Rhino': 'giang', 'Iron Worker': 'lua', 'Hammer Knight': 'set', 'Chant of Revenge': 'lua',
+  'Maeoni Viper': 'kiemvu', 'Silver Snake': 'long', 'Summon Silver Snake': 'long', 'Molten Gold': 'lua',
+  'Aradel Summergaard': 'bang', 'Mist Typhoon': 'gio', 'Out of the Mist': 'bongma', 'Shifting Mist': 'gio', 'Blue Jaguar': 'bongma', 'Steady Gaze': 'bang', 'Mist Spirit': 'gio', 'Massive Growth': 'giang',
+  'Jessa Na Ni': 'hon', 'Fear': 'bongma', 'Final Cry': 'hon', 'Blood Puppet': 'bongma', 'Undying Heart': 'hon', 'Bound Soul': 'hon',
+  'Saria Guideman': 'hoahong', 'Rose Fire Dancer': 'lua', 'Sympathy Pain': 'hoahong', 'Seaside Raven': 'gio', 'Summon Seaside Raven': 'gio', 'Purge': 'lua', 'Seal': 'bang',
+  'Noah Redmoon': 'bongma', 'Shadow Strike': 'bongma', 'Fade Away': 'hon', 'False Demon': 'bongma', 'Masked Wolf': 'gio', 'Summon Masked Wolf': 'gio', 'Stormwind Sniper': 'set', 'Sleeping Widow': 'bongma',
+};

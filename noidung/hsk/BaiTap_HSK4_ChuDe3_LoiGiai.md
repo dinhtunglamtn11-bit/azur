@@ -33,7 +33,7 @@
 25. 戴 → dài
 26. 袋子 → dàizi
 27. 刀 → dāo
-28. 倒 → dào
+28. 倒 → dǎo / dào
 29. 道 → dào
 30. 低 → dī
 31. 低价 → dījià
@@ -986,7 +986,7 @@
 174. Đội → 队 / 队长 / 球队 (duì / duìzhǎng / qiúduì)
 175. Nước trái cây → 果汁 (guǒzhī)
 176. Vừa đúng, đúng lúc → 正好 (zhènghǎo)
-177. Đổ, ngã → 倒 (dào)
+177. Đổ, ngã → 倒 (dǎo)
 178. Đồ ăn vặt → 零食 / 小吃 (língshí / xiǎochī)
 179. Bóng chuyền → 排球 (páiqiú)
 180. Đường, cách → 道 (dào)

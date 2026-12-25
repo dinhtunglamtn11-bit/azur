@@ -3,6 +3,7 @@
 import { glyph as hinh } from './icons.js';
 import { beep } from './am.js';
 import { record } from './kho.js';
+import { chenLai, mucTu } from './ontap.js';
 import { burst } from './fx.js';
 import { esc } from './md.js';
 import { speak, chiChu } from './doc.js';
@@ -166,15 +167,16 @@ function grid(g) {
 
 // Đã hiện kết quả rồi, người học bấm ✓ hoặc ✗ để chốt; chốt xong tự sang chữ tiếp.
 const CHO = 250; // đủ để thấy mình vừa chọn gì
-function judge(note, canvas, info, onPick) {
-  note.innerHTML = `<p>${info}</p><div class="judge"><button class="mark yes" aria-label="Đúng">✓</button><button class="mark no" aria-label="Sai">✗</button></div>`;
+function judge(note, canvas, info, onPick, quen) {
+  note.innerHTML = `<p>${info}</p><div class="judge"><button class="mark yes" aria-label="Đúng">✓</button><button class="mark no" aria-label="Sai">✗</button>${quen ? '<button class="mark quen">Quên</button>' : ''}</div>`;
   const buttons = [...note.querySelectorAll('.mark')];
   buttons.forEach((b, i) => b.addEventListener('click', () => {
     const ok = i === 0;
+    const muc = ['dung', 'sai', 'quen'][i];
     buttons.forEach((x) => { x.disabled = true; x.classList.toggle('picked', x === b); });
     beep(ok ? [523, 659, 784, 1047] : [196, 147]);
     if (ok) burst(canvas, 24);
-    onPick?.(ok);
+    onPick?.(ok, muc);
   }));
 }
 
@@ -183,12 +185,13 @@ const numberLabel = (on) => `Số nét: ${on ? 'bật' : 'tắt'}`;
 
 // Bảng viết chữ có dữ liệu nét: viết hết rồi bấm chấm, ra phần trăm. guide: chế độ đồ theo (nét mờ tắt, bật được).
 // blind: đang trả lời bài, không gợi ý, không số nét.
-function strokePad(box, data, { guide, blind, onPass }) {
+function strokePad(box, data, { guide, blind, mau, quen, onPass }) {
   box.innerHTML = `<p class="stroke-count"></p><div class="padwrap"><canvas class="pad" width="${SIDE}" height="${SIDE}" aria-label="Bảng viết chữ"></canvas></div>
     <div class="pad-note" aria-live="polite"></div>
     <div class="chips pad-tools">${blind ? '' : '<button class="chip" data-do="faint"></button><button class="chip" data-do="number"></button><button class="chip" data-do="watch">▶ Xem thứ tự nét</button><button class="chip" data-do="hint">✦ Gợi ý nét</button>'}<button class="chip" data-do="undo">↶ Xóa nét</button><button class="chip" data-do="clear">⌫ Viết lại</button></div>
     <button class="big" data-do="check">Chấm chữ</button>`;
-  let show = !blind && guide && get('netmo') === 'bat';
+  // mau: lượt viết lại đầu chặng, luôn có chữ mờ
+  let show = Boolean(mau) || (!blind && guide && get('netmo') === 'bat');
   let over = false;
   const faint = box.querySelector('[data-do="faint"]');
   if (faint) faint.textContent = faintLabel(show);
@@ -282,7 +285,7 @@ function strokePad(box, data, { guide, blind, onPass }) {
       count('thutu') && `${count('thutu')} nét sai thứ tự`, count('nguoc') && `${count('nguoc')} nét ngược chiều`, count('sai') && `${count('sai')} nét sai hình`,
       drawn.length < result.total && `thiếu ${result.total - drawn.length} nét`, drawn.length > result.total && `thừa ${drawn.length - result.total} nét`,
       helped && 'có xem gợi ý'].filter(Boolean).join(' · ');
-    judge(note, canvas, `<b>Đúng ${result.pct}%</b><br>${why}`, onPass);
+    judge(note, canvas, `<b>Đúng ${result.pct}%</b><br>${why}`, onPass, quen);
   }
   const point = (e) => {
     const r = canvas.getBoundingClientRect();
@@ -333,7 +336,7 @@ async function pad(box, char, options) {
 }
 
 // Một bảng viết. guide: hiện chữ mờ để đồ theo.
-function shapePad(box, char, { guide, blind, onPass }) {
+function shapePad(box, char, { guide, blind, mau, quen, onPass }) {
   const side = 300;
   box.innerHTML = `<p class="hint">Chữ này chưa có dữ liệu nét nên chỉ chấm hình dáng.</p><div class="padwrap"><canvas class="pad" width="${side}" height="${side}" aria-label="Bảng viết chữ"></canvas></div>
     <p class="pad-note" aria-live="polite"></p>
@@ -344,7 +347,7 @@ function shapePad(box, char, { guide, blind, onPass }) {
   const note = box.querySelector('.pad-note');
   let strokes = [];
   let live = null;
-  let show = !blind && guide && get('netmo') === 'bat';
+  let show = Boolean(mau) || (!blind && guide && get('netmo') === 'bat');
   let over = false;
   const faint = box.querySelector('[data-do="faint"]');
   if (faint) faint.textContent = faintLabel(show);
@@ -395,7 +398,7 @@ function shapePad(box, char, { guide, blind, onPass }) {
       // hiện chữ chuẩn để so rồi mới cho chốt
       over = true;
       show = true;
-      judge(note, canvas, `Máy đo: giống ${Math.round(s * 100)}%`, onPass);
+      judge(note, canvas, `Máy đo: giống ${Math.round(s * 100)}%`, onPass, quen);
     }
     paint();
   }));
@@ -406,14 +409,16 @@ function shapePad(box, char, { guide, blind, onPass }) {
 
 export function closePad() { document.getElementById('viet-pop')?.remove(); }
 
-// Viết ngay trong câu hỏi: lần lượt từng chữ, không hiện chữ mẫu. xong(dung) gọi khi viết hết.
-export function writeIn(slot, chars, xong) {
+// Viết ngay trong câu hỏi: lần lượt từng chữ. mau: hiện chữ mờ. xong('dung'|'sai'|'quen') gọi khi viết hết.
+export function writeIn(slot, chars, xong, { mau } = {}) {
   const got = [];
   const open = () => pad(slot, chars[got.length], {
     blind: true,
-    onPass: (ok) => {
-      got.push(ok);
-      setTimeout(() => { if (!slot.isConnected) return; if (got.length === chars.length) xong(got.every(Boolean)); else open(); }, CHO);
+    mau,
+    quen: true,
+    onPass: (ok, muc) => {
+      got.push(muc);
+      setTimeout(() => { if (!slot.isConnected) return; if (got.length === chars.length) xong(mucTu(got)); else open(); }, CHO);
     },
   });
   open();
@@ -482,44 +487,62 @@ export function openPad(word, entry) {
 
 // Buổi tập viết theo từ vựng. guide: đồ theo; ngược lại nhìn nghĩa và pinyin rồi tự nhớ.
 export function startWriting(box, { deck, words, back, guide }) {
-  let at = 0;
+  // hang: các lượt còn phải viết; lượt có 'lai' là lượt viết lại, không ghi điểm
+  let hang = words.map((w) => ({ w }));
+  let xong = 0;
   let char = 0;
   let good = 0;
-  let missed = false;
-  const word = () => words[at];
-  const next = () => {
-    const chars = writable(word().word);
-    if (char + 1 < chars.length) { char += 1; step(); return; }
-    if (!missed) good += 1;
-    record({ qid: `viet-${word().word}`, deck: word().deck || deck, sec: 'viet', kind: 'viet', given: '', ok: !missed });
-    at += 1; char = 0; missed = false;
-    if (at < words.length) step(); else done();
+  let got = [];
+  const word = () => hang[0].w;
+  const ketThuc = (muc) => {
+    const [u, ...rest] = hang;
+    if (!u.lai) {
+      if (muc === 'dung') good += 1;
+      xong += 1;
+      record({ qid: `viet-${u.w.word}`, deck: u.w.deck || deck, sec: 'viet', kind: 'viet', given: '', ok: muc === 'dung' });
+      // đồ theo chữ mờ thì không bắt viết lại
+      hang = guide || muc === 'dung' ? rest : chenLai(rest, (lan, tong, mau) => ({ w: u.w, lai: { lan, tong, mau } }), muc);
+    } else if (muc === 'dung') hang = rest;
+    // chưa đạt thì lượt đó không tính, viết lại
+    else hang = [{ w: u.w, lai: { ...u.lai, mau: u.lai.mau || muc === 'quen', hong: true } }, ...rest];
+    char = 0; got = [];
+    if (hang.length) step(); else done();
+  };
+  const next = (muc) => {
+    got.push(muc);
+    if (char + 1 < writable(word().word).length) { char += 1; step(); return; }
+    ketThuc(mucTu(got));
   };
   const step = () => {
     if (!box.isConnected) return;
     const w = word();
     const chars = writable(w.word);
+    const lai = hang[0].lai;
+    const mau = guide || lai?.mau;
     box.innerHTML = `<header class="top"><a class="key" href="${back}" aria-label="Thoát">${hinh('dong')}</a>
-      <div class="prog"><b style="width:${(at / words.length) * 100}%"></b></div><span class="count">${at + 1}/${words.length}</span></header>
+      <div class="prog"><b style="width:${(xong / words.length) * 100}%"></b></div><span class="count">${lai ? xong : xong + 1}/${words.length}</span></header>
       <section class="card ask writing">
-        <p class="word">${guide ? esc(w.word) : chars.map((c, i) => (i < char ? esc(c) : '□')).join('')} <span class="sound">${esc(w.pinyin)}</span></p>
+        ${lai ? `<p class="hint viet-lai">${lai.hong ? 'Lượt đó chưa tính · ' : ''}Viết lại lần ${lai.lan}/${lai.tong}</p>` : ''}
+        <p class="word">${mau ? esc(w.word) : chars.map((c, i) => (i < char ? esc(c) : '□')).join('')} <span class="sound">${esc(w.pinyin)}</span></p>
         <p>${esc(w.meaning)}</p>
         <p class="hint">${guide ? 'Đồ theo chữ mờ' : 'Nhớ và viết'}${chars.length > 1 ? ` · chữ thứ ${char + 1}/${chars.length}` : ''}</p>
         <button class="chip say ico-btn" aria-label="Nghe" title="Nghe">${hinh('loa')}</button>
         <div class="slot"></div>
-        <button class="big plain skip">Bỏ qua chữ này</button>
+        <button class="big plain skip">${guide ? 'Bỏ qua chữ này' : 'Quên'}</button>
       </section>`;
     box.querySelector('.say').addEventListener('click', () => speak(chiChu(w.word), langOf(w.word), 0.85));
     const skip = box.querySelector('.skip');
-    skip.addEventListener('click', () => { missed = true; next(); });
+    // quên thì tính cả từ, khỏi viết nốt các chữ còn lại
+    skip.addEventListener('click', () => (guide ? next('sai') : ketThuc('quen')));
     const slot = box.querySelector('.slot');
     pad(slot, chars[char], {
       guide,
-      onPass: (ok) => {
-        if (!ok) missed = true;
+      mau: lai?.mau,
+      quen: !guide,
+      onPass: (ok, muc) => {
         skip.disabled = true;
         // đã thoát màn viết thì không nhảy tiếp
-        setTimeout(() => { if (slot.isConnected) next(); }, CHO);
+        setTimeout(() => { if (slot.isConnected) next(muc); }, CHO);
       },
     });
     scrollTo(0, 0);

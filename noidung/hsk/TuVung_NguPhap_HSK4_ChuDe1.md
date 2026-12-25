@@ -298,7 +298,7 @@
 | 12 | 严格 | yángé | tính từ/động từ | Nghiêm khắc; nghiêm ngặt | HSK 4 · chủ đề 2 |
 | 13 | 责任 | zérèn | danh từ | Trách nhiệm | HSK 4 · chủ đề 2 |
 | 14 | 不够 | búgòu | động từ/phó từ | Không đủ; không đủ mức | HSK 4 · chủ đề 3 |
-| 15 | 倒 | dào | động từ/phó từ | Đổ, ngã; ngược lại | HSK 4 · chủ đề 3 |
+| 15 | 倒 | dǎo / dào | động từ/phó từ | Đổ, ngã (dǎo); rót, ngược lại (dào) | HSK 4 · chủ đề 3 |
 | 16 | 道 | dào | danh từ/lượng từ | Đường, cách; (cho vật dài) | HSK 4 · chủ đề 3 |
 | 17 | 低 | dī | tính từ/động từ | Thấp; hạ thấp | HSK 4 · chủ đề 3 |
 | 18 | 够 | gòu | động từ/phó từ | Đủ; đủ mức | HSK 4 · chủ đề 3 |

@@ -1,11 +1,10 @@
 // Vườn hoa và chim: hình tiến độ của HSKK, mỗi cấp một cảnh.
 // Sơ: giàn hoa giấy buổi sáng. Trung: giàn tử đằng buổi chiều. Cao: mộc lan đêm trăng.
-import { hash, dither, surface, gradient, sprite, cloudSprite, BUTTERFLY } from './canh.js';
+import { hash, dither, surface, gradient, sprite, cloudSprite, BUTTERFLY, vuonName } from './canh.js';
+import { TROI_BUOI, MAY_BUOI, nhuom, thienThe } from './buoi.js';
 
 const S = 340, GOC = 268; // cạnh tranh, mặt đất
 const clamp = (v) => Math.max(0, Math.min(1, v));
-
-export const vuonName = (p) => (p < 0.015 ? 'Đất mới' : p < 0.2 ? 'Nảy mầm' : p < 0.45 ? 'Vươn cành' : p < 0.8 ? 'Hé nở' : 'Nở rộ');
 
 const dot = (s, cx, cy, r, c) => {
   for (let y = -r; y <= r; y++) for (let x = -r; x <= r; x++) if (x * x + y * y <= r * r + r * 0.5) s.set(cx + x, cy + y, c);
@@ -17,17 +16,23 @@ const TROI = {
   cao: { troi: ['#0d1236', '#161d4a', '#222c62', '#34407a', '#4d5890'], doi: ['#2f3a6c', '#263258'], rao: ['#7c84a8', '#575e82', '#6a7298'], co: ['#4f8a6a', '#35684f', '#2b5644', '#214436'], da: ['#b4bad2', '#8e95b4', '#646b8c'] },
 };
 
-function nen(id) {
+const BUOI_GOC = { so: 0, trung: 1, cao: 2 };
+
+function nen(id, buoi) {
+  const goc = BUOI_GOC[id];
+  const doi = buoi !== goc;
   const m = TROI[id];
   const s = surface(S, S);
-  gradient(s, m.troi, 240);
-  if (id === 'so') { dot(s, 278, 52, 24, '#fff2c4'); dot(s, 278, 52, 17, '#ffe27a'); }
-  if (id === 'trung') { dot(s, 286, 150, 30, '#ffd9a0'); dot(s, 286, 150, 22, '#ffb347'); }
-  if (id === 'cao') {
+  gradient(s, doi ? TROI_BUOI[buoi] : m.troi, 240);
+  if (doi) thienThe(s, buoi, 278, buoi === 1 ? 150 : 56, 170, 20);
+  else if (id === 'so') { dot(s, 278, 52, 24, '#fff2c4'); dot(s, 278, 52, 17, '#ffe27a'); }
+  if (!doi && id === 'trung') { dot(s, 286, 150, 30, '#ffd9a0'); dot(s, 286, 150, 22, '#ffb347'); }
+  if (!doi && id === 'cao') {
     for (let i = 0; i < 90; i++) s.set(Math.floor(hash(i, 1, 7) * S), Math.floor(hash(i, 2, 7) * 170), i % 5 ? '#aab4e8' : '#ffffff');
     dot(s, 170, 112, 38, '#6f7ab0'); dot(s, 170, 112, 32, '#f4f2dc');
     for (const [x, y, r] of [[158, 102, 6], [182, 122, 8], [164, 128, 4]]) dot(s, x, y, r, '#dcdac4');
   }
+  const troi = doi ? s.data.slice() : null;
   for (const [k, [base, amp, len, seed]] of [[196, 22, 38, 1], [214, 16, 27, 4]].entries()) {
     for (let x = 0; x < S; x++) {
       const top = Math.round(base - amp * (0.7 * Math.sin(x / len + seed) + 0.3 * Math.sin(x / (len * 0.4))));
@@ -46,6 +51,7 @@ function nen(id) {
     const y = 276 + i * 12, w = 18 + i * 7, x = 170 - w + Math.round(Math.sin(i * 1.7) * 6);
     for (let j = 0; j < 7; j++) s.rect(x + (j === 0 || j === 6 ? 3 : 0), y + j, w * 2 - (j === 0 || j === 6 ? 6 : 0), 1, j < 2 ? m.da[0] : j > 4 ? m.da[2] : m.da[1]);
   }
+  nhuom(s, goc, buoi, troi);
   return s.canvas();
 }
 
@@ -262,28 +268,30 @@ function veChim(g, b, y) {
   }
 }
 
-export function vuonScene(id, p) {
+export function vuonScene(id, p, muon) {
   const canh = CANH[id];
+  const buoi = muon ?? BUOI_GOC[id];
   const s = surface(S, S);
   const cho = canh.ve(s, p);
   luong(s, p, canh.dat);
+  nhuom(s, BUOI_GOC[id], buoi);
   const so = p < 0.015 ? 0 : Math.max(1, Math.round(p * 7));
   const chim = cho.slice(0, so).map(([x, y, quay], i) => ({ x, y, quay: quay === 1, mau: BO[i % BO.length], nhay: 0 }));
   const roi = () => canh.canhHoa[Math.random() < 0.6 ? 0 : 1];
   return {
     w: S, h: S,
-    back: nen(id),
+    back: nen(id, buoi),
     layer: s.canvas(),
     ground: GOC,
     sway: p > 0.2 ? canh.lac : 0,
-    clouds: [{ image: cloudSprite(1, canh.may), x: 10, y: 14, speed: 2.2 }, { image: cloudSprite(0.7, canh.may), x: 180, y: 4, speed: 1.4 }],
+    clouds: [{ image: cloudSprite(1, buoi === BUOI_GOC[id] ? canh.may : MAY_BUOI[buoi].slice(0, 3)), x: 10, y: 14, speed: 2.2 }, { image: cloudSprite(0.7, buoi === BUOI_GOC[id] ? canh.may : MAY_BUOI[buoi].slice(0, 3)), x: 180, y: 4, speed: 1.4 }],
     over(g, t) {
       for (const [i, b] of chim.entries()) {
         const nhip = Math.sin(t * 2.2 + i * 1.9) > 0.86 ? 2 : 0;
         veChim(g, b, b.y - nhip * 2 - Math.round(Math.abs(Math.sin(b.nhay * 12)) * b.nhay * 16));
         b.nhay = Math.max(0, b.nhay - 0.04);
       }
-      if (id === 'cao') { // đom đóm thay cho bướm
+      if (buoi === 2) { // đêm: đom đóm thay cho bướm
         const dom = Math.round(p * 22);
         for (let i = 0; i < dom; i++) {
           if (Math.sin(t * 2 + i * 1.7) < -0.2) continue;

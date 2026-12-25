@@ -7,7 +7,7 @@
   try { tat = JSON.parse(localStorage.getItem('azur.caidat'))?.motion === 'tat'; } catch { /* dùng mặc định */ }
   if (tat || matchMedia('(prefers-reduced-motion:reduce)').matches) { mo.remove(); return; }
 
-  const TOI_THIEU = 2000; // đủ cho mặt trời lặn xong
+  const TOI_THIEU = 1000; // đủ cho mặt trời lặn xong
   const batDau = performance.now();
   let xong = false;
   const san = () => {
@@ -27,7 +27,7 @@
       // cho các thẻ của sảnh trồi lên lại
       const man = document.getElementById('man');
       if (man.className === 'enter') { man.className = ''; void man.offsetWidth; man.className = 'enter'; }
-    }, 700);
+    }, 350);
   });
   mo.focus();
 })();

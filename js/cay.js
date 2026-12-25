@@ -1,6 +1,7 @@
 // Cây tiến độ vẽ bằng điểm ảnh, nhìn ngang. Bản duyệt ở phac-thao/cay-tien-do.html.
 
 import { W, H, hash, dither, surface, gradient, ridge, cloudSprite, sprite, BIRD, BUTTERFLY } from './canh.js';
+import { TROI_BUOI, MAY_BUOI, nhuom, thienThe } from './buoi.js';
 const GROUND = 164, CX = 110;
 // ---------- thân, cành, rễ: đoạn thuôn dần, sáng bên trái ----------
 let BARK = ['#4a2a17', '#5f371d', '#7a4a27', '#976034', '#b47c45'];
@@ -277,14 +278,21 @@ export const SPECIES = [
 ];
 export const speciesOf = (level) => SPECIES[Math.max(0, Math.min(5, level - 1))];
 
-function backdrop(sp) {
+// buổi vẽ sẵn của từng loài: 0 ngày, 1 chiều, 2 đêm
+const BUOI_GOC = { dao: 0, lieu: 0, phong: 1, tung: 0, da: 2, hanh: 1 };
+
+function backdrop(sp, buoi) {
+  const goc = BUOI_GOC[sp.id];
+  const doi = buoi !== goc;
   const s = surface();
-  gradient(s, sp.sky, GROUND);
-  if (sp.night) {
+  gradient(s, doi ? TROI_BUOI[buoi] : sp.sky, GROUND);
+  if (doi) thienThe(s, buoi, buoi === 1 ? 38 : 180, buoi === 1 ? 92 : 34, 100);
+  else if (sp.night) {
     for (let i = 0; i < 70; i++) s.set(Math.floor(hash(i, 1, 61) * W), Math.floor(hash(i, 2, 61) * 100), hash(i, 3, 61) > 0.8 ? '#ffffff' : '#a9b4e8');
     for (let y = -14; y <= 14; y++) for (let x = -14; x <= 14; x++) if (x * x + y * y <= 190) s.set(180 + x, 34 + y, (x + 4) ** 2 + (y + 3) ** 2 < 14 || (x - 5) ** 2 + (y - 5) ** 2 < 9 ? '#e6d9a0' : '#fdf3c4');
   }
-  if (sp.id === 'phong') for (let y = -13; y <= 13; y++) for (let x = -13; x <= 13; x++) if (x * x + y * y <= 165) s.set(38 + x, 92 + y, y < -5 ? '#fff0b0' : '#ffd766');
+  if (!doi && sp.id === 'phong') for (let y = -13; y <= 13; y++) for (let x = -13; x <= 13; x++) if (x * x + y * y <= 165) s.set(38 + x, 92 + y, y < -5 ? '#fff0b0' : '#ffd766');
+  const troi = doi ? s.data.slice() : null;
   if (sp.id === 'tung') { // núi tuyết nhọn
     for (const [cx, top, half] of [[46, 52, 62], [172, 66, 58], [112, 92, 50]]) for (let y = top; y < GROUND; y++) {
       const half2 = ((y - top) / (GROUND - top)) * half * 1.5;
@@ -315,6 +323,7 @@ function backdrop(sp) {
       if (x > edge) s.set(x, y, y < GROUND + 2 ? '#bfeaf2' : y < GROUND + 9 + dither(x, y) * 4 ? '#4fb3cf' : '#2f8cb0');
     }
   }
+  nhuom(s, goc, buoi, troi);
   return s.canvas();
 }
 
@@ -360,7 +369,7 @@ function pine(s, topics, roots, bloom) {
   return { tips, crowns: tips };
 }
 
-function plant(sp, topics, roots, bloom) {
+function plant(sp, topics, roots, bloom, buoi) {
   const s = surface();
   const total = topics.reduce((a, b) => a + b, 0) / topics.length;
   LEAF = sp.leaf; BARK = sp.bark; BLOOM = sp.bloom;
@@ -394,6 +403,7 @@ function plant(sp, topics, roots, bloom) {
   }
   if (sp.id === 'phong' && total >= 0.45) for (let i = 0; i < 40; i++) s.set(CX - 60 + Math.floor(hash(i, 8, 97) * 120), GROUND - 1 + (i % 3), sp.fall[i % 3]);
   LEAF = GREEN;
+  nhuom(s, BUOI_GOC[sp.id], buoi);
   return { image: s.canvas(), tips: parts?.tips || [], lanterns, total };
 }
 
@@ -408,9 +418,11 @@ const SPECIAL = { dao: 'Chạm trời để tung hoa đào', lieu: 'Chạm mặt
 export const hintFor = (level, stage) => (stage >= 4 ? `${SPECIAL[speciesOf(level).id]} · chạm cành để xem chủ đề` : HINT[stage]);
 
 // topics: tiến độ 0..1 mỗi cành; bloom: cành đã qua kiểm tra; names: tên để hiện khi chạm
-export function treeScene(level, topics, roots, bloom = [], names = []) {
+export function treeScene(level, topics, roots, bloom = [], names = [], muon) {
   const sp = speciesOf(level);
-  const made = plant(sp, topics, roots, bloom);
+  const buoi = muon ?? BUOI_GOC[sp.id];
+  const dem = buoi === 2;
+  const made = plant(sp, topics, roots, bloom, buoi);
   const total = made.total;
   const stage = stageIndex(total, topics.length > 0 && topics.every((_, i) => bloom[i]));
   const fall = (x, y, extra = {}) => ({ x, y, vx: (Math.random() - 0.5) * 16, vy: 8 + Math.random() * 12, wave: 9, life: 9, floor: GROUND + 2, color: sp.fall[Math.floor(Math.random() * 3)], ...extra });
@@ -418,18 +430,18 @@ export function treeScene(level, topics, roots, bloom = [], names = []) {
   let squirrel = -40, crane = -40, fish = 0, fishX = 185, lit = true;
   const flutter = ['#ffb7d0', '#fff27a', '#9fd8ff'];
   return {
-    back: backdrop(sp),
+    back: backdrop(sp, buoi),
     layer: made.image,
     ground: GROUND,
     sway: stage === 0 ? 0 : sp.id === 'lieu' ? 2.4 : 1.2,
-    clouds: sp.night ? [] : [0, 1, 2].map((i) => ({ image: cloudSprite([1, 0.75, 0.55][i]), x: i * 96, y: [6, 0, 46][i], speed: [3, 2, 4.5][i] })),
+    clouds: dem ? [] : [0, 1, 2].map((i) => ({ image: cloudSprite([1, 0.75, 0.55][i], buoi !== BUOI_GOC[sp.id] ? MAY_BUOI[buoi].slice(0, 3) : undefined), x: i * 96, y: [6, 0, 46][i], speed: [3, 2, 4.5][i] })),
     ambient(t, dt, fx) {
       // mùa nào rơi thứ nấy; cây càng lớn càng nhiều
       if (sp.id === 'tung') { if (Math.random() < dt * 9) fx.emit(1, () => ({ x: Math.random() * W, y: -2, vx: 2, vy: 14 + Math.random() * 10, wave: 7, life: 14, floor: GROUND + 1, color: '#ffffff', w: 1, h: 1 })); }
       else if (stage >= 2 && !sp.night && Math.random() < dt * (stage - 1) * 0.55) { const c = crown(); fx.emit(1, () => fall(c.x + (Math.random() - 0.5) * c.r * 2, c.y)); }
     },
     under(g, t) {
-      if (sp.night) for (let i = 0; i < 9; i++) { // sao nhấp nháy
+      if (dem) for (let i = 0; i < 9; i++) { // sao nhấp nháy
         if (Math.sin(t * 2 + i * 2.1) > 0.6) { g.fillStyle = '#ffffff'; const x = Math.floor(hash(i, 5, 61) * W), y = Math.floor(hash(i, 6, 61) * 90); g.fillRect(x - 1, y, 3, 1); g.fillRect(x, y - 1, 1, 3); }
       }
       if (sp.id === 'lieu') { // gợn nước
@@ -445,11 +457,11 @@ export function treeScene(level, topics, roots, bloom = [], names = []) {
         g.fillStyle = lit ? '#ffb13c' : '#8a4a32'; g.fillRect(x + dx - 3, y + 2, 7, 7);
         g.fillStyle = lit ? '#fff0a8' : '#a96a4a'; g.fillRect(x + dx - 1, y + 3, 2, 4);
       }
-      if (stage >= 2 && sp.id !== 'tung' && !sp.night) for (let i = 0; i < stage - 1 && i < 3; i++) {
+      if (stage >= 2 && sp.id !== 'tung' && !dem) for (let i = 0; i < stage - 1 && i < 3; i++) {
         const x = 110 + Math.sin(t * (0.4 + i * 0.13) + i * 2) * (60 + i * 12), y = 120 + Math.sin(t * 1.3 + i * 3) * 22 - i * 10;
         sprite(g, BUTTERFLY[Math.floor(t * 7 + i) % 2], { a: flutter[i], k: '#3b2416' }, x, y);
       }
-      if (sp.night && stage >= 2) for (let i = 0; i < stage * 4; i++) { // đom đóm
+      if (dem && stage >= 2) for (let i = 0; i < stage * 4; i++) { // đom đóm
         if (Math.sin(t * 2.4 + i * 1.7) < -0.2) continue;
         const x = 110 + Math.sin(t * 0.3 + i * 2.4) * (30 + i * 4), y = 130 + Math.sin(t * 0.55 + i) * 30;
         g.fillStyle = 'rgba(220,255,130,.35)'; g.fillRect(x - 1, y - 1, 3, 3); g.fillStyle = '#f4ffb0'; g.fillRect(x, y, 1, 1);

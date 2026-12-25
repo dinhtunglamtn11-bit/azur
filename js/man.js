@@ -4,6 +4,7 @@ import { XU, NHO, NGAY_DAU } from './cauhinh.js';
 import { rightAnswer } from './cham.js';
 import { esc } from './md.js';
 import { all, replaceAll } from './kho.js';
+import { docSao, docBoLuu, thaySan } from './santien.js';
 import { beep } from './am.js';
 import { get, set, SETTINGS } from './caidat.js';
 import { schedule, resolve } from './onlai.js';
@@ -12,6 +13,7 @@ import { PLAN_KEY } from './sanh.js';
 import { syncCard, bindSync, syncing, forgetSync } from './dongbo.js';
 import { balance, gemBalance, avBalance, transfer, refund, day } from './xu.js';
 import { thuongGem } from './gem.js';
+import { BO, xuBo, ngocCon } from './xubo.js';
 import { stats, backup, readBackup } from './thongke.js';
 
 const head = (title) => `<header class="top"><a class="key" href="#/" aria-label="Quay lại">${glyph('lui')}</a><h1 class="muc">${title}</h1><a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>`;
@@ -74,6 +76,13 @@ export async function vocabStore(ctx) {
   };
 }
 
+// mỗi bộ một dòng: tên, xu bộ, ngọc bộ
+export const theBo = (ledger, luot, H) => {
+  const xu = xuBo(ledger);
+  const ngoc = ngocCon(ledger, luot);
+  return `<ul class="bo-vi">${BO.map((b) => `<li style="--bo:${b.mau}"><a href="#/bobai/${b.id}"><span>${esc(b.ten)}</span><span>${H.icon(`xu-${b.id}`, 'Xu bộ')} <b>${xu[b.id]}</b></span><span>${H.icon(`ngoc-${b.id}`, 'Ngọc bộ')} <b>${ngoc[b.id]}</b></span></a></li>`).join('')}</ul>`;
+};
+
 export async function coinScreen(ctx) {
   await thuongGem().catch(() => 0);
   const ledger = await all('xu');
@@ -83,8 +92,9 @@ export async function coinScreen(ctx) {
   const html = `${head('Ngân Khố')}
     <section class="card score"><div class="ba-dong">${dong('coin', 'Coin', balance(ledger))}${dong('gem', 'Gem', gemBalance(ledger))}${dong('av', 'Xu AVION', have)}</div>
       <a class="big" href="#/the">✦ Bảo Các</a></section>
+    <section class="card"><h2>Xu và ngọc bộ bài</h2><p class="hint">Bấm vào một bộ để xem bộ bài Thiên Cơ.</p>${theBo(ledger, await all('luot'), await import('./bobai-hinh.js'))}</section>
     <section class="card"><h2>Chuyển xu sang AVION</h2>
-      <p><i class="av" aria-hidden="true"></i> <b>${have}</b> Xu AVION</p><p class="hint">Chỉ có khi bán thẻ đã ghép đủ.</p>
+      <p><i class="av" aria-hidden="true"></i> <b>${have}</b> Xu AVION</p><p class="hint">Có khi bán thẻ đã ghép đủ, bán bản thừa hoặc thắng trận đấu bài.</p>
       <input class="blank" type="number" inputmode="numeric" min="1" max="${have}" placeholder="Số xu muốn chuyển" aria-label="Số xu muốn chuyển" ${have ? '' : 'disabled'}>
       <button class="big" data-act="make" ${have ? '' : 'disabled'}>Tạo mã xu</button>
       <p class="hint">Tạo mã là trừ xu ngay.</p><p class="need" aria-live="polite"></p></section>
@@ -180,7 +190,7 @@ export function bindData(box, ctx) {
   bindSync(box);
   box.querySelector('[data-act="save"]').addEventListener('click', async () => {
     const caidat = Object.fromEntries(SETTINGS.map((x) => [x.id, get(x.id)]));
-    const data = backup(await all('luot'), await all('xu'), caidat, Date.now(), await all('so'));
+    const data = backup(await all('luot'), await all('xu'), caidat, Date.now(), await all('so'), { sao: docSao(), bodau: docBoLuu() });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: 'application/json' }));
     a.download = `ocaso-sao-luu-${day()}.json`;
@@ -199,6 +209,7 @@ export function bindData(box, ctx) {
       try {
         await replaceAll(data);
         await forgetSync();
+        thaySan(data);
         for (const key of Object.keys(localStorage)) if (key.startsWith(PLAN_KEY)) localStorage.removeItem(key);
         for (const [id, v] of Object.entries(data.caidat || {})) if (SETTINGS.some((x) => x.id === id)) set(id, v);
         ctx.redraw();

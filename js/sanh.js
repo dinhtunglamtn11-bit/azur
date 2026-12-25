@@ -1,5 +1,5 @@
 // Sảnh chờ: màn đầu tiên. Bảng giờ bay là các bài kiểm tra hôm nay.
-import { BAI, APP_NAME, TU_MOI_NGAY, NGAY_DAU } from './cauhinh.js';
+import { BAI, APP_NAME, NGAY_DAU, TU_TU } from './cauhinh.js';
 import { batNuoc, nutNuoc } from './nuoc.js';
 import { esc } from './md.js';
 import { all, put } from './kho.js';
@@ -51,8 +51,8 @@ async function wordDays(rows, words) {
   const studied = new Set(studyDays(rows, today, NGAY_DAU));
   const key = get('tieng') === 'Trung' ? '_tu' : `_tu:${get('tieng')}`;
   const old = (await all('so')).find((r) => r.key === key)?.days || [];
-  const days = old.filter((d) => d === today || studied.has(d));
-  if (!days.includes(today) && words.length > days.length * TU_MOI_NGAY) days.push(today);
+  const days = old.filter((d) => d >= TU_TU && (d === today || studied.has(d)));
+  if (today >= TU_TU && !days.includes(today) && wordsOfDay(words, days.length + 1).length) days.push(today);
   if (days.join() !== old.join()) await put('so', { key, days, at: Date.now() }).catch(() => {});
   return days;
 }
@@ -100,9 +100,9 @@ export async function loungeScreen(ctx) {
     <p class="need" aria-live="polite"></p></section>
   <a class="big bay" href="#/hoc" aria-label="Vào học" title="Vào học"><i class="ring" aria-hidden="true"></i><i class="quet" aria-hidden="true"></i>${plane()}<b class="chu">Vào học</b></a>
   <section class="card"><h2>Từ mới</h2>
-    ${today.length ? today.map((w) => `<div class="day-word"><p><b class="word">${esc(w.word)}</b> <span class="sound">${esc(w.pinyin)}</span><br>${esc(w.meaning)}</p>
+    ${today.length ? today.map((w) => `<div class="day-word"><p><b class="word">${esc(w.word)}</b> <span class="sound">${esc(w.pinyin)}</span><br>${w.pos ? `(${esc(w.pos)}) ` : ''}${esc(w.meaning)}${w.ghi ? `<small>${esc(w.ghi)}</small>` : ''}${w.vd ? `<small class="vi-du">${esc(w.vd)}</small>${w.dich ? `<small>${esc(w.dich)}</small>` : ''}` : ''}</p>
       <div class="chips"><button class="chip ico-btn" data-say="${esc(w.word)}" aria-label="Nghe" title="Nghe">${glyph('loa')}</button>${saveButton('kho', `tu-${w.word}`)}</div></div>`).join('')
-    : `<p class="hint">${words.length ? 'Đã hết từ.' : 'Chưa có từ.'}</p>`}</section>
+    : `<p class="hint">${!words.length ? 'Chưa có từ.' : day() < TU_TU ? `Từ mới bắt đầu từ ${+TU_TU.slice(6)}/${+TU_TU.slice(4, 6)}.` : 'Đã hết từ.'}</p>`}</section>
   <button class="big plain" data-on${on.items.length ? '' : ' disabled'}>${nhanOn}</button>
   <section class="card lich"><div class="lich-dau"><h2>Tháng ${m}/${y}</h2>${nutNuoc}</div><ol class="route">${['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'].map((w) => `<li class="thu" aria-hidden="true">${w}</li>`).join('')}${'<li class="trong" aria-hidden="true"></li>'.repeat(blanks)}${Array.from({ length: last }, (_, i) => i + 1).map((d) => {
     // ngày trước mốc không đánh dấu sao vì không có bài
@@ -116,7 +116,7 @@ export async function loungeScreen(ctx) {
     const say = `Ngày ${d}/${m}: ${p.n ? `${p.n} câu, đúng ${p.pct}%` : 'chưa học'}`;
     return `<li class="${cls}" ${d === now ? 'aria-current="date"' : ''}><span class="o" role="img" aria-label="${say}">${inside}</span></li>`;
   }).join('')}</ol></section>
-  <nav class="menu"><a class="chip" href="#/so">☆ Sổ</a><a class="chip" href="#/kho">▤ Kho từ</a><a class="chip" href="#/thongke">▦ Thống kê</a><a class="chip" href="#/the">✦ Bảo Các</a><a class="chip" href="#/xu"><span class="coin"></span> Ngân Khố</a></nav>`;
+  <nav class="menu"><a class="chip" href="#/so">☆ Sổ</a><a class="chip" href="#/kho">▤ Kho từ</a><a class="chip" href="#/thongke">▦ Thống kê</a><a class="chip" href="#/the">✦ Bảo Các</a><a class="chip" href="#/bobai">⚔ Thiên Cơ</a><a class="chip" href="#/xu"><span class="coin"></span> Ngân Khố</a></nav>`;
   return {
     html,
     bind(box) {

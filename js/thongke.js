@@ -34,7 +34,8 @@ export function stats(all, now = Date.now(), tu = '') {
   };
 }
 
-export const backup = (luot, xu, caidat, now = Date.now(), so = []) => ({ app: 'OCASO', ban: 1, luc: now, luot, xu, caidat, so });
+// san: { sao, bodau } của sàn đấu (santien.js); file cũ không có thì nạp lại cũng không đụng tới
+export const backup = (luot, xu, caidat, now = Date.now(), so = [], san = {}) => ({ app: 'OCASO', ban: 1, luc: now, luot, xu, caidat, so, ...san });
 
 // Đọc file sao lưu; sai dạng thì trả null, không nạp nửa vời.
 export function readBackup(text) {
@@ -43,8 +44,10 @@ export function readBackup(text) {
     const rows = (list, check) => Array.isArray(list) && list.every((r) => r && typeof r === 'object' && check(r));
     if (!['OCASO', 'AZUR'].includes(d.app) || d.ban !== 1) return null;
     if (!rows(d.luot, (r) => typeof r.qid === 'string' && Number.isFinite(r.at))) return null;
-    if (!rows(d.xu, (r) => Number.isInteger(r.xu) && ['thuong', 'chuyen', 'hoan', 'quay', 'ban', 'doi', 'thuongbo', 'gem'].includes(r.type))) return null;
+    if (!rows(d.xu, (r) => Number.isInteger(r.xu) && ['thuong', 'chuyen', 'hoan', 'quay', 'ban', 'doi', 'thuongbo', 'gem', 'qua', 'quaybo', 'banbo', 'thuebo', 'thuongdau'].includes(r.type) && (r.type !== 'quaybo' || Array.isArray(r.manhBo)))) return null;
     if (d.so && !rows(d.so, (r) => typeof r.key === 'string')) return null;
+    if (d.sao && !(typeof d.sao === 'object' && Object.values(d.sao).every(Number.isInteger))) return null;
+    if (d.bodau && !rows(d.bodau, (r) => [0, 1, 2].includes(r.i) && typeof r.d?.tuong === 'string' && typeof r.d.la === 'object' && typeof r.d.xx === 'object' && Number.isFinite(r.at))) return null;
     return d;
   } catch { return null; }
 }

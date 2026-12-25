@@ -1,0 +1,21 @@
+// Biểu tượng nút và dấu trên bàn đấu (16x16 pixel). Mỗi chữ cái trong lưới là một màu ở bảng MAU.
+const MAU = { k: '#14101c', w: '#ffffff', s: '#c8d0e0', g: '#8890a8', v: '#ffd978', o: '#c88820', r: '#e03848', d: '#8c1c30', b: '#3c80e0', x: '#1c3c80', l: '#60d080', e: '#1c7848', p: '#c090f0', n: '#8a5a30' };
+export const HINH_NUT = {
+  'tancong': ['..............kk', '.............kwk', '............kwsk', '...........kwsk.', '..........kwsk..', '.........kwsk...', '..kk....kwsk....', '..kvk..kwsk.....', '...kvkkwsk......', '....kvwsk.......', '....kkvk........', '...knkkvk.......', '..knk..kvk......', '.kvk....kk......', 'kvvk............', 'kkk.............'],
+  'thien': ['................', '.......kk.......', '......kpwk......', '......kppk......', '...kk.kppk.kk...', '..kpwkkppkkwpk..', '..kppkkppkkppk..', 'kk.kppkppkppk.kk', 'kwkkkppppppkkkwk', 'kppppkppppkppppk', '.kpppppkkpppppk.', '..kkppppppppkk..', '....kkkkkkkk....', '..keeeeeeeeeek..', '...kkkkkkkkkk...', '................'],
+  'hetluot': ['..kkkkkkkkkkkk..', '..knnnnnnnnnnk..', '..kkkkkkkkkkkk..', '...kwwwwwwwwk...', '...kwvvvvvvwk...', '....kvvvvvvk....', '.....kvvvvk.....', '......kvvk......', '......kvok......', '.....kwwvwk.....', '....kwwwvwwk....', '...kwwwvvwwwk...', '...kwvvvvvvwk...', '..kkkkkkkkkkkk..', '..knnnnnnnnnnk..', '..kkkkkkkkkkkk..'],
+  'nhatky': ['................', '...kkkkkkkkkkk..', '..kvvvvvvvvvvvk.', '..kvkwwwwwwwkvk.', '...kkwggggggwkk.', '....kwwwwwwwwk..', '....kwgggggwwk..', '....kwwwwwwwwk..', '....kwggggggwk..', '....kwwwwwwwwk..', '....kwggggwwwk..', '..kkkwwwwwwwwk..', '.kvkwwwwwwwwkk..', '.kvvvvvvvvvvk...', '..kkkkkkkkkk....', '................'],
+  'caidat': ['................', '......kkkk......', '......kssk......', '..kk.kksskk.kk..', '.kssksssssskssk.', '.kssssssssssssk.', '..ksssgkkgsssk..', 'kkkssgk..kgsskkk', 'kssssk....kssssk', 'kssssgk..kgssssk', 'kkkssgkkkkgsskkk', '..kssssggssssk..', '.kssssssssssssk.', '.kssksssssskssk.', '..kk.kksskk.kk..', '......kkkk......'],
+  'luat': ['................', '.kkkkkk..kkkkkk.', 'kbbbbbbkkbbbbbbk', 'kbwwwwwbbwwwwwbk', 'kbwgggwbbwwvvwbk', 'kbwwwwwbbwvwwvbk', 'kbwgggwbbwwwvwbk', 'kbwwwwwbbwwvwwbk', 'kbwgggwbbwwwwwbk', 'kbwwwwwbbwwvwwbk', 'kbwgggwbbwwwwwbk', 'kbwwwwwbbwwwwwbk', 'kbbbbbbxxbbbbbbk', '.kkkkkkxxkkkkkk.', '.......kk.......', '................'],
+  'chinh-co': ['................', '.....kkkkkk.....', '...kkvvvvvvkk...', '..kvvwwvvvvvvk..', '..kvwvvvvvvvvk..', '.kvwvvvrrvvvvok.', '.kvvvvrrrrvvvok.', '.kvvvrrrrrrvvok.', '.kvvvrrrrrrvvok.', '.kvvvvrrrrvvvok.', '.kvvvvvrrvvvvok.', '..kvvvvvvvvvok..', '..kovvvvvvvook..', '...kkooooookk...', '.....kkkkkk.....', '................'],
+  'phu-co': ['................', '.....kkkkkk.....', '...kkssssssskk..', '..ksswwsssssssk.', '..kswssssssssk..', '.kswssssssssssgk', '.kssssbbbbssssgk', '.ksssbbbbbbsssgk', '.ksssbbbbbbsssgk', '.kssssbbbbssssgk', '.kssssssssssssgk', '..kssssssssssgk.', '..kgsssssssggk..', '...kkggggggkk...', '.....kkkkkk.....', '................'],
+  'het': ['................', '.....kkkkkk.....', '...kkggggggkk...', '..kggkkkkkkggk..', '..kgkkkkkkkkgk..', '.kgkkkkkkkkkkgk.', '.kgkkkkkkkkkkgk.', '.kgkkkkkkkkkkgk.', '.kgkkkkkkkkkkgk.', '.kgkkkkkkkkkkgk.', '.kgkkkkkkkkkkgk.', '..kgkkkkkkkkgk..', '..kggkkkkkkggk..', '...kkggggggkk...', '.....kkkkkk.....', '................'],
+  'gan': ['................', '.........kkkk...', '........kvvvvk..', '.......kvkkkkvk.', '......kvk....kvk', '......kvk....kvk', '...kkkkvk...kvk.', '..kvvvvkkkkkvk..', '.kvkkkkvkvvvk...', 'kvk...kvkkkk....', 'kvk....kvk......', 'kvk....kvk......', '.kvkkkkvk.......', '..kvvvvk........', '...kkkk.........', '................'],
+  'do': ['................', '.kkkkkkkkkkkkkk.', '.kwwwwwwvvvvvvk.', '.kwbbbbbxxxxxvk.', '.kwbbbbbxxxxxvk.', '.kwbbbbbxxxxxvk.', '.kvvvvvvvvvvvvk.', '.kvxxxxxbbbbbvk.', '.kvxxxxxbbbbbvk.', '..kvxxxxbbbbvk..', '..kvxxxxbbbbvk..', '...kvxxxbbbvk...', '....kvxxbbvk....', '.....kvvvvk.....', '......kkkk......', '................'],
+};
+export function veNut(ma) {
+  const l = HINH_NUT[ma]; if (!l) return null;
+  const cv = document.createElement('canvas'); cv.width = 16; cv.height = 16; const g = cv.getContext('2d');
+  l.forEach((d, y) => { for (let x = 0; x < d.length && x < 16; x++) if (MAU[d[x]]) { g.fillStyle = MAU[d[x]]; g.fillRect(x, y, 1, 1); } });
+  return cv;
+}

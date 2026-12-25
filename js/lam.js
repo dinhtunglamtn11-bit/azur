@@ -9,6 +9,7 @@ import { speak, hush, noVoice, chiChu } from './doc.js';
 import { play as docThoai, stopLR } from './lr.js';
 import { burst, banner } from './fx.js';
 import { writeIn, openPad, closePad, answerPad, writable } from './viet.js';
+import { chenLai, LAI } from './ontap.js';
 import { saveButton } from './so.js';
 
 let state = null;
@@ -110,7 +111,10 @@ function question() {
   const tableOnly = q.kind === 'match' && item.passage.split('\n').every((l) => !l.trim() || l.trim().startsWith('|'));
   const context = item.passage && !tableOnly && !q.listen
     ? `<article class="card md passage">${markdown(item.passage)}</article>` : '';
-  if (q.kind === 'viet') body = '<div class="slot"></div>';
+  const lai = state.qs[state.at].lai; // lượt viết lại chữ đã sai hay quên
+  if (q.kind === 'viet') {
+    body = `${lai ? `<p class="hint viet-lai">${lai.hong ? 'Lượt đó chưa tính · ' : ''}Viết lại lần ${lai.lan}/${lai.tong}</p>` : ''}${lai?.mau ? `<p class="word" lang="zh">${esc(q.word)}</p>` : ''}<div class="slot"></div>`;
+  }
   state.box.innerHTML = `${bar()}
     <p class="hint">${state.combo > 1 ? `<span class="combo">Liên tiếp ×${state.combo}</span> ` : ''}${[section.kind, section.num].filter(Boolean).join(' ')}. ${esc(section.title)}</p>
     <div class="quiz ${context ? 'two' : ''}">${context}
@@ -124,7 +128,7 @@ function question() {
       ${q.listen ? listenBox() : ''}
       <div class="answers">${body}</div>
       <div class="foot"><div class="feedback" aria-live="polite"></div>
-      <button class="big" id="main">${q.kind === 'mau' ? 'Xem đáp án mẫu' : q.kind === 'viet' ? 'Bỏ qua chữ này' : 'Trả lời'}</button></div>
+      <button class="big" id="main">${q.kind === 'mau' ? 'Xem đáp án mẫu' : q.kind === 'viet' ? 'Quên' : 'Trả lời'}</button></div>
     </section></div>`;
 
   const $ = (s) => [...state.box.querySelectorAll(s)];
@@ -151,10 +155,10 @@ function question() {
   if (q.kind === 'fill') handwriting(q);
   if (q.kind === 'match') playBoard(q);
   if (q.kind === 'viet') {
-    const at = state.done.length;
     const luot = state;
+    const slot = state.box.querySelector('.slot');
     // đã bỏ qua hoặc đã rời màn thì nét viết muộn không tính nữa
-    writeIn(state.box.querySelector('.slot'), writable(q.word), (ok) => { if (state === luot && !state.answered && state.done.length === at) xongViet(ok); });
+    writeIn(slot, writable(q.word), (muc) => { if (state === luot && !state.answered && slot.isConnected) xongViet(muc); }, { mau: lai?.mau });
   }
   if (q.listen) {
     if (daNghe(q)) khoaNghe(state.box.querySelector('.listen'));
@@ -263,17 +267,24 @@ function readGiven(q) {
 }
 
 // chữ viết được chấm theo nét, không có nút trả lời
-function xongViet(ok) {
+function xongViet(muc) {
   const entry = state.qs[state.at];
-  const { item, section, q } = entry;
-  state.done.push({ ...entry, given: [], ok });
-  record({ qid: item.id, deck: entry.deck || state.deck, sec: section.key, kind: 'viet', given: '', ok, he: state.he });
-  state.combo = ok ? state.combo + 1 : 0;
-  if (state.retry && !ok) state.qs.push(entry);
-  if (!state.instant) { next(); return; }
+  const { item, section, q, lai } = entry;
+  const ok = muc === 'dung';
+  if (!lai) {
+    state.done.push({ ...entry, given: [], ok });
+    record({ qid: item.id, deck: entry.deck || state.deck, sec: section.key, kind: 'viet', given: '', ok, he: state.he });
+    state.combo = ok ? state.combo + 1 : 0;
+    // viết lại ngay trong đợt này; lượt viết lại không ghi điểm, không coin
+    if (!ok) state.qs = [...state.qs.slice(0, state.at + 1), ...chenLai(state.qs.slice(state.at + 1), (lan, tong, mau) => ({ ...entry, lai: { lan, tong, mau } }), muc)];
+  } else if (!ok) {
+    state.qs.splice(state.at + 1, 0, { ...entry, lai: { ...lai, mau: lai.mau || muc === 'quen', hong: true } });
+  }
+  // lượt viết lại thì đi tiếp luôn, khỏi bấm
+  if (!state.instant || lai) { next(); return; }
   state.answered = true;
   state.box.querySelector('.slot').innerHTML = `<p class="word" lang="zh">${esc(q.word)}</p>`;
-  state.box.querySelector('.feedback').innerHTML = `<div class="verdict ${ok ? 'right' : 'wrong'}">${ok ? '★ Chính xác!' : '✖ Chưa đúng'}</div>`;
+  state.box.querySelector('.feedback').innerHTML = `<div class="verdict ${ok ? 'right' : 'wrong'}">${ok ? '★ Chính xác!' : `✖ ${muc === 'quen' ? 'Quên' : 'Sai'}: viết lại ${LAI[muc]} lần`}</div>`;
   beep(ok ? [523, 659, 784, 1047] : [196, 147]);
   const button = state.box.querySelector('#main');
   button.textContent = state.at + 1 < state.qs.length ? 'Câu tiếp' : 'Xem kết quả';
@@ -284,7 +295,7 @@ function submit() {
   const entry = state.qs[state.at];
   const { item, section, q } = entry;
   if (state.answered) { state.answered = false; next(); return; }
-  if (q.kind === 'viet') { xongViet(false); return; }
+  if (q.kind === 'viet') { xongViet('quen'); return; }
   const given = readGiven(q);
   const feedback = state.box.querySelector('.feedback');
   if (given === null) { feedback.innerHTML = '<p class="need">Bạn chưa trả lời.</p>'; return; }
@@ -377,7 +388,8 @@ function result() {
 // Bàn phím trên máy tính: 1–8 chọn đáp án, Enter để trả lời / sang câu.
 addEventListener('keydown', (e) => {
   if (!state || !state.box.querySelector('#main') || e.ctrlKey || e.altKey || e.metaKey || e.isComposing || e.repeat) return;
-  if (e.key === 'Enter' && !['BUTTON', 'A', 'TEXTAREA'].includes(e.target.tagName)) {
+  // đang viết chữ thì phím Enter không được tính là bấm 'Quên'
+  if (e.key === 'Enter' && !(state.qs[state.at]?.q.kind === 'viet' && !state.answered) && !['BUTTON', 'A', 'TEXTAREA'].includes(e.target.tagName)) {
     e.preventDefault();
     const main = state.box.querySelector('#main');
     if (!main.hidden) main.click();

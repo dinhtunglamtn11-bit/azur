@@ -51,7 +51,7 @@
 | 25 | 戴 | dài | động từ | Đeo, đội |
 | 26 | 袋子 | dàizi | danh từ | Túi |
 | 27 | 刀 | dāo | danh từ | Dao |
-| 28 | 倒 | dào | động từ/phó từ | Đổ, ngã; ngược lại |
+| 28 | 倒 | dǎo / dào | động từ/phó từ | Đổ, ngã (dǎo); rót, ngược lại (dào) |
 | 29 | 道 | dào | danh từ/lượng từ | Đường, cách; (cho vật dài) |
 | 30 | 低 | dī | tính từ/động từ | Thấp; hạ thấp |
 | 31 | 低价 | dījià | danh từ | Giá thấp |

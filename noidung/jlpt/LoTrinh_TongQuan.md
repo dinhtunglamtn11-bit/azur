@@ -6,13 +6,17 @@
 - Tốc độ chuẩn: 2 bài mỗi tuần; thêm 2 buổi cho mỗi bài ôn tích lũy và 3 buổi cho bài kiểm tra cuối giai đoạn
 - Mục tiêu chứng chỉ: JLPT (Japanese-Language Proficiency Test – Kỳ thi năng lực tiếng Nhật)
 - Mốc đích của khóa: JLPT N4 (khoảng 1.500 từ và khoảng 300 kanji; xấp xỉ CEFR A2), tương đương HSK 3 (tiếng Trung) theo bản HSK 3.0 và nhiều bảng so sánh; một số bảng cũ của Hanban xếp HSK 3 ở B1, nên khóa này lấy A2 đầy đủ làm đích và chỉ mở rộng lên B1 khi có yêu cầu riêng
+- Mốc mở rộng (giả định, có thể đổi): giai đoạn 3 đạt JLPT N3 (B1); giai đoạn 4 đạt phần đầu JLPT N2 (B1+ đến B2 mức đầu)
+- Lưu ý về vốn từ: bảng từ của giai đoạn 3 và 4 cộng lại chưa đủ vốn từ thường được khuyên cho mức B1–B2; cần đọc và nghe thêm ngoài bài
 - Ghi chú: Chưa có tài liệu nền tảng riêng; bài đầu tiên của giai đoạn 0 xây từ đầu.
 
 ## 2. Tổng quan thời lượng
 - Giai đoạn 0 – Chữ viết và phát âm (kana): 8 bài, khoảng 31 buổi, khoảng 6 tuần
 - Giai đoạn 1 – JLPT N5: 35 bài, khoảng 124 buổi, khoảng 21 tuần
 - Giai đoạn 2 – JLPT N4: 35 bài, khoảng 124 buổi, khoảng 21 tuần
-- Tổng cộng: khoảng 48 tuần (khoảng 11.0 tháng) nếu giữ đúng nhịp
+- Giai đoạn 3 – JLPT N3 (B1): 35 bài, khoảng 124 buổi, khoảng 21 tuần
+- Giai đoạn 4 – Phần đầu JLPT N2 (B1+ đến B2 mức đầu): 35 bài, khoảng 124 buổi, khoảng 21 tuần
+- Tổng cộng đến hết giai đoạn 4: khoảng 90 tuần (khoảng 20.8 tháng) nếu giữ đúng nhịp
 
 ## 3. Mục tiêu đo được và tiêu chí qua cửa theo giai đoạn
 - Giai đoạn 0 – Chữ viết và phát âm (kana)
@@ -31,6 +35,18 @@
   + Dùng thể thông thường, thể khả năng, điều kiện, bị động, sai khiến, kính ngữ cơ bản
   + Đọc hiểu đoạn văn ngắn 5–8 câu
   + Làm đúng từ 85% bài kiểm tra cuối giai đoạn (đạt mức JLPT N4)
+- Giai đoạn 3 – JLPT N3 (B1)
+  + Dùng đúng khoảng 65 mẫu ngữ pháp N3
+  + Học thêm khoảng 560 từ trong bảng từ (16 từ mỗi bài) và khoảng 370 kanji có âm On, âm Kun, số nét, từ ghép (tổng khoảng 650–670 kanji)
+  + Đọc hiểu đoạn 150–300 chữ, email công việc, thông báo
+  + Phân biệt văn nói rút gọn và văn viết である
+  + Làm đúng từ 85% bài kiểm tra cuối giai đoạn
+- Giai đoạn 4 – Phần đầu JLPT N2 (B1+ đến B2 mức đầu)
+  + Dùng đúng khoảng 60 mẫu ngữ pháp thuộc phần đầu N2
+  + Học thêm khoảng 560 từ và khoảng 180 kanji N2, gồm chủ đề xã hội, kinh tế, môi trường, logistics
+  + Đọc bài báo ngắn, nghe hội thoại công việc dài
+  + Viết bài nghị luận 400–600 chữ
+  + Làm đúng từ 85% bài kiểm tra cuối giai đoạn
 
 ## 4. Lịch tuần mẫu (45 phút mỗi ngày)
 - Thứ 2: bài mới, buổi 1 (lý thuyết 20 phút, thẻ ghi nhớ 25 phút)

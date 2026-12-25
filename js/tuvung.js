@@ -61,7 +61,8 @@ function type(w, ng, vocab) {
   const bySound = ng === 'Trung' && Boolean(w.pinyin);
   // chỉ nhìn nghĩa mà gõ từ thì từ cùng nghĩa nào cũng đúng
   const same = bySound ? [w] : vocab.filter((e) => e.meaning === w.meaning);
-  const forms = same.flatMap((e) => (bySound ? e.pinyin : e.word).split(/\s*[/;,]\s*/)).filter(Boolean);
+  // gõ cả cụm hay một trong các cách viết đều được ('premier entré, premier sorti')
+  const forms = same.flatMap((e) => { const s = bySound ? e.pinyin : e.word; return [s, ...s.split(/\s*[/;,]\s*/)]; }).filter(Boolean);
   if (ng === 'Nhật') forms.push(...same.map((e) => e.pinyin).filter(Boolean));
   const accept = [...new Set(forms.flatMap((f) => [f, f.replace(/\s+/g, '')]))];
   return {

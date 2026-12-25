@@ -1,4 +1,5 @@
-// IELTS Listening và Reading: 10 đợt, mỗi đợt mỗi kỹ năng 10 bài (ngắn, vừa, dài).
+// IELTS Listening và Reading, mỗi bài ngắn, vừa hoặc dài. Đợt 1-10 mỗi kỹ năng 10 bài;
+// đợt 11-20 là chủ đề 21-30, mỗi kỹ năng 3 bài.
 // Làm xong mới hiện đáp án. Bài nghe do giọng máy đọc, mỗi lượt làm chỉ nghe một lần.
 import { road } from './duong.js';
 import { esc, inline, markdown } from './md.js';
@@ -10,7 +11,8 @@ import { saveButton } from './so.js';
 import { beep } from './am.js';
 import { noVoice } from './doc.js';
 
-export const DOT = 10;
+export const DOT = 20;
+export const soBai = (dot) => (dot <= 10 ? 10 : 3);
 export const KY = { Listening: { chu: 'L', nguon: 'Scripts' }, Reading: { chu: 'R', nguon: 'Passages' } };
 const CO = { S: 'Ngắn', M: 'Vừa', L: 'Dài' };
 const two = (n) => String(n).padStart(2, '0');
@@ -176,9 +178,11 @@ export function dotHtml(ky, best, notes) {
   const c = KY[ky].chu;
   return `${top(ky, '#/hoc/tienganh')}
   <details class="card md"><summary>Lưu ý khi làm bài</summary>${markdown(notes.replace(/^# .*$/m, ''))}</details>
+  <section class="card tree" data-lr><div class="tree-khung"><canvas width="320" height="320" role="img" aria-label="Hình tiến độ"></canvas><p class="stage">…</p></div></section>
   ${road(Array.from({ length: DOT }, (_, i) => {
     const done = [...best.keys()].filter((k) => k.startsWith(`${c}${two(i + 1)}-`)).length;
-    return { href: `#/lr/${ky}/${i + 1}`, glyph: done >= 10 ? '✔' : i + 1, name: `Đợt ${i + 1}`, note: `Đã làm ${done}/10 bài`, cls: done >= 10 ? 'done' : '' };
+    const can = soBai(i + 1);
+    return { href: `#/lr/${ky}/${i + 1}`, glyph: done >= can ? '✔' : i + 1, name: `Đợt ${i + 1}`, note: `Đã làm ${done}/${can} bài`, cls: done >= can ? 'done' : '' };
   }))}`;
 }
 

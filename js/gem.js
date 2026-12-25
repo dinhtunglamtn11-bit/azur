@@ -1,8 +1,8 @@
 // Gem: tính từ các lượt trả lời đã lưu, mốc nào đạt mà chưa ghi sổ thì ghi. Gọi lại bao nhiêu lần cũng không cộng trùng.
-import { GEM, NGAY_DAU } from './cauhinh.js';
+import { GEM, NGAY_DAU , DE_KHOA, laDeKhoa, heSoDe } from './cauhinh.js';
 import { all, add } from './kho.js';
 import { day, inTurn } from './xu.js';
-import { SO_DE, resultDeck } from './cuoikhoa.js';
+import { SO_DE, resultDeck, capOf, laHsk, laThem } from './cuoikhoa.js';
 
 // Mỗi ngày có học đã làm được gì: số câu đúng, chuỗi đúng liên tiếp dài nhất, câu sai hôm trước nay làm lại đúng, học những môn nào
 export function theoNgay(rows) {
@@ -67,11 +67,14 @@ export function gemDat(rows, tu = NGAY_DAU) {
     }
     if (lien % 7 === 0) out.push({ ly: `chuoi:${d}`, gem: GEM.chuoi });
   }
+  for (const r of rows) if (laDeKhoa(r)) out.push({ ly: `de-lan:${r.deck}:${r.at}`, gem: DE_KHOA.gem * heSoDe(r) });
   for (const deck of chang) out.push({ ly: `chang:${deck}`, gem: GEM.chang });
-  for (const [cap, so] of Object.entries(SO_DE)) {
-    const ngayDo = Array.from({ length: so }, (_, i) => de.get(resultDeck(+cap, i + 1)));
+  for (const [ma, so] of Object.entries(SO_DE)) {
+    const cap = capOf(ma);
+    if (laThem(cap)) continue; // bài luyện thêm không có thưởng hoàn thành
+    const ngayDo = Array.from({ length: so }, (_, i) => de.get(resultDeck(cap, i + 1)));
     // đỗ hết đề, và đề cuối cùng đỗ từ ngày bắt đầu trở đi
-    if (ngayDo.every(Boolean) && ngayDo.sort()[so - 1] >= tu) out.push({ ly: `hsk:${cap}`, gem: GEM.cap });
+    if (ngayDo.every(Boolean) && ngayDo.sort()[so - 1] >= tu) out.push({ ly: `${laHsk(cap) ? 'hsk' : 'de'}:${cap}`, gem: GEM.cap });
   }
   return out;
 }

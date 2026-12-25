@@ -1,21 +1,28 @@
 // Gộp việc học của hai máy. Mỗi dòng dữ liệu là một "việc đã xảy ra" có mã riêng;
 // đồng bộ chỉ là gộp hai tập mã: không máy nào ghi đè máy nào.
 import { day } from './xu.js';
+import { QUA_MOI, HAN_TANG_BU, XU } from './cauhinh.js';
 
 export function keyOf(type, row) {
   if (type === 'luot') return `l:${row.at}:${row.qid}:${row.kind}`;
   if (type === 'so') return `s:${row.key}:${row.at}`;
   if (type === 'xoa') return `x:${row.key}:${row.at}`;
   if (type === 'xem') return `v:${row}`;
-  if (row.type === 'thuong') return `t:${day(row.at)}:${row.qid}:${row.xu}`;
+  if (type === 'sao') return `st:${row.k}:${row.m}`; // sao chiến dịch: gộp bằng cách cộng các sao
+  if (type === 'bodau') return `bd:${row.i}:${row.at}:${JSON.stringify(row.d)}`; // bộ tự xây: bản sửa sau cùng thắng
+  if (row.type === 'thuong') return `t:${lanThuong(row)}:${row.qid}:${row.xu}`;
   if (row.type === 'chuyen') return `c:${row.code}:${row.refunded ? 1 : 0}`;
   if (row.type === 'thuongbo') return `b:${row.chau}:${row.lan}`; // mỗi mốc chỉ thưởng một lần dù nhận trên hai máy
   if (row.type === 'gem') return `g:${row.ly}`;
+  if (row.type === 'qua') return `q:${row.ly}`;
+  if (row.type === 'thuongdau') return `d:${row.ly}`; // thưởng đấu bài: mỗi mã một lần
   return `${row.type === 'hoan' ? 'h' : row.type}:${row.at}`;
 }
 
-// local: { luot, xu, so, xoa: { mã: lúc bỏ lưu }, xem: [ô đã mở] } -> Map mã -> [loại, dòng]
-export function facts({ luot, xu, so, xoa, xem }) {
+const lanThuong = (r) => (r.at >= XU.moc ? r.at : day(r.at));
+
+// local: { luot, xu, so, xoa: { mã: lúc bỏ lưu }, xem: [ô đã mở], sao: {màn: bit}, bodau: [{ i, d, at }] } -> Map mã -> [loại, dòng]
+export function facts({ luot, xu, so, xoa, xem, sao = {}, bodau = [] }) {
   const out = new Map();
   const add = (type, row) => out.set(keyOf(type, row), [type, row]);
   for (const r of luot) add('luot', r);
@@ -23,15 +30,20 @@ export function facts({ luot, xu, so, xoa, xem }) {
   for (const r of so) add('so', r);
   for (const [key, at] of Object.entries(xoa)) add('xoa', { key, at });
   for (const id of xem) add('xem', id);
+  for (const [k, m] of Object.entries(sao)) add('sao', { k, m });
+  for (const r of bodau) add('bodau', r);
   return out;
 }
 
-// Một câu chỉ được thưởng một lần mỗi ngày, kể cả khi làm trên hai máy.
-const coinKey = (r) => (r.type === 'thuong' ? `t:${day(r.at)}:${r.qid}` : r.type === 'chuyen' ? `c:${r.code}` : r.type === 'thuongbo' ? `b:${r.chau}:${r.lan}` : r.type === 'gem' ? `g:${r.ly}` : `${r.type === 'hoan' ? 'h' : r.type}:${r.at}`);
+// Mỗi lần trả lời đúng là một dòng thưởng riêng, nhận ra theo giờ ghi. Dòng cũ (trước XU.moc) mỗi câu một lần một ngày.
+const coinKey = (r) => (r.type === 'thuong' ? `t:${lanThuong(r)}:${r.qid}` : r.type === 'chuyen' ? `c:${r.code}` : r.type === 'thuongbo' ? `b:${r.chau}:${r.lan}` : r.type === 'gem' ? `g:${r.ly}` : r.type === 'qua' ? `q:${r.ly}` : r.type === 'thuongdau' ? `d:${r.ly}` : `${r.type === 'hoan' ? 'h' : r.type}:${r.at}`);
 
 // Máy này phải ghi thêm gì khi nhận các dòng từ máy khác.
 export function plan(local, incoming) {
-  const out = { luot: [], xuThem: [], xuSua: [], so: new Map(), soBo: new Set(), xoa: { ...local.xoa }, xem: [] };
+  const out = { luot: [], xuThem: [], xuSua: [], so: new Map(), soBo: new Set(), xoa: { ...local.xoa }, xem: [], sao: {}, bodau: new Map() };
+  const sao = { ...local.sao };
+  const bodau = new Map((local.bodau ?? []).map((r) => [r.i, r]));
+  const moiHon = (a, b) => !b || a.at > b.at || (a.at === b.at && JSON.stringify(a.d) > JSON.stringify(b.d));
   const luot = new Set(local.luot.map((r) => keyOf('luot', r)));
   const coins = new Map(local.xu.map((r) => [coinKey(r), r]));
   const saved = new Map(local.so.map((r) => [r.key, r]));
@@ -55,8 +67,22 @@ export function plan(local, incoming) {
       if (row.at > (out.xoa[row.key] || 0)) out.xoa[row.key] = row.at;
       if (saved.has(row.key) && saved.get(row.key).at <= row.at) { saved.delete(row.key); out.so.delete(row.key); out.soBo.add(row.key); }
     } else if (type === 'xem' && !seen.has(row)) { seen.add(row); out.xem.push(row); }
+    else if (type === 'sao') {
+      const m = (sao[row.k] || 0) | row.m;
+      if (m !== (sao[row.k] || 0)) { sao[row.k] = m; out.sao[row.k] = m; }
+    } else if (type === 'bodau' && moiHon(row, bodau.get(row.i))) { bodau.set(row.i, row); out.bodau.set(row.i, row); }
   }
   return out;
+}
+
+// Quà người mới: chỉ khi tài khoản chưa từng có gì trên mạng và máy này chưa nhận.
+export const quaMoi = (chuaCoGi, so, at = Date.now()) => (chuaCoGi && !so.some((r) => r.type === 'qua') ? { type: 'qua', ...QUA_MOI, ly: 'chaomung', at } : null);
+
+// Tặng bù cho tài khoản đã học từ trước: phần còn thiếu so với quà người mới, mỗi tài khoản một lần.
+export function quaBu(luot, so, at = Date.now()) {
+  if (!luot.some((r) => r.at < HAN_TANG_BU) || so.some((r) => r.type === 'qua' && r.ly === 'chaomung-bu')) return null;
+  const thieu = Object.fromEntries(Object.entries(QUA_MOI).map(([k, v]) => [k, Math.max(0, v - so.reduce((n, r) => n + (r.type === 'qua' ? r[k] || 0 : 0), 0))]));
+  return Object.values(thieu).some(Boolean) ? { type: 'qua', ...thieu, ly: 'chaomung-bu', at } : null;
 }
 
 // Cắt thành gói vừa một bản ghi trên mạng (giới hạn 1 MB).

@@ -4,6 +4,23 @@ import { keyOf } from './lich.js';
 
 export const ON = { cau: 50, viet: 10, xu: 2 }; // tối đa mỗi bài, trong đó tối đa 10 câu viết; coin nhân đôi
 
+// Tự chấm chữ viết tay: sai thì viết lại 5 lần, quên thì 15 lần, ngay trong đợt đó.
+export const LAI = { sai: 5, quen: 15 };
+const CHANG = 5;
+// Kết quả cả từ nhiều chữ: quên nặng hơn sai.
+export const mucTu = (ds) => (ds.includes('quen') ? 'quen' : ds.includes('sai') ? 'sai' : 'dung');
+// Xếp các lượt viết lại lên đầu phần còn lại: liền nhau từng chặng 5 lần, giữa hai chặng chen một câu khác.
+// lam(lần, tổng, có chữ mờ): dựng một lượt viết lại.
+export function chenLai(conLai, lam, muc) {
+  const rest = [...conLai];
+  const ra = [];
+  for (let i = 0; i < LAI[muc]; i += 1) {
+    if (i && i % CHANG === 0 && rest.length) ra.push(rest.shift());
+    ra.push(lam(i + 1, LAI[muc], i % CHANG === 0));
+  }
+  return [...ra, ...rest];
+}
+
 const shuffle = (a, rand) => a.map((x) => [rand(), x]).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
 // chỉ tính câu làm thật: không lấy bài kiểm tra chặng, đề thi thử, điểm tổng của Listening/Reading
 const hoc = (r) => !['kiemtra', 'thi'].includes(r.kind) && r.sec !== 'lr-diem';

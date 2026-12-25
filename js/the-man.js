@@ -12,6 +12,21 @@ import { still } from './mothu.js';
 import { veThe } from './the-ve.js';
 import { moThu } from './mothu.js';
 
+// chạy 've' một lần khi phần tử tới gần khung nhìn
+const CHO_VE = new WeakMap();
+const mat = globalThis.IntersectionObserver && new IntersectionObserver((ds) => {
+  for (const d of ds) {
+    if (!d.isIntersecting) continue;
+    mat.unobserve(d.target);
+    CHO_VE.get(d.target)?.();
+  }
+}, { rootMargin: '200px' });
+function khiThay(el, ve) {
+  if (!mat) { ve(); return; }
+  CHO_VE.set(el, ve);
+  mat.observe(el);
+}
+
 const LUOI = { 4: [2, 2], 6: [2, 3], 8: [2, 4], 10: [2, 5], 12: [3, 4] };
 const nho = {
   doc: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
@@ -173,9 +188,11 @@ export async function theScreen(ctx) {
   return {
     html,
     bind(box) {
+      mat?.disconnect(); // bỏ theo dõi các ô của lần vẽ trước
       const o6 = box.querySelector('.kyquan.co');
-      if (o6) { live(o6.querySelector('canvas'), veKyQuan(kyQuan.id)); o6.addEventListener('click', () => moKyQuan(kyQuan)); }
-      box.querySelectorAll('canvas[data-the]').forEach((c) => veO(c, theTheo(c.dataset.the), Math.max(0, tui[c.dataset.the] || 0)));
+      // tranh chỉ vẽ khi ô sắp hiện lên màn hình, để mở Bảo Các không phải chờ vẽ cả mấy chục thẻ
+      if (o6) { const c = o6.querySelector('canvas'); khiThay(c, () => live(c, veKyQuan(kyQuan.id))); o6.addEventListener('click', () => moKyQuan(kyQuan)); }
+      box.querySelectorAll('canvas[data-the]').forEach((c) => khiThay(c, () => veO(c, theTheo(c.dataset.the), Math.max(0, tui[c.dataset.the] || 0))));
       box.querySelectorAll('[data-chau]').forEach((b) => b.addEventListener('click', () => { nho.ghi('azur.chau', b.dataset.chau); ctx.redraw(); }));
       box.querySelectorAll('[data-xem]').forEach((b) => b.addEventListener('click', () => moXem(b.dataset.xem, ctx)));
       box.querySelector('[data-act="bo"]')?.addEventListener('click', async (e) => {
