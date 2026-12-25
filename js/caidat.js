@@ -89,5 +89,5 @@ export function apply() {
   document.documentElement.dataset.theme = d2 ? 'd2' : look;
   document.documentElement.dataset.tone = d2 ? look : '';
   const bg = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
-  document.querySelector('meta[name="theme-color"]').content = bg || '#bfe3ff';
+  document.querySelector('meta[name="theme-color"]').content = bg || '#33355e';
 }
