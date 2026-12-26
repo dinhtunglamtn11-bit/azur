@@ -8,7 +8,9 @@ import { docSao, docBoLuu, thaySan } from './santien.js';
 import { beep } from './am.js';
 import { get, set, SETTINGS } from './caidat.js';
 import { schedule, resolve } from './onlai.js';
+import { keyOf } from './lich.js';
 import { loadSaved, saveButton } from './so.js';
+import { cauViet } from './ontap.js';
 import { PLAN_KEY } from './sanh.js';
 import { syncCard, bindSync, syncing, forgetSync } from './dongbo.js';
 import { balance, gemBalance, avBalance, transfer, refund, day } from './xu.js';
@@ -20,6 +22,9 @@ const head = (title) => `<header class="top"><a class="key" href="#/" aria-label
 const when = (at) => new Date(at).toLocaleString('vi-VN', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
 const percent = (t) => (t.n ? Math.round((t.ok / t.n) * 100) : 0);
 const KIND = { mc: 'Trắc nghiệm', tf: 'Đúng/sai', fill: 'Điền, viết', order: 'Sắp xếp', match: 'Nối', nghe: 'Nghe', viet: 'Tập viết chữ' };
+
+const SAI_MOI_LAN = 30; // số câu sai làm lại mỗi lần bấm
+const TU_MOI_LAN = 60; // Kho từ hiện thêm mỗi lần
 
 // Sổ ghi chú: câu đã lưu, và các câu đang sai chưa thuộc.
 export async function bookScreen(ctx) {
@@ -42,17 +47,31 @@ export async function bookScreen(ctx) {
   };
   const mine = await describe(saved);
   const bad = await describe(wrong.slice(0, 60));
+  // câu hôm nay đã làm đúng thì xếp cuối (đúng thêm trong ngày không được tính), để bấm lại là ra câu khác
+  const homNay = day();
+  const cho = [...wrong].sort((a, b) => (a.right === homNay) - (b.right === homNay));
+  // chỉ đếm và làm những câu còn tìm lại được (nội dung đổi thì câu cũ có thể mất)
+  const con = new Set((await describe(cho.slice(0, 60))).rows.map((r) => keyOf(r.deck, r.qid)));
+  const lamLai = cho.filter((e) => con.has(keyOf(e.deck, e.qid))).slice(0, SAI_MOI_LAN);
   const card = (r, note) => `<article class="card q"><p>${esc(r.text)}</p><details><summary>${note}xem đáp án</summary><p class="good">${esc(r.answer)}</p></details>${saveButton(r.deck, r.qid)}</article>`;
   const html = `${head('Sổ')}
     ${mine.entries.length ? `<button class="big" data-act="quiz">▶ Luyện ${mine.rows.length} mục đã lưu</button>` : ''}
+    ${lamLai.length ? `<button class="big" data-act="sai">▶ Làm lại ${lamLai.length} câu ${wrong.length > SAI_MOI_LAN ? 'sai nhiều nhất' : 'đang sai'}</button>` : ''}
     <h2 class="sub center">Đã lưu (${saved.length})</h2>
     ${mine.rows.map((r) => card(r, '')).join('') || '<p class="card center">Chưa lưu gì.</p>'}
-    <h2 class="sub center">Đang sai (${wrong.length})</h2>
+    <h2 class="sub center">Đang sai (${wrong.length > 60 ? wrong.length : bad.rows.length})</h2>
     ${bad.rows.map((r) => card(r, `Sai ${r.wrong} lần · đúng liền ${r.streak}/${NHO} · `)).join('')}`;
   return {
     html,
     bind(box) {
       box.querySelector('[data-act="quiz"]')?.addEventListener('click', () => ctx.quiz(mine.entries, '#/so', { full: true }));
+      box.querySelector('[data-act="sai"]')?.addEventListener('click', async (e) => {
+        e.currentTarget.disabled = true;
+        // lamLai đã xếp sẵn thứ tự: không xáo (trừ khi bạn bật xáo trong Cài đặt)
+        const { found, words } = await resolve(lamLai, ctx.load);
+        const list = [...new Set(found.map((f) => f.entry)), ...words.map((w) => cauViet(w.word, w.deck))];
+        ctx.quiz(list, '#/so', { full: true, mix: false });
+      });
     },
   };
 }
@@ -64,14 +83,31 @@ export async function vocabStore(ctx) {
   const plain = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
   const keys = list.map((w) => plain(`${w.word} ${w.pinyin} ${w.meaning}`));
   const row = (w) => `<article class="card"><p><b class="word">${esc(w.word)}</b> <span class="sound">${esc(w.pinyin)}</span></p><p>${esc(w.meaning)}</p>${saveButton('kho', `tu-${w.word}`)} <button class="chip ico-btn" data-doc="${esc(w.word)}" aria-label="Nghe" title="Nghe">${glyph('loa')}</button></article>`;
+  let hits = list;
+  let hien = 0;
+  // lấy thêm một trang; chỉ dựng phần mới để máy không phải vẽ lại cả danh sách
+  const trang = () => hits.slice(hien, (hien += TU_MOI_LAN)).map(row).join('');
+  const dem = () => `${hits.length} từ${hits.length > hien ? `, đang hiện ${hien} từ đầu` : ''}`;
   const show = (q) => {
-    const hits = q ? list.filter((_, i) => keys[i].includes(plain(q))) : list;
-    return `<p class="hint">${hits.length} từ${hits.length > 60 ? ', đang hiện 60 từ đầu' : ''}</p>${hits.slice(0, 60).map(row).join('')}`;
+    hits = q ? list.filter((_, i) => keys[i].includes(plain(q))) : list;
+    hien = 0;
+    const rows = trang();
+    return `<p class="hint">${dem()}</p>${rows}`;
   };
   return {
-    html: `${head('Kho từ')}<input class="blank" type="search" placeholder="Tìm chữ, pinyin hoặc nghĩa" aria-label="Tìm từ"><div class="list vocab">${show('')}</div>`,
+    html: `${head('Kho từ')}<input class="blank" type="search" placeholder="Tìm chữ, pinyin hoặc nghĩa" aria-label="Tìm từ"><div class="list vocab">${show('')}</div><button class="big plain" data-them${hits.length > hien ? '' : ' hidden'}>Xem thêm</button>`,
     bind(box) {
-      box.querySelector('input').addEventListener('input', (e) => { box.querySelector('.vocab').innerHTML = show(e.target.value.trim()); });
+      const vocab = box.querySelector('.vocab');
+      const them = box.querySelector('[data-them]');
+      box.querySelector('input').addEventListener('input', (e) => {
+        vocab.innerHTML = show(e.target.value.trim());
+        them.hidden = hits.length <= hien;
+      });
+      them.addEventListener('click', () => {
+        vocab.insertAdjacentHTML('beforeend', trang());
+        vocab.querySelector('.hint').textContent = dem();
+        them.hidden = hits.length <= hien;
+      });
     },
   };
 }

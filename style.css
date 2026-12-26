@@ -1192,6 +1192,15 @@ html[data-motion="tat"] .kyquan,html[data-motion="tat"] .kyquan-xem .the-to,html
 .arcana-o small{display:block;font-size:.75rem;opacity:.85}
 .arcana-o .arcana-vi{font-weight:800;opacity:1}
 .xay-nut{margin-top:12px}
+/* máy tính bảng để dọc: khung tranh và ô tộc to ra cho kín màn */
+@media (orientation:portrait) and (min-width:600px) and (min-height:900px){
+  .arcana-canh{width:100%;max-width:600px}
+  .arcana-luoi{max-width:none;gap:14px}
+  .arcana-o{min-height:132px;padding:14px;gap:16px}
+  .arcana-o canvas{width:80px;height:120px}
+  .arcana-o b{font-size:1.35rem}
+  .arcana-o small{font-size:1rem}
+}
 .xay .card{margin-bottom:10px}
 .xay .chips{gap:6px}
 .xay-bo{justify-content:center;margin-bottom:10px}

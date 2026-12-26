@@ -697,7 +697,7 @@ async function docScreen(deck, i) {
 const NHOM_CD = [
   ['Học', ['tieng', 'socau', 'cham', 'dongho', 'tron']],
   ['Giao diện', ['phongcach', 'sang', 'size', 'font']],
-  ['Âm thanh và hiệu ứng', ['sound', 'tobam', 'todap', 'tothe', 'nhac', 'nhacbai', 'tonhac', 'todoc', 'tocdo', 'rung', 'motion']],
+  ['Âm thanh và hiệu ứng', ['sound', 'tobam', 'todap', 'tothe', 'nhacthe', 'nhac', 'nhacbai', 'tonhac', 'todoc', 'tocdo', 'rung', 'motion']],
   ['Chữ viết', ['netmo', 'sonet']],
 ];
 const NHAN_GON = { cham: { ngay: 'Từng câu', nop: 'Cuối bài' }, dongho: { 5: '5′', 10: '10′', 20: '20′' }, sang: { sang: glyph('sang'), toi: glyph('toi'), may: 'Tự' }, size: { nho: 'A', vua: 'A', lon: 'A' }, font: { auto: 'Tự động' } };

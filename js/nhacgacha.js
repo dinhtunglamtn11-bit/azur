@@ -2,7 +2,8 @@
 import { heSo } from './caidat.js';
 
 let ctx;
-let ra; // độ to chung của một lần mở màn
+let ra; // đường chung của một lần mở màn
+let tiengRa; // đường của tiếng mở thẻ, theo thanh "Tiếng mở thẻ, quay thẻ"
 let nhacRa; // đường riêng của nhạc, để hạ xuống khi mở thẻ hiếm
 let dich; // nốt đang tạo đi vào đường nào
 let moRa; // đường của tiếng mở thẻ, để tiếng cũ tắt khi tiếng mới tới
@@ -184,7 +185,7 @@ function nhuong(t, lang) {
 function duongMoi(t) {
   moRa?.gain.setTargetAtTime(0, t, 0.05);
   moRa = ctx.createGain();
-  moRa.connect(ra);
+  moRa.connect(tiengRa);
   dich = moRa;
 }
 // các nốt cùng giọng La thứ, dùng cho tiếng ấn thư cao dần
@@ -309,10 +310,16 @@ export const amGacha = {
       if (!ctx) mayPhat();
       ctx.resume();
       ra = ctx.createGain();
-      ra.gain.value = heSo('tothe');
       ra.connect(ctx.ra);
+      // nhạc và tiếng chỉnh to nhỏ riêng trong Cài đặt
+      tiengRa = ctx.createGain();
+      tiengRa.gain.value = heSo('tothe');
+      tiengRa.connect(ra);
+      const nhacTo = ctx.createGain();
+      nhacTo.gain.value = heSo('nhacthe');
+      nhacTo.connect(ra);
       nhacRa = ctx.createGain();
-      nhacRa.connect(ra);
+      nhacRa.connect(nhacTo);
       moRa = null;
       vaoLai = 0;
       vang = ctx.createDelay(1);
@@ -320,7 +327,7 @@ export const amGacha = {
       const lai = ctx.createGain();
       lai.gain.value = 0.32;
       vang.connect(lai).connect(vang);
-      vang.connect(ra);
+      vang.connect(tiengRa);
       vangNhac = ctx.createDelay(1);
       vangNhac.delayTime.value = 0.23;
       const laiNhac = ctx.createGain();
@@ -350,7 +357,7 @@ export const amGacha = {
   tieng(ten, arg, cho = 0) {
     if (!ra || ctx.state !== 'running') return;
     he = 1.25;
-    dich = ra;
+    dich = tiengRa;
     ((quy && TIENG_QUY[ten]) || TIENG[ten])(ctx.currentTime + cho, arg);
   },
   dong() {

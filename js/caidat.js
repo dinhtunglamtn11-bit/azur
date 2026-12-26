@@ -28,7 +28,8 @@ export const SETTINGS = [
   // thanh kéo 0–100; với tiếng hiệu ứng và nhạc, 50 là mức bình thường, 100 to gấp đôi
   { id: 'tobam', nhom: 'App', ten: 'Tiếng bấm nút', macDinh: '50', keo: true },
   { id: 'todap', nhom: 'App', ten: 'Đúng sai, thưởng', macDinh: '50', keo: true },
-  { id: 'tothe', nhom: 'App', ten: 'Mở thẻ, quay thẻ', macDinh: '50', keo: true },
+  { id: 'tothe', nhom: 'App', ten: 'Tiếng mở thẻ, quay thẻ', macDinh: '50', keo: true },
+  { id: 'nhacthe', nhom: 'App', ten: 'Nhạc mở thẻ, quay thẻ', macDinh: '50', keo: true },
   { id: 'todoc', nhom: 'App', ten: 'Giọng đọc', macDinh: '100', keo: true },
   { id: 'rung', nhom: 'App', ten: 'Rung', macDinh: 'bat', chon: [['bat', 'Bật'], ['tat', 'Tắt']] },
 ];
