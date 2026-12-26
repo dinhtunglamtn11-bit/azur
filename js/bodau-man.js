@@ -94,16 +94,17 @@ function ve(goc0, H, tui, ctx) {
     const cv = tao('canvas');
     xem.append(cv, tao('b', '', la.ten));
     veO(cv, H.veTruoc(la), canManhBo(la), hienTranh(la, tui));
-    xem.insertAdjacentHTML('beforeend', `<small>${esc('★'.repeat(la.sao))} · có ${soBan(la, tui)} bản</small>`);
+    xem.insertAdjacentHTML('beforeend', `<small>${esc('★'.repeat(la.sao))}</small><small>có ${soBan(la, tui)} bản</small>`);
     const hang = tao('span', 'xay-so');
     const tru = nut('chip', '−', () => { const moi = { ...d.la, [k]: co - 1 }; if (!moi[k]) delete moi[k]; sua({ ...d, la: moi }); });
     const cong = nut('chip', '+', () => sua({ ...d, la: { ...d.la, [k]: co + 1 } }));
     tru.disabled = !co; cong.disabled = co >= TOI_DA || n >= SO_LA || !dungDuoc(la, d.tuong);
     tru.setAttribute('aria-label', `Bớt ${la.ten}`); cong.setAttribute('aria-label', `Thêm ${la.ten}`);
     hang.append(tru, tao('b', '', String(co)), cong);
-    li.append(xem, hang);
+    li.append(xem);
     if (!dungDuoc(la, d.tuong)) li.append(tao('small', 'xay-bao', `Chỉ đi với tướng ${TOC[la.bo]}`));
     else if (co > soBan(la, tui)) li.append(tao('small', 'xay-bao', 'thiếu'));
+    li.append(hang); // hàng − số + luôn nằm đáy ô nên các ô thẳng nhau
     luoi.append(li);
   }
   kho.append(toc, luoi);

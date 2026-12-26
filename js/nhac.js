@@ -297,7 +297,7 @@ export function phat(ctx, phong, e, t) {
 }
 
 // ---- bộ phát ----
-const TO = { 1: 0.3, 2: 0.6, 3: 1 };
+const to = (muc) => Math.max(0.0001, (Number(muc) / 50) * 0.6); // thanh kéo 0–100 ra độ to thật
 let ctx;
 let cong; // độ to chung
 let phong; // đường âm của bài đang phát
@@ -342,13 +342,13 @@ function nhip() {
       setTimeout(() => { if (dangNghi) ctx.suspend(); }, 400);
     } else {
       ctx.resume();
-      muc = get('nhacam');
+      muc = get('tonhac');
       if (moiBat) {
         // vào từ rất khẽ rồi to dần, không bật ra đột ngột
         moiBat = false;
         cong.gain.setValueAtTime(0.005, t);
-        cong.gain.exponentialRampToValueAtTime(TO[muc], t + LEN);
-      } else cong.gain.setTargetAtTime(TO[muc], t, 0.4);
+        cong.gain.exponentialRampToValueAtTime(to(muc), t + LEN);
+      } else cong.gain.setTargetAtTime(to(muc), t, 0.4);
     }
   }
   if (im) return;
@@ -395,10 +395,10 @@ export function sync() {
       mo(Math.max(0, i));
       dangNghi = true;
     }
-    if (!dangNghi && muc !== get('nhacam')) {
-      muc = get('nhacam');
+    if (!dangNghi && muc !== get('tonhac')) {
+      muc = get('tonhac');
       cong.gain.cancelScheduledValues(ctx.currentTime);
-      cong.gain.setTargetAtTime(TO[muc], ctx.currentTime, 0.1);
+      cong.gain.setTargetAtTime(to(muc), ctx.currentTime, 0.1);
     }
     if (!hen) hen = setInterval(nhip, 200);
     nhip();

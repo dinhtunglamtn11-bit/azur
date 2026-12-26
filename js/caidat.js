@@ -20,11 +20,17 @@ export const SETTINGS = [
     chon: [['nho', 'Nhỏ'], ['vua', 'Vừa'], ['lon', 'Lớn']] },
   { id: 'font', nhom: 'Giao diện', ten: 'Phông chữ', macDinh: 'auto',
     chon: [['auto', 'Theo phong cách'], ['pixel', 'Pixel'], ['thuong', 'Thường']] },
-  { id: 'nhac', nhom: 'Nhạc nền', ten: 'Bật nhạc', macDinh: 'tat', chon: [['bat', 'Bật'], ['tat', 'Tắt']] },
+  { id: 'nhac', nhom: 'Nhạc nền', ten: 'Nhạc nền', macDinh: 'tat', chon: [['bat', 'Bật'], ['tat', 'Tắt']] },
   { id: 'nhacbai', nhom: 'Nhạc nền', ten: 'Bài nhạc', macDinh: 'lan', chon: [['lan', 'Lần lượt'], ['ngau', 'Ngẫu nhiên'], ['hoanghon', 'Hoàng hôn trên biển'], ['songnho', 'Sóng nhỏ'], ['dammay', 'Đám mây trôi'], ['quantra', 'Quán trà'], ['vuontruc', 'Vườn trúc'], ['muadem', 'Mưa đêm'], ['sangsom', 'Sáng sớm'], ['phoden', 'Phố đèn'], ['duongbay', 'Đường bay'], ['saokhuya', 'Sao khuya'], ['laroi', 'Lá rơi'], ['benthuyen', 'Bến thuyền'], ['domdom', 'Đom đóm'], ['tuyetdau', 'Tuyết đầu mùa'], ['doigio', 'Đồi gió'], ['hiennha', 'Hiên nhà'], ['trangram', 'Trăng rằm'], ['caphe', 'Cà phê sáng'], ['rungmua', 'Rừng sau mưa'], ['chuyentau', 'Chuyến tàu']] },
-  { id: 'nhacam', nhom: 'Nhạc nền', ten: 'Độ to của nhạc', macDinh: '2', chon: [['1', 'Nhỏ'], ['2', 'Vừa'], ['3', 'To']] },
+  { id: 'tonhac', nhom: 'Nhạc nền', ten: 'Độ to của nhạc', macDinh: '50', keo: true },
   { id: 'motion', nhom: 'App', ten: 'Chuyển động', macDinh: 'bat', chon: [['bat', 'Bật'], ['tat', 'Tắt']] },
-  { id: 'sound', nhom: 'App', ten: 'Âm thanh', macDinh: 'bat', chon: [['bat', 'Bật'], ['tat', 'Tắt']] },
+  { id: 'sound', nhom: 'App', ten: 'Tiếng hiệu ứng', macDinh: 'bat', chon: [['bat', 'Bật'], ['tat', 'Tắt']] },
+  // thanh kéo 0–100; với tiếng hiệu ứng và nhạc, 50 là mức bình thường, 100 to gấp đôi
+  { id: 'tobam', nhom: 'App', ten: 'Tiếng bấm nút', macDinh: '50', keo: true },
+  { id: 'todap', nhom: 'App', ten: 'Đúng sai, thưởng', macDinh: '50', keo: true },
+  { id: 'tothe', nhom: 'App', ten: 'Mở thẻ, quay thẻ', macDinh: '50', keo: true },
+  { id: 'todoc', nhom: 'App', ten: 'Giọng đọc', macDinh: '100', keo: true },
+  { id: 'rung', nhom: 'App', ten: 'Rung', macDinh: 'bat', chon: [['bat', 'Bật'], ['tat', 'Tắt']] },
 ];
 
 const KEY = 'azur.caidat';
@@ -54,6 +60,11 @@ export function get(id) {
   const s = SETTINGS.find((x) => x.id === id);
   // bản cũ chỉ có một phong cách chung ('theme'): dùng nó cho cả hai tiếng tới khi chọn lại
   const v = load()[id] ?? (id.startsWith('theme_') ? load().theme : undefined);
+  if (s.keo) {
+    // bản cũ chỉnh độ to nhạc bằng ba mức Nhỏ, Vừa, To
+    const so = v ?? (id === 'tonhac' ? { 1: '25', 2: '50', 3: '85' }[load().nhacam] : undefined);
+    return /^\d+$/.test(so) && +so <= 100 ? String(so) : s.macDinh;
+  }
   return s.chon.some(([k]) => k === v) ? v : s.macDinh;
 }
 
@@ -61,6 +72,10 @@ export function set(id, value) {
   try { localStorage.setItem(KEY, JSON.stringify({ ...load(), [id]: value })); } catch { /* không lưu được thì dùng tạm */ }
   apply();
 }
+
+// hệ số to của một loại tiếng hiệu ứng: 1 là mức bình thường, 0 là im
+export const heSo = (id) => (get('sound') === 'bat' ? Number(get(id)) / 50 : 0);
+export const rungMay = (kieu) => { if (get('rung') === 'bat') globalThis.navigator?.vibrate?.(kieu); };
 
 const mayToi = globalThis.matchMedia?.('(prefers-color-scheme:dark)');
 export const dangToi = () => get('sang') === 'toi' || (get('sang') === 'may' && Boolean(mayToi?.matches));

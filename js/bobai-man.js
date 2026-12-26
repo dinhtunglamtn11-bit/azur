@@ -107,7 +107,6 @@ async function chonBo(ctx) {
   };
   const html = `<header class="top"><a class="key" href="#/" aria-label="Quay lại">${glyph('lui')}</a><h1>Thiên Cơ</h1><a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>
     <div class="arcana-canh"><canvas width="220" height="148" role="img" aria-label="Đài triệu hồi sáu tộc bài"></canvas></div>
-    <p class="arcana-nhac">Chọn tộc để bốc thẻ</p>
     <div class="arcana-luoi">${BO.map(o).join('')}</div>
     <a class="big bm-dau xay-nut" href="#/bobai/xay">Xây bộ bài</a>`;
   return {

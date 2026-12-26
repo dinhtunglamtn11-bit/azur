@@ -3,7 +3,7 @@
 import './bobai-hinh.js';
 import { vePhuKien, TOC } from './dau/the-ve-phukien.js';
 import { canManhBo, QUAY_BO } from './bobai.js';
-import { get } from './caidat.js';
+import { heSo, rungMay } from './caidat.js';
 import { still } from './mothu.js';
 import { amGacha as am } from './nhacgacha.js';
 
@@ -216,14 +216,22 @@ let bo = 'nhat', loai = 'xu', pha = 'cho', nap = 0, giu = false, goc = 0, lan = 
 
 // ===== tiếng động, tạo bằng máy, theo nút Âm thanh trong Cài đặt =====
 let may, on0;
-const mo = () => { if (get('sound') !== 'bat') return null; try { may ||= new AudioContext(); may.resume(); return may; } catch { return null; } };
+const mo = () => {
+  const he = heSo('tothe'); if (!he) return null;
+  try {
+    may ||= new AudioContext(); may.resume();
+    if (!may.loa) { may.loa = may.createGain(); may.loa.connect(may.destination); }
+    may.loa.gain.value = he;
+    return may;
+  } catch { return null; }
+};
 // một nốt: f -> f2 trong dai giây, bắt đầu sau tre giây
 function ton(f, { tre = 0, dai = 0.18, kieu = 'sine', to = 0.05, f2 = f } = {}) {
   const c = mo(); if (!c) return;
   const t = c.currentTime + 0.01 + tre, o = c.createOscillator(), g = c.createGain();
   o.type = kieu; o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(Math.max(20, f2), t + dai);
   g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(to, t + 0.012); g.gain.exponentialRampToValueAtTime(0.0008, t + dai);
-  o.connect(g).connect(c.destination); o.start(t); o.stop(t + dai + 0.03);
+  o.connect(g).connect(c.loa); o.start(t); o.stop(t + dai + 0.03);
 }
 // tiếng gió/giấy: nhiễu lọc quét từ f sang f2
 function gio(f, f2, { tre = 0, dai = 0.18, to = 0.09 } = {}) {
@@ -232,14 +240,14 @@ function gio(f, f2, { tre = 0, dai = 0.18, to = 0.09 } = {}) {
   const t = c.currentTime + 0.01 + tre, n = c.createBufferSource(), l = c.createBiquadFilter(), g = c.createGain();
   n.buffer = on0; l.type = 'bandpass'; l.Q.value = 1.2; l.frequency.setValueAtTime(f, t); l.frequency.exponentialRampToValueAtTime(f2, t + dai);
   g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(to, t + dai * 0.3); g.gain.exponentialRampToValueAtTime(0.0008, t + dai);
-  n.connect(l).connect(g).connect(c.destination); n.start(t, Math.random() * 0.5); n.stop(t + dai + 0.03);
+  n.connect(l).connect(g).connect(c.loa); n.start(t, Math.random() * 0.5); n.stop(t + dai + 0.03);
 }
 const chuoi = (ds, buoc, kieu = 'triangle', to = 0.05, dai = 0.3) => ds.forEach((f, i) => ton(f, { tre: i * buoc, kieu, to, dai }));
 // tiếng rền lên dần khi giữ
 let ren = null;
 function renLen(muc) {
   const c = mo(); if (!c) return;
-  if (!ren) { const o = c.createOscillator(), o2 = c.createOscillator(), g = c.createGain(); o.type = 'sawtooth'; o2.type = 'sine'; g.gain.value = 0.0001; const l = c.createBiquadFilter(); l.type = 'lowpass'; l.frequency.value = 900; o.connect(l).connect(g); o2.connect(g); g.connect(c.destination); o.start(); o2.start(); ren = { o, o2, g }; }
+  if (!ren) { const o = c.createOscillator(), o2 = c.createOscillator(), g = c.createGain(); o.type = 'sawtooth'; o2.type = 'sine'; g.gain.value = 0.0001; const l = c.createBiquadFilter(); l.type = 'lowpass'; l.frequency.value = 900; o.connect(l).connect(g); o2.connect(g); g.connect(c.loa); o.start(); o2.start(); ren = { o, o2, g }; }
   const t = c.currentTime;
   ren.o.frequency.setTargetAtTime(70 + muc * 260, t, 0.04); ren.o2.frequency.setTargetAtTime((140 + muc * 700) * (loai === 'ngoc' ? 2 : 1), t, 0.04); ren.g.gain.setTargetAtTime(0.008 + muc * 0.035, t, 0.04);
 }
@@ -457,7 +465,7 @@ async function bung() {
   KQ = kq;
   veVi();
   TIENG.bung(); chop(0.7); bui('50%', '50%', mauBui(), 50, 220);
-  navigator.vibrate?.(60);
+  rungMay(60);
   [...$('xx').children].forEach((n, i) => { const a = i * Math.PI * 0.4 - 1.57; n.animate([{ transform: n.style.transform, opacity: 1 }, { transform: `translate(${Math.cos(a) * 320}px,${Math.sin(a) * 420}px)`, opacity: 0 }], { duration: 600, fill: 'forwards' }); });
   $('chong').hidden = true; $('noi').classList.remove('hien'); $('be').classList.remove('hien'); 
   const san = $('san'), rong = Math.min(san.clientWidth / 3, 130), cao = san.clientHeight / 3;
@@ -481,7 +489,7 @@ async function bung() {
  
   const nhat = (n) => {
     if (pha !== 'chon' || chon.has(n)) return;
-    chon.add(n); n.classList.add('nhac'); $('san').classList.add('dang-chon'); TIENG.chon(chon.size); navigator.vibrate?.(15);
+    chon.add(n); n.classList.add('nhac'); $('san').classList.add('dang-chon'); TIENG.chon(chon.size); rungMay(15);
     if (chon.size === 6) lat([...chon], la, luot);
   };
   const boChon = (n) => {
@@ -578,7 +586,7 @@ async function lat(ds, tat, luot) {
     const chu = document.createElement('small'); chu.append(...['★'.repeat(c.sao), c.ten, chuThich(m, can)].map((t) => { const d = document.createElement('span'); d.textContent = t; return d; })); n.append(chu);
     bui(n.style.left, n.style.top, mauBui(), quy ? 46 : 8 + c.sao * 4, quy ? 240 : 130);
     TIENG.lat(c.sao);
-    if (quy) { chop(c.sao === 5 ? 0.85 : 0.4); navigator.vibrate?.([40, 40, 120]); $('app').animate([{ translate: '0' }, { translate: '-9px 4px' }, { translate: '8px -5px' }, { translate: '-6px 2px' }, { translate: '0' }], { duration: 380 }); }
+    if (quy) { chop(c.sao === 5 ? 0.85 : 0.4); rungMay([40, 40, 120]); $('app').animate([{ translate: '0' }, { translate: '-9px 4px' }, { translate: '8px -5px' }, { translate: '-6px 2px' }, { translate: '0' }], { duration: 380 }); }
     i++;
     await doi(350);
     ban = false;

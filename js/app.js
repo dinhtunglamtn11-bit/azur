@@ -1,5 +1,5 @@
 import { APP_NAME } from './cauhinh.js';
-import { SETTINGS, get, set, apply, dangToi, langMenu } from './caidat.js';
+import { SETTINGS, get, set, apply, dangToi, langMenu, rungMay } from './caidat.js';
 import * as nhac from './nhac.js';
 import { parseDeck } from './docfile.js';
 import { buildDecks } from './thuvien.js';
@@ -247,7 +247,7 @@ async function library(mucId, nhomRaw) {
   if (!muc) {
     return `<header class="top"><a class="key" href="#/" aria-label="Quay lại">${glyph('lui')}</a><h1 class="sach" aria-label="Vào học" title="Vào học">${icon('tu')}</h1>${langMenu()}<a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>
     <div class="scene"><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div><div class="plane">${plane()}</div><p class="logo"><span class="hieu">${APP_NAME}</span></p></div>
-    <div class="list decks">${mine.map((m, i) => pick(m.id, `#/hoc/${m.id}`, i, m.ten, '', true)).join('') || '<p class="card">Sắp có.</p>'}</div>`;
+    <div class="list decks">${mine.map((m, i) => pick(m.id, `#/hoc/${m.id}`, i, m.ten, '', true)).join('') || '<p class="card">Sắp có.</p>'}${get('tieng') === 'Trung' ? pick('hsk', '#/bk', mine.length, 'Bắc Kinh', '', true) : ''}</div>`;
   }
   if (muc.id === 'hskk') return hk.homeScreen();
   const groups = groupsOf(muc.id);
@@ -296,7 +296,7 @@ async function roadScreen(muc, groups, nhom) {
       const now = open && !done && !current;
       if (now) current = true;
       return {
-        href: open ? `#/bo/${encodeURIComponent(d.id)}` : '', glyph: done ? '✔' : d.on ? '↻' : d.so, name: d.ten || `Chủ đề ${d.so}`,
+        href: open ? `#/bo/${encodeURIComponent(d.id)}` : '', glyph: d.on ? '↻' : d.so, name: d.ten || `Chủ đề ${d.so}`,
         note: open ? `${d.on ? 'Bài ôn' : `Chủ đề ${d.so}`} · ${Math.round(ratio * 100)}%` : 'còn khóa', cls: [done ? 'done' : '', now ? 'current' : ''].join(' '),
       };
     });
@@ -320,7 +320,6 @@ async function roadScreen(muc, groups, nhom) {
     <p class="stage">…</p></div></section>`;
   const banner = (p) => (show.length > 1 && p.g ? `<section class="card chang${p.locked ? ' locked' : ''}" data-chang="${esc(p.g)}"${p.g === nhom ? ' data-den' : ''}><b>${esc(p.g)}</b><small>${esc(p.note)}</small>${muc.id === 'hsk' ? `<small class="good" data-final="${levelOf(p.g)}"></small>` : ''}</section>` : '');
   return `${head(muc.id === 'hsk' || show.length > 1 ? muc.ten : groupName(muc, nhom), rieng && groups.length > 1 ? `#/hoc/${muc.id}` : '#/hoc').replace('<h1>', '<h1 class="muc">')}
-  ${muc.id === 'hsk' ? '<a class="big plain" href="#/bk">🧳 Bắc Kinh</a>' : ''}
   ${parts.map((p) => `${banner(p)}${topics && p.g === here ? tree(p.g) : ''}${road(p.stops)}
   ${!p.locked && p.list.length && muc.id !== 'toeic' && (!ielts || nhom === 'Chủ đề') ? `<a class="big plain" href="#/thi/${muc.id}/${encodeURIComponent(p.g)}">⏱ Thi thử${show.length > 1 ? ` ${esc(p.g)}` : ''}</a>` : ''}`).join('') || '<p class="card">Mục này chưa có bài.</p>'}`;
 }
@@ -535,7 +534,7 @@ function pathHtml(nodes, url, vocabCount) {
     const tag = n.open ? `a href="${url}/${n.key}"` : 'span aria-disabled="true"';
     return `<li class="${state}" style="--x:${x}%">
       ${i < nodes.length - 1 ? `<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M${x} 0 C${x} 55 ${to} 45 ${to} 100"/></svg>` : ''}
-      <${tag} class="node"><span class="dot" aria-hidden="true">${n.done ? '✔' : glyph}</span><span class="label"><b>${esc(name)}</b><small>${n.open ? esc(note) : 'còn khóa'}</small></span></${n.open ? 'a' : 'span'}></li>`;
+      <${tag} class="node"><span class="dot" aria-hidden="true">${glyph}</span><span class="label"><b>${esc(name)}</b><small>${n.open ? esc(note) : ''}</small></span></${n.open ? 'a' : 'span'}></li>`;
   }).join('')}</ol>`;
 }
 
@@ -698,8 +697,8 @@ async function docScreen(deck, i) {
 const NHOM_CD = [
   ['Học', ['tieng', 'socau', 'cham', 'dongho', 'tron']],
   ['Giao diện', ['phongcach', 'sang', 'size', 'font']],
-  ['Nhạc nền', ['nhac', 'nhacbai', 'nhacam']],
-  ['Âm thanh và chữ viết', ['tocdo', 'sound', 'motion', 'netmo', 'sonet']],
+  ['Âm thanh và hiệu ứng', ['sound', 'tobam', 'todap', 'tothe', 'nhac', 'nhacbai', 'tonhac', 'todoc', 'tocdo', 'rung', 'motion']],
+  ['Chữ viết', ['netmo', 'sonet']],
 ];
 const NHAN_GON = { cham: { ngay: 'Từng câu', nop: 'Cuối bài' }, dongho: { 5: '5′', 10: '10′', 20: '20′' }, sang: { sang: glyph('sang'), toi: glyph('toi'), may: 'Tự' }, size: { nho: 'A', vua: 'A', lon: 'A' }, font: { auto: 'Tự động' } };
 const XO = ['tieng', 'dongho', 'font', 'nhacbai'];
@@ -711,7 +710,8 @@ const xo = (id, label, options, now) => `<select class="cd-xo" data-chon="${id}"
 function control(s) {
   const now = get(s.id);
   const label = (v, l) => NHAN_GON[s.id]?.[v] || l;
-  if (s.chon.map(([v]) => v).join() === 'bat,tat') return `<button type="button" class="cd-gat" role="switch" aria-checked="${now === 'bat'}" aria-label="${s.ten}" data-set="${s.id}" data-value="${now === 'bat' ? 'tat' : 'bat'}"></button>`;
+  if (s.chon?.map(([v]) => v).join() === 'bat,tat') return `<button type="button" class="cd-gat" role="switch" aria-checked="${now === 'bat'}" aria-label="${s.ten}" data-set="${s.id}" data-value="${now === 'bat' ? 'tat' : 'bat'}"></button>`;
+  if (s.keo) return `<span class="cd-keo"><input type="range" min="0" max="100" step="5" value="${now}" data-keo="${s.id}" aria-label="${s.ten}"><output>${now}%</output></span>`;
   if (XO.includes(s.id)) return xo(s.id, s.ten, s.chon.map(([v, l]) => [v, label(v, l)]), now);
   return `<div class="cd-seg ${s.id}" role="group" aria-label="${s.ten}">${s.chon.map(([v, l]) => `<button type="button" aria-pressed="${now === v}" aria-label="${l}" title="${l}" data-set="${s.id}" data-value="${v}">${label(v, l)}</button>`).join('')}</div>`;
 }
@@ -724,6 +724,13 @@ function phongCach() {
   const cham = chon.filter(([v]) => MAU_TONG[v]).map(([v, l]) => `<button type="button" class="cd-cham" style="--mau:${MAU_TONG[v]}" aria-pressed="${now === v}" aria-label="${l}" title="${l}" data-set="${id}" data-value="${v}"></button>`).join('');
   return dong(`Màu tiếng ${get('tieng')}`, `<div class="cd-mau">${cham}</div>`)
     + dong('Kiểu khác', xo(id, 'Kiểu khác', [['e1', 'Không'], ...chon.filter(([v]) => !MAU_TONG[v])], MAU_TONG[now] ? 'e1' : now));
+}
+
+const CHAO = { zh: '你好', en: 'Hello', ko: '안녕하세요', ja: 'こんにちは', fr: 'Bonjour' };
+function ngheThu(id) {
+  if (id === 'tonhac') nhac.sync();
+  else if (id === 'todoc') speak(CHAO[MA[get('tieng')]], MA[get('tieng')], Number(get('tocdo')));
+  else beep(id === 'tobam' ? undefined : [523, 659, 784, 1047], id);
 }
 
 // Cài đặt: mỗi nhóm thu gọn, bấm tên mới mở; nhớ nhóm đang mở khi vẽ lại màn.
@@ -758,6 +765,11 @@ function settingsScreen() {
     html: `${head('Cài đặt', '#/').replace('<h1>', '<h1 class="muc">')}<div class="cd">${theNhiemVu()}${cards}${dataCard()}</div>`,
     bind(box) {
       box.querySelectorAll('[data-chon]').forEach((el) => el.addEventListener('change', () => { set(el.dataset.chon, el.value); render(true); }));
+      box.querySelectorAll('[data-keo]').forEach((el) => {
+        el.addEventListener('input', () => { el.nextElementSibling.textContent = `${el.value}%`; });
+        // thả tay thì lưu và phát thử đúng loại tiếng đó
+        el.addEventListener('change', () => { set(el.dataset.keo, el.value); ngheThu(el.dataset.keo); });
+      });
       bindData(box, context);
       thuGon(box, '.cd>.card:not([data-nv])');
       // thẻ cách lấy thưởng nạp nội dung sau, xong mới gắn nút
@@ -1168,7 +1180,7 @@ const IM = '.key, [data-doc], [data-say], [data-read], .play, .listen button, .p
 // bắt ở lượt đầu, lúc nút còn nguyên trong trang
 document.addEventListener('click', (e) => {
   const el = e.target.closest('button, a, summary');
-  if (el && !el.matches(IM)) beep();
+  if (el && !el.matches(IM)) beep(undefined, 'tobam');
 }, true);
 
 document.addEventListener('click', (e) => {
@@ -1182,7 +1194,7 @@ document.addEventListener('click', (e) => {
     const lang = MA[get('tieng')];
     speak(chiChu(doc), lang, Number(get('tocdo'))).then((ok) => { const note = main.querySelector('.say-note'); if (!ok && note) note.textContent = noVoice(lang); });
   }
-  if (id) { set(id, value); beep([523, 784]); render(true); }
+  if (id) { set(id, value); beep([523, 784], 'tobam'); if (id === 'rung') rungMay(60); render(true); }
 
 });
 

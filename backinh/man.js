@@ -114,7 +114,7 @@ const trang = (title, back, than) => ({
 const theTu = (w) => `<article class="card"><p><b class="word" lang="zh">${esc(w.zh)}</b> <span class="sound">${esc(w.py)}</span></p><p>${esc(w.vi)}</p>${w.cap ? `<p><small>${esc(w.cap)}</small></p>` : ''}<div class="tools">${loa(chiChu(w.zh))}</div></article>`;
 
 const home = () => ({
-  html: danhSach('Bắc Kinh', '#/hoc/hsk', [
+  html: danhSach('Bắc Kinh', '#/hoc', [
     o(`${HOME}/tu`, 'Từ vựng', 'Sân bay, đi lại, khách sạn, ăn uống…'),
     o(`${HOME}/cau`, 'Câu hữu ích và biển báo', 'Xem nhanh khi đang ở bên đó'),
     o(`${HOME}/hoithoai`, 'Hội thoại', '24 tình huống'),

@@ -1,5 +1,5 @@
 // Màn mở thư: chọn 3 trong 9 phong bì, ấn vào phong bì, thư mở thì cảnh trồi lên và mảnh thẻ bay vào ô.
-import { get } from './caidat.js';
+import { get, rungMay } from './caidat.js';
 import { Canh } from './the-canh.js';
 import { CHAU } from './the.js';
 import { veDen, veDenDong, veTia, veCot, vePhaLeQuay } from './denphale.js';
@@ -85,7 +85,7 @@ export function moThu(thu, { tiep, conXu, xong, nhanTiep = '', quy = false }) {
     const da = chon.indexOf(i);
     if (da >= 0) chon.splice(da, 1); else { chon.push(i); luc[i] = now; }
     am.tieng(da >= 0 ? 'bo' : 'chon', chon.length);
-    navigator.vibrate?.(10);
+    rungMay(10);
     if (da < 0) { const q = viTri(i); no(q.x, q.y, 10, quy ? '#9fdcff' : '#ffd23c', 0.4); }
     if (chon.length === 3) dat('gom');
   }
@@ -101,7 +101,7 @@ export function moThu(thu, { tiep, conXu, xong, nhanTiep = '', quy = false }) {
     while (dapXuong < 9 && t >= dapLuc(dapXuong)) {
       am.tieng('dap', dapXuong);
       dapXuong++;
-      navigator.vibrate?.(8);
+      rungMay(8);
       no(cx, cy, 6, '#f1dcae', 0.3);
       if (dapXuong === 9) { am.tieng('chong'); rung = 0.3; chop = 0.35; no(cx, cy, 40, quy ? '#9fdcff' : '#ffd23c', 0.8); }
     }
@@ -477,13 +477,13 @@ export function moThu(thu, { tiep, conXu, xong, nhanTiep = '', quy = false }) {
     am.im();
     am.tieng('chong');
     no(W / 2, H * 0.48, 90, '#cdf3ff', 1.1);
-    navigator.vibrate?.([40, 60, 40]);
+    rungMay([40, 60, 40]);
   }
   function anPhaLe() {
     if (now - t0 < 0.3 || lanPL >= 3) return;
     lanPL++; nhun = 0; rung = 0.25 + lanPL * 0.2; chop = 0.2 + lanPL * 0.15;
     am.tieng('nut', { muc: 4, lan: 6 + lanPL });
-    navigator.vibrate?.(30 * lanPL);
+    rungMay(30 * lanPL);
     for (let i = 0; i < 5; i++) no(W / 2 + R() * 30 - 15, H * 0.48 + R() * 20 - 10, 6 + lanPL * 6, `hsl(${R() * 360} 95% 70%)`, 0.6 + lanPL * 0.3);
     if (lanPL === 3) dat('vo');
   }
@@ -543,7 +543,7 @@ export function moThu(thu, { tiep, conXu, xong, nhanTiep = '', quy = false }) {
     const m = muc(n);
     am.im(); // từ lần ấn đầu, nhạc nền tắt dần tới khi mở xong cả ba thư
     am.tieng('nut', { muc: m, lan: n });
-    navigator.vibrate?.(8 + m * 14);
+    rungMay(8 + m * 14);
     no(W / 2 + R() * 16 - 8, H * 0.48 + 4, 4 + m * 12 + (n === 9 ? 70 : 0), MAU[m], 0.5 + m * 0.2);
     if (m >= 3) rung = 0.25 + (m - 3) * 0.15;
     if (n === 8) chop = 0.5;
@@ -638,7 +638,7 @@ export function moThu(thu, { tiep, conXu, xong, nhanTiep = '', quy = false }) {
           am.tieng('cach');
           const [cot, hang] = LUOI[p.can];
           no(cx + ((p.manh % cot) + 0.5 - cot / 2) * 64 / cot * k, cy + ((p.manh / cot | 0) + 0.5 - hang / 2) * 96 / hang * k, 18, mau, 0.6);
-          navigator.vibrate?.(20);
+          rungMay(20);
         }
         if (p.du && t > 1 && R() < 0.3) no(cx + R() * 120 - 60, cy - 80 + R() * 40, 1, mau, 0.4);
         veSao(p.sao, cx, cy - 48 * k - 14, mau, 2);

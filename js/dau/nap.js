@@ -30,6 +30,7 @@ import { QUAY_BO, tuiBo, thieuLa, tocThieu, thieuBoDau, daThue, thueBo, nhanThuo
 import { docBo, hopLe } from '../bodau.js';
 import { BO, xuBo } from '../xubo.js';
 import { all } from '../kho.js';
+import { get, set } from '../caidat.js';
 
 // Trước mỗi trận: thiếu lá của tộc nào thì phải thuê tộc đó (một lần một ngày). Chương 1 của chiến dịch miễn phí.
 // 2 người chung máy thì xét cả hai bộ.
@@ -94,6 +95,18 @@ window.THUONG = async ({ ta, ...tran }) => {
 
 Object.assign(window, { BUT, VE, CH, TT_trung, TT_anh, TT_nhat, TT_han, TT_phap, TT_nghe, PK, TR, HU, SAN, NUT, HM, LU, MY, MAN, TK, NTT, NH, XU });
 // các bộ tự xây đã đủ 30 lá và 10 xúc xắc: sàn đấu cho chọn cạnh sáu bộ mẫu
+// Sàn đấu dùng chung phần âm thanh trong Cài đặt của app: một số 0–100 cho mỗi loại, 0 là tắt.
+// 'nhac' là Nhạc nền + Độ to của nhạc; 'tieng' là Tiếng hiệu ứng + Mở thẻ, quay thẻ.
+window.AMTHANH = {
+  doc: (loai) => (loai === 'nhac' ? (get('nhac') === 'bat' ? +get('tonhac') : 0) : (get('sound') === 'bat' ? +get('tothe') : 0)),
+  ghi(loai, v) {
+    if (loai === 'nhac') { set('nhac', v > 0 ? 'bat' : 'tat'); if (v > 0) set('tonhac', String(v)); return; }
+    set('tothe', String(v));
+    if (v > 0) set('sound', 'bat');
+  },
+};
+// tắt "Chuyển động" trong Cài đặt của app thì sàn đấu cũng bớt hiệu ứng, như chế độ giảm chuyển động của máy
+document.documentElement.dataset.motion = get('motion');
 window.BODAU = () => docBo().map((d, i) => (hopLe(d) ? { ma: `rieng${i}`, ten: `Bộ tự xây ${i + 1}`, d } : null)).filter(Boolean);
 const bo = location.hash.slice(1);
 if (['trung', 'anh', 'nhat', 'han', 'phap', 'nghe', 'rieng0', 'rieng1', 'rieng2'].includes(bo)) {

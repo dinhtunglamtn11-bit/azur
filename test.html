@@ -6,7 +6,8 @@
 <h1>Kiểm tra bộ đọc file</h1>
 <div id="out"></div>
 <script type="module">
-import { theme, SETTINGS } from './js/caidat.js';
+import { theme, SETTINGS, get, heSo } from './js/caidat.js';
+import { khoaDuong } from './js/nutsang.js';
 import { buildRound, wordStates, statusOf, pickWords } from './js/tuvung.js';
 import { parseDeck, fnv1a, readItems } from './js/docfile.js';
 import { buildDecks, titleFromText } from './js/thuvien.js';
@@ -171,6 +172,16 @@ const macDinh = [theme(), SETTINGS.find((s) => s.id === 'theme_trung').chon.leng
 localStorage.setItem('azur.caidat', '{"d2":1,"theme_trung":"nongtrai"}');
 check('giao diện: mặc định tông Đào, có 6 tông mới và 6 phong cách cũ', [...macDinh, theme()], ['e1', 12, 'nongtrai']);
 if (luu === null) localStorage.removeItem('azur.caidat'); else localStorage.setItem('azur.caidat', luu);
+
+const oGia = (t) => ({ querySelector: () => ({ textContent: t }) });
+const duongGia = [oGia('Chào hỏi'), oGia('Thời gian')];
+check('đường học: vào từ ngoài hay quay lại từ chủ đề đều là một đường', [khoaDuong('#/hoc/hsk', duongGia) === khoaDuong('#/hoc/hsk/HSK%201', duongGia), khoaDuong('#/hoc/hsk', duongGia) === khoaDuong('#/hoc/topik', duongGia), khoaDuong('#/bo/a', duongGia) === khoaDuong('#/bo/b', duongGia)], [true, false, false]);
+
+const luuAm = localStorage.getItem('azur.caidat');
+const thuAm = (o) => { localStorage.setItem('azur.caidat', JSON.stringify({ d2: 1, ...o })); return [get('tonhac'), heSo('tobam'), heSo('todap'), get('todoc')]; };
+check('cài đặt âm: mặc định mức thường, kéo được 0–100, tắt tiếng hiệu ứng thì im hết', [thuAm({}), thuAm({ tobam: '100', todap: '0', todoc: '40' }), thuAm({ sound: 'tat', tobam: '100' }), thuAm({ tobam: '999', nhacam: '3' })],
+  [['50', 1, 1, '100'], ['50', 2, 0, '40'], ['50', 0, 0, '100'], ['85', 1, 1, '100']]);
+if (luuAm === null) localStorage.removeItem('azur.caidat'); else localStorage.setItem('azur.caidat', luuAm);
 
 const hocNgay = (n, dung) => dayPower(Array.from({ length: n }, (_, i) => ({ ok: i < dung })));
 check('lịch: mức nước theo số câu, chấm vàng khi đúng từ 90%', [hocNgay(0, 0).muc, hocNgay(19, 19).muc, hocNgay(20, 0).muc, hocNgay(50, 45).muc, hocNgay(100, 89).muc, hocNgay(50, 45).vang, hocNgay(100, 89).vang, hocNgay(5, 5).vang], [0, 1, 2, 3, 4, true, false, false]);

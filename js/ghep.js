@@ -1,6 +1,8 @@
 // Thẻ 6 sao hiện ra sau khi thư pha lê vỡ: mảnh ghép bay lộn xộn → ghép khít từng mảnh → bừng sáng → tranh cử động.
 // Vẽ trên lớp riêng đè lên màn mở thư để tranh giữ đủ nét (192x288).
 
+import { rungMay } from './caidat.js';
+
 const COT = 4, HANG = 6, CW = 192 / COT, CH = 288 / HANG;
 const BAY_RA = 0.8, BAT_DAU = 1.2, NHIP = 0.09, DAI = 0.75;
 const XONG_GHEP = BAT_DAU + (COT * HANG - 1) * NHIP + DAI;
@@ -81,7 +83,7 @@ export function gheThe(cha, kyQuan, the, am, tinh, xong) {
     if (t >= XONG_GHEP) {
       if (!sang) {
         sang = true;
-        if (!tinh) { am.tieng('cach'); am.tieng('bung', 5); no(tam[0], tam[1], 140, 260); navigator.vibrate?.([30, 40, 90]); }
+        if (!tinh) { am.tieng('cach'); am.tieng('bung', 5); no(tam[0], tam[1], 140, 260); rungMay([30, 40, 90]); }
         chu.hidden = false;
         nut.focus();
       }
@@ -126,7 +128,7 @@ export function gheThe(cha, kyQuan, the, am, tinh, xong) {
         if (v >= 1 && !m.khop) {
           m.khop = true;
           no(dx, dy, 6, 70);
-          if (m.tre % 3 === 0) { am.tieng('dap', m.tre / 3); navigator.vibrate?.(8); }
+          if (m.tre % 3 === 0) { am.tieng('dap', m.tre / 3); rungMay(8); }
         }
       }
     }

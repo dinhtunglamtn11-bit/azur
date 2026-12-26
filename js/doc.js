@@ -1,5 +1,7 @@
 // Đọc to bằng giọng có sẵn trên máy. Không có giọng đúng ngôn ngữ thì báo, không đọc bằng giọng khác.
 
+import { get } from './caidat.js';
+
 const CODES = { zh: 'zh-CN', ja: 'ja-JP', ko: 'ko-KR', en: 'en-US', fr: 'fr-FR' };
 const NAMES = { zh: 'tiếng Trung', ja: 'tiếng Nhật', ko: 'tiếng Hàn', en: 'tiếng Anh', fr: 'tiếng Pháp' };
 const synth = globalThis.speechSynthesis;
@@ -40,6 +42,7 @@ export async function speak(text, lang, rate = 1, onState = () => {}) {
   u.voice = voice;
   u.lang = voice.lang;
   u.rate = rate;
+  u.volume = Number(get('todoc')) / 100;
   u.onstart = () => onState('start');
   u.onend = u.onerror = () => onState('end');
   synth.speak(u);

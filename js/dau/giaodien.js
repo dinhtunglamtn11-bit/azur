@@ -17,10 +17,13 @@
   const RIENG = window.BODAU?.() ?? [];
   const BO_TA = [...BO, ...RIENG.map((r) => [r.ma, r.ten])];
   const cuaTa = () => { const r = RIENG.find((x) => x.ma === tt.ta); return r ? { ta: r.d.tuong, rieng: r.d } : { ta: tt.ta }; };
+  // âm lượng lấy từ Cài đặt của app; mức 50 ở đó bằng mức gốc của sàn đấu
+  const GOC = { nhac: .45, tieng: .7 };
+  const amApp = (loai) => GOC[loai] * window.AMTHANH.doc(loai) / 50;
   const tt = {
     san: hop(nho('san'), SAN.SAN.map((s) => s.ma), 'thiendinh'), ta: hop(nho('ta'), BO_TA.map((b) => b[0]), 'trung'), dich: hop(nho('dich'), MA_BO, 'anh'),
     muc: hop(nho('muc'), ['man', 'may', 'hai'], 'man'), cap: +(nho('cap') ?? 2), tc: hop(nho('tc'), Object.keys(MY.TINH_CACH), 'canbang'), tuChon: nho('tuChon') === '1',
-    nhanh: nho('nhanh') === '1', toNhac: +(nho('toNhac') ?? .45), toTieng: +(nho('toTieng') ?? .7), bai: nho('bai') ?? 'auto', hoiBo: nho('hoiBo') !== '0', goc: nho('goc') === '1', nhacTH: nho('nhacTH') !== '0', mach: nho('mach') !== '0', chuong: +(nho('chuong') ?? 0),
+    nhanh: nho('nhanh') === '1', toNhac: amApp('nhac'), toTieng: amApp('tieng'), bai: nho('bai') ?? 'auto', hoiBo: nho('hoiBo') !== '0', goc: nho('goc') === '1', nhacTH: nho('nhacTH') !== '0', mach: nho('mach') !== '0', chuong: +(nho('chuong') ?? 0),
   };
   if (!MY.CAP_DO[tt.cap]) tt.cap = 2;
   if (!MAN.CHUONG[tt.chuong]) tt.chuong = 0;
@@ -86,7 +89,7 @@
   const nen = $('nen'), hat = $('hat'); let rongNen = 480, khungHat = 0;
   const sanHT = () => manHT?.san ?? (manHT ? MAN.CHUONG[cauHinh.man[0]].san : tt.san);
   const veNen = () => { rongNen = Math.max(360, Math.min(680, Math.round(SAN.CAO * innerWidth / Math.max(1, innerHeight)))); for (const c of [nen, hat]) { c.width = rongNen; c.height = SAN.CAO; c.style.objectFit = 'cover'; } SAN.veSan(nen.getContext('2d'), sanHT(), rongNen); };
-  const itChuyenDong = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const itChuyenDong = document.documentElement.dataset.motion === 'tat' || matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!itChuyenDong) setInterval(() => document.hidden || SAN.veHat(hat.getContext('2d'), sanHT(), rongNen, ++khungHat), 120);
 
   // ---- ván đấu ----
@@ -928,7 +931,7 @@
   // ---- menu trong trận và cài đặt ----
   function hangCaiDat() {
     const d = tao('div', 'caidat');
-    const truot = (nhan, k, loai) => { const l = tao('label', '', nhan), i = tao('input'); i.type = 'range'; i.min = 0; i.max = 100; i.value = Math.round(tt[k] * 100); i.setAttribute('aria-label', nhan); i.addEventListener('input', () => { tt[k] = i.value / 100; nho(k, tt[k]); NHAC.datTo(loai, tt[k]); }); if (loai === 'tieng') i.addEventListener('change', () => amThanh('la')); l.append(i); d.append(l); };
+    const truot = (nhan, k, loai) => { const l = tao('label', '', nhan), i = tao('input'); i.type = 'range'; i.min = 0; i.max = 100; i.value = window.AMTHANH.doc(loai); i.setAttribute('aria-label', nhan); i.addEventListener('input', () => { window.AMTHANH.ghi(loai, +i.value); tt[k] = amApp(loai); NHAC.datTo(loai, tt[k]); }); if (loai === 'tieng') i.addEventListener('change', () => amThanh('la')); l.append(i); d.append(l); };
     truot('Nhạc nền', 'toNhac', 'nhac'); truot('Tiếng động', 'toTieng', 'tieng');
     const l = tao('label', '', 'Bài nhạc khi đấu '), sl = tao('select'); sl.append(new Option('Tự đổi theo bàn đấu và tình huống', 'auto')); for (const b of NTT.BAI_NHAC) if (b.lap !== false) sl.append(new Option(b.ten, b.ma)); sl.value = tt.bai; sl.addEventListener('change', () => { tt.bai = sl.value; nho('bai', tt.bai); if ($('caiDat').hidden) doiNhac(); else if (tt.bai !== 'auto') doiNhac(tt.bai); }); l.append(sl); d.append(l);
     for (const [k, nhan] of [['nhanh', 'Diễn hiệu ứng nhanh gấp đôi'], ['mach', 'Nhắc việc nên làm trong lượt'], ['hoiBo', 'Hỏi lại khi bỏ lượt mà còn hành động chính'], ['nhacTH', 'Nhạc đổi theo tình huống trong trận'], ['goc', 'Luật gốc (máu Tướng chưa chỉnh cân bằng)']]) { const x = tao('label', '', nhan), i = tao('input'); i.type = 'checkbox'; i.checked = tt[k]; i.addEventListener('change', () => { tt[k] = i.checked; nho(k, tt[k] ? '1' : '0'); amThanh('nut'); if (k === 'nhacTH' && $('caiDat').hidden) doiNhac(); if (k === 'goc' && van && $('caiDat').hidden) thongBao('Áp dụng từ ván sau.', 2600); if (k === 'mach' && van && $('hoi').hidden && $('bai').hidden) ve(); }); x.append(i); d.append(x); }

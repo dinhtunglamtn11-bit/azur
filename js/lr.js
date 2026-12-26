@@ -10,6 +10,7 @@ import { fnv1a } from './docfile.js';
 import { saveButton } from './so.js';
 import { beep } from './am.js';
 import { noVoice } from './doc.js';
+import { get } from './caidat.js';
 
 export const DOT = 20;
 export const soBai = (dot) => (dot <= 10 ? 10 : 3);
@@ -150,6 +151,7 @@ export async function play(body, onStart, onEnd, rate = 0.95) {
     // máy chỉ có một giọng thì đổi cao độ để phân biệt người nói
     u.pitch = g.pitch;
     u.rate = rate;
+    u.volume = Number(get('todoc')) / 100;
     if (i === 0) u.onstart = onStart;
     u.onend = () => say(i + 1);
     u.onerror = () => { if (mine === run) onEnd(); };
@@ -182,7 +184,7 @@ export function dotHtml(ky, best, notes) {
   ${road(Array.from({ length: DOT }, (_, i) => {
     const done = [...best.keys()].filter((k) => k.startsWith(`${c}${two(i + 1)}-`)).length;
     const can = soBai(i + 1);
-    return { href: `#/lr/${ky}/${i + 1}`, glyph: done >= can ? '✔' : i + 1, name: `Đợt ${i + 1}`, note: `Đã làm ${done}/${can} bài`, cls: done >= can ? 'done' : '' };
+    return { href: `#/lr/${ky}/${i + 1}`, glyph: i + 1, name: `Đợt ${i + 1}`, note: `Đã làm ${done}/${can} bài`, cls: done >= can ? 'done' : '' };
   }))}`;
 }
 

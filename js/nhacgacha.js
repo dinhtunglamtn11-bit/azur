@@ -1,4 +1,6 @@
 // Nhạc và tiếng riêng của màn gacha, tạo bằng mã (không tải file). Chạy riêng với nhạc nền.
+import { heSo } from './caidat.js';
+
 let ctx;
 let ra; // độ to chung của một lần mở màn
 let nhacRa; // đường riêng của nhạc, để hạ xuống khi mở thẻ hiếm
@@ -307,7 +309,7 @@ export const amGacha = {
       if (!ctx) mayPhat();
       ctx.resume();
       ra = ctx.createGain();
-      ra.gain.value = 1;
+      ra.gain.value = heSo('tothe');
       ra.connect(ctx.ra);
       nhacRa = ctx.createGain();
       nhacRa.connect(ra);

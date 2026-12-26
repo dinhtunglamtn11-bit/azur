@@ -1,16 +1,23 @@
 // Đồng xu chọn người đi trước: hai mặt Mặt Trời / Mặt Trăng và cảnh tung (lộn trên dưới, rơi, nảy, lóe sáng).
 
+// Mặt Trời đỏ son viền vàng, Mặt Trăng đen viền bạc: khác hẳn nhau cả khi xu đang lộn
+const MAU = {
+  troi: { vien: ['#fff6c8', '#b8860b', '#ffe27a'], nen: ['#ff8266', '#c81e16', '#f2483a'], net: '#ffd36a', bong: '#6a0c06', hinh: ['#fff8c8', '#ffdc6a', '#f0b830'], canh: ['#8a6408', '#e0ac2c'] },
+  trang: { vien: ['#ffffff', '#9aa0ae', '#e4e7ee'], nen: ['#4a4a58', '#0e0e14', '#2a2a36'], net: '#c4c8d8', bong: '#000000', hinh: ['#ffffff', '#e8ebf4', '#b8bdcc'], canh: ['#8c92a0', '#c4c8d4'] },
+};
+
 function veMat(troi, co) {
+  const p = troi ? MAU.troi : MAU.trang;
   const c = document.createElement('canvas'); c.width = c.height = co;
   const x = c.getContext('2d'); x.scale(co / 200, co / 200); x.translate(100, 100);
   const tron = (r, m) => { x.beginPath(); x.arc(0, 0, r, 0, 7); x.fillStyle = m; x.fill(); };
   const chuyen = (a, b, d) => { const l = x.createLinearGradient(-70, -80, 70, 80); l.addColorStop(0, a); l.addColorStop(.5, b); l.addColorStop(1, d); return l; };
-  tron(99, chuyen('#ffffff', '#9aa0ae', '#e4e7ee'));
-  tron(88, chuyen('#5c606c', '#d8dbe4', '#6c7080'));
-  tron(84, chuyen('#fff3b0', '#e0ac2c', '#ffe680'));
-  x.strokeStyle = '#8a5c08'; x.lineWidth = 2; for (const r of [78, 60]) { x.beginPath(); x.arc(0, 0, r, 0, 7); x.stroke(); }
+  tron(99, chuyen(...p.vien));
+  tron(88, chuyen(p.vien[1], p.vien[0], p.vien[1]));
+  tron(84, chuyen(...p.nen));
+  x.strokeStyle = p.net; x.lineWidth = 2; for (const r of [78, 60]) { x.beginPath(); x.arc(0, 0, r, 0, 7); x.stroke(); }
   // hoa văn quanh mép: chấm và hình thoi xen kẽ
-  x.fillStyle = '#8a5c08';
+  x.fillStyle = p.net;
   for (let i = 0; i < 24; i++) {
     x.save(); x.rotate(i * Math.PI / 12); x.beginPath();
     if (i % 2) x.arc(0, -69, 3, 0, 7);
@@ -18,7 +25,7 @@ function veMat(troi, co) {
     x.fill(); x.restore();
   }
   // hình chính khắc nổi: bóng tối lệch xuống, mặt sáng ở trên
-  for (const [dx, m] of [[2.5, '#7a4c04'], [0, chuyen('#fffbe0', '#ffe27a', '#f0b830')]]) {
+  for (const [dx, m] of [[2.5, p.bong], [0, chuyen(...p.hinh)]]) {
     x.save(); x.translate(dx, dx); x.fillStyle = m;
     if (troi) {
       for (let i = 0; i < 12; i++) { x.save(); x.rotate(i * Math.PI / 6); x.beginPath(); x.moveTo(-6, -30); x.lineTo(0, i % 2 ? -46 : -55); x.lineTo(6, -30); x.fill(); x.restore(); }
@@ -29,7 +36,7 @@ function veMat(troi, co) {
     }
     x.restore();
   }
-  if (troi) { x.strokeStyle = '#a86c08'; x.lineWidth = 3; x.beginPath(); x.arc(0, 0, 18, 0, 7); x.stroke(); }
+  if (troi) { x.strokeStyle = p.net; x.lineWidth = 3; x.beginPath(); x.arc(0, 0, 18, 0, 7); x.stroke(); }
   // vệt bóng
   x.beginPath(); x.arc(0, 0, 99, 0, 7); x.clip(); const s = x.createLinearGradient(-90, -90, 30, 30); s.addColorStop(0, '#ffffff88'); s.addColorStop(.55, '#ffffff00'); x.fillStyle = s; x.fillRect(-100, -100, 200, 200);
   return c;
@@ -88,8 +95,8 @@ export function tungXu(noi, ra, { he = 1, dung = false, keu = () => {} } = {}) {
     chu.style.visibility = n >= 1 ? 'visible' : 'hidden';
     const ep = Math.abs(Math.cos(goc)), day = Math.abs(Math.sin(goc)) * R * .14, r = R * to;
     g.save(); g.translate(cx, y);
-    // bề dày: vài lớp viền bạc lệch nhau khi xu nghiêng
-    for (let i = 6; i >= 1; i--) { g.fillStyle = i % 2 ? '#8c92a0' : '#c4c8d4'; g.beginPath(); g.ellipse(0, day * (i / 6 - .5), r, Math.max(.5, r * ep), 0, 0, 7); g.fill(); }
+    // bề dày: vài lớp viền (vàng hoặc bạc theo mặt) lệch nhau khi xu nghiêng
+    for (let i = 6; i >= 1; i--) { g.fillStyle = MAU[hien].canh[i % 2 ? 0 : 1]; g.beginPath(); g.ellipse(0, day * (i / 6 - .5), r, Math.max(.5, r * ep), 0, 0, 7); g.fill(); }
     g.translate(0, -day * .5); g.scale(1, Math.max(.02, ep)); g.drawImage(mat(hien), -r, -r, r * 2, r * 2);
     g.restore();
     requestAnimationFrame(ve);

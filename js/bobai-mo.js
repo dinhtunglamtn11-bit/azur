@@ -2,6 +2,7 @@
 // Mỗi bộ có hai cặp màu: một cho lượt quay bằng xu, một cho lượt quay bằng ngọc (thêm vòng phép và cột sáng).
 // Mặt lá do nơi gọi vẽ (ve(la) trả canvas 64x96, xem bobai-hinh.js).
 import { still } from './mothu.js';
+import { rungMay } from './caidat.js';
 import { amGacha as am } from './nhacgacha.js';
 
 // [màu chính, màu nhấn]
@@ -276,7 +277,7 @@ export function moBo(kq, { bo, loai, can, ve, tiep, conDu, xong, nhanTiep = '' }
     while (dapXuong < 9 && t >= dapLuc(dapXuong)) {
       am.tieng('dap', dapXuong);
       dapXuong++;
-      navigator.vibrate?.(8);
+      rungMay(8);
       no(cx, cy, 6, 0.3);
       if (dapXuong === 9) { am.tieng('chong'); rung = 0.3; chop = 0.35; no(cx, cy, 40, 0.8); }
     }
@@ -337,7 +338,7 @@ export function moBo(kq, { bo, loai, can, ve, tiep, conDu, xong, nhanTiep = '' }
     if (da >= 0) chon.splice(da, 1); else { chon.push(i); luc[i] = now; const q = viTri(i); no(q.x, q.y, 9, 0.4); }
     // tiếng chọn chỉ có 3 bậc, bậc cuối để dành cho phong bì thứ sáu
     am.tieng(da >= 0 ? 'bo' : 'chon', chon.length === thu.length ? 3 : Math.min(2, Math.ceil(chon.length / 2)));
-    navigator.vibrate?.(10);
+    rungMay(10);
     if (chon.length === thu.length) dat('gom');
   }
   const bac = (lanAn, sao) => Math.round(lanAn * NAC[sao - 1] / AN[sao - 1]);
@@ -356,7 +357,7 @@ export function moBo(kq, { bo, loai, can, ve, tiep, conDu, xong, nhanTiep = '' }
     const m = muc(lan);
     am.im();
     am.tieng('nut', { muc: m, lan });
-    navigator.vibrate?.(8 + m * 14);
+    rungMay(8 + m * 14);
     no(W / 2 + R() * 16 - 8, H * 0.48 + 4, 4 + m * 12 + (lan === 9 ? 70 : 0), 0.5 + m * 0.2, MAU_HIEM[m]);
     if (m >= 3) rung = 0.25 + (m - 3) * 0.15;
     if (lan === 9) chop = 1;
