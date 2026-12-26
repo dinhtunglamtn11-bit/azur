@@ -913,6 +913,7 @@ html[data-motion="tat"] .the-hinh,html[data-motion="tat"] .the-hinh::after{anima
 a.big{text-decoration:none}
 .mothu{position:fixed;inset:0;z-index:55;background:#140c08}
 .mothu canvas{display:block;width:100%;height:100%;image-rendering:pixelated;touch-action:none;cursor:pointer;user-select:none;outline:none}
+.mothu canvas.mothu-chu{position:absolute;inset:0;image-rendering:auto;pointer-events:none}
 .mothu-tren,.mothu-duoi{position:fixed;left:0;right:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:10px;pointer-events:none}
 .mothu-tren{top:env(safe-area-inset-top);justify-content:flex-end}
 .mothu-duoi{bottom:env(safe-area-inset-bottom)}

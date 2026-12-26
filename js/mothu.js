@@ -33,6 +33,12 @@ export function moThu(thu, { tiep, conXu, xong, nhanTiep = '', quy = false }) {
   document.body.append(box);
   const san = box.querySelector('canvas');
   const g = san.getContext('2d');
+  // cảnh vẽ khổ nhỏ rồi phóng to (kiểu ô vuông) nên chữ bị nhòe: chữ vẽ riêng một lớp đúng độ nét của màn
+  const lopChu = document.createElement('canvas');
+  lopChu.className = 'mothu-chu';
+  lopChu.setAttribute('aria-hidden', 'true');
+  san.after(lopChu);
+  const gc = lopChu.getContext('2d');
   const duoi = box.querySelector('.mothu-duoi');
   const nutQua = box.querySelector('[data-act="qua"]');
   const nutTiep = box.querySelector('[data-act="tiep"]');
@@ -270,6 +276,8 @@ export function moThu(thu, { tiep, conXu, xong, nhanTiep = '', quy = false }) {
     const k = Math.max(0.5, Math.min(innerWidth / 200, innerHeight / 340));
     W = san.width = lopCanh.width = Math.ceil(innerWidth / k);
     H = san.height = lopCanh.height = Math.ceil(innerHeight / k);
+    const net = Math.min(2, devicePixelRatio || 1);
+    lopChu.width = Math.round(innerWidth * net); lopChu.height = Math.round(innerHeight * net);
     veBan();
     canhs = [];
   }
@@ -370,12 +378,25 @@ export function moThu(thu, { tiep, conXu, xong, nhanTiep = '', quy = false }) {
     for (let i = 0; i < so; i++) { const a = quay + i * Math.PI * 2 / so; if (i % 6 < 4) o(mau, x + Math.cos(a) * r, y + Math.sin(a) * r, 2, 2); }
     g.globalAlpha = 1;
   }
+  // tên rộng hơn cột thì chia hai dòng ở chỗ hai dòng cân nhau nhất
+  function haiDong(t, rong, cao) {
+    gc.font = `800 ${cao}px system-ui, 'Segoe UI', sans-serif`;
+    const tu = t.split(' ');
+    if (tu.length < 2 || gc.measureText(t).width <= rong) return [t];
+    const cach = tu.slice(1).map((_, i) => [tu.slice(0, i + 1).join(' '), tu.slice(i + 1).join(' ')]);
+    const dai = (c) => Math.max(...c.map((d) => gc.measureText(d).width));
+    return cach.reduce((a, b) => (dai(b) < dai(a) ? b : a));
+  }
   function chu(t, x, y, mau, cao = 11) {
-    g.font = `800 ${cao}px system-ui, 'Segoe UI', sans-serif`; g.textAlign = 'center';
-    const rong = g.measureText(t).width; // tên dài quá thì thu chữ cho vừa màn hẹp
-    if (rong > W - 8) g.font = `800 ${cao * (W - 8) / rong}px system-ui, 'Segoe UI', sans-serif`;
-    g.fillStyle = '#000c'; for (const [a, b] of [[1, 1], [-1, 0], [1, 0], [0, -1]]) g.fillText(t, x + a, y + b);
-    g.fillStyle = mau; g.fillText(t, x, y);
+    gc.setTransform(lopChu.width / W, 0, 0, lopChu.height / H, 0, 0);
+    const m = g.getTransform(); // theo đúng phép dời, rung đang áp cho cảnh
+    gc.transform(m.a, m.b, m.c, m.d, m.e, m.f);
+    gc.globalAlpha = g.globalAlpha;
+    gc.font = `800 ${cao}px system-ui, 'Segoe UI', sans-serif`; gc.textAlign = 'center';
+    const rong = gc.measureText(t).width; // tên dài quá thì thu chữ cho vừa màn hẹp
+    if (rong > W - 8) gc.font = `800 ${cao * (W - 8) / rong}px system-ui, 'Segoe UI', sans-serif`;
+    gc.lineJoin = 'round'; gc.lineWidth = 2.5; gc.strokeStyle = '#000d'; gc.strokeText(t, x, y);
+    gc.fillStyle = mau; gc.fillText(t, x, y);
   }
   // n ngôi sao vẽ từng ô cho sắc nét, viền đen; (x, y) là giữa hàng sao, cỡ = số ô màn cho một điểm
   // lâu lâu từng sao lật một vòng như đồng xu
@@ -540,6 +561,7 @@ export function moThu(thu, { tiep, conXu, xong, nhanTiep = '', quy = false }) {
     tuMo = pha === 'mo' || pha === 'manh' ? tuMo + dt : 0;
     g.setTransform(1, 0, 0, 1, 0, 0); g.imageSmoothingEnabled = false; g.globalAlpha = 1;
     g.drawImage(ban, 0, 0);
+    gc.setTransform(1, 0, 0, 1, 0, 0); gc.clearRect(0, 0, lopChu.width, lopChu.height);
     if (quy) veDenDong(g, W, H, cham ? 1 : now); else luaNen();
     if (tuMo > 0) { const s = chauSo(); Canh.ve(s, canhs[s] ||= Canh.tao(s, W, H), now, cg, cham ? 99 : tuMo); g.drawImage(lopCanh, 0, 0); }
     const lac = cham ? 0 : rung * 8;
@@ -555,7 +577,10 @@ export function moThu(thu, { tiep, conXu, xong, nhanTiep = '', quy = false }) {
         if (v <= 0) return;
         theManh(q, q.tong, x, cy + bayLen(i * 1.6), k * v, -1, 1, tuNghieng(i * 1.6));
         veSao(q.sao, x, cy + 48 * k + 10, MAU[q.sao - 1]);
-        chu(q.du ? 'Ghép xong!' : `${q.tong}/${q.can} mảnh`, x, cy + 48 * k + 27, '#fdf1d6', 9);
+        // tên in trên mặt thẻ nhỏ và hay bị mảnh còn thiếu che: ghi lại bên dưới, dài thì xuống hai dòng
+        const dong = haiDong(q.ten, 66 * k, 11);
+        dong.forEach((d, j) => chu(d, x, cy + 48 * k + 29 + j * 13, q.du ? MAU[q.sao - 1] : '#fff', 11));
+        chu(q.du ? 'Ghép xong!' : `${q.tong}/${q.can} mảnh`, x, cy + 48 * k + 29 + dong.length * 13, '#fdf1d6', 9);
       });
     } else if (pha === 'bay') {
       veBay(t);
@@ -619,8 +644,8 @@ export function moThu(thu, { tiep, conXu, xong, nhanTiep = '', quy = false }) {
         veSao(p.sao, cx, cy - 48 * k - 14, mau, 2);
         if (bay >= 1) {
           // tên thẻ một dòng, số mảnh xuống dòng dưới
-          chu(p.ten, cx, cy + 48 * k + 17, p.du ? mau : '#fdf1d6', 11);
-          chu(p.du ? 'Ghép xong!' : `${p.tong}/${p.can} mảnh`, cx, cy + 48 * k + 31, p.du ? mau : '#fdf1d6', 9);
+          chu(p.ten, cx, cy + 48 * k + 18, p.du ? mau : '#fff', 13);
+          chu(p.du ? 'Ghép xong!' : `${p.tong}/${p.can} mảnh`, cx, cy + 48 * k + 32, p.du ? mau : '#fdf1d6', 10);
         }
       }
     }
