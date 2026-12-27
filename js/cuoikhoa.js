@@ -9,6 +9,7 @@ import { beep } from './am.js';
 import { burst } from './fx.js';
 import { saveButton } from './so.js';
 import { day } from './xu.js';
+import { heSale } from './sale.js';
 import { DE_KHOA, laDeKhoa, heSoDe } from './cauhinh.js';
 import { BO, boCua } from './xubo.js';
 import { grade, rightAnswer } from './cham.js';
@@ -250,7 +251,8 @@ export function runFinal(box, { cap, section, draft, back }) {
     if (laDeKhoa({ kind: 'thi', ok: passed, at: Date.now(), deck: resultDeck(cap, draft.de) })) {
       const toc = BO.find((b) => b.id === boCua(resultDeck(cap, draft.de)));
       const lan = heSoDe({ given: `${got}/${qs.length}` });
-      box.querySelector('.score').insertAdjacentHTML('beforeend', `<p class="good">${lan > 1 ? 'Đúng hết, gấp đôi: ' : ''}+${DE_KHOA.gem * lan} Gem · +${DE_KHOA.ngoc * lan} ngọc ${toc.ten}</p>`);
+      const sale = heSale(Date.now());
+      box.querySelector('.score').insertAdjacentHTML('beforeend', `<p class="good">${lan > 1 ? 'Đúng hết, gấp đôi: ' : ''}+${DE_KHOA.gem * lan * sale} Gem · +${DE_KHOA.ngoc * lan * sale} ngọc ${toc.ten}${sale > 1 ? ' · SALE' : ''}</p>`);
     }
     if (passed) burst(box.querySelector('.score'), 50);
     beep(passed ? [523, 659, 784, 1047, 1319] : [330, 262]);

@@ -1,5 +1,6 @@
 // Màn chọn tộc (bấm tộc là mở màn quay) và màn một bộ bài: lối vào sàn đấu, các lá đã gom. Màn quay ở bobai-quay.js, tranh ở bobai-hinh.js.
 import { LA } from './bobai-ds.js';
+import { giaSale, dongSale } from './sale.js';
 import { QUAY_BO, canManhBo, tuiBo, viBo, quayBo, giuBan, soBan, banThua, thieuLa, banLa, daThue } from './bobai.js';
 import { BO } from './xubo.js';
 
@@ -105,10 +106,11 @@ async function chonBo(ctx) {
     const m = TONG[b.id];
     return `<button type="button" class="arcana-o" data-bo="${b.id}" style="--c:${m.edge};--n:${m.plate}"><span><b>${esc(TOC[b.id])}</b><small>Bộ ${esc(b.ten)}</small><small class="arcana-vi">${H.icon(`xu-${b.id}`, 'Xu bộ')} ${vi.xu} ${H.icon(`ngoc-${b.id}`, 'Ngọc bộ')} ${vi.ngoc}</small></span></button>`;
   };
-  const html = `<header class="top"><a class="key" href="#/" aria-label="Quay lại">${glyph('lui')}</a><h1>Thiên Cơ</h1><a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>
+  const html = `<header class="top"><a class="key" href="#/" aria-label="Quay lại">${glyph('lui')}</a><h1>Thiên Cơ</h1><a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>${dongSale()}
     <div class="arcana-canh"><canvas width="220" height="148" role="img" aria-label="Đài triệu hồi sáu tộc bài"></canvas></div>
     <div class="arcana-luoi">${BO.map(o).join('')}</div>
-    <a class="big bm-dau xay-nut" href="#/bobai/xay">Xây bộ bài</a>`;
+    <a class="big bm-dau xay-nut" href="#/bobai/xay">Xây bộ bài</a>
+    <a class="big bm-dau hd-nut" href="#/bobai/huongdan">▶ Hướng dẫn</a>`;
   return {
     html,
     bind(box) {
@@ -130,7 +132,7 @@ async function quayTheBo(ctx, H, id) {
   moQuay({
     bo: id, ve: H.veTruoc,
     // không đủ xu mà đủ ngọc thì mở sẵn Khai Ấn
-    loai: vi.xu < QUAY_BO.xu.gia && vi.ngoc >= QUAY_BO.ngoc.gia ? 'ngoc' : 'xu',
+    loai: vi.xu < giaSale(QUAY_BO.xu.gia) && vi.ngoc >= giaSale(QUAY_BO.ngoc.gia) ? 'ngoc' : 'xu',
     quay: (loai) => quayBo(id, loai),
     vi: soHuu,
     // thay mục lịch sử của màn quay, bấm Back ở trang bộ bài sẽ về màn chọn tộc
@@ -141,6 +143,7 @@ async function quayTheBo(ctx, H, id) {
 
 export async function boScreen(ctx, id) {
   if (id === 'xay') return (await import('./bodau-man.js')).xayScreen(ctx);
+  if (id === 'huongdan') return (await import('./huongdan.js')).manHuongDan();
   const b = BO.find((x) => x.id === id);
   if (!b) return chonBo(ctx);
   const so = await all('xu');
@@ -155,7 +158,7 @@ export async function boScreen(ctx, id) {
   const the = (la) => {
     return `<li class="${soBan(la, tui) ? 'co' : ''}"><button type="button" data-la="${esc(la.id)}"><canvas width="64" height="96" aria-hidden="true"></canvas>${sao(la.sao)}<b>${esc(la.ten)}</b><small>${dem(la, tui)}</small></button></li>`;
   };
-  const html = `<header class="top"><a class="key" href="#/bobai" aria-label="Quay lại">${glyph('lui')}</a><h1>Bộ ${esc(b.ten)}</h1><a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>
+  const html = `<header class="top"><a class="key" href="#/bobai" aria-label="Quay lại">${glyph('lui')}</a><h1>Bộ ${esc(b.ten)}</h1><a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>${dongSale()}
     <section class="card bo-man" style="--bo:${b.mau}"><p class="bo-so"><span>${tien('xu')} <b>${vi.xu}</b></span><span>${tien('ngoc')} <b>${vi.ngoc}</b></span></p></section>
     <section class="card bo-man" style="--bo:${b.mau}"><a class="big bm-dau" href="san.html#${b.id}">⚔ Vào sàn đấu</a><p class="hint">${tinhTrang} Đủ lá thật, thắng trận mới có Xu AVION. Xoay ngang máy khi đấu.</p></section>
 

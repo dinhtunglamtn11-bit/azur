@@ -1,5 +1,5 @@
 // IELTS Listening và Reading, mỗi bài ngắn, vừa hoặc dài. Đợt 1-10 mỗi kỹ năng 10 bài;
-// đợt 11-20 là chủ đề 21-30, mỗi kỹ năng 3 bài.
+// đợt 11-30 là chủ đề 21-40 (mỗi đợt một chủ đề), mỗi kỹ năng 3 bài.
 // Làm xong mới hiện đáp án. Bài nghe do giọng máy đọc, mỗi lượt làm chỉ nghe một lần.
 import { road } from './duong.js';
 import { esc, inline, markdown } from './md.js';
@@ -12,7 +12,7 @@ import { beep } from './am.js';
 import { noVoice } from './doc.js';
 import { get } from './caidat.js';
 
-export const DOT = 20;
+export const DOT = 30;
 export const soBai = (dot) => (dot <= 10 ? 10 : 3);
 export const KY = { Listening: { chu: 'L', nguon: 'Scripts' }, Reading: { chu: 'R', nguon: 'Passages' } };
 const CO = { S: 'Ngắn', M: 'Vừa', L: 'Dài' };
@@ -20,7 +20,7 @@ const two = (n) => String(n).padStart(2, '0');
 
 export const fileOf = (ky, dot, loai) => `noidung/ielts/${ky}_B${two(dot)}_${loai}.md`;
 export const planFile = (dot) => `noidung/ielts/Plans${dot === 1 ? '' : `_B${two(dot)}`}.md`;
-export const CO_SO_DO = [1, 3, 4, 7, 9, 10];
+export const CO_SO_DO = [1, 3, 4, 7, 9, 10, 23, 27];
 export const GHI_CHU = 'noidung/ielts/Techniques_Listening_Reading.md';
 
 export const lrDeck = (ky, dot) => `tienganh-${KY[ky].chu}${two(dot)}`;

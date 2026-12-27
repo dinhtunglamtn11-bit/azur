@@ -1,6 +1,7 @@
 // Màn quay thẻ của Thiên Cơ: giữ chồng bài giữa để triệu hồi, chọn 6 trong 9 lá, chạm lật từng lá rồi bày cả 6.
 // Cả màn nằm trong shadow root nên kiểu chữ, nút ở đây không lẫn với app.
 import './bobai-hinh.js';
+import { giaSale, giaHtml, dangSale } from './sale.js';
 import { vePhuKien, TOC } from './dau/the-ve-phukien.js';
 import { canManhBo, QUAY_BO } from './bobai.js';
 import { heSo, rungMay } from './caidat.js';
@@ -45,6 +46,10 @@ button.chon{background:var(--edge);border-color:var(--trim)}
 #loai button:not(.chon){opacity:.5;box-shadow:none}
 #loai canvas{width:22px;height:22px}
 #loai small{font-size:.9rem;opacity:.9}
+#loai small s{opacity:.6}
+#loai button{position:relative}
+#loai .sale{position:absolute;top:0;right:0;z-index:2;background:#ffd447;color:#7a0c1c;font:800 .6rem/1.4 system-ui,sans-serif;letter-spacing:.06em;border-radius:0 0 0 6px;padding:0 5px}
+@media (max-width:440px){#loai button{font-size:.88rem;gap:4px;padding-left:4px;padding-right:4px}#loai canvas{width:18px;height:18px}#loai small{font-size:.8rem}}
 #loai .ngoc-nut.chon{animation:kq-loe 2.6s ease-in-out infinite}
 #loai .ngoc-nut.chon::after{content:'';position:absolute;top:0;bottom:0;left:-40%;width:28%;background:linear-gradient(90deg,#fff0,#fff8,#fff0);transform:skewX(-20deg);animation:kq-luot 2.6s ease-in-out infinite;pointer-events:none}
 @keyframes kq-loe{0%,45%,100%{border-color:#9fdcff;box-shadow:0 4px 0 #0007,0 0 0 0 #63c8ff00}65%{border-color:#fff;box-shadow:0 4px 0 #0007,0 0 6px 3px #9fdcff,0 0 18px 6px #8a5cffaa}}
@@ -201,7 +206,7 @@ const hinh = (ma) => vePhuKien(ma);
 async function veVi() {
   const vi = await C.vi();
   if (!R) return;
-  DU = { xu: vi.xu >= QUAY_BO.xu.gia, ngoc: vi.ngoc >= QUAY_BO.ngoc.gia };
+  DU = { xu: vi.xu >= giaSale(QUAY_BO.xu.gia), ngoc: vi.ngoc >= giaSale(QUAY_BO.ngoc.gia) };
   $('vi').replaceChildren(...['xu', 'ngoc'].map((l) => {
     const n = document.createElement('span'), so = document.createElement('b');
     const anh = hinh(`${l}-${bo}`); anh.setAttribute('aria-label', l === 'xu' ? 'Xu bộ' : 'Ngọc bộ');
@@ -337,7 +342,7 @@ function dung() {
   $('bao').textContent = '';
   $('loai').replaceChildren(...['xu', 'ngoc'].map((l) => {
     const n = document.createElement('button'); n.type = 'button'; n.className = `${l}-nut${l === loai ? ' chon' : ''}`; n.setAttribute('aria-pressed', l === loai);
-    const ten = document.createElement('b'), gia = document.createElement('small'); ten.textContent = l === 'xu' ? 'Khai Phong' : 'Khai Ấn'; gia.textContent = QUAY_BO[l].gia;
+    const ten = document.createElement('b'), gia = document.createElement('small'); ten.textContent = l === 'xu' ? 'Khai Phong' : 'Khai Ấn'; gia.innerHTML = giaHtml(QUAY_BO[l].gia) + (dangSale() ? ' <span class="sale">SALE</span>' : '');
     n.append(ten, hinh(`${l}-${bo}`), gia);
     // đang chia, chọn, lật thì không đổi mục kẻo mất đoạn xem
     n.onclick = () => { if (l === loai || ['chia', 'chon', 'lat', 'mo'].includes(pha)) return; loai = l; am.dong(); am.mo(l === 'ngoc'); dung(); };

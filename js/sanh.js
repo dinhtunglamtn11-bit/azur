@@ -1,5 +1,6 @@
 // Sảnh chờ: màn đầu tiên. Bảng giờ bay là các bài kiểm tra hôm nay.
 import { BAI, APP_NAME, NGAY_DAU, TU_TU } from './cauhinh.js';
+import { ngaySale, ngayX2, dongNgay } from './sale.js';
 import { batNuoc, nutNuoc } from './nuoc.js';
 import { esc } from './md.js';
 import { all, put } from './kho.js';
@@ -13,6 +14,9 @@ import { loadSaved, saveButton } from './so.js';
 import { resolve } from './onlai.js';
 import { chonCau, ghepBai, khoaBai, lamTiep, ON } from './ontap.js';
 import { writable } from './viet.js';
+
+// dấu trên ô lịch: ngày sale hoặc ngày X2
+const dauNgay = (d) => (ngaySale(d) ? '<i class="sale-o" role="img" aria-label="Ngày sale">SALE</i>' : ngayX2(d) ? '<i class="sale-o x2" role="img" aria-label="Ngày X2">X2</i>' : '');
 
 export const PLAN_KEY = 'azur.baihom';
 
@@ -93,7 +97,7 @@ export async function loungeScreen(ctx) {
   const html = `<header class="top lounge"><h1><span class="hieu">${APP_NAME}</span></h1>${langMenu()}
     <button class="key" data-set="sang" data-value="${dangToi() ? 'sang' : 'toi'}" aria-label="Đổi sáng tối">${glyph(dangToi() ? 'sang' : 'toi')}</button>
     <a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>
-  <section class="card board-fly">${tests.some((t) => t.left.length) ? '<i class="ring" aria-hidden="true"></i>' : ''}<h2>Hôm nay</h2><p class="hint">${weekday}, ${now}/${m}</p>
+  <section class="card board-fly">${tests.some((t) => t.left.length) ? '<i class="ring" aria-hidden="true"></i>' : ''}<h2>Hôm nay</h2><p class="hint">${weekday}, ${now}/${m}</p>${dongNgay()}
     ${tests.length ? tests.map((t, i) => `<div class="flight">${stars(t.level)}<span class="name"><b>${t.level.ten}</b><small>${t.done}/${t.total} câu · coin ×${t.level.xu}</small></span>
       ${t.left.length ? `<button class="chip" data-fly="${i}">${t.done ? 'Tiếp' : 'Bay'} ▶</button>` : '<span class="landed">✔ Xong</span>'}</div>`).join('')
     : `<p>${chuaToi ? `Chuỗi ngày học tính từ ${+NGAY_DAU.slice(6)}/${+NGAY_DAU.slice(4, 6)}. Bài kiểm tra có từ hôm sau.` : n < 2 ? 'Bài kiểm tra bắt đầu từ ngày mai.' : 'Hôm nay không có bài sao.'}</p>`}
@@ -110,7 +114,7 @@ export async function loungeScreen(ctx) {
     const p = dayPower(byDay.get(`${day().slice(0, 6)}${String(d).padStart(2, '0')}`) || []);
     // giao diện hoàng hôn luôn hiện số ngày; phong cách cũ giữ dấu ✔ và máy bay
     const cu = d === now ? plane() : p.n ? '<b>✔</b>' : '';
-    const inside = `<b class="${cu ? 'so' : ''}">${d}</b>${cu ? `<span class="cu">${cu}</span>` : ''}${mark ? `<small class="sao ${mark.mau || ''}">★${mark.sao}</small>` : ''}${p.vang ? '<i class="vang"></i>' : ''}`;
+    const inside = `<b class="${cu ? 'so' : ''}">${d}</b>${cu ? `<span class="cu">${cu}</span>` : ''}${mark ? `<small class="sao ${mark.mau || ''}">★${mark.sao}</small>` : ''}${p.vang ? '<i class="vang"></i>' : ''}${dauNgay(`${day().slice(0, 6)}${String(d).padStart(2, '0')}`)}`;
     const cls = `${d < now ? 'past' : ''} ${d === now ? 'here' : ''} ${p.n ? `hoc muc${p.muc}` : ''}`;
     if (d > now) return `<li class="${cls}">${inside}</li>`;
     const say = `Ngày ${d}/${m}: ${p.n ? `${p.n} câu, đúng ${p.pct}%` : 'chưa học'}`;

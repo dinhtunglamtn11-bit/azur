@@ -5,6 +5,7 @@ import { laCan } from './bodau.js';
 import { all, add } from './kho.js';
 import { inTurn, day } from './xu.js';
 import { xuBo, ngocCon } from './xubo.js';
+import { giaSale } from './sale.js';
 
 export const QUAY_BO = {
   xu: { gia: 30, tile: [42, 34, 24, 0, 0] }, // tỉ lệ ra 1..5 sao (%)
@@ -107,7 +108,7 @@ export const viBo = (so, luot, bo) => ({ xu: xuBo(so)[bo], ngoc: ngocCon(so, luo
 
 // loai: 'xu' hoặc 'ngoc'. Trả 6 mảnh vừa quay, hoặc null khi không đủ.
 export const quayBo = (bo, loai, rand = Math.random) => inTurn(async () => {
-  const { gia } = QUAY_BO[loai];
+  const gia = giaSale(QUAY_BO[loai].gia);
   const so = await all('xu');
   if (viBo(so, await all('luot'), bo)[loai] < gia) return null;
   const kq = tinhManh(Array.from({ length: QUAY_BO.chon }, () => rutLa(bo, loai, rand)), tuiBo(so));

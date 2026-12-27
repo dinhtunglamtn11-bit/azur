@@ -3,6 +3,7 @@ import { glyph } from './icons.js';
 import { all } from './kho.js';
 import { beep } from './am.js';
 import { balance, gemBalance, vi, quayThe, banThe, nhanBo } from './xu.js';
+import { giaSale, giaHtml, dongSale } from './sale.js';
 import { CHAU, THE_GIA, theTheo, theCuaChau, daVe, canManh, giaBan, tuiManh, tongNhan, chiTiet, boChau, phanTruyen, KY_QUAN, kyQuanDaCo } from './the.js';
 import { veKyQuan, theDong } from './the-sao6.js';
 import { live } from './canh.js';
@@ -165,7 +166,7 @@ export async function theScreen(ctx) {
   const gem = gemBalance(ledger);
   const nutQuay = (loai, ten) => {
     const { gia } = THE_GIA.quay[loai];
-    return `<button type="button" class="kq kq-${loai}${loai === 'gem' && !still() ? ' loe' : ''}" data-quay="${loai}" ${vi[loai](ledger) >= gia ? '' : 'disabled'}><b>${ten}</b><small>${bieu(loai)} ${gia}</small></button>`;
+    return `<button type="button" class="kq kq-${loai}${loai === 'gem' && !still() ? ' loe' : ''}" data-quay="${loai}" ${vi[loai](ledger) >= giaSale(gia) ? '' : 'disabled'}><b>${ten}</b><small>${bieu(loai)} ${giaHtml(gia)}</small></button>`;
   };
   const tui = tuiManh(ledger);
   const tong = tongNhan(ledger);
@@ -174,7 +175,7 @@ export async function theScreen(ctx) {
   const du = ds.filter((t) => (tui[t.id] || 0) >= canManh(t)).length;
   const bo = boChau(ledger, chau.id);
   const kyQuan = KY_QUAN.find((k) => k.chau === chau.id);
-  const html = `<header class="top"><a class="key" href="#/" aria-label="Quay lại">${glyph('lui')}</a><h1 class="muc">Bảo Các</h1><a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>
+  const html = `<header class="top"><a class="key" href="#/" aria-label="Quay lại">${glyph('lui')}</a><h1 class="muc">Bảo Các</h1><a class="key" href="#/caidat" aria-label="Cài đặt">${glyph('cai')}</a></header>${dongSale()}
     <section class="card khung-quay">
       <div class="kq-vi"><span>${bieu('coin')}<b>${coin}</b></span><span>${bieu('gem')}<b>${gem}</b></span></div>
       <canvas width="200" height="124" aria-hidden="true"></canvas>
@@ -208,10 +209,10 @@ export async function theScreen(ctx) {
         if (!thu) { ctx.redraw(); return; }
         beep([659, 988]);
         moThu(thu, {
-          nhanTiep: `${bieu(loai)} ${THE_GIA.quay[loai].gia}`,
+          nhanTiep: `${bieu(loai)} ${giaSale(THE_GIA.quay[loai].gia)}`,
           quy: loai === 'gem',
           tiep: () => quayMoi(loai),
-          conXu: async () => vi[loai](await all('xu')) >= THE_GIA.quay[loai].gia,
+          conXu: async () => vi[loai](await all('xu')) >= giaSale(THE_GIA.quay[loai].gia),
           xong: () => { if (location.hash === '#/the') ctx.redraw(); },
         });
       }));

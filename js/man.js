@@ -9,6 +9,7 @@ import { beep } from './am.js';
 import { get, set, SETTINGS } from './caidat.js';
 import { schedule, resolve } from './onlai.js';
 import { keyOf } from './lich.js';
+import { dongNgay } from './sale.js';
 import { loadSaved, saveButton } from './so.js';
 import { cauViet } from './ontap.js';
 import { PLAN_KEY } from './sanh.js';
@@ -125,7 +126,7 @@ export async function coinScreen(ctx) {
   const have = avBalance(ledger);
   const codes = ledger.filter((r) => r.type === 'chuyen').reverse();
   const dong = (lop, ten, so) => `<div><span class="quay-dong"><i class="${lop}" aria-hidden="true"></i></span><b>${so}</b><small>${ten}</small></div>`;
-  const html = `${head('Ngân Khố')}
+  const html = `${head('Ngân Khố')}${dongNgay()}
     <section class="card score"><div class="ba-dong">${dong('coin', 'Coin', balance(ledger))}${dong('gem', 'Gem', gemBalance(ledger))}${dong('av', 'Xu AVION', have)}</div>
       <a class="big" href="#/the">✦ Bảo Các</a></section>
     <section class="card"><h2>Xu và ngọc bộ bài</h2><p class="hint">Bấm vào một bộ để xem bộ bài Thiên Cơ.</p>${theBo(ledger, await all('luot'), await import('./bobai-hinh.js'))}</section>

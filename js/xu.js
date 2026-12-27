@@ -1,6 +1,7 @@
 // Ví xu và mã chuyển xu sang AVION.
 import { XU } from './cauhinh.js';
 import { boCua } from './xubo.js';
+import { heSale, heX2, giaSale } from './sale.js';
 import { fnv1a } from './docfile.js';
 import { all, add, put } from './kho.js';
 import { THE_GIA, rutThe, theTheo, canManh, giaBan, tuiManh, boChau, daVe, rutKyQuan, kyQuanDaCo } from './the.js';
@@ -43,7 +44,7 @@ export function rewardFor(row, rand = Math.random) {
   while (base < XU.tile.length && du >= XU.tile[base - 1]) du -= XU.tile[base++ - 1];
   // bài ở sảnh mang sẵn hệ số theo số sao
   const times = row.he || (row.exam ? XU.heSoThi : ['fill', 'order', 'match'].includes(row.kind) ? XU.heSoKho : 1);
-  return base * times;
+  return base * times * heSale(row.at) * heX2(row.at);
 }
 
 // ba ví trong một sổ: 'xu' là Coin, 'gem' là Gem (cả hai chỉ để quay), 'av' bán thẻ mà có (chuyển sang AVION được)
@@ -95,7 +96,7 @@ export const refund = (id) => inTurn(async () => {
 // loai: 'coin' hoặc 'gem'. Trả 3 mã thẻ vừa quay, hoặc null khi không đủ tiền.
 // Khai Ấn trúng thẻ 6 sao thì thẻ chiếm một thư: còn 2 mảnh và có .kyQuan; thẻ và Xu AVION ghi chung một dòng sổ.
 export const quayThe = (loai, rand = Math.random) => inTurn(async () => {
-  const { gia } = THE_GIA.quay[loai];
+  const gia = giaSale(THE_GIA.quay[loai].gia);
   const so = await all('xu');
   if (vi[loai](so) < gia) return null;
   const manh = [];

@@ -3,6 +3,7 @@
 // Ngọc bộ: tính từ các lượt trả lời, như Gem.
 import { NGOC, NGAY_BO, DE_KHOA, laDeKhoa, heSoDe } from './cauhinh.js';
 import { day } from './xu.js';
+import { ngaySale, heSale, ngayX2 } from './sale.js';
 
 export const BO = [
   { id: 'trung', ten: 'Trung', mau: '#c0342c' },
@@ -42,7 +43,7 @@ export function ngocCon(so, rows) {
 
 export function ngocBo(rows, tu = NGAY_BO) {
   const out = rong();
-  const b = Object.fromEntries(BO.map((x) => [x.id, { ngay: new Map(), saiTruoc: new Set(), saiNay: [], hom: null, bai: new Set(), de: new Set(), khoa: 0 }]));
+  const b = Object.fromEntries(BO.map((x) => [x.id, { ngay: new Map(), saiTruoc: new Set(), saiNay: [], hom: null, bai: new Map(), de: new Map(), khoa: 0 }]));
   for (const r of [...rows].sort((a, c) => a.at - c.at)) {
     const id = boCua(r.deck, r.ng);
     const d = day(r.at);
@@ -51,16 +52,17 @@ export function ngocBo(rows, tu = NGAY_BO) {
     // đỗ bài chặng, đề thi: mỗi cái một lần. Bài nghe, đọc IELTS đạt từ 80% tính là xong một bài
     if (r.kind === 'thi' || r.kind === 'kiemtra') {
       if (!r.ok) continue;
-      if (laDeKhoa(r)) x.khoa += heSoDe(r); // đề kết khóa: lần đỗ nào cũng tính, đúng hết tính đôi
-      else if (r.kind === 'thi' || r.sec === 'kt') x.de.add(`${r.kind}:${r.deck}`);
-      else if (r.sec === 'lr-diem') x.bai.add(r.qid);
+      // x.de, x.bai nhớ ngày đạt đầu tiên, để biết có rơi vào ngày sale không
+      if (laDeKhoa(r)) x.khoa += heSoDe(r) * heSale(r.at); // đề kết khóa: lần đỗ nào cũng tính, đúng hết tính đôi
+      else if (r.kind === 'thi' || r.sec === 'kt') { if (!x.de.has(`${r.kind}:${r.deck}`)) x.de.set(`${r.kind}:${r.deck}`, d); }
+      else if (r.sec === 'lr-diem' && !x.bai.has(r.qid)) x.bai.set(r.qid, d);
       continue;
     }
     if (r.self || r.kind === 'viet') continue;
     if (x.hom?.d !== d) {
       for (const q of x.saiNay) x.saiTruoc.add(q);
       x.saiNay = [];
-      x.hom = { d, dung: new Set(), chuoi: new Set(), lien: 0, sua: new Set(), muc: new Map() };
+      x.hom = { d, he: ngayX2(d) ? 2 : 1, dung: new Set(), chuoi: new Set(), lien: 0, sua: new Set(), muc: new Map() };
       x.ngay.set(d, x.hom);
     }
     const h = x.hom;
@@ -80,18 +82,24 @@ export function ngocBo(rows, tu = NGAY_BO) {
   for (const { id } of BO) {
     const x = b[id];
     let n = 0;
-    for (const h of x.ngay.values()) {
-      n += Math.floor(h.dung.size / NGOC.cau);
-      if (h.lien >= NGOC.lien) n += 1;
-      if (h.sua.size >= NGOC.sua) n += 1;
-      const du = id === 'nghe' ? h.dung.size >= NGOC.cauNghe : [...h.dung].filter((q) => q.startsWith('tu-')).length >= NGOC.tu;
-      if (du) n += NGOC.tuThuong;
+    const he = (d) => (ngaySale(d) ? 2 : 1); // ngọc đạt vào ngày sale thì gấp đôi
+    for (const [d, h] of x.ngay) {
+      let trongNgay = Math.floor((h.dung.size * h.he) / NGOC.cau);
+      if (h.lien * h.he >= NGOC.lien) trongNgay += 1;
+      if (h.sua.size * h.he >= NGOC.sua) trongNgay += 1;
+      const du = id === 'nghe' ? h.dung.size * h.he >= NGOC.cauNghe : [...h.dung].filter((q) => q.startsWith('tu-')).length * h.he >= NGOC.tu;
+      if (du) trongNgay += NGOC.tuThuong;
+      n += trongNgay * he(d);
       for (const [khoa, cau] of h.muc) {
-        if (cau.size >= NGOC.baiCau && [...cau.values()].filter(Boolean).length >= cau.size * 0.8) x.bai.add(khoa);
+        if (!x.bai.has(khoa) && cau.size >= NGOC.baiCau && [...cau.values()].filter(Boolean).length >= cau.size * 0.8) x.bai.set(khoa, d);
       }
     }
-    n += x.bai.size * NGOC.bai + x.de.size * NGOC.de + x.khoa * DE_KHOA.ngoc + Math.floor(x.ngay.size / NGOC.soNgay) * NGOC.ngayThuong;
-    if (x.ngay.size) n += NGOC.dau;
+    for (const d of x.bai.values()) n += NGOC.bai * he(d);
+    for (const d of x.de.values()) n += NGOC.de * he(d);
+    n += x.khoa * DE_KHOA.ngoc;
+    const ngayHoc = [...x.ngay.keys()];
+    for (let i = NGOC.soNgay - 1; i < ngayHoc.length; i += NGOC.soNgay) n += NGOC.ngayThuong * he(ngayHoc[i]);
+    if (ngayHoc.length) n += NGOC.dau * he(ngayHoc[0]);
     out[id] = n;
   }
   return out;
