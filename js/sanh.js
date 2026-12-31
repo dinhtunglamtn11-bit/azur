@@ -108,6 +108,7 @@ export async function loungeScreen(ctx) {
       <div class="chips"><button class="chip ico-btn" data-say="${esc(w.word)}" aria-label="Nghe" title="Nghe">${glyph('loa')}</button>${saveButton('kho', `tu-${w.word}`)}</div></div>`).join('')
     : `<p class="hint">${!words.length ? 'Chưa có từ.' : day() < TU_TU ? `Từ mới bắt đầu từ ${+TU_TU.slice(6)}/${+TU_TU.slice(4, 6)}.` : 'Đã hết từ.'}</p>`}</section>
   <button class="big plain" data-on${on.items.length ? '' : ' disabled'}>${nhanOn}</button>
+  <a class="big plain" href="muc-anh/index.html">⚔ InkSoul<small>Game hành động · học được Coin thì có thêm xu</small></a>
   <section class="card lich"><div class="lich-dau"><h2>Tháng ${m}/${y}</h2>${nutNuoc}</div><ol class="route">${['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'].map((w) => `<li class="thu" aria-hidden="true">${w}</li>`).join('')}${'<li class="trong" aria-hidden="true"></li>'.repeat(blanks)}${Array.from({ length: last }, (_, i) => i + 1).map((d) => {
     // ngày trước mốc không đánh dấu sao vì không có bài
     const mark = `${day().slice(0, 6)}${String(d).padStart(2, '0')}` > NGAY_DAU ? milestone(d) : null;
