@@ -199,10 +199,37 @@ MAN.nha = () => {
 
 // thẻ một cánh cửa: ải nằm sau, trùm và phần thưởng
 const theCua = (so, i, tuLang) => {
-  const a = IK.AI[so - 1], n = Sv.tenCua(so), nhieu = Sv.cua().length > 1;
-  return the({ lop: 'ai', mau: a.mau[8], fn: () => { if (tuLang) { UI.lichSu = [['cong', {}]]; UI.man = null; } UI.mo('chuanBi', { so }); } },
-    IK.anhCanh(so, true), el('b', '', nhieu ? `Cửa ${'AB'[i]} · ${n.ten}` : n.ten), chu(`Ải ${so}: ${a.ten}`, 'nho'),
-    chu(`Trùm: ${a.tenTrum}${n.thuong ? ` · thưởng ${n.thuong}` : ''}`, 'nho mo'));
+  const a = IK.AI[so - 1], n = Sv.tenCua(so), nhieu = Sv.cua().length > 1, cong = Sv.congKhoa(so);
+  return the({ lop: 'ai', mau: a.mau[8], fn: () => { if (tuLang) { UI.lichSu = [['cong', {}]]; UI.man = null; } UI.mo(cong ? 'muaCong' : 'chuanBi', cong ? { id: cong.id, so } : { so }); } },
+    IK.anhCanh(so, !cong), el('b', '', nhieu ? [`Cửa ${'AB'[i]}`, n.ten].filter(Boolean).join(' · ') : n.ten), chu(`Ải ${so}: ${a.ten}`, 'nho'),
+    chu(`Trùm: ${a.tenTrum}${n.thuong ? ` · thưởng ${n.thuong}` : ''}`, 'nho mo'),
+    cong ? chu(`Còn khóa · mở cổng ${cong.gia} xu`, 'nho vang') : null);
+};
+// cổng còn đóng phía sau chặng i (còn ải chưa vào được), để bản đồ cho thấy giá từ sớm
+const congChang = (i) => { const c = IK.CONG.find((x) => IK.TANG[i].flat().includes(x.ai[0])); return c && c.ai.some((s) => !D().cong[c.id] && !Sv.daTungQua().includes(s)) ? c : null; };
+const nutCong = (c) => (c ? nut(`Cổng ${c.ten} còn khóa · ${c.gia} xu`, () => UI.mo('muaCong', { id: c.id }), { lop: 'phu' }) : null);
+// những Linh Thể phải mở cổng này mới có (Thuận Thiên cần ải cuối của cả bốn nhánh)
+const honSauCong = (c) => IK.HON.filter((h) => !Sv.honMo(h.id) && (h.moAi === 15 ? [8, 14] : [h.moAi]).some((s) => c.ai.includes(s)));
+const moKhi = (h) => {
+  if (h.moAi === 15) { const can = [8, 14].map((s) => IK.congCua(s)).filter((c) => !D().cong[c.id]); return `Mở khi xong cả 4 nhánh${can.length ? ` · cần cổng ${can.map((c) => c.ten).join(' và ')}` : ''}`; }
+  return `Mở khi qua ải ${h.moAi}${Sv.congKhoa(h.moAi) ? ` · sau cổng ${IK.congCua(h.moAi).ten}` : ''}`;
+};
+
+// bảng mua cổng: mở từ một cánh cửa còn khóa (có so) hoặc từ bản đồ
+MAN.muaCong = ({ id, so }) => {
+  const c = IK.CONG.find((x) => x.id === id), thieu = c.gia - D().xu, hon = honSauCong(c);
+  dat(`Cổng ${c.ten}`, [
+    el('div', 'duong', the({ lop: 'ai', mau: IK.AI[(so || c.ai[0]) - 1].mau[8] }, IK.anhCanh(so || c.ai[0], false))),
+    p('Mua một lần, mở mãi, dùng cho cả ba mức.', 'giua'),
+    p(`Phía sau: ${c.ai.map((s) => `ải ${s} ${IK.AI[s - 1].ten}`).join(', ')}.`, 'nho mo giua'),
+    hon.length ? p(`Linh Thể phải qua cổng này mới có: ${hon.map((h) => h.ten).join(', ')}.`, 'nho vang giua') : null,
+    thieu > 0 ? p(`Còn thiếu ${thieu} xu. Học ở OCASO: 1 Coin = 1 xu.`, 'nho do giua') : null,
+    hang(nutMua('Mở cổng', c.gia, () => {
+      if (!Sv.muaCong(c.id)) return false;
+      UI.thongBao(`Đã mở cổng ${c.ten}`);
+      if (so) UI.mo('chuanBi', { so }, true); else UI.quayLai();
+    })),
+  ]);
 };
 const cacCua = (tuLang) => el('div', 'duong', ...Sv.cua().map((so, i) => theCua(so, i, tuLang)));
 
@@ -211,7 +238,7 @@ MAN.banDo = () => {
   const chang = (tang, i) => {
     const ben = i < qua.length ? p(`Đã hạ ${IK.AI[qua[i] - 1].tenTrum} (${IK.AI[qua[i] - 1].ten})`, 'nho vang')
       : i === qua.length ? cacCua(false)
-        : p(i === IK.TANG.length - 1 ? `Trùm cuối: ${IK.CUOI.map((s) => IK.AI[s - 1].tenTrum).join(' hoặc ')}` : 'Chưa tới', 'nho mo');
+        : el('div', '', p(i === IK.TANG.length - 1 ? `Trùm cuối: ${IK.CUOI.map((s) => IK.AI[s - 1].tenTrum).join(' hoặc ')}` : 'Chưa tới', 'nho mo'), nutCong(congChang(i)));
     return el('div', 'nhanh', el('h3', '', `Chặng ${i + 1}`), ben);
   };
   dat('Đường đi', [
@@ -248,7 +275,7 @@ MAN.chonHon = ({ i }) => {
   dat('Chọn Linh Thể', [luoi(...IK.HON.map((h) => {
     const mo = Sv.honMo(h.id), dang = b.hon[i] === h.id, kia = b.hon[1 - i] === h.id;
     return the({ lop: `${mo ? '' : 'khoa'} ${dang ? 'chon' : ''}`, mau: h.mau, fn: mo ? () => { if (kia) b.hon[1 - i] = b.hon[i]; b.hon[i] = h.id; Sv.chuanBo(); Sv.ghi(); UI.quayLai(); } : null },
-      hinhHon(h), el('b', '', h.ten), IK.nhanBac(h), chu(IK.HE[h.he].ten, 'nho mo'), p(mo ? h.coChe : h.moAi === 15 ? 'Mở khi xong cả 4 nhánh' : `Mở khi qua ải ${h.moAi}`, 'nho'));
+      hinhHon(h), el('b', '', h.ten), IK.nhanBac(h), chu(IK.HE[h.he].ten, 'nho mo'), p(mo ? h.coChe : moKhi(h), 'nho'));
   }))]);
 };
 
@@ -348,7 +375,7 @@ MAN.monDo = ({ id }) => {
 MAN.honDai = () => {
   dat('Hồn Đài', [luoi(...IK.HON.map((h) => {
     const mo = Sv.honMo(h.id);
-    return the({ lop: mo ? '' : 'khoa', mau: h.mau, fn: mo ? () => UI.mo('hon', { id: h.id }) : null }, hinhHon(h), el('b', '', h.ten), IK.nhanBac(h), chu(mo ? `cấp ${Sv.honCua(h.id).cap}` : h.moAi === 15 ? 'xong 4 nhánh' : `qua ải ${h.moAi}`, 'nho mo'));
+    return the({ lop: mo ? '' : 'khoa', mau: h.mau, fn: mo ? () => UI.mo('hon', { id: h.id }) : null }, hinhHon(h), el('b', '', h.ten), IK.nhanBac(h), chu(mo ? `cấp ${Sv.honCua(h.id).cap}` : h.moAi === 15 ? `xong 4 nhánh${[8, 14].some((s) => Sv.congKhoa(s)) ? ' · sau cổng' : ''}` : `qua ải ${h.moAi}${Sv.congKhoa(h.moAi) ? ' · sau cổng' : ''}`, 'nho mo'));
   }))]);
 };
 

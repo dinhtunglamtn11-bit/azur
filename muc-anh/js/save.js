@@ -8,6 +8,7 @@ const moi = () => ({
   nl: 5, nlLuc: Date.now(), binh: 0,
   linhThe: { but: { cap: 1, c1: 0, c2: 0 }, no: { cap: 1, c1: 0, c2: 0 } },
   vk: {}, do: {}, // vk[id] = {cap, xp, sao, truot, da:[], ben}; do[id] = {q:[n,n,n], ben:[..]}
+  cong: {}, // cổng đã mua bằng xu: cong[id] = true
   sach: {}, moSach: {}, daQua: [], hienQua: {}, // daQua: số ải đã thắng theo thứ tự đi
   bo: { hon: ['but', 'no'], vk: { but: 'but', no: 'noGo' }, phu: 'quatMo', ao: 'aoToi', bua: 'buaNgai', hiem: { phu: 0, ao: 0, bua: 0 }, thuTu: ['soul', 'phu', 'ao', 'bua'] },
   boLuu: [], dangChoi: null, tram: null, huongDan: false, dauAn: {},
@@ -82,6 +83,19 @@ const Save = IK.Save = {
     return qua.includes(h.moAi);
   },
   daTungQua: () => [...new Set([...D.daQua, ...D.theoMuc.flat()])],
+  // cổng đang chặn ải này (null là vào được): chưa mua, và cũng chưa từng qua ải đó
+  congKhoa(so) {
+    const c = IK.congCua(so);
+    if (!c || D.cong[c.id] || Save.daTungQua().includes(so)) return null;
+    // lượt đã bước qua cửa này từ trước thì cho đi tiếp, không kẹt giữa đường
+    if (D.luot?.cua?.length === 1 && D.luot.cua[0] === so) return null;
+    return c;
+  },
+  muaCong(id) {
+    const c = IK.CONG.find((x) => x.id === id);
+    if (!c || D.cong[id] || !Save.tra(c.gia)) return false;
+    D.cong[id] = true; ghi(); return true;
+  },
   honCua(id) { return (D.linhThe[id] ||= { cap: 1, c1: 0, c2: 0 }); },
 
   // ---------- vũ khí ----------

@@ -233,6 +233,15 @@ IK.TANG = [[[1, 2]], [[3, 4, 5], [6, 7, 8]], [[9, 10, 11], [12, 13, 14]], [[15, 
 IK.CUOI = [25, 30]; // hai trùm cuối: hạ một trong hai là xong một mức
 IK.NHANH = { A: { ten: 'Rừng Núi', ai: [3, 4, 5], thuong: 'vũ khí' }, B: { ten: 'Sông Biển', ai: [6, 7, 8], thuong: 'đồ phụ và bùa' }, C: { ten: 'Thành Cổ', ai: [9, 10, 11], thuong: 'áo và Mực Tàu' }, D: { ten: 'Âm Giới', ai: [12, 13, 14], thuong: 'đá khảm và nguyền hồn' } };
 
+// cổng mua bằng xu: mua một lần, mở mãi ở cả ba mức. Cửa còn lại của mỗi chặng luôn miễn phí nên không ai bị kẹt.
+IK.CONG = [
+  { id: 'song', ten: 'Sông Biển', gia: 300, ai: IK.TANG[1][1] },
+  { id: 'amGioi', ten: 'Âm Giới', gia: 500, ai: IK.TANG[2][1] },
+  { id: 'cuaHai', ten: 'Cửa Hai', gia: 700, ai: IK.TANG[3][1] },
+  { id: 'chuot', ten: 'Chuột Chúa', gia: 900, ai: IK.TANG[4][1] },
+];
+IK.congCua = (so) => IK.CONG.find((c) => c.ai.includes(so));
+
 // độ khó theo số ải đã đi (1..15)
 const MAU_Q = [1, 1.3, 1.6, 1.9, 2.2, 2.5, 2.9, 3.3, 3.7, 4.2, 4.7, 5.2, 5.8, 6.4, 7, 7.5, 8, 8.5, 9, 9.6, 10.2, 10.8, 11.4, 12, 12.8, 13.6, 14.4, 15.2, 16, 17];
 const ST_Q = [1, 1.15, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.05, 2.2, 2.3, 2.45, 2.6, 2.8, 2.9, 3, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 4, 4.1, 4.2, 4.3];

@@ -102,10 +102,12 @@ function uongBinh() {
 // ---------- vào ải ----------
 const Game = IK.Game = { canh: 'nha', ketThuc: 0, chuyen: 0, huongDanBuoc: 0 };
 
-Game.batDau = (so) => {
+Game.batDau = (so, boCong) => { // boCong: chỉ bản thử dùng, để nhảy thẳng tới ải bất kỳ
   const d = D();
   // chọn lại đúng cửa đang dở là chơi tiếp, không phải bỏ lượt rồi mở lượt mới ngay giữa đường
   if (d.dangChoi?.so === so) { Game.tiepTuc(); return { duoc: true }; }
+  const cong = !boCong && IK.Save.congKhoa(so); // xét trước khi bỏ ải đang dở
+  if (cong) return { duoc: false, ly: `Cổng ${cong.ten} chưa mở (${cong.gia} xu).` };
   if (d.dangChoi) boDo();
   const daQua = d.daQua.includes(so);
   // chưa có lượt, hoặc vào ải không nằm sau cửa nào: bắt đầu lượt mới
@@ -790,7 +792,7 @@ window.thu = {
     const d = D();
     d.nl = 5; d.dangChoi = null;
     if (o.bo) Object.assign(d.bo, o.bo);
-    const r = Game.batDau(so);
+    const r = Game.batDau(so, true);
     if (!r.duoc) return r;
     if (o.phong) { G.run.phongDo = { map: mapSo, id: o.phong }; vaoMap(mapSo); }
     else if (mapSo > 1) { G.run.phongDo = null; vaoMap(mapSo); }
