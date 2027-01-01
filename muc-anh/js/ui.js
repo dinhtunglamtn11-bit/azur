@@ -137,6 +137,7 @@ function dat(tieuDe, noiDung, o2 = {}) {
   lop.append(el('div', `hop ${o2.hop || ''}`, dau, than));
   lop.hidden = false;
   UI.dangMo = true;
+  UI.khiLui = null; // chỉ bảng hỏi mới đặt (UI.hoi)
 }
 UI.dong = () => { UI.batBuoc = false; lop.hidden = true; lop.textContent = ''; UI.dangMo = false; UI.man = null; UI.lichSu = []; document.body.classList.toggle('trongTran', ['tran', 'dinh', 'phong'].includes(IK.Game.canh)); };
 UI.mo = (man, ts, thay) => {
@@ -148,13 +149,15 @@ UI.mo = (man, ts, thay) => {
 UI.veLai = () => { if (UI.man) { const t = lop.querySelector('.than')?.scrollTop || 0; MAN[UI.man](UI.thamSo || {}); const th = lop.querySelector('.than'); if (th) th.scrollTop = t; } };
 UI.quayLai = () => {
   if (UI.batBuoc) return; // bảng phải chọn xong mới đóng (chọn sách giữa lượt)
+  if (UI.khiLui) return UI.khiLui(); // bảng hỏi: quay lại = bấm "Thôi" / "Ở lại"
+  if (UI.man === 'xepChuoi' && UI.thamSo?.xong) return; // xếp chuỗi trước trùm: chỉ nút "Vào đấu trùm" mới vào, quay lại không được đẩy người chơi vào trận
   const truoc = UI.lichSu.pop();
   if (truoc) { UI.man = truoc[0]; UI.thamSo = truoc[1]; return MAN[UI.man](UI.thamSo || {}); }
-  if (['tran', 'dinh', 'phong'].includes(IK.Game.canh)) { if (UI.man === 'xepChuoi' && UI.thamSo?.xong) return UI.thamSo.xong(); return UI.dong(); }
+  if (['tran', 'dinh', 'phong'].includes(IK.Game.canh)) return UI.dong();
   if (UI.man !== 'nha') { UI.man = null; return UI.mo('nha'); }
 };
 UI.thongBao = (s) => { const t = el('div', 'thongBao', s); document.body.append(t); setTimeout(() => t.remove(), 2200); };
-UI.hoi = (tieu, mo, co, khong, fnCo, fnKhong) => { UI.man = null; dat(tieu, [p(mo, 'giua'), hang(nut(co, fnCo, { lop: 'chinh' }), nut(khong, fnKhong))], { quayLai: false, vi: false, hop: 'nho' }); };
+UI.hoi = (tieu, mo, co, khong, fnCo, fnKhong) => { UI.man = null; dat(tieu, [p(mo, 'giua'), hang(nut(co, fnCo, { lop: 'chinh' }), nut(khong, fnKhong))], { quayLai: false, vi: false, hop: 'nho' }); UI.khiLui = fnKhong; };
 UI.chonSach = (ds, sach, chon, { daDoi = false, khiDoi } = {}) => {
   UI.man = null;
   let doi = daDoi;
@@ -475,7 +478,7 @@ MAN.tamDung = () => {
   dat('Tạm dừng', [
     hang(nut('Chơi tiếp', () => UI.dong(), { lop: 'chinh' }), nut('Cài đặt', () => UI.mo('caiDat')), tran ? nut('Xem chuỗi', () => UI.mo('xemChuoi')) : null),
     hang(nut(tran ? 'Bỏ lượt, về nhà' : 'Về nhà', () => { if (!tran) return IK.Game.veNha(); UI.hoi('Bỏ lượt này?', 'Mất sách, cấp và sao vũ khí, đá, nguyên liệu, bình máu. Năng lượng không được hoàn.', 'Bỏ lượt', 'Ở lại', () => IK.Game.veNha(), () => { UI.man = null; UI.mo('tamDung'); }); })),
-    p('Phím: A D chạy · W S leo · Space nhảy · J đánh · L né · U I chiêu · O đổi hồn · E tương tác · R bình máu · M thử mực mạnh', 'nho mo giua'),
+    matchMedia('(pointer:coarse)').matches ? null : p(`Phím: A D chạy · W S leo · Space nhảy · J đánh · L né · U I chiêu · O đổi hồn · E tương tác · R bình máu${IK.THU ? ' · M thử mực mạnh' : ''}`, 'nho mo giua'), // điện thoại không có bàn phím
     p('Vũ khí có thế: chạy + đánh · lên + đánh · xuống + đánh · giữ đánh rồi thả · né rồi đánh · nhảy rồi đánh (xem ở trang vũ khí)', 'nho mo giua'),
   ], { hop: 'nho', vi: false });
 };
@@ -492,7 +495,7 @@ MAN.caiDat = () => {
     IK.THU ? el('h3', '', 'Thử nghiệm') : null,
     IK.THU && hang(nut('+500 xu (thử)', () => { Sv.themXu(500); UI.veLai(); }), nut('+500 nguyền hồn (thử)', () => { d.hon += 500; Sv.ghi(); UI.veLai(); }), nut('Mở mọi hồn và vũ khí (thử)', () => { window.thu.moHet(); UI.veLai(); }), nut('Mở cả 3 mức (thử)', () => { d.theoMuc[0] = [...new Set([...(d.theoMuc[0] || []), IK.CUOI[0]])]; d.theoMuc[1] = [...new Set([...(d.theoMuc[1] || []), IK.CUOI[0]])]; if (d.muc < 2) d.daQua = [...new Set([...d.daQua, IK.CUOI[0]])]; Sv.ghi(); UI.thongBao('Đã mở mức Vừa và Khó'); })),
     hang(nut('Xem lại hướng dẫn', () => { d.huongDan = false; IK.Game.huongDanBuoc = 0; Sv.ghi(); UI.thongBao('Sẽ hiện lại khi vào ải'); }),
-      nut('Xóa tiến trình', () => UI.hoi('Xóa toàn bộ tiến trình?', 'Không lấy lại được.', 'Xóa hết', 'Thôi', () => { Sv.xoa(); IK.Game.veNha(); }, () => { UI.man = null; UI.mo('caiDat'); }))),
+      nut('Xóa tiến trình', () => UI.hoi('Xóa toàn bộ tiến trình?', 'Không lấy lại được.', 'Xóa hết', 'Thôi', () => { Sv.xoa(); IK.Game.veNha(); IK.OCASO?.dongBo(); },() => { UI.man = null; UI.mo('caiDat'); }))),
     p('Hiệu ứng pixel dùng bộ pixelfx (giấy phép MIT, xem pixelfx/LICENSE). Hình, bản đồ, âm thanh và nhạc còn lại tự tạo bằng mã.', 'nho mo giua'),
   ], { vi: false });
 };

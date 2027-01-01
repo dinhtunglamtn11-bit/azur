@@ -40,7 +40,10 @@
   #dungNut{right:calc(8px + env(safe-area-inset-right));top:8px;width:34px;height:34px;font-size:14px}
   /* màn thấp: chữ tên ải trên khung vẽ nhích lên, nên nút dừng phải thu lại cho khỏi đè */
   @media (max-height:370px){#dungNut{top:2px;width:30px;height:30px;font-size:12px}}
-  #xoay{position:fixed;inset:0;display:none;align-items:center;justify-content:center;text-align:center;background:#07060ff5;font-size:18px;padding:24px;z-index:30}
+  #xoay{position:fixed;inset:0;display:none;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-align:center;background:#07060ff5;padding:24px;z-index:30}
+  #xoay p{margin:0;font-size:18px;max-width:300px}
+  #xoay button{min-width:200px;min-height:46px;font-size:15px}
+  #xoay #xoayLoi{font-size:13px;color:#ffd877}
   @media (orientation:portrait) and (pointer:coarse){#xoay{display:flex}}
 
   #bang{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 30%,#1c1640ee,#07060ffa);
@@ -106,7 +109,12 @@
 <div class="nut" id="tt" data-nut="tt" style="display:none"></div>
 <div class="nut" id="dungNut" data-nut="dung">❚❚</div>
 <div id="bang" hidden></div>
-<div id="xoay">Xoay ngang điện thoại để chơi</div>
+<div id="xoay">
+  <p>Xoay ngang điện thoại để chơi</p>
+  <button type="button" class="chinh" id="xoayNgang">Xoay ngang</button>
+  <button type="button" id="xoayVe">Về OCASO</button>
+  <p id="xoayLoi" hidden>Máy không cho game tự xoay. Bạn bật "Tự xoay màn hình" trong máy nhé.</p>
+</div>
 <script src="js/core.js"></script>
 <script src="js/data.js"></script>
 <script src="js/bieutuong.js"></script>

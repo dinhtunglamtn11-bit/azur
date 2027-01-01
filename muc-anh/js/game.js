@@ -752,12 +752,23 @@ function capNhatNut() {
 let truoc = performance.now();
 function khung(t) {
   requestAnimationFrame(khung); // gọi trước, lỗi một khung không làm đứng game
-  const dt = Math.min(0.033, Math.max(0, (t - truoc) / 1000));
+  // Máy chậm (dưới 30 khung/giây): chạy bù thành vài bước nhỏ rồi mới vẽ một lần, để trận không bị chậm như quay chậm.
+  // Chỉ bù tối đa 0,1 giây một khung: rời máy một lúc rồi quay lại thì trận không nhảy cóc.
+  const dt = Math.min(0.1, Math.max(0, (t - truoc) / 1000));
   truoc = t;
-  chay(dt);
+  const n = Math.max(1, Math.ceil(dt / 0.034));
+  for (let i = 0; i < n; i++) chay(dt / n, i === n - 1);
 }
 const xoayDoc = matchMedia('(orientation:portrait) and (pointer:coarse)'); // cùng điều kiện hiện bảng #xoay
-function chay(dt) {
+// Máy đang khóa xoay thì quay điện thoại cũng không đổi gì: cho nút để game tự xoay. Android đòi bật toàn màn hình trước.
+document.getElementById('xoayNgang').addEventListener('click', async () => {
+  const loi = document.getElementById('xoayLoi');
+  loi.hidden = true;
+  try { if (!document.fullscreenElement) await document.documentElement.requestFullscreen(); } catch { /* app đã cài vốn toàn màn hình thì vẫn khóa xoay được */ }
+  try { await screen.orientation.lock('landscape'); } catch { loi.hidden = false; }
+});
+document.getElementById('xoayVe').addEventListener('click', () => { location.href = '../'; });
+function chay(dt, coVe = true) {
   if (!G.M || !G.P) return;
   thoiGian += dt;
   // bảng "Xoay ngang" che hết màn thì phải dừng trận, không để quái đánh người đang không thấy gì
@@ -767,7 +778,7 @@ function chay(dt) {
     if (G.dung > 0) G.dung -= dt;
     else { let k = 1; if (G.cham > 0) { G.cham -= dt; k = 0.4; } buoc(dt * Math.min(k, hc)); }
   }
-  if (G.M && G.P) ve();
+  if (coVe && G.M && G.P) ve();
 }
 
 // móc thử nghiệm: điều khiển game bằng lệnh
@@ -796,5 +807,19 @@ function chotThang() {
 }
 addEventListener('pagehide', () => { if (!chotThang() && Game.canh === 'tran' && G.run && G.P) luuGiua(); }); // tải lại trang không được đầy máu lại
 addEventListener('visibilitychange', () => { if (document.hidden && !chotThang() && Game.canh === 'tran' && G.run) { if (G.P) luuGiua(); thaPhim(); if (!IK.UI?.dangMo && !navigator.webdriver) IK.UI?.mo('tamDung'); } });
+// Nút quay lại của Android (hay vuốt từ mép màn hình) không thoát game giữa chừng: trong màn chơi thì làm như nút ⏸
+// (mở bảng tạm dừng, bấm lần nữa thì chơi tiếp), ở một bảng ngoài trận (Tủ Đồ, Cửa hàng…) thì làm như nút ‹ Quay lại.
+// Chỉ ở màn nhà và bảng kết quả, quay lại mới thoát game như cũ.
+const luiTrongGame = () => ['tran', 'dinh', 'phong'].includes(Game.canh) || (Game.canh === 'nha' && !!IK.UI?.dangMo && IK.UI.man !== 'nha');
+let coMocLui = false;
+// chỉ thêm mốc lịch sử sau khi người chơi đã chạm vào màn: Chrome bỏ qua mốc được thêm lúc chưa ai chạm
+const datMocLui = () => { if (coMocLui || !luiTrongGame()) return; history.pushState({ inksoul: 'mocLui' }, ''); coMocLui = true; };
+addEventListener('pointerup', datMocLui, true);
+addEventListener('click', datMocLui); // sau khi nút vừa bấm đã mở màn chơi hay mở bảng
+addEventListener('popstate', () => {
+  coMocLui = false;
+  if (!luiTrongGame()) return history.back(); // đã về màn nhà mà mốc cũ còn: lùi tiếp luôn, khỏi phải bấm hai lần
+  bamNut('dung'); datMocLui();
+});
 requestAnimationFrame(khung);
 })();

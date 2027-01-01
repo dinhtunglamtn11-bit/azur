@@ -10,13 +10,6 @@ IK.QUAI = {};
 //       ve(B, m, s) vẽ vào B (s: {t, st, k (tiến độ lấy đà/đánh 0..1), buoc}), ai: tên hoặc hàm(m, dt, c), ...tham số ai, mau, khoiTao(m), khiChet(m,o)}
 IK.themQuai = (so, def) => { IK.QUAI[so] = { ...def, soDan: def.so, so }; }; // "so" khai trong def là số viên đạn
 
-const khungVe = new Map();
-function khung(def) {
-  let B = khungVe.get(def.so);
-  if (!B) { const [w, h, ox, oy] = def.khung; khungVe.set(def.so, (B = IK.pix(w, h, ox, oy))); }
-  return B;
-}
-
 // tạo một con quái tại (x, y) chân
 IK.taoQuai = (so, x, y, o = {}) => {
   const def = IK.QUAI[so] || IK.QUAI[1];
@@ -205,12 +198,21 @@ IK.buocQuai = (dt) => {
 IK.veQuai = (g, m) => {
   if (m.boss) return;
   if (!trenMan(m, 60) || m.anNup) return;
-  const def = m.def, B = khung(def);
+  const def = m.def;
   const gong = m.st === 'gong';
-  const s = { t: G.t + m.lech, st: m.hp <= 0 ? 'chet' : m.st, k: m.t0 ? kep(1 - m.tt / m.t0, 0, 1) : 0, buoc: m.buoc, di: m.di };
-  B.xoa();
-  def.ve(B, m, s);
-  B.xong('#0b0816', def.sang || '#c8d0ff', null, m.trang > 0);
+  // Dựng hình điểm ảnh là phần nặng nhất. Mỗi con giữ tấm hình riêng: đổi dáng hay chớp trúng đòn thì dựng ngay,
+  // còn lại cách nhau ít nhất 2 khung và 50 ms. Vị trí, nhún, lật trái phải vẫn vẽ lại ở mọi khung.
+  const st = m.hp <= 0 ? 'chet' : m.st, trang = m.trang > 0;
+  let h = m.hinh;
+  if (!h || h.def !== def) { const [rong, cao, ox, oy] = def.khung; h = m.hinh = { def, B: IK.pix(rong, cao, ox, oy), so: 0 }; }
+  const B = h.B;
+  if (h.st !== st || h.trang !== trang || (++h.so >= 2 && Math.abs(G.t - h.t) >= 0.05)) {
+    B.xoa();
+    def.ve(B, m, { t: G.t + m.lech, st, k: m.t0 ? kep(1 - m.tt / m.t0, 0, 1) : 0, buoc: m.buoc, di: m.di });
+    B.xong('#0b0816', def.sang || '#c8d0ff', null, trang);
+    h.t = h.st === undefined ? G.t - Math.random() * 0.05 : G.t; // lệch nhau để cả đàn không dựng lại cùng một khung
+    h.st = st; h.trang = trang; h.so = 0;
+  }
   const san = IK.sanDuoi(m.x, m.y - 4);
   if (san !== null && m.hp > 0) { g.fillStyle = 'rgba(2,1,8,.45)'; g.beginPath(); g.ellipse(m.x, san + 1, m.bay ? Math.max(3, m.w / 2 - (san - m.y) / 14) : m.w / 2 + 1, 2.2, 0, 0, 7); g.fill(); }
   if (gong) IK.quang(g, m.x, m.y - m.h / 2, m.h + 8, '255,70,20', 0.45);

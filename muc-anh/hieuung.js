@@ -54,19 +54,23 @@ window.HieuUng = {
     const fx = createFx(mod, { ...o, ...(mau && { palette: mau }), seed: Math.random() * 1e6 | 0 }); // mau: bảng màu theo bậc mực
     for (let t = truoc; t > 0.0001; t -= 1 / 60) fx.update(Math.min(t, 1 / 60));
     if (theo) { x -= theo.x; y -= theo.y; } // giữ độ lệch so với người
-    ds.push({ ten, theo, fx, f: createFrame(w, h, -ox, -oy), cv, g, anh: g.createImageData(w, h), x, y, dir, ox, oy, mo, con: song });
+    ds.push({ ten, theo, fx, f: createFrame(w, h, -ox, -oy), cv, g, anh: g.createImageData(w, h), x, y, dir, ox, oy, mo, con: song, cho: 0, so: 0, daVe: false });
     if (ds.length > 14) cat(ds.shift().cv);
   },
   buoc(dt) {
-    for (const h of ds) { h.fx.update(dt); if (h.con !== undefined && (h.con -= dt) <= 0) h.fx.stop(); }
+    for (const h of ds) { h.fx.update(dt); h.cho += dt; if (h.con !== undefined && (h.con -= dt) <= 0) h.fx.stop(); }
     ds = ds.filter((h) => !h.fx.done() || void cat(h.cv));
   },
   ve(g) {
     for (const h of ds) {
-      clearFrame(h.f);
-      h.fx.draw(h.f);
-      composite(h.f, h.anh.data);
-      h.g.putImageData(h.anh, 0, 0);
+      // ghép điểm ảnh khá nặng: tối đa 30 lần/giây và cách nhau ít nhất 2 khung, khung còn lại dán lại tấm cũ
+      if (!h.daVe || (++h.so >= 2 && h.cho >= 0.03)) {
+        clearFrame(h.f);
+        h.fx.draw(h.f);
+        composite(h.f, h.anh.data);
+        h.g.putImageData(h.anh, 0, 0);
+        h.daVe = true; h.so = 0; h.cho = 0;
+      }
       g.save();
       g.globalAlpha = h.mo;
       g.translate((h.theo?.x ?? 0) + h.x, (h.theo?.y ?? 0) + h.y);

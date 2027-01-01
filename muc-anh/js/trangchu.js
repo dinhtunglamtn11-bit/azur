@@ -122,9 +122,6 @@ MAN.banDo = (ts) => {
   if (o) { o.classList.add('nen'); o.scrollIntoView({ block: 'nearest' }); }
 };
 
-// ---------- phím Esc lùi một bảng ----------
-addEventListener('keydown', (e) => { if (e.key === 'Escape' && UI.dangMo && UI.man && UI.man !== 'nha' && UI.man !== 'tamDung') UI.quayLai(); });
-
 // ---------- lời chào lúc mở game (cũng là cú chạm đầu tiên để bật được tiếng) ----------
 const chao = el('div', '', el('h1', '', 'InkSoul'), el('p', '', 'Mực đen đang nuốt từng trang chuyện cũ.'), el('p', '', el('em', '', 'Chạm hoặc bấm phím bất kỳ để mở sách')));
 chao.id = 'chao';

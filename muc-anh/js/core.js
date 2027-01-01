@@ -13,7 +13,12 @@ IK.chon = (a) => a[Math.random() * a.length | 0];
 IK.xao = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 IK.hatGiong = (s) => { let h = (s % 2147483646) + 1; return () => (h = (h * 16807) % 2147483647) / 2147483647; };
 IK.rgb = (h) => [1, 3, 5].map((i) => parseInt(h.substr(i, 2), 16)).join(',');
-IK.pha = (h1, h2, k) => '#' + [1, 3, 5].map((i) => Math.round(IK.tron(parseInt(h1.substr(i, 2), 16), parseInt(h2.substr(i, 2), 16), k)).toString(16).padStart(2, '0')).join('');
+// pha màu được gọi rất nhiều lần mỗi khung nên tính thẳng trên số, không cắt chuỗi
+const kenh = (a, b, k) => { const v = Math.round(a + (b - a) * k); return v < 0 ? 0 : v > 255 ? 255 : v; };
+IK.pha = (h1, h2, k) => {
+  const a = parseInt(h1.slice(1, 7), 16), b = parseInt(h2.slice(1, 7), 16);
+  return '#' + (0x1000000 | kenh(a >> 16, b >> 16, k) << 16 | kenh(a >> 8 & 255, b >> 8 & 255, k) << 8 | kenh(a & 255, b & 255, k)).toString(16).slice(1);
+};
 IK.tam = (w, h) => { const c = document.createElement('canvas'); c.width = Math.ceil(w); c.height = Math.ceil(h); return [c, c.getContext('2d')]; };
 
 // ---------- vẽ điểm ảnh: dựng hình vào bộ đệm rồi tự thêm viền ----------
@@ -32,17 +37,16 @@ const sangLen = (c, k) => pha32(c, 255, 240, 205, k);
 const toiDi = (c, k) => pha32(c, 22, 10, 52, k);
 // khối cho hình: viền sáng trên trái, bóng dưới phải, vạch tách giữa các bộ phận.
 // Chỉ tô lên mảng màu (điểm có từ 2 láng giềng cùng màu) nên mắt, đốm sáng giữ nguyên.
-function toKhoi(d, tmp, w, h) {
-  let day = 0, dinh = h;
-  for (let i = 0; i < tmp.length; i++) if (tmp[i]) { const y = i / w | 0; if (y < dinh) dinh = y; if (y > day) day = y; }
+// (trai, phai, dinh, day): khung bao phần có nét
+function toKhoi(d, tmp, w, h, trai, phai, dinh, day) {
   const cao = day - dinh || 1;
   const dai = Math.max(3, Math.min(9, Math.round(cao / 12))), cheo = w + 1; // bề rộng dải khối theo cỡ hình
-  for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) {
+  const tong = tmp.length, xa = (j) => (j < 0 || j >= tong ? 0 : tmp[j]);
+  for (let y = Math.max(1, dinh); y <= Math.min(h - 2, day); y++) for (let x = Math.max(1, trai); x <= Math.min(w - 2, phai); x++) {
     const i = y * w + x, c = tmp[i];
     if (!c) continue;
     const l = tmp[i - 1], r = tmp[i + 1], u = tmp[i - w], n = tmp[i + w];
     if ((l === c) + (r === c) + (u === c) + (n === c) < 2) continue;
-    const xa = (j) => (j < 0 || j >= tmp.length ? 0 : tmp[j]);
     let m = c;
     if (!u || !l) m = sangLen(c, !u && !l ? 112 : 78);
     else if (!n || !r) m = toiDi(c, 104);
@@ -112,8 +116,11 @@ IK.pix = function (w, h, ox, oy) {
     xong(vien = '#0b0816', sang = null, am = null, trang = false) {
       tmp.set(d);
       const v = so(vien), s = sang && so(sang), a = am && so(am), t = so('#ffffff');
-      if (!trang) toKhoi(d, tmp, w, h);
-      for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+      // hình chỉ chiếm một phần tấm vẽ: đo khung bao rồi chỉ xử lý trong đó cho nhẹ máy
+      let trai = w, phai = -1, dinh = h, day = -1;
+      for (let y = 0, i = 0; y < h; y++) for (let x = 0; x < w; x++, i++) if (tmp[i]) { if (x < trai) trai = x; if (x > phai) phai = x; if (y < dinh) dinh = y; day = y; }
+      if (!trang) toKhoi(d, tmp, w, h, trai, phai, dinh, day);
+      for (let y = Math.max(0, dinh - 1); y <= Math.min(h - 1, day + 1); y++) for (let x = Math.max(0, trai - 1); x <= Math.min(w - 1, phai + 1); x++) {
         const i = y * w + x;
         const l = x > 0 ? tmp[i - 1] : 0, r = x < w - 1 ? tmp[i + 1] : 0, u = y > 0 ? tmp[i - w] : 0, n = y < h - 1 ? tmp[i + w] : 0;
         if (!tmp[i]) { if (l || r || u || n) d[i] = v; }
