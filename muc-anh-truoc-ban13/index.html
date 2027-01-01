@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>InkSoul</title>
+<link rel="icon" href="data:,">
+<style>
+  :root{--k:1}
+  html,body{margin:0;height:100%;overflow:hidden;background:#07060f;color:#f2ead8;font-family:system-ui,sans-serif;
+    touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+  #man{position:fixed;inset:0;margin:auto;image-rendering:pixelated}
+  .nut{position:fixed;display:none;align-items:center;justify-content:center;text-align:center;border-radius:50%;box-sizing:border-box;padding:2px;
+    border:2px solid #f2ead866;background:#1a163066;color:#f2ead8;font:600 calc(13px * var(--k)) system-ui,sans-serif;line-height:1.1;touch-action:none}
+  .trongTran .nut{display:flex}
+  .nut.an{background:#ffb34766;border-color:#ffd58a;transform:scale(.91)}
+  .nut{transition:transform .06s,background .06s}
+  [data-nut]::after{content:'';position:absolute;inset:-7px;border-radius:inherit}
+  .nut.mo{opacity:.45}
+  .nut.thieu{border-color:#ff5a5a;animation:rungNut .2s linear infinite}
+  @keyframes rungNut{25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+  #di{left:calc(12px + env(safe-area-inset-left));bottom:12px;width:calc(136px * var(--k));height:calc(136px * var(--k));font-size:15px;--x:0px;--y:0px}
+  #di span{position:absolute;pointer-events:none}
+  #di i{width:36%;height:36%;border-radius:50%;background:#f2ead844;border:2px solid #f2ead899;transform:translate(var(--x),var(--y));pointer-events:none}
+  .p{right:calc(var(--r) * var(--k) * 1px + env(safe-area-inset-right));bottom:calc(var(--b) * var(--k) * 1px);width:calc(var(--s) * var(--k) * 1px);height:calc(var(--s) * var(--k) * 1px)}
+  #danh{--r:12;--b:14;--s:80}
+  #nhay{--r:100;--b:10;--s:64}
+  #ne{--r:104;--b:82;--s:56}
+  #c1{--r:24;--b:102;--s:56;border-color:#8a84f0aa}
+  #c2{--r:20;--b:166;--s:56;border-color:#e8b450aa}
+  #doi{--r:94;--b:146;--s:50;border-color:#7dffa0aa}
+  #binh{--r:172;--b:12;--s:46;border-color:#ff8a98aa}
+  #tt{position:fixed;right:calc(178px * var(--k));bottom:calc(72px * var(--k));border-radius:20px;width:auto;height:auto;padding:10px 16px;background:#2a2050ee;border-color:#ffd58a;color:#ffe9c0}
+  #dungNut{right:calc(8px + env(safe-area-inset-right));top:8px;width:34px;height:34px;font-size:14px}
+  #xoay{position:fixed;inset:0;display:none;align-items:center;justify-content:center;text-align:center;background:#07060ff5;font-size:18px;padding:24px;z-index:30}
+  @media (orientation:portrait) and (pointer:coarse){#xoay{display:flex}}
+
+  #bang{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 30%,#1c1640ee,#07060ffa);
+    padding:max(8px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));box-sizing:border-box}
+  #bang[hidden]{display:none}
+  .hop{width:min(860px,100%);max-height:100%;display:flex;flex-direction:column;background:#141028;border:2px solid #4a3c80;border-radius:14px;box-shadow:0 12px 40px #0008}
+  .hop.nho{width:min(520px,100%)}
+  .dau{display:flex;align-items:center;gap:10px;padding:8px 12px;border-bottom:1px solid #3a2e66;flex-wrap:wrap}
+  .dau h2{margin:0;font-size:18px;color:#ffe9c0;flex:1}
+  .vi{display:flex;gap:10px;font-size:12px}
+  .vi .xu{color:#ffd877}.vi .hon{color:#8fe0ff}.vi .nl{color:#9dffb0}
+  .than{overflow:auto;padding:10px 12px;touch-action:pan-y;-webkit-overflow-scrolling:touch;min-height:0;scrollbar-width:none}
+  .than::-webkit-scrollbar{display:none}
+  /* bìa co theo chiều cao màn để nút Lên đường không bị khuất */
+  #bang canvas.canhAi.bia{display:block;margin:0 auto;width:auto!important;height:auto!important;max-width:100%;max-height:max(90px,calc(100vh - 245px));max-height:max(90px,calc(100dvh - 245px))}
+  .than h3{margin:12px 0 4px;font-size:14px;color:#c8c0ff}
+  p{margin:6px 0;font-size:13px;line-height:1.4}
+  .nho{font-size:11px}.mo{opacity:.72}.giua{text-align:center}.vang{color:#ffd877}.do{color:#ff9a8a}
+  button{font:600 13px system-ui,sans-serif;color:#f2ead8;background:#2c2458;border:2px solid #6a5ab0;border-radius:10px;padding:9px 14px;cursor:pointer;min-height:38px}
+  button:active{background:#4a3c90}
+  button:disabled{opacity:.4;cursor:default}
+  button.chinh{background:#a8481c;border-color:#ffb060;color:#fff4e0}
+  button.phu{padding:6px 10px;min-height:32px;font-size:12px}
+  .hang{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px 0}
+  .luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px}
+  .the{--mau:#6a5ab0;display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;background:#1c1738;border:2px solid #3c3070;border-radius:10px;padding:8px;color:#f2ead8;font-weight:400}
+  button.the{border-color:var(--mau)}
+  .the b{font-size:12px}.the p{margin:0}
+  .the.chon{background:#3a2e70;border-color:#ffd877}
+  .the.khoa{filter:grayscale(.85);opacity:.55}
+  .the.qua{background:#1c3028}
+  .hinh{image-rendering:pixelated;flex:none}
+  .nhan{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;font-size:10px}
+  .nhan span{border-left:3px solid var(--mau);background:#0d0a1c;padding:1px 4px;border-radius:3px}
+  .nhan .dut{opacity:.45}.nhan .no{color:#ffd877}
+  .bo{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+  .bo>.the,.oHon .the{width:110px}
+  .oHon{display:flex;gap:6px}
+  .chuoi{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+  .oChuoi .hang{margin:2px 0}
+  .oChuoi .hang button{padding:4px 12px;min-height:30px}
+  .duong{display:flex;gap:6px;align-items:center;justify-content:center;margin:6px 0}
+  .duong .the{flex:1;max-width:210px;min-width:0}
+  /* điện thoại ngang: bộ đồ nằm một hàng, hàng nút bám đáy để luôn bấm được */
+  @media (max-height:430px){.truyen p{margin:1px 0}.bo{flex-wrap:nowrap}.bo>.the,.oHon .the{width:auto;flex:1;min-width:0;padding:5px 3px}.bo .oHon{flex:2;min-width:0}.bo+.hang{position:sticky;bottom:-6px;background:#15112a;padding:6px 0;margin:4px 0 0}}
+  .nhanh{text-align:center;border:1px solid #3a2e66;border-radius:10px;padding:2px 6px;margin:6px 0}
+  .nhanh h3{margin:4px 0 0}
+  .truyen{text-align:center;font-style:italic;color:#d8cfc0}.truyen p{margin:2px 0}
+  .thongBao{position:fixed;left:50%;top:16%;transform:translateX(-50%);z-index:20;background:#2a2050;border:2px solid #ffd877;border-radius:12px;padding:10px 18px;font-size:14px;pointer-events:none;max-width:80%;text-align:center}
+  @media (max-height:430px){.dau{padding:4px 10px}.dau h2{font-size:15px}.than{padding:6px 10px}p{font-size:12px;margin:3px 0}button{padding:6px 10px;min-height:34px}}
+</style>
+</head>
+<body>
+<canvas id="man" aria-label="Màn chơi"></canvas>
+<div class="nut" id="di"><span style="left:8px">◀</span><span style="right:8px">▶</span><span style="top:6px">▲</span><span style="bottom:6px">▼</span><i></i></div>
+<div class="nut p" id="danh" data-nut="danh">Đánh</div>
+<div class="nut p" id="nhay" data-nut="nhay">Nhảy</div>
+<div class="nut p" id="ne" data-nut="ne">Né</div>
+<div class="nut p" id="c1" data-nut="c1">Chiêu 1</div>
+<div class="nut p" id="c2" data-nut="c2">Chiêu 2</div>
+<div class="nut p" id="doi" data-nut="doi">Đổi</div>
+<div class="nut p" id="binh" data-nut="binh">Bình</div>
+<div class="nut" id="tt" data-nut="tt" style="display:none"></div>
+<div class="nut" id="dungNut" data-nut="dung">❚❚</div>
+<div id="bang" hidden></div>
+<div id="xoay">Xoay ngang điện thoại để chơi</div>
+<script src="js/core.js"></script>
+<script src="js/data.js"></script>
+<script src="js/bieutuong.js"></script>
+<script src="js/save.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/tieng.js"></script>
+<script src="js/nhac.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/world.js"></script>
+<script src="js/combat.js"></script>
+<script src="js/player.js"></script>
+<script src="js/skills.js"></script>
+<script src="js/hieuung-gan.js"></script>
+<script src="js/mobs.js"></script>
+<script src="js/mobs2.js"></script>
+<script src="js/boss.js"></script>
+<script src="js/boss2.js"></script>
+<script src="js/chitiet.js"></script>
+<script src="js/chet.js"></script>
+<script src="js/bienhoa.js"></script>
+<script src="js/chieuhinh.js"></script>
+<script src="js/chieucanh.js"></script>
+<script src="js/hieuthem.js"></script>
+<script src="js/dohoa.js"></script>
+<script src="js/mech.js"></script>
+<script src="js/rooms.js"></script>
+<script src="js/game.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/them.js"></script>
+<script src="js/canhvat.js"></script>
+<script src="js/canhphu.js"></script>
+<script src="js/canhphu2.js"></script>
+<script src="js/canhphu3.js"></script>
+<script src="js/aimoi.js"></script>
+<script src="js/trangchu.js"></script>
+<script src="js/amchien.js"></script>
+<script src="js/mucdo.js"></script>
+<script src="js/sotay.js"></script>
+<script src="js/thuvk.js"></script>
+<script src="js/minimap.js"></script>
+<script type="module" src="hieuung.js"></script>
+</body>
+</html>

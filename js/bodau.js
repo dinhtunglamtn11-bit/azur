@@ -1,4 +1,4 @@
-// Bộ bài tự xây cho sàn đấu Thiên Cơ: 1 tướng, 30 lá trộn từ 6 tộc (mỗi loại tối đa 3), 10 xúc xắc. Lưu trên máy, tối đa 3 bộ.
+// Bộ bài tự xây cho sàn đấu Thiên Cơ: 1 tướng, 30 lá trộn từ 7 tộc (mỗi loại tối đa 3), 10 xúc xắc. Lưu trên máy, tối đa 3 bộ.
 import { LA } from './bobai-ds.js';
 import { LA as LUAT, GOI, XX_BO } from './dau/luat.js';
 import { ghiBo } from './santien.js';
@@ -7,7 +7,7 @@ export const SO_LA = 30;
 export const TOI_DA = 3;
 export const SO_XX = 10;
 export const SO_BO = 3;
-export const LOAI_XX = { N: 'Tự Nhiên', H: 'Mê Hoặc', E: 'Lễ Nghi', I: 'Ảo Ảnh' };
+export const LOAI_XX = { N: 'Tự Nhiên', H: 'Mê Hoặc', E: 'Lễ Nghi', I: 'Ảo Ảnh', S: 'Đồng Cảm', T: 'Thời Gian' };
 export const goc = (la) => la.id.slice(la.bo.length + 1);
 const theoTen = new Map(LA.map((la) => [goc(la), la]));
 export const timLa = (ten) => theoTen.get(ten);
@@ -16,8 +16,8 @@ export const LA_CHON = LA.filter((la) => LUAT[goc(la)]);
 export const tuongCua = (bo) => LA.find((la) => la.bo === bo && la.loai === 'Tướng');
 export const riengCua = (la) => (/lá riêng/.test(la.loai) ? la.bo : null);
 export const dungDuoc = (la, tuong) => !riengCua(la) || riengCua(la) === tuong;
-// giá năng lực của sáu tướng (khớp bảng TUONG trong dau/luat.js)
-const GIA_TUONG = { trung: '', anh: '2b', nhat: 'Nc', han: '', phap: 'Hc', nghe: '1b' };
+// giá năng lực của bảy tướng (khớp bảng TUONG trong dau/luat.js)
+const GIA_TUONG = { trung: '', anh: '2b', nhat: 'Nc', han: '', phap: 'Hc', nghe: '1b', viet: 'Sc' };
 
 export const demLa = (d) => Object.values(d.la).reduce((a, b) => a + b, 0);
 export const demXX = (d) => Object.values(d.xx).reduce((a, b) => a + b, 0);
@@ -27,9 +27,9 @@ export const hopLe = (d) => !!d && demLa(d) === SO_LA && demXX(d) === SO_XX
 export function boMau(tuong) {
   const la = Object.fromEntries(LA_CHON.filter((x) => x.bo === tuong).map((x) => [goc(x), TOI_DA]));
   const [a, b] = XX_BO[tuong];
-  return { tuong, la, xx: { N: 0, H: 0, E: 0, I: 0, [a]: 5, [b]: 5 } };
+  return { tuong, la, xx: { N: 0, H: 0, E: 0, I: 0, S: 0, T: 0, [a]: 5, [b]: 5 } };
 }
-export const boTrong = (tuong = 'trung') => ({ tuong, la: {}, xx: { N: 0, H: 0, E: 0, I: 0 } });
+export const boTrong = (tuong = 'trung') => ({ tuong, la: {}, xx: { N: 0, H: 0, E: 0, I: 0, S: 0, T: 0 } });
 
 // đổi tướng thì lá riêng của tướng cũ ra khỏi bộ
 export function doiTuong(d, tuong) {

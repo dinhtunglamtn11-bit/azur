@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>InkSoul · bản chơi thử</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#07060f;color:#f2ead8;font-family:system-ui,sans-serif;
+    touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+  canvas{position:fixed;inset:0;margin:auto;image-rendering:pixelated}
+  .nut{position:fixed;display:flex;align-items:center;justify-content:center;border-radius:50%;
+    border:2px solid #f2ead866;background:#1a163066;color:#f2ead8;font:600 14px system-ui,sans-serif;touch-action:none}
+  .nut.an{background:#ffb34766;border-color:#ffd58a}
+  #di{left:calc(14px + env(safe-area-inset-left));bottom:14px;width:128px;height:128px;font-size:15px;--x:0px;--y:0px}
+  #di span{position:absolute;pointer-events:none}
+  #di i{width:46px;height:46px;border-radius:50%;background:#f2ead844;border:2px solid #f2ead899;transform:translate(var(--x),var(--y));pointer-events:none}
+  #danh{right:calc(14px + env(safe-area-inset-right));bottom:20px;width:76px;height:76px}
+  #nhay{right:calc(100px + env(safe-area-inset-right));bottom:14px;width:62px;height:62px}
+  #ne{right:calc(22px + env(safe-area-inset-right));bottom:108px;width:62px;height:62px}
+  #suc{position:fixed;right:calc(14px + env(safe-area-inset-right));top:46px;padding:8px 14px;border-radius:18px;border:2px solid #ffd58a;background:#1a1630cc;color:#ffd58a;font:600 13px system-ui,sans-serif;touch-action:none}
+  #xoay{position:fixed;inset:0;display:none;align-items:center;justify-content:center;text-align:center;background:#07060fee;font-size:18px;padding:24px}
+  @media (orientation:portrait) and (pointer:coarse){#xoay{display:flex}}
+</style>
+</head>
+<body>
+<canvas id="man" aria-label="Màn chơi"></canvas>
+<div class="nut" id="di"><span style="left:8px">◀</span><span style="right:8px">▶</span><span style="top:6px">▲</span><span style="bottom:6px">▼</span><i></i></div>
+<div class="nut" id="danh">Đánh</div>
+<div class="nut" id="nhay">Nhảy</div>
+<div class="nut" id="ne">Né</div>
+<button id="suc" type="button">Mạnh 1/4 (M)</button>
+<div id="xoay">Xoay ngang điện thoại để chơi</div>
+<script src="ve.js"></script>
+<script src="canh.js"></script>
+<script src="bando.js"></script>
+<script src="nv.js"></script>
+<script src="game.js"></script>
+<script type="module" src="hieuung.js"></script>
+</body>
+</html>

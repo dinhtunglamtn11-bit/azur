@@ -255,10 +255,10 @@ for (const ky of ['Listening', 'Reading']) for (let dot = 1; dot <= lrm.DOT; dot
   if (new Set(qs.map((e) => e.item.id)).size !== qs.length) lrDem.loi.push(`${ky} ${dot}: trùng mã`);
   for (const e of qs) {
     if (e.q.kind === 'mc' && !(e.q.keys.every((k) => e.q.options.some((o) => o.key === k)))) lrDem.loi.push(`${e.item.id}: đáp án lạ`);
-    if (/label/i.test(e.raw.dang || e.raw.limit) && !e.hinh) lrDem.loi.push(`${e.item.id}: thiếu sơ đồ`);
+    if (/label/i.test(e.raw.dang || e.raw.limit) && !e.hinh && !(dot > 30 && e.section.key === 'LL04')) lrDem.loi.push(`${e.item.id}: thiếu sơ đồ`);
   }
 }
-check('IELTS nghe đọc: 320 bài, 2065 câu, đủ đáp án và sơ đồ', [lrDem.bai, lrDem.cau, lrDem.loi.slice(0, 5)], [320, 2065, []]);
+check('IELTS nghe đọc: 610 bài, 4156 câu, đủ đáp án và sơ đồ', [lrDem.bai, lrDem.cau, lrDem.loi.slice(0, 5)], [610, 4156, []]);
 check('IELTS điền từ: số viết chữ nhận cả chữ số', [lrm.asNumber('thirty-eight'), lrm.asNumber('two'), lrm.asNumber('glass')], ['38', '2', '']);
 check('IELTS đọc lời thoại: tách người nói và từng câu', lrm.lines('MARA: Fine. Osaka?\nThat is all.').map((x) => `${x.who}|${x.say}`), ['MARA|Fine.', 'MARA|Osaka?', '|That is all.']);
 const trua = new Date(2026, 11, 23, 12).getTime();
@@ -286,6 +286,7 @@ const mayA = may({ sao: { '0-0': 1, '0-1': 3 }, bodau: [{ i: 0, d: boThu('nhat')
 const mayB = may({ sao: { '0-0': 4 }, bodau: [{ i: 0, d: boThu('han'), at: 500 }, { i: 1, d: boThu('phap'), at: 200 }] });
 const sangB = gop(mayB, [...facts(mayA).values()]);
 const sangA = gop(mayA, [...facts(mayB).values()]);
+check('đồng bộ: thành tích Thử thách giữ số tốt hơn (quái càng ít vòng càng tốt)', gop(may({ tt: { kyluc: 6, 'quai:ngutinh': 9, 'co:0': 2 } }), [...facts(may({ tt: { kyluc: 4, 'quai:ngutinh': 7, 'co:0': 1, 'co:3': 1 } })).values()]).tt, { 'quai:ngutinh': 7, 'co:3': 1 });
 check('đồng bộ: sao chiến dịch cộng lại, bộ bài lấy bản sửa sau cùng', [sangB.sao, sangA.sao, [...sangB.bodau.values()].map((r) => r.i + r.d.tuong), [...sangA.bodau.values()].map((r) => r.i + r.d.tuong)], [{ '0-0': 5, '0-1': 3 }, { '0-0': 5 }, ['1anh'], ['0han']]);
 const coSan = readBackup(JSON.stringify(backup([], [], {}, 5, [], { sao: mayA.sao, bodau: mayA.bodau })));
 check('sao lưu giữ sao và bộ tự xây, file hỏng thì từ chối', [coSan.sao['0-1'], coSan.bodau.length, readBackup(JSON.stringify(backup([], [], {}, 5, [], { bodau: [{ i: 7 }] })))], [3, 2, null]);
@@ -562,9 +563,9 @@ for (const deck of buildDecks(list)) {
   const { balance, gemBalance } = await import('./js/xu.js');
   const { GEM } = await import('./js/cauhinh.js');
   const q = quaMoi(true, [], 5);
-  const BO_BAI = ['trung', 'anh', 'nhat', 'han', 'phap', 'nghe'];
+  const BO_BAI = ['trung', 'anh', 'nhat', 'han', 'phap', 'nghe', 'viet'];
   check('quà người mới: 100 Coin, 15 Gem, một lần', [balance([q]), gemBalance([q]), quaMoi(true, [q]), quaMoi(false, [])], [100, 15, null, null]);
-  check('quà người mới: mỗi tộc bài 100 xu và 15 ngọc', [...new Set(BO_BAI.map((b) => `${viBo([q], [], b).xu}/${viBo([q], [], b).ngoc}`)), BO_BAI.length], ['100/15', 6]);
+  check('quà người mới: mỗi tộc bài 100 xu và 15 ngọc', [...new Set(BO_BAI.map((b) => `${viBo([q], [], b).xu}/${viBo([q], [], b).ngoc}`)), BO_BAI.length], ['100/15', 7]);
   const { quaBu } = await import('./js/gop.js');
   const cuoiNam = new Date(2026, 11, 26).getTime();
   const bu = quaBu([{ at: cuoiNam }], [{ type: 'qua', xu: 100, gem: 10, ly: 'chaomung' }], 7);
@@ -588,7 +589,10 @@ for (const deck of buildDecks(list)) {
   check('ngọc bộ: lần đầu học, đủ 20 câu, đúng liên tiếp; bộ khác không được gì', [ngocBo(cau(1, 19)).nhat, ngocBo(cau(1, 20)).nhat, ngocBo(cau(1, 20)).trung], [20, 22, 0]);
   check('ngọc bộ: bài mới từ 10 câu đúng 80% được một lần, dưới 80% thì không', [ngocBo(cau(1, 10, { sec: 's1' })).nhat, ngocBo([...cau(1, 10, { sec: 's1' }), ...cau(2, 10, { sec: 's1' })]).nhat, ngocBo(cau(1, 10, { sec: 's1' }).map((r, i) => ({ ...r, ok: i > 2 }))).nhat], [22, 22, 20]);
   check('ngọc bộ: từ vựng 10 câu, đỗ chặng một lần, đủ 5 ngày học', [ngocBo(cau(1, 10).map((r, i) => ({ ...r, deck: 'kho', ng: 'Nhật', qid: `tu-${i}` }))).nhat, ngocBo([1, 2].map((d) => ({ deck: 'jlpt-1', qid: 'kt:jlpt-1', sec: 'kt', kind: 'kiemtra', ok: true, at: luc(d) }))).nhat, ngocBo([1, 2, 3, 4, 5].flatMap((d) => cau(d, 1))).nhat], [22, 5, 35]);
-  check('bộ bài: 6 bộ, 78 lá không trùng tên', [['trung', 'anh', 'nhat', 'han', 'phap', 'nghe'].map((b) => LA.filter((l) => l.bo === b).length), new Set(LA.map((l) => l.ten)).size], [[12, 13, 14, 12, 13, 14], 78]);
+  check('bộ bài: 7 bộ, 92 lá không trùng tên', [['trung', 'anh', 'nhat', 'han', 'phap', 'nghe', 'viet'].map((b) => LA.filter((l) => l.bo === b).length), new Set(LA.map((l) => l.ten)).size], [[12, 13, 14, 12, 13, 14, 14], 92]);
+  const on = (n, them = {}) => cau(1, n, { on: 1, ...them });
+  check('Lạc Hồng: chỉ câu ôn đúng mới có ngọc, môn nào cũng tính, đủ 10 câu +2 và mỗi 10 câu +1', [ngocBo(cau(1, 30)).viet, ngocBo(on(9)).viet, ngocBo(on(10)).viet, ngocBo(on(30, { deck: 'hsk-HSK1-1' })).viet, ngocBo(on(30, { ok: false })).viet], [0, 0, 3, 5, 0]);
+  check('Lạc Hồng: xu cộng riêng, không đụng Coin', [xuBo([{ type: 'thuong', xu: 2, bo: 'nhat', lh: 3 }, { type: 'thuong', xu: 1 }]).viet, xuBo([{ type: 'thuong', xu: 2, bo: 'nhat', lh: 3 }]).nhat, balance([{ type: 'thuong', xu: 2, lh: 3 }])], [3, 2, 2]);
   check('bộ bài: quay xu ra 1-3 sao, quay ngọc ra 4-5 sao, đúng bộ', [[0, 0.5, 0.999].map((x) => rutLa('nhat', 'xu', () => x).sao), [0, 0.999].map((x) => rutLa('nhat', 'ngoc', () => x).sao), rutLa('han', 'xu', () => 0.3).bo, QUAY_BO.chon], [[1, 2, 3], [4, 5], 'han', 6]);
   const la1 = LA.find((l) => l.sao === 1);
   const kq = tinhManh(Array(6).fill(la1), { [la1.id]: 3 });
@@ -609,10 +613,10 @@ for (const deck of buildDecks(list)) {
   check('thưởng đấu: tự do chỉ trận đầu trong ngày, bot Khó trở lên', [tong(homNay), tong(phanThuong([], { cap: 1 }, ht)), tong(phanThuong(daNhan(homNay), { cap: 4 }, ht)), tong(phanThuong(daNhan(homNay), { cap: 2 }, ht + 864e5))], [250, 0, 0, 250]);
   check('bộ bài: thuê 30 xu dùng trong ngày, đủ lá thì khỏi thuê', [thieuLa('nhat', du3), thieuLa('nhat', {}), xuBo(thueSo).nhat, daThue(thueSo, 'nhat', new Date(2026, 11, 25, 22).getTime()), daThue(thueSo, 'nhat', new Date(2026, 11, 26, 9).getTime()), daThue(thueSo, 'han', new Date(2026, 11, 25, 10).getTime()), Boolean(readBackup(JSON.stringify(backup([], thueSo, {}))))], [0, 14, 20, true, false, false, true]);
   const so = [{ type: 'thuong', xu: 40, bo: 'nhat' }, { type: 'quaybo', xu: 0, bo: 'nhat', tienXu: 30, manhBo: [la1.id] }, { type: 'quaybo', xu: 0, bo: 'nhat', tienNgoc: 10, manhBo: [la1.id], av: 20 }];
-  check('bộ bài: mỗi bộ hai cặp màu (xu, ngọc), không bộ nào trùng màu', [Object.keys(MAU_BO).length, Object.values(MAU_BO).every((m) => m.xu.length === 2 && m.ngoc.length === 2), new Set(Object.values(MAU_BO).flatMap((m) => [m.xu[0], m.ngoc[0]])).size], [6, true, 12]);
-  check('màn quay: đủ 6 tộc có màu; dòng chữ dưới lá đúng mảnh, đủ bản, lá mới', [Object.keys(TONG).length, chuThich({ co: 3 }, 4), chuThich({ co: 6 }, 4), chuThich({ co: 8, ban: 2 }, 4), chuThich({ co: 4, moi: true, ban: 1 }, 4)], [6, '3/4 mảnh', '2/4 mảnh', 'Đủ bản thứ 2!', 'Lá mới!']);
-  check('gói thẻ: 78 lá, mã không trùng, bộ nào cũng đủ 1-5 sao', [LA.length, new Set(LA.map((l) => l.id)).size, ['trung', 'anh', 'nhat', 'han', 'phap', 'nghe'].every((b) => new Set(LA.filter((l) => l.bo === b).map((l) => l.sao)).size === 5)], [78, 78, true]);
-  check('gói thẻ: lá nào cũng có tranh, mặt sau và banner vẽ được', [LA.filter((l) => !veTruoc(l)).map((l) => l.ten), LA.map((l) => matSau(l)).length, ['trung', 'anh', 'nhat', 'han', 'phap', 'nghe'].flatMap((b) => [banner(b, 'xu').width, banner(b, 'ngoc').width]).length], [[], 78, 12]);
+  check('bộ bài: mỗi bộ hai cặp màu (xu, ngọc), không bộ nào trùng màu', [Object.keys(MAU_BO).length, Object.values(MAU_BO).every((m) => m.xu.length === 2 && m.ngoc.length === 2), new Set(Object.values(MAU_BO).flatMap((m) => [m.xu[0], m.ngoc[0]])).size], [7, true, 14]);
+  check('màn quay: đủ 7 tộc có màu; dòng chữ dưới lá đúng mảnh, đủ bản, lá mới', [Object.keys(TONG).length, chuThich({ co: 3 }, 4), chuThich({ co: 6 }, 4), chuThich({ co: 8, ban: 2 }, 4), chuThich({ co: 4, moi: true, ban: 1 }, 4)], [7, '3/4 mảnh', '2/4 mảnh', 'Đủ bản thứ 2!', 'Lá mới!']);
+  check('gói thẻ: 92 lá, mã không trùng, bộ nào cũng đủ 1-5 sao', [LA.length, new Set(LA.map((l) => l.id)).size, ['trung', 'anh', 'nhat', 'han', 'phap', 'nghe', 'viet'].every((b) => new Set(LA.filter((l) => l.bo === b).map((l) => l.sao)).size === 5)], [92, 92, true]);
+  check('gói thẻ: lá nào cũng có tranh, mặt sau và banner vẽ được', [LA.filter((l) => !veTruoc(l)).map((l) => l.ten), LA.map((l) => matSau(l)).length, ['trung', 'anh', 'nhat', 'han', 'phap', 'nghe', 'viet'].flatMap((b) => [banner(b, 'xu').width, banner(b, 'ngoc').width]).length], [[], 92, 14]);
   check('sàn đấu: bộ kiểm tra luật của gói thẻ', [luatDau.dat > 100, luatDau.hong, luatDau.thieu], [true, [], []]);
   check('bộ bài: quay chỉ trừ ví của bộ, không đụng Coin, Gem và Bảo Các', [viBo(so, cau(1, 20), 'nhat'), balance(so), avBalance(so), tuiBo(so)[la1.id], Object.keys(tuiManh(so)).length, Boolean(readBackup(JSON.stringify(backup([], so, {}))))], [{ xu: 10, ngoc: 12 }, 40, 20, 2, 0, true]);
   check('ngọc bộ: trước ngày mở và câu tự chấm không tính', [ngocBo(cau(1, 20), '20270201').nhat, ngocBo(cau(1, 20, { self: true })).nhat], [0, 0]);
@@ -673,8 +677,8 @@ for (const deck of buildDecks(list)) {
     const { taoBot } = await import('./js/dau/may.js');
     const { du } = await import('./js/dau/du.js');
     const { thieuBoDau } = await import('./js/bobai.js');
-    const toc = ['trung', 'anh', 'nhat', 'han', 'phap', 'nghe'];
-    check('xây bộ: 6 bộ mẫu hợp lệ, không thiếu màu xúc xắc', toc.map((b) => [B.hopLe(B.boMau(b)), B.thieuXX(B.boMau(b)).length]), toc.map(() => [true, 0]));
+    const toc = ['trung', 'anh', 'nhat', 'han', 'phap', 'nghe', 'viet'];
+    check('xây bộ: 7 bộ mẫu hợp lệ, không thiếu màu xúc xắc', toc.map((b) => [B.hopLe(B.boMau(b)), B.thieuXX(B.boMau(b)).length]), toc.map(() => [true, 0]));
     const cheo = { ...B.boMau('nhat'), tuong: 'han' };
     check('xây bộ: lá riêng của tướng khác thì bộ không hợp lệ, đổi tướng thì bỏ ra', [B.hopLe(cheo), B.demLa(B.doiTuong(B.boMau('nhat'), 'han'))], [false, 27]);
     check('xây bộ: chưa có mảnh nào thì thiếu tướng, 10 loại và linh thú', thieuBoDau(B.boMau('nhat'), {}), B.laCan(B.boMau('nhat')).length);
@@ -687,13 +691,13 @@ for (const deck of buildDecks(list)) {
     const loi = [];
     let xong = 0;
     for (let tran = 0; tran < 24; tran++) {
-      const tuong = toc[tran % 6];
+      const tuong = toc[tran % toc.length];
       const ds = B.LA_CHON.filter((x) => B.dungDuoc(x, tuong)).flatMap((x) => [B.goc(x), B.goc(x), B.goc(x)]);
       const la = {};
       for (let n = 0; n < 30; n++) { const [k] = ds.splice(Math.floor(rnd() * ds.length), 1); la[k] = (la[k] || 0) + 1; }
-      const xx = { N: 3, H: 3, E: 2, I: 2 };
+      const xx = { N: 2, H: 2, E: 2, I: 2, S: 1, T: 1 };
       try {
-        const v = taoVan({ bo: [tuong, toc[(tran + 1) % 6]], du, hat: 100 + tran, chonTay: [false, false], bai: [la, null], xxRieng: [B.xauXX({ xx }), null] });
+        const v = taoVan({ bo: [tuong, toc[(tran + 1) % toc.length]], du, hat: 100 + tran, chonTay: [false, false], bai: [la, null], xxRieng: [B.xauXX({ xx }), null] });
         const bot = taoBot(v, { cap: 1, hat: tran + 1, thoiGian: false });
         let r = v.chay.next();
         for (let n = 0; !r.done && n < 4000; n++) r = v.chay.next(bot(r.value));

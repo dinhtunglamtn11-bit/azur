@@ -4,7 +4,7 @@ import { facts, plan, packets, keyOf, quaMoi, quaBu } from './gop.js';
 import { all, put, del, add, addMany, onWrite } from './kho.js';
 import { tombs, saveTombs } from './so.js';
 import { seenSet, markSeen } from './lotrinh.js';
-import { docSao, docBoLuu, ghiSao, ghiBo } from './santien.js';
+import { docSao, docBoLuu, ghiSao, ghiBo, docTT, ghiTT } from './santien.js';
 
 const SDK = 'https://www.gstatic.com/firebasejs/12.10.0/';
 const FLAG = 'azur.dongbo';
@@ -49,7 +49,7 @@ function load() {
 
 const within = (work, ms = 30000) => Promise.race([work, new Promise((_, no) => setTimeout(() => no(new Error('cham')), ms))]);
 
-const readLocal = async () => ({ luot: await all('luot'), xu: await all('xu'), so: await all('so'), xoa: tombs(), xem: [...seenSet()], sao: docSao(), bodau: docBoLuu() });
+const readLocal = async () => ({ luot: await all('luot'), xu: await all('xu'), so: await all('so'), xoa: tombs(), xem: [...seenSet()], sao: docSao(), bodau: docBoLuu(), tt: docTT() });
 
 async function apply(local, incoming) {
   const p = plan(local, incoming);
@@ -62,7 +62,8 @@ async function apply(local, incoming) {
   for (const id of p.xem) markSeen(id);
   ghiSao(p.sao);
   for (const r of p.bodau.values()) ghiBo(r.i, r.d, r.at);
-  return p.luot.length + p.xuThem.length + p.xuSua.length + p.so.size + p.soBo.size + p.xem.length + Object.keys(p.sao).length + p.bodau.size;
+  ghiTT(p.tt);
+  return p.luot.length + p.xuThem.length + p.xuSua.length + p.so.size + p.soBo.size + p.xem.length + Object.keys(p.sao).length + p.bodau.size + Object.keys(p.tt).length;
 }
 
 export async function sync() {
@@ -76,7 +77,7 @@ export async function sync() {
     const box = f.collection(db, 'users', uid, 'goi');
     const meta = (await all('dongbo')).find((m) => m.uid === uid) || { uid, seen: 0, keys: [] };
     // bản cũ đã lướt qua các loại dữ liệu nó chưa hiểu: đọc lại từ đầu một lần
-    if (meta.ban !== 2) { meta.seen = 0; meta.ban = 2; }
+    if (meta.ban !== 3) { meta.seen = 0; meta.ban = 3; }
     const known = new Set(meta.keys);
     // lùi 2 phút phòng gói của máy kia ghi chậm; dòng đã có thì tự bỏ qua
     const snap = await within(f.getDocsFromServer(f.query(box, f.where('luc', '>', f.Timestamp.fromMillis(Math.max(0, meta.seen - 120000))), f.orderBy('luc'))));

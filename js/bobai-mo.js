@@ -13,6 +13,7 @@ export const MAU_BO = {
   han: { xu: ['#239474', '#d8fff0'], ngoc: ['#104438', '#ff9a7a'] },
   phap: { xu: ['#8a5cd0', '#eee0ff'], ngoc: ['#34205e', '#ff7ab8'] },
   nghe: { xu: ['#a87f1c', '#ffe9a8'], ngoc: ['#24242e', '#63e0ff'] },
+  viet: { xu: ['#b84824', '#ffe0a0'], ngoc: ['#521c0e', '#90d0ff'] },
 };
 
 const AN = [2, 2, 3, 4, 5]; // số lần ấn để mở theo số sao

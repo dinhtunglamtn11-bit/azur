@@ -78,4 +78,7 @@ export const HIEU_UNG = {
   "Nhện Đen Hầm Tàu": 'trieuhoi',
   "Tượng Gỗ Hóa Quỷ": 'trieuhoi',
   "Phao Cứu Đồng Đội": 'trieuhoi',
+  // bản mở rộng
+  "Lạc Long Quân": 'cuonghoa', "Trống Đồng Gọi Chim": 'trieuhoi', "Gióng Phù Đổng": 'cuonghoa', "Bọc Trăm Trứng": 'trieuhoi', "Sơn Tinh": 'khien', "Chú Cuội Cây Đa": 'hoimau', "Nỏ Thần Liên Châu": 'no', "Thủy Tinh Dâng Nước": 'kietsuc', "Từ Thức Lạc Cõi Tiên": 'suongmu', "Khánh Đá Điểm Canh": 'xucxac', "Bánh Chưng Lang Liêu": 'rutbai', "Rồng Con": 'cuonghoa', "Trứng Rồng": 'trieuhoi', "Chim Lạc": 'trieuhoi',
+  "Đại Thánh Cân Đẩu Vân": 'chem', "Robin Hood Rừng Xanh": 'rutbai', "Momotaro Quả Đào": 'cuonghoa', "Hổ Già Hút Tẩu": 'khien', "Gà Trống Gô-loa": 'xucxac', "Hải Đăng Dẫn Lối": 'rutbai',
 };

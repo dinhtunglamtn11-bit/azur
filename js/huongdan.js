@@ -106,7 +106,7 @@ export const BUOC = [
     lam: [['lao', CL, 'T1'], ['hong', 'T1', 3], ['met', CL]], sang: ['T1'], thang: true },
   { c: 6, chu: 'Để ván không kéo mãi, từ vòng 10 là Tử chiến: cuối mỗi vòng cả hai Tướng chịu sát thương, mỗi vòng một nặng.' },
 
-  { c: 7, chu: 'Bạn có thể tự xây bộ: 1 Tướng, 30 lá trộn từ 6 tộc, mỗi loại nhiều nhất 3 bản, và 10 viên xúc xắc.', xay: true },
+  { c: 7, chu: 'Bạn có thể tự xây bộ: 1 Tướng, 30 lá trộn từ 7 tộc, mỗi loại nhiều nhất 3 bản, và 10 viên xúc xắc.', xay: true },
   { c: 7, chu: 'Nhớ chọn hệ xúc xắc khớp với giá các lá trong bộ, nếu không sẽ không đánh ra được.', xay: true },
   { c: 7, chu: 'Vậy là xong. Vào một bộ rồi bấm Vào sàn đấu. Chương 1 chơi miễn phí.', xay: true },
 ];

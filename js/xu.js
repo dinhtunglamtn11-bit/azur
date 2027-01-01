@@ -1,5 +1,5 @@
 // Ví xu và mã chuyển xu sang AVION.
-import { XU } from './cauhinh.js';
+import { XU, LAC_HONG } from './cauhinh.js';
 import { boCua } from './xubo.js';
 import { heSale, heX2, giaSale } from './sale.js';
 import { fnv1a } from './docfile.js';
@@ -71,7 +71,10 @@ export const inTurn = (work) => {
 export const reward = (row) => inTurn(async () => {
   const xu = rewardFor(row);
   const bo = boCua(row.deck, row.ng);
-  if (xu) await add('xu', { type: 'thuong', xu, qid: row.qid, at: row.at, ...(bo ? { bo } : {}) });
+  // câu ôn đúng được thêm xu Lạc Hồng ('lh'), mỗi câu một lần trong ngày để làm đi làm lại không cày được
+  const lh = xu && row.on && !(await all('xu')).some((r) => r.lh && r.qid === row.qid && day(r.at) === day(row.at))
+    ? Math.round(xu / (row.he || 1)) * LAC_HONG.xu : 0;
+  if (xu) await add('xu', { type: 'thuong', xu, qid: row.qid, at: row.at, ...(bo ? { bo } : {}), ...(lh ? { lh } : {}) });
   return xu;
 });
 

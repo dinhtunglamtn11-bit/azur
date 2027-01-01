@@ -30,7 +30,7 @@ const sao5 = (x, y, r, c) => poly(Array.from({ length: 10 }, (_, i) => { const a
 /* ---------- chân dung tướng 40x40, cắt từ lá tướng ---------- */
 export const TUONG = [
   ['trung', 'Chiến Thần Nhị Lang', 12, 12, '#ffd978'], ['anh', 'Vua Arthur Thánh Kiếm', 12, 9, '#e8eefc'], ['nhat', 'Công Chúa Otohime', 12, 8, '#ffe0ea'],
-  ['han', 'Công Chúa Bari', 12, 8, '#d8fff0'], ['phap', 'Tiên Nữ Mélusine', 12, 8, '#eee0ff'], ['nghe', 'Thuyền Chủ Trăng Đỏ', 12, 8, '#ffe9a8'],
+  ['han', 'Công Chúa Bari', 12, 8, '#d8fff0'], ['phap', 'Tiên Nữ Mélusine', 12, 8, '#eee0ff'], ['nghe', 'Thuyền Chủ Trăng Đỏ', 12, 8, '#ffe9a8'], ['viet', 'Lạc Long Quân', 12, 8, '#ffe0a0'],
 ];
 for (const [bo, ten, x0, y0, vien] of TUONG) them('Chân dung tướng', `cd-${bo}`, ten, 40, 40, () => {
   const la = veThe(ten);
@@ -84,6 +84,17 @@ export const TU_KHOA = [
   ['pain-link', 'Nối Đau', 'Pain Link', 'khac', () => { vong(7, 8, 3.5, 3.5, T, .12); vong(12, 12, 3.5, 3.5, V, .12); giot(15, 6, D); }],
   ['cursed', 'Lời Nguyền', 'Cursed', 'khac', () => { sao5(9.5, 10, 7.5, '#d8a0ff'); ell(9.5, 10, 2.2, 1.8, toi); px(9, 10, D); px(10, 10, D); }],
   ['self-inflict', 'Tự Tổn', 'Self Inflict', 'khac', () => { tim(9.5, 7, 5, D); line(10, 3, 8, 8, toi); line(8, 8, 11, 10, toi); line(11, 10, 9, 15, toi); }],
+  // bản mở rộng
+  ['lon-dan', 'Lớn Dần', 'mở rộng', 'khac', () => { for (const [x, h, c] of [[4, 4, T], [8, 8, T], [12, 12, V]]) rect(x, 16 - h, 3, h, c); line(4, 8, 11, 2, V); }],
+  ['khi-the', 'Khí Thế', 'mở rộng', 'cong', () => { poly([[5, 16], [4, 9], [7, 11], [9, 3], [12, 9], [15, 7], [15, 16]], D); poly([[7, 16], [9, 10], [12, 16]], V); }],
+  ['no', 'Nở', 'mở rộng', 'khac', () => { ell(9.5, 10, 5, 6.5, T); line(5, 10, 8, 8, toi); line(8, 8, 10, 11, toi); line(10, 11, 14, 8, toi); sao(15, 4, 2, V); }],
+  ['bat-dong', 'Bất Động', 'mở rộng', 'thu', () => { rect(5, 9, 10, 7, V); vong(9.5, 8, 3.5, 4, T, .08); rect(9, 11, 2, 3, toi); }],
+  ['theo-dan', 'Theo Đàn', 'mở rộng', 'cong', () => { for (const [x, y, c] of [[9, 5, V], [4, 11, T], [14, 11, T]]) { line(x - 3, y - 2, x, y, c); line(x, y, x + 3, y - 2, c); line(x - 3, y - 1, x, y + 1, c); line(x, y + 1, x + 3, y - 1, c); } }],
+  ['dong-long', 'Đồng Lòng', 'mở rộng', 'cong', () => { nguoi(5, 8, T); nguoi(14, 8, T); nguoi(9.5, 6, V); }],
+  ['can-dau-van', 'Cân Đẩu Vân', 'mở rộng', 'cong', () => { ell(7, 12, 4, 3, T); ell(12, 11, 4.5, 3.5, T); ell(9, 9, 3, 3, T); muiTen(4, 5, 15, 5, V); }],
+  ['lay-cua', 'Lấy Của Người Giàu', 'mở rộng', 'khac', () => { ell(9.5, 12, 5.5, 5, V); rect(7, 5, 6, 3, '#c88820'); rect(9, 9, 2, 6, toi); }],
+  ['gay-sang', 'Gáy Sáng', 'mở rộng', 'khac', () => { ell(9.5, 14, 5, 5, V); rect(2, 14, 16, 4, NEN.khac); for (const [a, b, c, d] of [[9, 3, 9, 6], [3, 6, 5, 8], [16, 6, 14, 8]]) line(a, b, c, d, T); line(3, 14, 16, 14, T); }],
+  ['la-da', 'Lá Đa Cứu Người', 'mở rộng', 'ha', () => { poly([[9.5, 3], [15, 9], [9.5, 16], [4, 9]], '#60e080'); line(9, 4, 9, 17, T); rect(13, 13, 5, 1, T); rect(15, 11, 1, 5, T); }],
 ];
 for (const [ma, ten, goc, nhom, ve] of TU_KHOA) them('Từ khóa', `tk-${ma}`, `${ten} (${goc})`, 20, 20, (base) => {
   sprite(base, toi, () => { rect(2, 1, 16, 18, NEN[nhom]); rect(1, 2, 18, 16, NEN[nhom]); });

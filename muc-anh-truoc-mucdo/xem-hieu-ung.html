@@ -1,0 +1,46 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InkSoul · 30 hiệu ứng mới</title>
+<style>
+  body { margin: 0; padding: 16px; background: #0b0816; color: #e8e0ff; font: 14px system-ui, sans-serif; }
+  h1 { font-size: 20px; margin: 0 0 12px; }
+  #luoi { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+  figure { margin: 0; background: #17132a; border: 1px solid #342c58; border-radius: 10px; padding: 8px; }
+  canvas { width: 100%; aspect-ratio: 9 / 7; image-rendering: pixelated; background: #100c20; border-radius: 6px; }
+  figcaption b { display: block; color: #ffd877; }
+  figcaption { font-size: 12px; opacity: .85; }
+</style>
+<h1>30 hiệu ứng mới</h1>
+<div id="luoi"></div>
+<script type="module">
+  import { createFrame, clearFrame, createFx, composite } from './pixelfx/core/index.js';
+  import ds from './fx-moi/index.js';
+  const o = Object.entries(ds).map(([id, mod]) => {
+    const [w, h] = mod.meta.size, [ox, oy] = mod.meta.origin, hinh = document.createElement('figure');
+    const cv = document.createElement('canvas'), g = cv.getContext('2d');
+    cv.width = w; cv.height = h;
+    hinh.append(cv);
+    hinh.insertAdjacentHTML('beforeend', `<figcaption><b>${mod.meta.name}</b>${mod.meta.desc}</figcaption>`);
+    luoi.append(hinh);
+    return { id, mod, g, f: createFrame(w, h, -ox, -oy), anh: g.createImageData(w, h), oy, ox, w, fx: createFx(mod), cho: 0 };
+  });
+  const ve = (e) => {
+    clearFrame(e.f); e.fx.draw(e.f); composite(e.f, e.anh.data); e.g.putImageData(e.anh, 0, 0);
+    e.g.globalCompositeOperation = 'destination-over';
+    e.g.fillStyle = '#3a3258'; e.g.fillRect(0, e.oy, e.w, 1);
+    e.g.fillStyle = '#6a608c'; e.g.fillRect(e.ox - 4, e.oy - 30, 8, 30); // bóng người để thấy cỡ
+    e.g.globalCompositeOperation = 'source-over';
+  };
+  window.xemTai = (t) => { for (const e of o) { e.fx = createFx(e.mod); e.fx.update(t); ve(e); } return o.length; };
+  let truoc = 0, chay = true;
+  window.dung = () => { chay = false; };
+  requestAnimationFrame(function lap(ms) {
+    const dt = Math.min(0.05, (ms - truoc) / 1000); truoc = ms;
+    if (chay) for (const e of o) {
+      if (e.fx.done()) { if ((e.cho += dt) > 0.6) { e.fx = createFx(e.mod); e.cho = 0; } } else e.fx.update(dt);
+      ve(e);
+    }
+    requestAnimationFrame(lap);
+  });
+</script>

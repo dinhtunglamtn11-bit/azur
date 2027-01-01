@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>So hình cũ và mới</title>
+<style>
+  body { margin: 0; background: #2a2550; color: #fff; font: 15px sans-serif; text-align: center; }
+  canvas { max-width: 100%; max-height: 100vh; image-rendering: pixelated; }
+</style>
+<canvas id="c" width="1200" height="660"></canvas>
+<script src="ve.js"></script>
+<script src="nv.js"></script>
+<script>
+  const g = document.getElementById('c').getContext('2d');
+  const DON = [{ tu: .07, den: .15, dai: .28 }, { tu: .07, den: .15, dai: .28 }, { tu: .19, den: .29, dai: .48 }];
+  const COT = [['Đứng', 'dung'], ['Chạy', 'chay'], ['Đòn 1: đâm', 'danh', 0], ['Đòn 2: hất', 'danh', 1], ['Đòn bổ', 'danh', 2]];
+  function chu(t, x, y, co) { g.fillStyle = '#fff'; g.font = co + 'px sans-serif'; g.textAlign = 'center'; g.fillText(t, x, y); }
+  function ve(ms) {
+    const t = ms / 1000;
+    g.clearRect(0, 0, 1200, 660); g.imageSmoothingEnabled = false;
+    chu('TRƯỚC: vẽ bằng code trong game', 600, 36, 24);
+    chu('SAU: vẽ lại, xuất qua LibreSprite', 600, 356, 24);
+    COT.forEach(([ten, st, n], i) => {
+      const x = 110 + i * 240;
+      const s = { st, vk: 0, gio: t, chay: t * 7, dat: true, dap: 0, len: 0, n: n || 0 };
+      if (st === 'danh') { s.don = DON[n]; s.dt = (t * 0.45) % (DON[n].dai + 0.25); if (s.dt > s.don.dai) s.dt = s.don.dai - 0.01; } // phát chậm cho dễ nhìn
+      [[Ve.nguoi(s).anh, 250], [NhanVat.hinh(n === 2 ? { ...s, n: 4 } : s), 570]].forEach(([h, y]) => {
+        if (h) g.drawImage(h.cv, x - h.ox * 2.2, y - h.oy * 2.2, h.cv.width * 2.2, h.cv.height * 2.2);
+      });
+      chu(ten, x, 290, 18); chu(ten, x, 610, 18);
+    });
+    requestAnimationFrame(ve);
+  }
+  requestAnimationFrame(ve);
+</script>
+</html>

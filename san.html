@@ -86,10 +86,11 @@
   .lenh canvas, .nutnho canvas { width: 1.5em; height: 1.5em; flex: 0 0 auto; }
   .nutnho { display: flex; gap: 3px; justify-content: center; flex-wrap: wrap; }
   .nutnho button { padding: .2em .35em; border-radius: 8px; background: #14101ccc; border: 1px solid #ffffff55; display: flex; align-items: center; }
-  #vach { min-width: 0; }
+  #vach { min-width: 0; } #luot { flex: 0 0 auto; white-space: nowrap; }
   #luot { display: flex; align-items: center; gap: .4em; }
   .hd { display: flex; align-items: center; gap: 3px; padding: 0 .5em; border-radius: 99px; font-size: .86em; border: 1px solid currentColor; } .hd.c { color: #ffd978; } .hd.p { color: #90c0ff; } .hd.het { color: #ffffff55; text-decoration: line-through; }
-  #tin { max-width: 50%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-weight: 400; font-size: .92em; padding: .1em .8em; border-radius: 99px; background: #14101cb3; } #tin.mach { color: #b8ffd0; }
+  #tin { max-width: 62%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-weight: 400; font-size: .92em; padding: .1em .8em; border-radius: 99px; background: #14101cb3; } #tin.mach { color: #b8ffd0; }
+  @media (max-width: 700px) { .tuong b { -webkit-line-clamp: 3; line-height: 1.08; } button.tuong b.dai { -webkit-line-clamp: 4; } #tin { white-space: normal; line-height: 1.05; max-height: 2.3em; font-size: .84em; padding: 0 .7em; border-radius: 8px; } }
   #hoi.giua { top: 44%; bottom: auto; transform: translateY(-50%); } #hoi.giua.tren { transform: none; }
   .dongxu { position: fixed; inset: 0; background: #050508e6; }
   .dongxu canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -172,6 +173,16 @@
   input[type=checkbox]:checked { background: #ffd978; border-color: #ffd978; } input[type=checkbox]:checked::after { content: ''; position: absolute; left: 5px; top: 1px; width: 4px; height: 9px; border: solid #14101c; border-width: 0 3px 3px 0; transform: rotate(45deg); }
   .caidat { display: flex; flex-direction: column; gap: 9px; width: min(560px, 88vw); } .caidat label { display: flex; align-items: center; gap: 10px; justify-content: space-between; font-weight: 400; } .caidat input[type=range] { flex: 0 1 240px; accent-color: #ffd978; }
   .chip { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 3px; } .chip button { flex: 0 0 auto; padding: .3em .8em; border-radius: 99px; background: #2c2448; border: 1px solid var(--vien); font-size: 13px; } .chip button[aria-pressed="true"] { background: #5a4418; border-color: var(--vang); }
+  /* thử thách: leo tháp, săn quái, thế cờ */
+  #mucThuThach { display: flex; flex-direction: column; gap: 10px; } .khoi { display: flex; flex-direction: column; gap: 8px; padding: 10px; border-radius: 12px; background: #2a2344; } .khoi > h3 { display: flex; align-items: center; gap: 8px; font-size: 1.12em; color: var(--vang); } .khoi > h3 canvas { width: 24px; height: 24px; } .khoi > p { font-weight: 400; line-height: 1.35; } .khoi .hangchon { justify-content: flex-start; }
+  .tangs { display: flex; gap: 5px; flex-wrap: wrap; } .tangs span { min-width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border-radius: 8px; background: #1c1830; border: 2px solid #5c5088; position: relative; } .tangs span.qua { background: #1c5c40; border-color: #60d090; } .tangs span.nay { border-color: var(--vang); box-shadow: 0 0 10px #ffd97888; } .tangs span canvas { width: 24px; height: 24px; }
+  .buas { display: flex; gap: 6px; flex-wrap: wrap; } .buas span { display: flex; align-items: center; gap: 5px; padding: 3px 9px 3px 5px; border-radius: 99px; background: #1c1830; font-weight: 400; font-size: .92em; } .buas canvas { width: 20px; height: 20px; }
+  .luoiQ { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; } .luoiQ button { display: flex; align-items: center; gap: 9px; padding: 7px; border-radius: 10px; background: #1c1830; border: 2px solid #5c5088; text-align: left; } .luoiQ button.xong { border-color: #60d090; } .luoiQ canvas { width: 46px; height: 46px; flex: none; } .luoiQ canvas.nho { width: 30px; height: 30px; } .luoiQ small { display: block; font-weight: 400; opacity: .85; }
+  .thuongs { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; } .thuongs button { width: min(150px, 28vw); display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 8px; border-radius: 12px; background: #2c2448; border: 2px solid #8a7cc0; font-size: .95em; } .thuongs button:hover { border-color: var(--vang); } .thuongs canvas { width: min(84px, 18vh) !important; height: auto; } .thuongs small { font-weight: 400; line-height: 1.25; }
+  /* mục tiêu, luật sàn, chiêu quái trên bàn đấu */
+  #mt { display: flex; align-items: center; gap: 4px; padding: .05em .7em .05em .3em; border-radius: 99px; background: #5c1c28ee; border: 1px solid #ff9080; font-size: .86em; white-space: nowrap; cursor: pointer; } #mt canvas, #ls canvas { width: 1.35em; height: 1.35em; } #ls { display: flex; gap: 3px; cursor: pointer; } #ls span { padding: 2px; border-radius: 6px; background: #14101ce0; border: 1px solid #ffffff3a; } #mt:empty, #ls:empty { display: none; }
+  .chieu { width: 100%; padding: 7px; border-radius: 10px; background: #4a1420ee; border: 2px solid #e05048; text-align: left; display: flex; flex-direction: column; gap: 3px; } .chieu b { font-size: .98em; color: #ffd978; } .chieu small { font-weight: 400; font-size: .8em; line-height: 1.22; } .chieu .cham { display: flex; gap: 4px; } .chieu .cham i { width: .7em; height: .7em; border-radius: 50%; background: #ff7060; } .chieu .cham i.het { background: #ffffff30; }
+  .thanh u { position: absolute; top: 0; bottom: 0; width: 2px; background: #ffd978; } .thanh u { background: linear-gradient(#ffe070 0 24%, #ffe07038 24% 76%, #ffe070 76%); } .tuong b.dai { font-size: .78em; -webkit-line-clamp: 3; } .o.batdong > canvas:first-child { box-shadow: 0 0 0 2px #ffd97899; border-radius: 3px; }
   #mucThuVien { display: flex; flex-direction: column; gap: 10px; } #mucThuVien .baichon { width: 100%; } .dstk { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 8px 16px; }
   #hdan { position: fixed; inset: 0; z-index: 15; } #hdan .lo { position: fixed; border: 3px solid var(--vang); border-radius: 12px; box-shadow: 0 0 0 200vmax #06040cc7; transition: all .25s; } #hdan .loi { position: fixed; width: min(330px, 46vw); background: var(--nen2); border: 2px solid var(--vang); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; } #hdan .loi p { font-weight: 400; } #hdan .loi div { display: flex; gap: 8px; justify-content: flex-end; }
   .nutnho button.mo { opacity: .4; }
@@ -210,7 +221,7 @@
 <div id="hoi" hidden></div>
 <div class="lop" id="bai" hidden><div class="hop" id="baiHop"></div></div>
 <div class="lop" id="caiDat"><div class="hop" id="sanh">
-  <div class="the" id="theMuc" role="tablist"><button type="button" data-muc="man">Chiến dịch</button><button type="button" data-muc="may">Đấu tự do</button><button type="button" data-muc="hai">2 người chung máy</button><button type="button" data-muc="thuvien">Thư viện thẻ</button></div>
+  <div class="the" id="theMuc" role="tablist"><button type="button" data-muc="man">Chiến dịch</button><button type="button" data-muc="thuthach">Thử thách</button><button type="button" data-muc="may">Đấu tự do</button><button type="button" data-muc="hai">2 người chung máy</button><button type="button" data-muc="thuvien">Thư viện thẻ</button></div>
   <div id="mucMan"><div id="dsChuong"></div><div id="dsMan"></div></div>
   <div id="mucTuDo">
     <div class="hangchon">
@@ -221,6 +232,7 @@
     <p class="chu" id="moTaCap"></p>
     <div class="luoi" id="dsSan"></div>
   </div>
+  <div id="mucThuThach"></div>
   <div id="mucThuVien"><div class="chip" id="locThe"></div><div id="dsThe"></div></div>
   <div class="hangchon">
     <button type="button" id="batDau">▶ Ván mới</button><button type="button" id="tiepTuc" hidden>Tiếp tục ván đang dở</button>

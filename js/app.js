@@ -371,7 +371,7 @@ async function veCanhLR(box, ky, best) {
   if (!card?.isConnected) return;
   const tienDo = Array.from({ length: lr.DOT }, (_, i) => {
     const dau = `${lr.KY[ky].chu}${String(i + 1).padStart(2, '0')}-`;
-    return Math.min(1, [...best.keys()].filter((k) => k.startsWith(dau)).length / lr.soBai(i + 1));
+    return Math.min(1, [...best.keys()].filter((k) => k.startsWith(dau)).length / lr.soBai(i + 1, ky));
   });
   card.querySelector('.stage').textContent = `${Math.round((tienDo.reduce((a, b) => a + b, 0) / tienDo.length) * 100)}%`;
   live(card.querySelector('canvas'), scene(kieuTheoGio(scene), tienDo, tienDo.map((t) => t === 1), tienDo.map((_, i) => `Đợt ${i + 1}`)), () => {});
@@ -915,7 +915,7 @@ async function dotDangHoc() {
   const best = await lr.scores();
   return Object.fromEntries(Object.entries(lr.KY).map(([ky, { chu }]) => {
     let dot = 1;
-    while (dot < lr.DOT && [...best.keys()].filter((k) => k.startsWith(`${chu}${String(dot).padStart(2, '0')}-`)).length >= lr.soBai(dot)) dot += 1;
+    while (dot < lr.DOT && [...best.keys()].filter((k) => k.startsWith(`${chu}${String(dot).padStart(2, '0')}-`)).length >= lr.soBai(dot, ky)) dot += 1;
     return [ky, dot];
   }));
 }

@@ -149,7 +149,7 @@ export async function loungeScreen(ctx) {
         }
         if (!list.length) { box.querySelector('.need').textContent = 'Không tìm lại được câu để ôn (nội dung đã đổi).'; return; }
         // làm lại bài đã xong thì không nhân coin nữa
-        ctx.quiz(list, '#/', { he: on.ds && !conOn.length && daLam ? 1 : ON.xu, full: true });
+        ctx.quiz(list, '#/', { he: on.ds && !conOn.length && daLam ? 1 : ON.xu, full: true, on: true });
       });
     },
   };

@@ -1186,6 +1186,7 @@ html[data-motion="tat"] .kyquan,html[data-motion="tat"] .kyquan-xem .the-to,html
 .arcana-canh{border:3px solid #b8902c;border-radius:16px;overflow:hidden;box-shadow:0 0 0 3px #2a1c3e,0 0 28px #7a4ad088;max-width:440px;margin:0 auto}
 .arcana-canh canvas{display:block;width:100%;height:auto;image-rendering:pixelated}
 .arcana-luoi{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:440px;margin:0 auto}
+.arcana-o:last-child:nth-child(odd){grid-column:1/-1}
 .arcana-o{font:inherit;text-align:left;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:76px;padding:8px 10px;border:2px solid var(--c);border-radius:12px;background:linear-gradient(135deg,var(--n),#0a0618);color:#fff;text-decoration:none}
 .arcana-o canvas{width:34px;height:51px;flex:none;border-radius:4px;image-rendering:pixelated}
 .arcana-o span{display:block;min-width:0;line-height:1.3}

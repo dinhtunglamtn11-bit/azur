@@ -2,6 +2,7 @@
 // đồng bộ chỉ là gộp hai tập mã: không máy nào ghi đè máy nào.
 import { day } from './xu.js';
 import { QUA_MOI, HAN_TANG_BU, XU } from './cauhinh.js';
+import { totHon } from './santien.js';
 
 export function keyOf(type, row) {
   if (type === 'luot') return `l:${row.at}:${row.qid}:${row.kind}`;
@@ -10,6 +11,7 @@ export function keyOf(type, row) {
   if (type === 'xem') return `v:${row}`;
   if (type === 'sao') return `st:${row.k}:${row.m}`; // sao chiến dịch: gộp bằng cách cộng các sao
   if (type === 'bodau') return `bd:${row.i}:${row.at}:${JSON.stringify(row.d)}`; // bộ tự xây: bản sửa sau cùng thắng
+  if (type === 'tt') return `tt:${row.k}:${row.v}`; // thành tích Thử thách: giữ số tốt hơn
   if (row.type === 'thuong') return `t:${lanThuong(row)}:${row.qid}:${row.xu}`;
   if (row.type === 'chuyen') return `c:${row.code}:${row.refunded ? 1 : 0}`;
   if (row.type === 'thuongbo') return `b:${row.chau}:${row.lan}`; // mỗi mốc chỉ thưởng một lần dù nhận trên hai máy
@@ -22,7 +24,7 @@ export function keyOf(type, row) {
 const lanThuong = (r) => (r.at >= XU.moc ? r.at : day(r.at));
 
 // local: { luot, xu, so, xoa: { mã: lúc bỏ lưu }, xem: [ô đã mở], sao: {màn: bit}, bodau: [{ i, d, at }] } -> Map mã -> [loại, dòng]
-export function facts({ luot, xu, so, xoa, xem, sao = {}, bodau = [] }) {
+export function facts({ luot, xu, so, xoa, xem, sao = {}, bodau = [], tt = {} }) {
   const out = new Map();
   const add = (type, row) => out.set(keyOf(type, row), [type, row]);
   for (const r of luot) add('luot', r);
@@ -32,6 +34,7 @@ export function facts({ luot, xu, so, xoa, xem, sao = {}, bodau = [] }) {
   for (const id of xem) add('xem', id);
   for (const [k, m] of Object.entries(sao)) add('sao', { k, m });
   for (const r of bodau) add('bodau', r);
+  for (const [k, v] of Object.entries(tt)) add('tt', { k, v });
   return out;
 }
 
@@ -40,7 +43,8 @@ const coinKey = (r) => (r.type === 'thuong' ? `t:${lanThuong(r)}:${r.qid}` : r.t
 
 // Máy này phải ghi thêm gì khi nhận các dòng từ máy khác.
 export function plan(local, incoming) {
-  const out = { luot: [], xuThem: [], xuSua: [], so: new Map(), soBo: new Set(), xoa: { ...local.xoa }, xem: [], sao: {}, bodau: new Map() };
+  const out = { luot: [], xuThem: [], xuSua: [], so: new Map(), soBo: new Set(), xoa: { ...local.xoa }, xem: [], sao: {}, bodau: new Map(), tt: {} };
+  const tt = { ...local.tt };
   const sao = { ...local.sao };
   const bodau = new Map((local.bodau ?? []).map((r) => [r.i, r]));
   const moiHon = (a, b) => !b || a.at > b.at || (a.at === b.at && JSON.stringify(a.d) > JSON.stringify(b.d));
@@ -71,6 +75,7 @@ export function plan(local, incoming) {
       const m = (sao[row.k] || 0) | row.m;
       if (m !== (sao[row.k] || 0)) { sao[row.k] = m; out.sao[row.k] = m; }
     } else if (type === 'bodau' && moiHon(row, bodau.get(row.i))) { bodau.set(row.i, row); out.bodau.set(row.i, row); }
+    else if (type === 'tt' && totHon(row.k, row.v, tt[row.k])) { tt[row.k] = row.v; out.tt[row.k] = row.v; }
   }
   return out;
 }

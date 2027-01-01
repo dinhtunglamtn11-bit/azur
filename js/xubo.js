@@ -1,7 +1,7 @@
-// Xu và ngọc của 6 bộ bài (game đấu thẻ). Cả hai đều tính lại từ sổ, không ghi thêm dòng nào.
+// Xu và ngọc của 7 bộ bài (game đấu thẻ). Bộ Lạc Hồng không gắn tiếng nào: xu, ngọc chỉ có từ câu ôn trả lời đúng. Cả hai đều tính lại từ sổ, không ghi thêm dòng nào.
 // Xu bộ: mỗi dòng Coin được thưởng có ghi bộ ('bo'), xu bộ bằng đúng số Coin đó.
 // Ngọc bộ: tính từ các lượt trả lời, như Gem.
-import { NGOC, NGAY_BO, DE_KHOA, laDeKhoa, heSoDe } from './cauhinh.js';
+import { NGOC, LAC_HONG, NGAY_BO, DE_KHOA, laDeKhoa, heSoDe } from './cauhinh.js';
 import { day } from './xu.js';
 import { ngaySale, heSale, ngayX2 } from './sale.js';
 
@@ -12,6 +12,7 @@ export const BO = [
   { id: 'han', ten: 'Hàn', mau: '#2aa884' },
   { id: 'phap', ten: 'Pháp', mau: '#8a5cd0' },
   { id: 'nghe', ten: 'BC · HSKK · TOEIC', mau: '#b8902c' },
+  { id: 'viet', ten: 'Lạc Hồng', mau: '#c8502c' },
 ];
 // phần đầu của tên bộ bài ('hsk-…', 'muc/nhóm') -> bộ
 const THEO_MUC = { hsk: 'trung', thuongmai: 'nghe', hskk: 'nghe', toeic: 'nghe', tienganh: 'anh', ielts: 'anh', jlpt: 'nhat', topik: 'han', delf: 'phap' };
@@ -24,7 +25,7 @@ const rong = () => Object.fromEntries(BO.map((b) => [b.id, 0]));
 export function xuBo(so) {
   const out = rong();
   for (const r of so) {
-    if (r.type === 'thuong' && r.bo in out) out[r.bo] += r.xu;
+    if (r.type === 'thuong') { if (r.bo in out) out[r.bo] += r.xu; out.viet += r.lh || 0; }
     else if (r.type === 'qua') for (const b of BO) out[b.id] += r.boXu || 0;
     else if ((r.type === 'quaybo' || r.type === 'thuebo') && r.bo in out) out[r.bo] -= r.tienXu || 0;
   }
@@ -101,6 +102,19 @@ export function ngocBo(rows, tu = NGAY_BO) {
     for (let i = NGOC.soNgay - 1; i < ngayHoc.length; i += NGOC.soNgay) n += NGOC.ngayThuong * he(ngayHoc[i]);
     if (ngayHoc.length) n += NGOC.dau * he(ngayHoc[0]);
     out[id] = n;
+  }
+  // Lạc Hồng: theo số câu ôn đúng khác nhau trong ngày, môn nào cũng tính
+  const on = new Map();
+  for (const r of rows) {
+    if (!r.on || !r.ok || r.self || r.kind === 'viet') continue;
+    const d = day(r.at);
+    if (d < tu) continue;
+    if (!on.has(d)) on.set(d, new Set());
+    on.get(d).add(r.qid);
+  }
+  for (const [d, cau] of on) {
+    const so = cau.size * (ngayX2(d) ? 2 : 1);
+    out.viet += (Math.floor(so / LAC_HONG.cau) + (so >= LAC_HONG.du ? LAC_HONG.thuong : 0)) * (ngaySale(d) ? 2 : 1);
   }
   return out;
 }

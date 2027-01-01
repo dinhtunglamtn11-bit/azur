@@ -3,7 +3,8 @@ import { glyph } from './icons.js';
 import { get } from './caidat.js';
 import { grade, rightAnswer, toneMarks, norm } from './cham.js';
 import { markdown, esc, inline } from './md.js';
-import { record } from './kho.js';
+import { record, all } from './kho.js';
+import { inTurn } from './xu.js';
 import { beep } from './am.js';
 import { speak, hush, noVoice, chiChu } from './doc.js';
 import { play as docThoai, stopLR } from './lr.js';
@@ -23,14 +24,14 @@ const shuffle = (a) => {
   return r;
 };
 
-export function startQuiz(box, { deck, list, back, mix, exam, he, full, retry, onDone }) {
+export function startQuiz(box, { deck, list, back, mix, exam, he, full, retry, onDone, on }) {
   // câu cùng một đoạn nghe phải đi liền nhau nên không trộn
   let qs = (mix || get('tron') === 'bat') && !list.some((e) => e.item.doan) ? shuffle(list) : list;
   const max = exam || full ? 0 : Number(get('socau'));
   if (max) qs = qs.slice(0, max);
   const minutes = exam || full ? 0 : Number(get('dongho'));
   clearInterval(state?.timer);
-  state = { heard: new Set(), box, deck, back, exam, he, qs, at: 0, done: [], combo: 0, retry, onDone, instant: retry || get('cham') === 'ngay', end: minutes ? Date.now() + minutes * 60000 : 0 };
+  state = { heard: new Set(), box, deck, back, exam, he, on: on ? 1 : undefined, batDau: Date.now(), qs, at: 0, done: [], combo: 0, retry, onDone, instant: retry || get('cham') === 'ngay', end: minutes ? Date.now() + minutes * 60000 : 0 };
   if (state.end) state.timer = setInterval(tick, 500);
   question();
 }
@@ -235,7 +236,7 @@ function playBoard(q) {
       const ok = !missed.has(l.id);
       const one = { kind: 'match', text: l.text, sample: q.right.find((r) => r.key === l.key).text, explain: l.explain, note: '' };
       state.done.push({ ...entry, q: one, given: missed.get(l.id) || '', ok });
-      record({ qid: l.id, deck: entry.deck || state.deck, sec: entry.section.key, kind: 'match', given: missed.get(l.id) || '', ok, he: state.he });
+      record({ qid: l.id, deck: entry.deck || state.deck, sec: entry.section.key, kind: 'match', given: missed.get(l.id) || '', ok, he: state.he, on: state.on });
       state.combo = ok ? state.combo + 1 : 0;
     }
     state.answered = true;
@@ -273,7 +274,7 @@ function xongViet(muc) {
   const ok = muc === 'dung';
   if (!lai) {
     state.done.push({ ...entry, given: [], ok });
-    record({ qid: item.id, deck: entry.deck || state.deck, sec: section.key, kind: 'viet', given: '', ok, he: state.he });
+    record({ qid: item.id, deck: entry.deck || state.deck, sec: section.key, kind: 'viet', given: '', ok, he: state.he, on: state.on });
     state.combo = ok ? state.combo + 1 : 0;
     // viết lại ngay trong đợt này; lượt viết lại không ghi điểm, không coin
     if (!ok) state.qs = [...state.qs.slice(0, state.at + 1), ...chenLai(state.qs.slice(state.at + 1), (lan, tong, mau) => ({ ...entry, lai: { lan, tong, mau } }), muc)];
@@ -303,7 +304,7 @@ function submit() {
   const ok = scored && grade(q, given);
   state.done.push({ ...entry, given, ok });
   if (scored) {
-    record({ qid: item.id, deck: entry.deck || state.deck, sec: section.key, kind: q.listen ? 'nghe' : q.kind, given, ok, he: state.he, self: Boolean(state.box.querySelector('.blank[data-tay]')) });
+    record({ qid: item.id, deck: entry.deck || state.deck, sec: section.key, kind: q.listen ? 'nghe' : q.kind, given, ok, he: state.he, on: state.on, self: Boolean(state.box.querySelector('.blank[data-tay]')) });
     state.combo = ok ? state.combo + 1 : 0;
   }
   // luyện từ: trả lời sai thì câu đó quay lại cuối lượt
@@ -349,6 +350,13 @@ function next() {
   else result();
 }
 
+// bài ôn: cho biết đã được bao nhiêu xu Lạc Hồng từ lúc vào bài. inTurn: đợi ghi xong xu của câu cuối rồi mới cộng
+async function baoLacHong(bai) {
+  const so = await inTurn(() => all('xu'));
+  const n = so.reduce((a, r) => a + ((r.at >= bai.batDau && r.lh) || 0), 0);
+  if (n && state === bai) bai.box.querySelector('.score')?.insertAdjacentHTML('beforeend', `<p class="good">+${n} xu Lạc Hồng</p>`);
+}
+
 function result() {
   clearInterval(state.timer);
   state.end = 0;
@@ -374,6 +382,7 @@ function result() {
     if (passed) record({ qid: `kt:${state.deck}`, deck: state.deck, sec: 'kt', kind: 'kiemtra', given: '', ok: true });
     state.box.querySelector('.score').insertAdjacentHTML('beforeend', `<p class="${passed ? 'good' : 'bad'}">${passed ? '✿ Qua bài kiểm tra! Cành cây đã nở hoa.' : `Cần đúng ${state.exam * 100}% để qua. Ôn thêm rồi thử lại nhé.`}</p>`);
   }
+  if (state.on) baoLacHong(state);
   state.box.querySelector('#again')?.addEventListener('click', () => {
     const again = [...new Set(wrong.map((d) => state.qs.find((e) => e.item === d.item)))];
     state.heard.clear();

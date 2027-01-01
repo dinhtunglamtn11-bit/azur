@@ -8,6 +8,7 @@ import './dau/the-ve-nhat.js';
 import './dau/the-ve-han.js';
 import './dau/the-ve-phap.js';
 import './dau/the-ve-nghe.js';
+import './dau/the-ve-viet.js';
 import { veBanner } from './dau/the-ve-banner.js';
 import { TRUNG_BAY } from './dau/quay-thongtin.js';
 import { vePhuKien } from './dau/the-ve-phukien.js';

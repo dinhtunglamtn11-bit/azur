@@ -15,6 +15,11 @@ export const NGHIA = {
   'focus': 'Có thêm bản cùng tên trên bàn phép thì phép mạnh hơn.', 'fleeting': 'Bỏ lá này vào cuối vòng.', 'overtime': 'Bước rút bài được rút thêm tối đa 2 lá, kể cả khi kiệt sức.',
   'consume': 'Mỗi khi quân địch bị hạ, nó nhận 1 dấu và mạnh lên.', 'pain-link': 'Hành động phụ: chuyển 1 dấu bị thương từ nó sang một Tướng.',
   'cursed': 'Cuối mỗi vòng, Tướng của người đang giữ nó nhận 1 dấu bị thương.', 'self-inflict': 'Hành động phụ và 1 xúc xắc cơ bản: gây 1 sát thương lên chính nó.',
+  // bản mở rộng
+  'lon-dan': 'Cuối mỗi vòng nhận 1 dấu trạng thái (tối đa 3). Mỗi dấu cho +1 công và +1 máu.', 'khi-the': 'Có dấu trạng thái thì được +1 công.', 'no': 'Cuối vòng biến thành quân khác ngay trên sân.',
+  'bat-dong': 'Không tấn công, chặn, đỡ hay phản đòn.', 'theo-dan': '+1 công khi bạn có quân cùng tên khác trên sân.', 'dong-long': '+1 công khi bạn có từ 2 đơn vị khác trên sân.',
+  'can-dau-van': 'Tấn công và hạ được quân địch thì không bị kiệt sức.', 'lay-cua': 'Khi vào sân, nếu đối thủ có nhiều lá trên tay hơn bạn thì rút 2 lá.', 'gay-sang': 'Khi vào sân, gỡ 1 kiệt sức khỏi một đơn vị khác của bạn.',
+  'la-da': 'Hành động phụ, xoay lá: gỡ 2 dấu bị thương khỏi đơn vị khác, hoặc 1 khỏi Tướng của bạn.',
 };
 export const KHOA_LA = {
   'Anchornaut': ['throw'], 'Iron Worker': ['overtime'], 'Hammer Knight': ['aftershock', 'alert'], 'Iron Rhino': ['gigantic', 'overkill'],
@@ -24,4 +29,7 @@ export const KHOA_LA = {
   'Blood Shaman': ['blood-ritual'], 'Blood Puppet': ['cursed', 'self-inflict'], 'Purge': ['focus'], 'Abundance': ['focus'], 'Three-Eyed Owl': ['peer', 'memory-drain'],
   'Seaside Raven': ['prey', 'quick-strike'], 'Rose Fire Dancer': ['distract'], 'Enchanted Violinist': ['song-of-sorrow'], 'Small Sacrifice': ['focus'],
   'Summon Masked Wolf': ['focus'], 'False Demon': ['nightmare'], 'Stormwind Sniper': ['ambush', 'concealed'],
+  'Trong Dong': ['focus'], 'Boc Trung': ['focus'], 'Khanh Da': ['focus'], 'Thanh Giong': ['lon-dan'], 'Son Tinh': ['unit-guard', 'alert'], 'Chu Cuoi': ['la-da'], 'Rong Con': ['khi-the'], 'Trung Rong': ['bat-dong', 'no'], 'Chim Lac': ['theo-dan'],
+  'Dai Thanh': ['can-dau-van'], 'Robin Hood': ['lay-cua'], 'Momotaro': ['dong-long'], 'Ho Gia': ['unit-guard', 'mend'], 'Ga Trong': ['gay-sang'],
+  'Nguoi Cam Den': ['bat-dong'], 'An Do': ['bat-dong'], 'An Xanh': ['bat-dong'], 'An Vang': ['bat-dong'], 'Manh Gio': ['unit-guard'], 'Re Quai': ['unit-guard'],
 };

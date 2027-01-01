@@ -1,5 +1,6 @@
 // IELTS Listening và Reading, mỗi bài ngắn, vừa hoặc dài. Đợt 1-10 mỗi kỹ năng 10 bài;
-// đợt 11-30 là chủ đề 21-40 (mỗi đợt một chủ đề), mỗi kỹ năng 3 bài.
+// đợt 11-30 là chủ đề 21-40 (mỗi đợt một chủ đề), mỗi kỹ năng 3 bài;
+// đợt 31-40 là chủ đề 61-70, bài nghe 16 bài, bài đọc 13 bài.
 // Làm xong mới hiện đáp án. Bài nghe do giọng máy đọc, mỗi lượt làm chỉ nghe một lần.
 import { road } from './duong.js';
 import { esc, inline, markdown } from './md.js';
@@ -12,15 +13,15 @@ import { beep } from './am.js';
 import { noVoice } from './doc.js';
 import { get } from './caidat.js';
 
-export const DOT = 30;
-export const soBai = (dot) => (dot <= 10 ? 10 : 3);
-export const KY = { Listening: { chu: 'L', nguon: 'Scripts' }, Reading: { chu: 'R', nguon: 'Passages' } };
+export const DOT = 40;
+export const soBai = (dot, ky) => (dot <= 10 ? 10 : dot <= 30 ? 3 : KY[ky].nhieu);
+export const KY = { Listening: { chu: 'L', nguon: 'Scripts', nhieu: 16 }, Reading: { chu: 'R', nguon: 'Passages', nhieu: 13 } };
 const CO = { S: 'Ngắn', M: 'Vừa', L: 'Dài' };
 const two = (n) => String(n).padStart(2, '0');
 
 export const fileOf = (ky, dot, loai) => `noidung/ielts/${ky}_B${two(dot)}_${loai}.md`;
 export const planFile = (dot) => `noidung/ielts/Plans${dot === 1 ? '' : `_B${two(dot)}`}.md`;
-export const CO_SO_DO = [1, 3, 4, 7, 9, 10, 23, 27];
+export const CO_SO_DO = [1, 3, 4, 7, 9, 10, 23, 27, 31, 32, 33];
 export const GHI_CHU = 'noidung/ielts/Techniques_Listening_Reading.md';
 
 export const lrDeck = (ky, dot) => `tienganh-${KY[ky].chu}${two(dot)}`;
@@ -183,7 +184,7 @@ export function dotHtml(ky, best, notes) {
   <section class="card tree" data-lr><div class="tree-khung"><canvas width="320" height="320" role="img" aria-label="Hình tiến độ"></canvas><p class="stage">…</p></div></section>
   ${road(Array.from({ length: DOT }, (_, i) => {
     const done = [...best.keys()].filter((k) => k.startsWith(`${c}${two(i + 1)}-`)).length;
-    const can = soBai(i + 1);
+    const can = soBai(i + 1, ky);
     return { href: `#/lr/${ky}/${i + 1}`, glyph: i + 1, name: `Đợt ${i + 1}`, note: `Đã làm ${done}/${can} bài`, cls: done >= can ? 'done' : '' };
   }))}`;
 }

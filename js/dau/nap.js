@@ -7,12 +7,18 @@ import './the-ve-nhat.js';
 import './the-ve-han.js';
 import './the-ve-phap.js';
 import './the-ve-nghe.js';
+import './the-ve-viet.js';
+import './the-ve-them.js';
 import * as TT_trung from './the-trung-thongtin.js';
 import * as TT_anh from './the-anh-thongtin.js';
 import * as TT_nhat from './the-nhat-thongtin.js';
 import * as TT_han from './the-han-thongtin.js';
 import * as TT_phap from './the-phap-thongtin.js';
 import * as TT_nghe from './the-nghe-thongtin.js';
+import * as TT_viet from './the-viet-thongtin.js';
+import * as TT_them from './the-them-thongtin.js';
+import * as THAP from './thap.js';
+import * as CO from './theco-thongtin.js';
 import * as PK from './the-ve-phukien.js';
 import * as TR from './the-ve-tran.js';
 import * as HU from './hieuung-thongtin.js';
@@ -32,12 +38,13 @@ import { BO, xuBo } from '../xubo.js';
 import { all } from '../kho.js';
 import { get, set } from '../caidat.js';
 
-// Trước mỗi trận: thiếu lá của tộc nào thì phải thuê tộc đó (một lần một ngày). Chương 1 của chiến dịch miễn phí.
+// Trước mỗi trận: thiếu lá của tộc nào thì phải thuê tộc đó (một lần một ngày). Chương 1 của chiến dịch miễn phí,
+// thế cờ cũng vậy vì bàn đã bày sẵn, không dùng bài của mình.
 // 2 người chung máy thì xét cả hai bộ.
 let dangHoi = false;
 async function cua(c, vao) {
   if (dangHoi) return;
-  if (c.man?.[0] === 0) { vao(); return; }
+  if (c.man?.[0] === 0 || c.co !== undefined || (c.man && MAN.CHUONG[c.man[0]].man[c.man[1]].theCo !== undefined)) { vao(); return; }
   dangHoi = true;
   try {
     const so = await all('xu');
@@ -93,8 +100,8 @@ window.THUONG = async ({ ta, ...tran }) => {
   return av ? `Thưởng +${av.toLocaleString('vi-VN')} Xu AVION` : '';
 };
 
-Object.assign(window, { BUT, VE, CH, TT_trung, TT_anh, TT_nhat, TT_han, TT_phap, TT_nghe, PK, TR, HU, SAN, NUT, HM, LU, MY, MAN, TK, NTT, NH, XU });
-// các bộ tự xây đã đủ 30 lá và 10 xúc xắc: sàn đấu cho chọn cạnh sáu bộ mẫu
+Object.assign(window, { BUT, VE, CH, TT_trung, TT_anh, TT_nhat, TT_han, TT_phap, TT_nghe, TT_viet, TT_them, THAP, CO, PK, TR, HU, SAN, NUT, HM, LU, MY, MAN, TK, NTT, NH, XU });
+// các bộ tự xây đã đủ 30 lá và 10 xúc xắc: sàn đấu cho chọn cạnh bảy bộ mẫu
 // Sàn đấu dùng chung phần âm thanh trong Cài đặt của app: một số 0–100 cho mỗi loại, 0 là tắt.
 // 'nhac' là Nhạc nền + Độ to của nhạc; 'tieng' là Tiếng hiệu ứng + Mở thẻ, quay thẻ.
 window.AMTHANH = {
@@ -109,7 +116,7 @@ window.AMTHANH = {
 document.documentElement.dataset.motion = get('motion');
 window.BODAU = () => docBo().map((d, i) => (hopLe(d) ? { ma: `rieng${i}`, ten: `Bộ tự xây ${i + 1}`, d } : null)).filter(Boolean);
 const bo = location.hash.slice(1);
-if (['trung', 'anh', 'nhat', 'han', 'phap', 'nghe', 'rieng0', 'rieng1', 'rieng2'].includes(bo)) {
+if (['trung', 'anh', 'nhat', 'han', 'phap', 'nghe', 'viet', 'rieng0', 'rieng1', 'rieng2'].includes(bo)) {
   try { localStorage.setItem('san.ta', bo); } catch { /* dùng bộ mặc định */ }
 }
 const s = document.createElement('script');

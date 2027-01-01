@@ -16,11 +16,13 @@ export const TONG = {
   han: { ten: 'Hàn', edge: '#2aa884', plate: '#0f3c34', dark: '#031a16', trim: '#d8fff0', text: '#f0fff8', xx: ['mehoac', 'lenghi'] },
   phap: { ten: 'Pháp', edge: '#8a5cd0', plate: '#2c1a52', dark: '#110828', trim: '#eee0ff', text: '#faf4ff', xx: ['mehoac', 'aoanh'] },
   nghe: { ten: 'Nghề', edge: '#b8902c', plate: '#1c1c22', dark: '#08080c', trim: '#ffe9a8', text: '#fff6d8', xx: ['lenghi', 'aoanh'] },
+  viet: { ten: 'Lạc Hồng', edge: '#c8502c', plate: '#5a2010', dark: '#200a04', trim: '#ffe0a0', text: '#fff4d8', xx: ['thoigian', 'dongcam'] },
 };
 // mục 4-5 sao: tông chính giữ nguyên, thêm các màu đứng cạnh nó trên vòng màu
 const PHU = {
   trung: ['#ff7a1a', '#ff2a7a', '#ffd23c'], anh: ['#20c8e8', '#7a50f0', '#40f0b0'], nhat: ['#c060f0', '#ff7a6a', '#ffc0f0'],
   han: ['#30d0e8', '#7ae040', '#e8ff70'], phap: ['#e850c8', '#5070ff', '#ff90e0'], nghe: ['#ff7a20', '#d8e040', '#ffd23c'],
+  viet: ['#ff8a20', '#2c9cc0', '#ffd23c'],
 };
 
 const CSS_QUAY = `
@@ -309,6 +311,7 @@ const DANG = {
   han: [[12, 0.5], [17, 6], [19, 12], [17, 18], [12, 23.5], [7, 18], [5, 12], [7, 6]], // hạt lá
   phap: [[12, 7], [15, 3], [19, 3], [22.5, 7], [22, 12], [12, 22.5], [2, 12], [1.5, 7], [5, 3], [9, 3]], // trái tim
   nghe: [[12, 1], [22, 7], [22, 17], [12, 23], [2, 17], [2, 7]], // lục giác
+  viet: [[12, 0.5], [15.5, 4], [20, 4], [20, 8.5], [23.5, 12], [20, 15.5], [20, 20], [15.5, 20], [12, 23.5], [8.5, 20], [4, 20], [4, 15.5], [0.5, 12], [4, 8.5], [4, 4], [8.5, 4]], // mặt trống tám tia
 };
 const trongHinh = (ds, x, y) => ds.reduce((vao, [ax, ay], i) => { const [bx, by] = ds[(i + 1) % ds.length]; return (ay > y) !== (by > y) && x < ax + (bx - ax) * (y - ay) / (by - ay) ? !vao : vao; }, false);
 // t < 0 pha màu tộc với đen (đậm), t > 0 pha với trắng (nhạt)
@@ -692,18 +695,18 @@ export function veCanh(cv) {
     // cột sáng từ giữa đài
     const cot = g.createLinearGradient(0, 122, 0, 10); cot.addColorStop(0, '#ffe9a870'); cot.addColorStop(1, '#ffe9a800');
     g.fillStyle = cot; g.beginPath(); g.moveTo(cx - 16, 122); g.lineTo(cx + 16, 122); g.lineTo(cx + 34, 8); g.lineTo(cx - 34, 8); g.fill();
-    const la = lung.map((anh, i) => ({ anh, i, a: t * 0.5 + i * Math.PI / 3 })).sort((p, q) => Math.sin(p.a) - Math.sin(q.a));
+    const la = lung.map((anh, i) => ({ anh, i, a: t * 0.5 + i * Math.PI * 2 / lung.length })).sort((p, q) => Math.sin(p.a) - Math.sin(q.a));
     const veLa = (truoc) => la.filter(({ a }) => (Math.sin(a) >= 0) === truoc).forEach(({ anh, i, a }) => {
       const s = Math.sin(a), k = 0.4 + s * 0.09, x = cx + Math.cos(a) * 84, y = cy + s * 26 + Math.sin(t * 2 + i) * 2;
       sang(x, y, 24, `${Object.values(TONG)[i].edge}88`);
       g.drawImage(anh, Math.round(x - 32 * k), Math.round(y - 48 * k), Math.round(64 * k), Math.round(96 * k));
     });
     veLa(false);
-    const y = cy - 2 + Math.sin(t * 1.5) * 3, so = Math.floor(t / 1.6) % 6;
+    const y = cy - 2 + Math.sin(t * 1.5) * 3, n = lung.length, so = Math.floor(t / 1.6) % n;
     sang(cx, y, 46, `${Object.values(TONG)[so].edge}cc`);
-    g.save(); g.translate(cx, y); for (const [q, j] of [[-0.14, (so + 4) % 6], [0.14, (so + 2) % 6], [0, so]]) { g.save(); g.rotate(q); g.drawImage(lung[j], -23, -35, 46, 70); g.restore(); } g.restore();
+    g.save(); g.translate(cx, y); for (const [q, j] of [[-0.14, (so + 4) % n], [0.14, (so + 2) % n], [0, so]]) { g.save(); g.rotate(q); g.drawImage(lung[j], -23, -35, 46, 70); g.restore(); } g.restore();
     veLa(true);
-    for (let i = 0; i < 26; i++) { const p = (t * (0.07 + (i % 4) * 0.02) + i * 0.137) % 1; g.globalAlpha = Math.sin(p * Math.PI); o(Object.values(TONG)[i % 6].trim, (i * 53) % W + Math.sin(t + i) * 4, 136 - p * 110, i % 5 ? 1 : 2, i % 5 ? 1 : 2); }
+    for (let i = 0; i < 26; i++) { const p = (t * (0.07 + (i % 4) * 0.02) + i * 0.137) % 1; g.globalAlpha = Math.sin(p * Math.PI); o(Object.values(TONG)[i % n].trim, (i * 53) % W + Math.sin(t + i) * 4, 136 - p * 110, i % 5 ? 1 : 2, i % 5 ? 1 : 2); }
     g.globalAlpha = 1;
   };
   ve(1);

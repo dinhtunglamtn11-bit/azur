@@ -18,4 +18,6 @@ export const TRUNG_BAY = {
     ngoc: ['Lông Quạ Gọi Bầy', 'Tiên Nữ Mélusine', 'Quạ Biển Hung Hãn'] },
   nghe: { xu: ['Bỏ Hàng Cứu Tàu', 'Xạ Thủ Cột Buồm', 'Sói Biển Che Mặt'],
     ngoc: ['Còi Sương Gọi Sói', 'Thuyền Chủ Trăng Đỏ', 'Thuyền Ma Sương Mù'] },
+  viet: { xu: ['Chú Cuội Cây Đa', 'Sơn Tinh', 'Thủy Tinh Dâng Nước'],
+    ngoc: ['Trống Đồng Gọi Chim', 'Lạc Long Quân', 'Gióng Phù Đổng'] },
 };

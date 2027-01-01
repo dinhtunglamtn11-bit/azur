@@ -3,11 +3,11 @@
 // gọi van.chay.next(đápÁn) để đi tiếp. Đáp án: chỉ số trong r.value.ds (hoặc mảng chỉ số nếu r.value.nhieu).
 // Công, máu, hồi phục, số ô đọc từ file dữ liệu the-<bộ>-thongtin.js. Giá xúc xắc nằm trong bảng LA bên dưới.
 
-export const TEN_XX = { N: 'Tự Nhiên', H: 'Mê Hoặc', E: 'Lễ Nghi', I: 'Ảo Ảnh' };
+export const TEN_XX = { N: 'Tự Nhiên', H: 'Mê Hoặc', E: 'Lễ Nghi', I: 'Ảo Ảnh', S: 'Đồng Cảm', T: 'Thời Gian', D: 'Thần Thánh' };
 export const TEN_MAT = { p: 'mặt mạnh', c: 'mặt lớp', b: 'cơ bản' };
-// Cộng trừ máu Tướng để 6 bộ ngang sức hơn (đo bằng can_bo.mjs). Bật "Luật gốc" thì không dùng. Số liệu lá vẫn giữ đúng Excel.
-export const MAU_CAN_BANG = { trung: -4, anh: 5, nhat: -2, han: 2, phap: 3, nghe: 0 };
-export const XX_BO = { trung: ['N', 'E'], anh: ['N', 'H'], nhat: ['N', 'I'], han: ['H', 'E'], phap: ['H', 'I'], nghe: ['E', 'I'] };
+// Cộng trừ máu Tướng để 7 bộ ngang sức hơn (đo bằng can_bo.mjs). Bật "Luật gốc" thì không dùng. Số liệu lá vẫn giữ đúng Excel.
+export const MAU_CAN_BANG = { trung: -4, anh: 5, nhat: -2, han: 2, phap: 3, nghe: 0, viet: -4 };
+export const XX_BO = { trung: ['N', 'E'], anh: ['N', 'H'], nhat: ['N', 'I'], han: ['H', 'E'], phap: ['H', 'I'], nghe: ['E', 'I'], viet: ['T', 'S'] };
 
 // ---------- bảng lá: loại, giá chơi (g), hành động chơi (hd: 'c' chính, 'p' phụ, 'r' phản ứng) ----------
 // ready: kh = hành động kích hoạt, kg = giá kích hoạt. Giá: 'Nc' lớp, 'Np' mạnh, '2b' cơ bản, 'Hc|Sc' một trong hai.
@@ -32,6 +32,11 @@ export const LA = {
   'Hidden Power': P('Ic'), 'Seal': P('Hc Ic'), 'Strange Copy': R('Ip|Sp'), 'Sympathy Pain': R('Hp|Sp'), 'Rose Fire Dancer': A('Ic 1b'), 'Enchanted Violinist': A('Hc'),
   'Small Sacrifice': S('', 'c', 'c', 'Ec'), 'Summon Masked Wolf': S('1b', 'p', 'p', 'Ic'), 'Summon False Demon': S('', 'c', 'c', 'Ic 1b'),
   'Sleight of Hand': P('Ip 1b'), 'Bound Soul': P('Ec'), 'Resummon': S('', 'c', 'c', 'Ec Ic'), 'Summon Sleeping Widows': R('Ec Ec'),
+  // ---- bản mở rộng: bộ 7 Lạc Hồng ----
+  'Trong Dong': S('1b', 'p', 'p', 'Sc'), 'Thanh Giong': A('Tp Sc'), 'Boc Trung': S('', 'c', 'c', 'Tc'), 'Son Tinh': A('Sc 1b'), 'Chu Cuoi': A('Sc'),
+  'No Than': R('Tc Sc'), 'Thuy Tinh': P('Tc 1b'), 'Tu Thuc': P('Tp 1b'), 'Khanh Da': S('', 'c', 'p', 'Tc'), 'Banh Chung': P('Sc'),
+  // ---- bản mở rộng: lá tiếp viện của 6 bộ cũ ----
+  'Dai Thanh': A('Np Ec 1b'), 'Robin Hood': A('Nc Hc'), 'Momotaro': A('Ic 1b'), 'Ho Gia': A('Ep Hc'), 'Ga Trong': A('Ic'), 'Hai Dang': S('Ic', 'p', 'p', ''),
   'Shadow Strike': R('Ip'), 'Fade Away': G('Ic', 'c'), 'Stormwind Sniper': A('Ec Ic'),
 };
 const PHU_GAN = { 'Root Armor': { mau: 1 }, 'Undying Heart': { mau: 1, hoi: 1 }, 'Massive Growth': { cong: 4, mau: 4 } };
@@ -47,17 +52,32 @@ const KN = {
   'Butterfly Monk': { unitguard: false, mend: true }, 'Blood Puppet': { cursed: false, selfinflict: false },
   'Three-Eyed Owl': { peer: false, memorydrain: false }, 'Seaside Raven': { prey: false, quickstrike: false },
   'Masked Wolf': {}, 'Sleeping Widow': {}, 'False Demon': { nightmare: false },
+  'Thanh Giong': { londan: true }, 'Son Tinh': { unitguard: false, alert: false }, 'Chu Cuoi': { ladathan: false }, 'Rong Con': { khithe: true }, 'Trung Rong': { batdong: true, no: true }, 'Chim Lac': { theodan: true },
+  'Dai Thanh': { candauvan: false }, 'Robin Hood': { cuop: false }, 'Momotaro': { donglong: true }, 'Ho Gia': { unitguard: false, mend: true }, 'Ga Trong': { gaysang: false },
+  'Nguoi Cam Den': { batdong: true }, 'An Do': { batdong: true, an: true, ando: true }, 'An Xanh': { batdong: true, an: true, anxanh: true }, 'An Vang': { batdong: true, an: true, anvang: true },
+  'Phan Than': {}, 'Manh Gio': { unitguard: false }, 'Ca Con': {}, 'Re Quai': { unitguard: false },
+};
+export const AN = ['An Do', 'An Xanh', 'An Vang'];
+// bảng chiêu của quái khổng lồ (tên, mô tả cho màn hình; phần chạy ở CHIEU bên dưới)
+export const CHIEU_QUAI = {
+  quay: ['Quẫy Đuôi', '2 sát thương lên đơn vị khỏe nhất của bạn (không có quân thì lên tướng)'], song: ['Sóng Thần', 'đặt 1 kiệt sức lên 2 đơn vị khỏe nhất, 1 sát thương lên tướng'],
+  nuot: ['Nuốt Chửng', 'hạ đơn vị yếu nhất của bạn và hồi 2 máu (không có quân thì 3 sát thương lên tướng)'], cacon: ['Gọi Bầy', 'gọi 2 Cá Con Răng Nhọn'],
+  bay: ['Cả Bầy Lao Vào', '1 sát thương lên tướng, thêm 1 cho mỗi quân của quái'], resiet: ['Rễ Siết', '1 sát thương và 1 kiệt sức lên đơn vị khỏe nhất (không có quân thì 2 sát thương lên tướng)'],
+  mocre: ['Mọc Rễ', 'gọi 2 Rễ Quái biết đỡ đòn'], hutnhua: ['Hút Nhựa', '2 sát thương lên tướng và hồi 2 máu'], baola: ['Bão Lá', '1 sát thương lên mỗi đơn vị của bạn'],
+  quatcanh: ['Quật Cành', '3 sát thương lên đơn vị khỏe nhất (không có quân thì lên tướng)'], phunlua: ['Phun Lửa', '1 sát thương lên mỗi đơn vị của bạn và lên tướng'],
+  quatduoi: ['Quật Đuôi', '3 sát thương lên đơn vị khỏe nhất (không có quân thì lên tướng)'], gam: ['Gầm Thét', 'chiêu gây sát thương kế tiếp mạnh thêm 2'], laodau: ['Lao Đầu', '3 sát thương lên tướng'],
 };
 export const GOI = {
   'Summon Iron Rhino': 'Iron Rhino', 'Summon Silver Snake': 'Silver Snake', 'Summon Gilder': 'Gilder', 'Summon Blue Jaguar': 'Blue Jaguar',
   'Summon Mist Spirit': 'Mist Spirit', 'Summon Butterfly Monk': 'Butterfly Monk', 'Summon Blood Puppet': 'Blood Puppet',
   'Summon Three-Eyed Owl': 'Three-Eyed Owl', 'Summon Seaside Raven': 'Seaside Raven', 'Summon Masked Wolf': 'Masked Wolf',
-  'Summon False Demon': 'False Demon', 'Summon Sleeping Widows': 'Sleeping Widow',
+  'Summon False Demon': 'False Demon', 'Summon Sleeping Widows': 'Sleeping Widow', 'Trong Dong': 'Chim Lac', 'Boc Trung': 'Trung Rong',
 };
 const SO_GOI = {
   'Iron Rhino': 1, 'Silver Snake': 1, 'Gilder': 2, 'Blue Jaguar': 2, 'Mist Spirit': 10, 'Butterfly Monk': 2, 'Blood Puppet': 5,
-  'Three-Eyed Owl': 2, 'Seaside Raven': 1, 'Masked Wolf': 5, 'False Demon': 2, 'Sleeping Widow': 6,
+  'Three-Eyed Owl': 2, 'Seaside Raven': 1, 'Masked Wolf': 5, 'False Demon': 2, 'Sleeping Widow': 6, 'Chim Lac': 6, 'Trung Rong': 3,
 };
+const GOI_KEM = { 'Trung Rong': { 'Rong Con': 3 } }; // quân đi kèm trong chồng gọi
 export const TU_CHIEN = 10; // vòng bắt đầu Tử chiến
 export const GOI_Y_TAY = {
   trung: ['Chant of Revenge', 'Hammer Knight', 'Iron Worker', 'Anchornaut', 'Strengthen'],
@@ -66,6 +86,7 @@ export const GOI_Y_TAY = {
   han: ['Summon Blood Puppet', 'Blood Transfer', 'Blood Archer', 'Living Doll', 'Undying Heart'],
   phap: ['Summon Seaside Raven', 'Summon Three-Eyed Owl', 'Abundance', 'Rose Fire Dancer', 'Purge'],
   nghe: ['Summon Masked Wolf', 'Summon False Demon', 'Small Sacrifice', 'Resummon', 'Summon Sleeping Widows'],
+  viet: ['Trong Dong', 'Boc Trung', 'Thanh Giong', 'Khanh Da', 'Son Tinh'],
 };
 
 export const tenGoc = (t) => t.goc.split(' (')[0];
@@ -90,11 +111,15 @@ class BiHuy { }
 //   tayDau: [null | [5 tên gốc]]      5 lá đầu gợi ý riêng
 //   xxRieng: [null | 'NNNNNEEEEE']    10 xúc xắc riêng
 //   phe: [{ mau, san, phep, rut, xxManh, hoiTuong }]  ưu thế riêng của từng bên (dùng cho màn chơi)
-//   chung: { nuiLua, suongMu, thieng }  luật chung của sàn đấu
+//   chung: { nuiLua, suongMu, thieng, thuyTrieu, trangTron, sanHep }  luật chung của sàn đấu
+//   phe[i].pha: [{ duoi, ten, kn, san, phep, chung, tuong, ... }]  trùm nhiều pha: máu còn từ `duoi` (tỉ lệ) thì sang pha; mỗi lần không mất máu quá ngưỡng
+//   phe[i].kn: ['lua', 'me', 'ngung', 'goiphanthan', 'goimanh', 'lui']  chiêu tự ra của trùm; phe[i].vetThuong, giap: cho Leo tháp
+//   mucTieu: { loai: 'tru' | 'baove' | 'phaan' | 'theco', vong }  cách thắng riêng của người chơi 0
+//   theCo: thế cờ bày sẵn (xem baySan), theCo.hd: số hành động { c, p } của lượt đó;  quai: true nếu bên 1 là quái khổng lồ (không bài, không xúc xắc)
 //   tu: thế cờ đã chụp, ván sẽ đi tiếp từ đó; im: true = không ghi nhật ký, sự kiện (cho máy tính thử)
 export function taoVan(cauHinh) {
   const { bo, du, hat = Date.now() % 2147483646 + 1, chonTay = [true, true], tenNguoi = ['Người 1', 'Người 2'],
-    bai = [null, null], tayDau = [null, null], xxRieng = [null, null], phe = [{}, {}], chung = {}, tu = null, im = false } = cauHinh;
+    bai = [null, null], tayDau = [null, null], xxRieng = [null, null], phe = [{}, {}], chung = {}, mucTieu = null, theCo = null, quai = false, tu = null, im = false } = cauHinh;
   let seed = tu ? tu.seed : (hat % 2147483646) || 1;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const xao = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -102,25 +127,25 @@ export function taoVan(cauHinh) {
   const DL = docDL(du); // tên gốc -> dữ liệu lá (tên Việt, công, máu...)
   const ten = (k) => DL[k]?.ten ?? k;
 
-  const st = { vong: 0, dau: 0, luot: 0, xong: false, thang: null, nguoi: [], nhatKy: [], suKien: [], pha: 'chuanbi', hd: null, soLuot: 0, ha: [0, 0] }; // ha: số đơn vị địch mỗi bên đã làm rơi
+  const st = { vong: 0, dau: 0, luot: 0, xong: false, thang: null, nguoi: [], nhatKy: [], suKien: [], pha: 'chuanbi', hd: null, soLuot: 0, ha: [0, 0], chung: { ...(tu ? tu.chung : chung) }, mucTieu }; // ha: số đơn vị địch mỗi bên đã làm rơi
   const ghi = (s) => { if (im) return; st.nhatKy.push(s); if (st.nhatKy.length > 300) st.nhatKy.shift(); };
   const bao = (e) => { if (im) return; st.suKien.push(e); if (st.suKien.length > 400) st.suKien.shift(); };
   const doi = (i) => 1 - i;
 
-  if (tu) Object.assign(st, { vong: tu.vong, dau: tu.dau, soLuot: tu.soLuot, nguoi: chepNguoi(tu.nguoi) });
+  if (tu) Object.assign(st, { vong: tu.vong, dau: tu.dau, soLuot: tu.soLuot, dauVongTruoc: tu.dauVongTruoc, nguoi: chepNguoi(tu.nguoi) });
   else st.nguoi = bo.map((b, i) => {
     const ds = du[b], tuong = ds.find((t) => t.loai === 'Tướng');
     const la = [];
     const kieu = bai[i] ?? Object.fromEntries(ds.filter((t) => t !== tuong && LA[tenGoc(t)]).map((t) => [tenGoc(t), 3]));
     for (const [k, so] of Object.entries(kieu)) for (let n = 0; n < so; n++) la.push({ id: idSau++, k, chu: i });
     const conj = {};
-    for (const k of Object.keys(kieu)) if (GOI[k]) conj[GOI[k]] = SO_GOI[GOI[k]];
+    for (const k of Object.keys(kieu)) if (GOI[k]) { conj[GOI[k]] = SO_GOI[GOI[k]]; Object.assign(conj, GOI_KEM[GOI[k]]); }
     const xx = [];
-    for (let n = 0; n < 10; n++) xx.push({ id: idSau++, chu: i, loai: xxRieng[i]?.[n] ?? XX_BO[b][n < 5 ? 0 : 1], mat: 'b', kho: 'dung' });
+    if (XX_BO[b]) for (let n = 0; n < 10; n++) xx.push({ id: idSau++, chu: i, loai: xxRieng[i]?.[n] ?? XX_BO[b][n < 5 ? 0 : 1], mat: 'b', kho: 'dung' });
     return {
-      i, bo: b, pb: { id: 'pb' + i, k: tenGoc(tuong), wound: 0, exh: 0, guard: false, mau: tuong.mau + (phe[i]?.mau ?? 0) },
-      oSan: tuong.oSanDau, oPhep: tuong.oPhep, rut: xao(la), tay: [], boBai: [], loai: [], san: [], phep: [], conj, xx,
-      daPhanUng: false, daJessa: false,
+      i, bo: b, pb: { id: 'pb' + i, k: tenGoc(tuong), wound: phe[i]?.vetThuong ?? 0, exh: 0, guard: false, mau: tuong.mau + (phe[i]?.mau ?? 0) },
+      oSan: chung.sanHep ? Math.min(chung.sanHep, tuong.oSanDau) : tuong.oSanDau, oPhep: tuong.oPhep, rut: xao(la), tay: [], boBai: [], loai: [], san: [], phep: [], conj, xx,
+      daPhanUng: false, daJessa: false, ...(phe[i]?.pha ? { pha: 0 } : {}), ...(phe[i]?.giap ? { giap: phe[i].giap } : {}), ...(quai && i === 1 ? { chieu: null, daDi: 0, gam: 0 } : {}),
     };
   });
 
@@ -141,8 +166,27 @@ export function taoVan(cauHinh) {
   };
   const phu = (u, f) => u.gan.reduce((s, g) => s + (PHU_GAN[g.k]?.[f] ?? 0), 0);
   const goc = (u, f) => { if (u.banSao) return u.banSao[f]; const d = DL[u.k]; const v = f === 'hoi' ? d.hoiPhuc : d[f]; return v === 'X' ? (co(u, 'congX') ? u.status : 0) : (v ?? 0); };
-  const cong = (u) => Math.max(0, goc(u, 'cong') + phu(u, 'cong') + u.them - u.charm.length);
-  const mau = (u) => goc(u, 'mau') + phu(u, 'mau');
+  // ---- bản mở rộng: chỉ số thay đổi theo từ khóa, theo sàn đấu ----
+  const batDong = (u) => !!KN[khoaDV(u)]?.batdong; // ấn, trứng, người cầm đèn: không đánh, chặn, đỡ, phản đòn
+  const conAn = (i) => st.nguoi[i].san.some((u) => AN.includes(u.k));
+  function congSan() { // luật sàn cộng trừ công của mọi quân
+    let n = 0; const c = st.chung;
+    if (c.thuyTrieu) n += st.vong % 2 ? -1 : 1;
+    if (c.trangTron && st.vong % 3 === 0) n += c.trangTron;
+    return n;
+  }
+  function congThem(u) {
+    if (batDong(u)) return 0;
+    let n = congSan(); const d = KN[khoaDV(u)];
+    if (d?.londan && co(u, 'londan')) n += Math.min(3, u.status);
+    if (d?.khithe && co(u, 'khithe') && u.status) n += 1;
+    if (d?.theodan && co(u, 'theodan') && st.nguoi[u.dk].san.some((x) => x !== u && khoaDV(x) === 'Chim Lac')) n += 1;
+    if (d?.donglong && co(u, 'donglong') && st.nguoi[u.dk].san.length > 2) n += 1;
+    if (st.nguoi[u.dk].san.some((x) => x.k === 'An Do')) n += 1;
+    return n;
+  }
+  const cong = (u) => Math.max(0, goc(u, 'cong') + phu(u, 'cong') + u.them - u.charm.length + congThem(u));
+  const mau = (u) => goc(u, 'mau') + phu(u, 'mau') + (khoaDV(u) === 'Thanh Giong' && co(u, 'londan') ? Math.min(3, u.status) : 0);
   const hoi = (u) => goc(u, 'hoi') + phu(u, 'hoi');
   const moTaDV = (u) => `${tenDV(u)} (${cong(u)}/${mau(u) - u.wound})`;
 
@@ -162,8 +206,57 @@ export function taoVan(cauHinh) {
 
   // ---------- thắng thua ----------
   function kiemThang() {
-    const chet = st.nguoi.map((p) => p.pb.wound >= p.pb.mau);
+    if (st.xong) return;
+    const chet = st.nguoi.map((p) => p.pb.wound >= p.pb.mau && !conPha(p));
+    if (mucTieu && !(chet[0] || chet[1])) {
+      if (mucTieu.loai === 'baove' && !st.nguoi[0].san.some((u) => u.k === 'Nguoi Cam Den')) chet[0] = true;
+      if (mucTieu.loai === 'phaan' && !conAn(1)) chet[1] = true;
+    }
     if (chet[0] || chet[1]) { st.xong = true; st.thang = chet[0] && chet[1] ? 'hoa' : (chet[0] ? 1 : 0); bao({ t: 'het', thang: st.thang }); throw new HetVan(); }
+  }
+
+  const ketThuc = (ai) => { st.xong = true; st.thang = ai; bao({ t: 'het', thang: ai }); throw new HetVan(); };
+
+  // ---------- trùm nhiều pha ----------
+  const conPha = (p) => p.pha !== undefined && p.pha < phe[p.i].pha.length;
+  const nguongPha = (p) => Math.ceil(p.pb.mau * (1 - phe[p.i].pha[p.pha].duoi)); // số dấu bị thương chạm ngưỡng
+  // thuộc tính của phe đang có hiệu lực: pha sau đè pha trước
+  const F = (i, k) => { const p = st.nguoi[i], f = phe[i] ?? {}; if (p.pha) for (let n = p.pha - 1; n >= 0; n--) if (k in f.pha[n]) return f.pha[n][k]; return f[k]; };
+  // đặt dấu bị thương lên Tướng: qua đây để tính Ấn bảo vệ, giáp của Leo tháp và ngưỡng đổi pha. Trả về số dấu thật sự đặt
+  function themThuong(p, n, { boGiap = false } = {}) {
+    if (mucTieu?.loai === 'phaan' && p.i === 1 && conAn(1)) { bao({ t: 'khien', pb: p.i }); return 0; }
+    if (p.giap && !boGiap && n > 0) { const x = Math.min(p.giap, n); p.giap -= x; n -= x; bao({ t: 'khien', pb: p.i }); }
+    if (conPha(p)) n = Math.min(n, Math.max(0, nguongPha(p) - p.pb.wound));
+    p.pb.wound += n;
+    return n;
+  }
+  const quanManh = (i, them = () => true) => st.nguoi[i].san.filter((u) => !batDong(u) && them(u)).sort((a, b) => cong(b) * 2 + mau(b) - b.wound - (cong(a) * 2 + mau(a) - a.wound) || a.id - b.id);
+  function* trieuDB(i, k, status = 0) { const p = st.nguoi[i]; p.conj[k] ??= 0; if (p.san.length >= p.oSan) return null; const u = yield* vaoSan(taoDV(k, i, i), i); if (u && status) u.status = status; return u; }
+  function* kiemPha() {
+    for (const p of st.nguoi) while (!st.xong && conPha(p) && p.pb.wound >= nguongPha(p)) {
+      const f = phe[p.i].pha[p.pha++];
+      if (f.tuong) { p.pb.k = f.tuong; p.pb.mau = DL[f.tuong].mau + (f.mau ?? 0); p.pb.wound = 0; }
+      p.pb.exh = 0; p.pb.guard = false; Object.assign(st.chung, f.chung);
+      bao({ t: 'pha', p: p.i, n: p.pha }); ghi(`${tenP(p)}: ${f.ten}!`);
+      for (const k of f.san ?? []) { if (LA[k]) { if (p.san.length < p.oSan) yield* vaoSan(taoDV(k, p.i, p.i, { id: idSau++, k, chu: p.i }), p.i); } else yield* trieuDB(p.i, k); }
+      for (const k of f.phep ?? []) { let x = p.phep.find((y) => y.k === k); if (!x) { if (p.phep.length >= p.oPhep) continue; x = { k, ban: [] }; p.phep.push(x); } x.ban.push({ card: { id: idSau++, k, chu: p.i }, exh: 0, status: 0, wound: 0 }); }
+      yield* kiemMau(); kiemThang();
+    }
+  }
+  // chiêu tự ra của trùm ở đầu mỗi vòng
+  const KN_TRUM = {
+    *lua(i, ng) { ghi('Lửa hồ ly: 1 sát thương lên mỗi đơn vị đối phương.'); bao({ t: 'trum', p: i, k: 'lua' }); yield* thuongCungLuc(st.nguoi[doi(i)].san.map((u) => ({ u, n: 1, ng }))); },
+    *me(i) { const u = quanManh(doi(i), (x) => !x.exh)[0]; if (u) { bao({ t: 'trum', p: i, k: 'me' }); ghi(`${tenDV(u)} bị mê hoặc.`); kiet(u); } },
+    *ngung(i) { for (const u of quanManh(doi(i), (x) => !x.exh).slice(0, 2)) { bao({ t: 'trum', p: i, k: 'ngung' }); ghi(`${tenDV(u)} bị đóng băng thời gian.`); kiet(u); } },
+    *goiphanthan(i) { bao({ t: 'trum', p: i, k: 'goi' }); yield* trieuDB(i, 'Phan Than'); },
+    *goimanh(i) { bao({ t: 'trum', p: i, k: 'goi' }); yield* trieuDB(i, 'Manh Gio'); },
+  };
+  function* dauVongTrum() {
+    for (const p of st.nguoi) {
+      for (const k of F(p.i, 'kn') ?? []) if (KN_TRUM[k]) { try { yield* KN_TRUM[k](p.i, { loai: 'kinang', ai: p.i }); } catch (e) { if (!(e instanceof BiHuy)) throw e; } }
+      if (p.san.some((u) => u.k === 'An Vang')) { const u = quanManh(doi(p.i))[0]; if (u) { bao({ t: 'trum', p: p.i, k: 'an' }); ghi('Ấn Vàng trừng phạt.'); yield* thuongDV(u, 1, { loai: 'kinang', ai: p.i }); } }
+    }
+    yield* kiemMau(); kiemThang(); yield* kiemPha();
   }
 
   // ---------- xúc xắc ----------
@@ -269,6 +362,8 @@ export function taoVan(cauHinh) {
     const toi = u.dk;
     try {
       if (co(u, 'throw')) { const m = yield* mucDV(toi, `${tenDV(u)}: gây 1 sát thương lên đơn vị khác?`, (x) => x !== u, { tuyChon: true }); if (m) yield* thuongDV(m, 1, { loai: 'kinang', ai: toi }); }
+      if (co(u, 'cuop') && st.nguoi[doi(toi)].tay.length > st.nguoi[toi].tay.length) { ghi(`${tenDV(u)} lấy của người giàu: rút 2 lá.`); rutBai(st.nguoi[toi], 2); }
+      if (co(u, 'gaysang')) { const m = yield* mucDV(toi, `${tenDV(u)}: gỡ 1 kiệt sức khỏi đơn vị của bạn?`, (x) => x !== u && x.dk === toi && x.exh > 0, { tuyChon: true, y: 'loi' }); if (m) { m.exh--; bao({ t: 'tinh', uid: m.id }); } }
       if (co(u, 'ambush')) { const v = yield* mucDVhoacPB(toi, `${tenDV(u)}: gây 1 sát thương lên một Tướng?`, () => false, [doi(toi), toi], 'hai', true); if (v) yield* thuongPB(+v.slice(2), 1, { loai: 'kinang', ai: toi }); }
       if (co(u, 'prey')) { const m = yield* mucDV(toi, `${tenDV(u)}: hạ một đơn vị có máu từ 2 trở xuống?`, (x) => mau(x) <= 2, { tuyChon: true }); if (m) yield* ha(m, { loai: 'kinang', ai: toi }); }
       if (co(u, 'nightmare')) { const m = yield* mucDV(toi, `${tenDV(u)}: gây 1 sát thương lên đơn vị đang kiệt sức?`, (x) => x.exh > 0, { tuyChon: true }); if (m) yield* thuongDV(m, 1, { loai: 'kinang', ai: toi }); }
@@ -391,7 +486,8 @@ export function taoVan(cauHinh) {
         if (u) { yield* thuongDV(u, n, ng, { boGiap: true }); return 0; }
       }
     }
-    p.pb.wound += n; bao({ t: 'thuong', pb: i, n }); ghi(`Tướng ${ten(p.pb.k)} chịu ${n} sát thương.`);
+    n = themThuong(p, n); if (!n) return 0;
+    bao({ t: 'thuong', pb: i, n }); ghi(`Tướng ${ten(p.pb.k)} chịu ${n} sát thương.`);
     kiemThang();
     yield* dongCam(i, ng.ai);
     return n;
@@ -429,6 +525,7 @@ export function taoVan(cauHinh) {
       'Bound Soul': () => p.boBai.some((x) => LA[x.k].t === 'dongminh'),
       'Transfer': () => cacToken(p.i).length > 0,
       'Call Upon the Realms': () => xxSan(p).length > 0,
+      'Thuy Tinh': () => q.san.some((u) => chonDuoc(u, p.i)), 'Tu Thuc': () => moiDV().some((u) => chonDuoc(u, p.i) && !batDong(u)), 'Banh Chung': () => p.rut.length > 0,
     }[c.k];
     if (can && !can()) return 'Chưa có mục tiêu hợp lệ.';
     return null;
@@ -528,6 +625,15 @@ export function taoVan(cauHinh) {
       if (s) { for (const b of s.ban) b.exh++; bao({ t: 'niem', k: s.k }); }
     },
     *'Sleight of Hand'(p) { rutBai(p, 3); },
+    *'Thuy Tinh'(p, ng, toi, dich) {
+      const a = yield* mucDV(toi, 'Thủy Tinh: đặt 1 kiệt sức lên đơn vị đối thủ (1/2)', (x) => x.dk === dich); if (!a) return; kiet(a);
+      const b = yield* mucDV(toi, 'Thủy Tinh: đơn vị thứ hai (2/2)?', (x) => x.dk === dich && x !== a, { tuyChon: true }); if (b) kiet(b);
+    },
+    *'Tu Thuc'(p, ng, toi) {
+      const u = yield* mucDV(toi, 'Từ Thức: đưa đơn vị nào rời sân?', (x) => !batDong(x));
+      if (u && conSan(u)) { bao({ t: 'ha', uid: u.id }); ghi(`${tenDV(u)} lạc vào cõi tiên.`); thaoRa(u); veChoCu(u, true); }
+    },
+    *'Banh Chung'(p) { rutBai(p, Math.min(3, 1 + Math.floor(p.san.length / 2))); },
     *'Bound Soul'(p) {
       const thay = new Set(), ds = p.boBai.filter((c) => LA[c.k].t === 'dongminh' && !thay.has(c.k) && thay.add(c.k));
       const c = yield* chonMot(p.i, 'Đưa đồng minh nào về tay?', ds.map((x) => ({ v: x, nhan: ten(x.k), k: x.k })), { y: 'timbai' });
@@ -550,6 +656,7 @@ export function taoVan(cauHinh) {
       'Strengthen': () => moiDV().some((u) => chonDuoc(u, p.i)), 'Empower': () => p.san.length, 'Hypnotize': () => p.san.length,
       'Blood Transfer': () => p.san.length, 'Cut the Strings': () => p.san.length, 'Small Sacrifice': () => p.san.length,
       'Resummon': () => p.san.some((u) => !u.card && u.chu === p.i), 'Shifting Mist': () => xxSan(p).length > timXX(p, giaKichHoat(p, s.k)).length,
+      'Khanh Da': () => p.san.some((u) => u.exh > 0), 'Hai Dang': () => p.tay.length <= 3 && p.rut.length > 0,
     }[s.k];
     if (can && !can()) return 'Chưa có mục tiêu hợp lệ.';
     return null;
@@ -572,6 +679,14 @@ export function taoVan(cauHinh) {
     else if (k === 'Summon Three-Eyed Owl') yield* goiRa(toi, 'Three-Eyed Owl');
     else if (k === 'Summon Seaside Raven') yield* goiRa(toi, 'Seaside Raven');
     else if (k === 'Summon False Demon') yield* goiRa(toi, 'False Demon');
+    else if (k === 'Trong Dong') {
+      yield* goiRa(toi, 'Chim Lac');
+      if (n >= 2 && p.conj['Chim Lac'] > 0 && p.san.length < p.oSan && timXX(p, '1b') && (yield* coKhong(toi, 'Trả thêm 1 cơ bản để gọi thêm Chim Lạc?', { y: 'loi' }))) { tra(p, '1b'); yield* goiRa(toi, 'Chim Lac'); }
+    } else if (k === 'Boc Trung') { const u = yield* goiRa(toi, 'Trung Rong'); if (u && n >= 2) u.status = 1; }
+    else if (k === 'Khanh Da') {
+      const u = yield* mucDV(toi, 'Khánh Đá: gỡ 1 kiệt sức khỏi đơn vị của bạn', (x) => x.dk === toi && x.exh > 0, { y: 'loi' });
+      if (u) { u.exh--; bao({ t: 'tinh', uid: u.id }); if (n >= 2) { u.them++; bao({ t: 'manh', uid: u.id }); } }
+    } else if (k === 'Hai Dang') rutBai(p, 1);
     else if (k === 'Summon Masked Wolf') {
       yield* goiRa(toi, 'Masked Wolf');
       if (dungManh && daTra.some((d) => d.loai === 'I' && d.mat === 'p')) hdCon.p++;
@@ -655,6 +770,7 @@ export function taoVan(cauHinh) {
     painlink: { ten: 'Nối Đau: chuyển 1 dấu bị thương sang một Tướng', gia: '', kiet: false },
     distract: { ten: 'Đánh Lạc: đặt 1 kiệt sức lên đơn vị', gia: '', kiet: true },
     song: { ten: 'Khúc Bi Ai: 1 sát thương lên đơn vị địch', gia: '', kiet: true },
+    ladathan: { ten: 'Lá Đa: gỡ 2 dấu bị thương khỏi đơn vị khác, hoặc 1 khỏi tướng', gia: '', kiet: true },
     selfinflict: { ten: 'Tự Tổn: trả 1 cơ bản, tự chịu 1 sát thương', gia: '1b', kiet: false },
   };
   const knCua = (u) => Object.keys(KN_DV).find((k) => co(u, k));
@@ -664,6 +780,7 @@ export function taoVan(cauHinh) {
     if (u.exh) return 'Đơn vị đang kiệt sức.';
     if (!timXX(p, KN_DV[k].gia)) return 'Không đủ xúc xắc.';
     if (k === 'painlink' && !u.wound) return 'Chưa có dấu bị thương để chuyển.';
+    if (k === 'ladathan' && !p.pb.wound && !p.san.some((x) => x !== u && x.wound > 0)) return 'Chưa có ai bị thương.';
     if (k === 'song' && !st.nguoi[doi(p.i)].san.some((x) => chonDuoc(x, p.i))) return 'Đối thủ không có đơn vị.';
     return null;
   }
@@ -672,21 +789,23 @@ export function taoVan(cauHinh) {
     tra(p, KN_DV[k].gia); if (KN_DV[k].kiet) kiet(u);
     bao({ t: 'kinang', uid: u.id, k: u.k }); ghi(`${tenDV(u)} dùng kĩ năng.`);
     if (k === 'bloodshot') { yield* datThuong(u, 1, ng); const m = yield* mucDV(toi, 'Huyết Tiễn: gây 1 sát thương'); if (m) yield* thuongDV(m, 1, ng); }
-    else if (k === 'painlink') { const v = yield* mucDVhoacPB(toi, 'Chuyển 1 dấu bị thương sang Tướng', () => false, [doi(toi), toi]); if (u.wound) { u.wound--; const i = +v.slice(2); st.nguoi[i].pb.wound++; bao({ t: 'thuong', pb: i, n: 1 }); kiemThang(); yield* dongCam(i, toi); } }
+    else if (k === 'painlink') { const v = yield* mucDVhoacPB(toi, 'Chuyển 1 dấu bị thương sang Tướng', () => false, [doi(toi), toi]); if (u.wound) { u.wound--; const i = +v.slice(2); if (themThuong(st.nguoi[i], 1)) { bao({ t: 'thuong', pb: i, n: 1 }); kiemThang(); yield* dongCam(i, toi); } } }
     else if (k === 'distract') { const m = yield* mucDV(toi, 'Đánh Lạc: đặt 1 kiệt sức'); if (m) kiet(m); }
     else if (k === 'song') { const m = yield* mucDV(toi, 'Khúc Bi Ai: gây 1 sát thương', (x) => x.dk === doi(toi)); if (m) { const i = m.dk; yield* thuongDV(m, 1, ng); if (!conSan(m)) boTrenCung(st.nguoi[i]); } }
     else if (k === 'selfinflict') yield* thuongDV(u, 1, ng);
+    else if (k === 'ladathan') { const v = yield* mucDVhoacPB(toi, 'Lá Đa: gỡ dấu bị thương khỏi ai?', (x) => x.dk === toi && x !== u && x.wound > 0, p.pb.wound ? [toi] : [], 'loi'); if (v) go(v, typeof v === 'string' ? 1 : 2); }
   }
   const TUONG = {
     'Coal Roarkwin': { gia: '', kiet: false, ok: (p) => p.tay.length ? null : 'Cần 1 lá trên tay để bỏ.' },
     'Maeoni Viper': { gia: '2b', kiet: true, ok: (p) => p.san.some((u) => !u.exh) ? null : 'Cần một đơn vị chưa kiệt sức.' },
     'Aradel Summergaard': { gia: 'Nc', kiet: true, ok: () => moiDV().length ? null : 'Chưa có đơn vị nào trên sân.' },
     'Saria Guideman': { gia: 'Hc', kiet: true, ok: (p) => p.rut.length ? null : 'Chồng rút đã hết.' },
+    'Lac Long Quan': { gia: 'Sc', kiet: true, ok: (p) => p.san.some((u) => !batDong(u)) ? null : 'Chưa có đơn vị nào trên sân.' },
     'Noah Redmoon': { gia: '1b', kiet: true, ok: (p) => st.nguoi[doi(p.i)].phep.some((s) => s.ban.some((b) => !b.exh)) ? null : 'Đối thủ không có phép chưa kiệt sức.' },
   };
   function lyDoKhongTuong(p, hdCon) {
     const d = TUONG[p.pb.k];
-    if (!d) return 'Kĩ năng tự kích hoạt khi có đơn vị bị hạ.';
+    if (!d) return quai && p.i === 1 ? 'Quái tự ra chiêu.' : 'Kĩ năng tự kích hoạt khi có đơn vị bị hạ.';
     if (!hdCon.p) return 'Bạn đã dùng hành động phụ.';
     if (d.kiet && p.pb.exh) return 'Tướng đang kiệt sức.';
     if (!timXX(p, d.gia)) return 'Không đủ xúc xắc.';
@@ -711,7 +830,11 @@ export function taoVan(cauHinh) {
     } else if (k === 'Aradel Summergaard') { const m = yield* mucDV(toi, 'Thuỷ Cầu Long Cung: gây 2 sát thương'); if (m) yield* thuongDV(m, 2, ng); }
     else if (k === 'Saria Guideman') {
       if (yield* coKhong(toi, 'Rút 1 lá?', { y: 'loi' })) { rutBai(p, 1); if (yield* coKhong(toi, 'Bắt một người bỏ lá trên cùng chồng rút?', { y: 'loi' })) { const i = yield* mucNguoi(toi, 'Ai bỏ lá?'); boTrenCung(st.nguoi[i]); } }
-    } else if (k === 'Noah Redmoon') {
+    } else if (k === 'Lac Long Quan') {
+      const a = yield* mucDV(toi, 'Lạc Long Quân: +1 công cho đơn vị nào? (1/2)', (u) => u.dk === toi && !batDong(u), { y: 'loi' }); if (!a) return; a.them++; bao({ t: 'manh', uid: a.id });
+      const b = yield* mucDV(toi, 'Lạc Long Quân: đơn vị thứ hai? (2/2)', (u) => u.dk === toi && u !== a && !batDong(u), { tuyChon: true, y: 'loi' }); if (b) { b.them++; bao({ t: 'manh', uid: b.id }); }
+    }
+    else if (k === 'Noah Redmoon') {
       const q = st.nguoi[dich], ds = q.phep.flatMap((s) => s.ban.filter((b) => !b.exh).slice(0, 1).map((b) => ({ v: b, nhan: ten(s.k), phep: s.k, chuSan: dich })));
       const b = yield* chonMot(toi, 'Đặt kiệt sức lên phép nào của đối thủ?', ds, { y: 'hai' });
       if (b) { b.exh++; bao({ t: 'niem' }); }
@@ -726,6 +849,9 @@ export function taoVan(cauHinh) {
     if (d.loai === 'N' && !moiDV().some((u) => chonDuoc(u, p.i))) return 'Chưa có đơn vị nào.';
     if (d.loai === 'H' && !q.san.some((u) => !u.charm.length && chonDuoc(u, p.i))) return 'Đối thủ không có đơn vị phù hợp.';
     if (d.loai === 'I' && !xxSan(q).some((x) => x.mat !== 'b')) return 'Đối thủ không có xúc xắc để hạ bậc.';
+    if (d.loai === 'S' && !p.pb.wound && !p.san.some((u) => u.wound > 0)) return 'Chưa có ai bị thương.';
+    if (d.loai === 'T' && !p.san.some((u) => u.exh > 0) && !p.phep.some((s) => s.ban.some((b) => b.exh > 0))) return 'Chưa có lá nào kiệt sức.';
+    if (d.loai === 'D' && !p.san.some((u) => !batDong(u))) return 'Bạn chưa có đơn vị nào.';
     if (d.loai === 'E' && !p.boBai.some((c) => LA[c.k].t === 'dongminh')) return 'Chồng bỏ không có đồng minh.';
     return null;
   }
@@ -733,6 +859,11 @@ export function taoVan(cauHinh) {
     const toi = p.i, dich = doi(toi), ng = { loai: 'xucxac', ai: toi };
     d.kho = 'dung'; d.khoa = false; bao({ t: 'sucmanh', p: toi, loai: d.loai }); ghi(`${tenP(p)} dùng sức mạnh ${TEN_XX[d.loai]}.`);
     if (d.loai === 'N') { const m = yield* mucDV(toi, 'Tự Nhiên: gây 1 sát thương'); if (m) yield* thuongDV(m, 1, ng); }
+    else if (d.loai === 'S') { const v = yield* mucDVhoacPB(toi, 'Đồng Cảm: gỡ 1 dấu bị thương', (u) => u.dk === toi && u.wound > 0, p.pb.wound ? [toi] : [], 'loi'); if (v) go(v, 1); }
+    else if (d.loai === 'T') {
+      const ds = [...p.san.filter((u) => u.exh > 0).map((u) => ({ v: u, nhan: moTaDV(u), uid: u.id, chuSan: toi })), ...p.phep.filter((s) => s.ban.some((b) => b.exh > 0)).map((s) => ({ v: s.ban.find((b) => b.exh > 0), nhan: ten(s.k), phep: s.k, chuSan: toi }))];
+      const v = yield* chonMot(toi, 'Thời Gian: gỡ 1 dấu kiệt sức', ds, { y: 'gokiet' }); if (v) { v.exh--; bao({ t: 'tinh', uid: v.id }); }
+    } else if (d.loai === 'D') { const m = yield* mucDV(toi, 'Thần Thánh: +2 công đến hết lượt', (u) => u.dk === toi && !batDong(u), { y: 'loi' }); if (m) { m.them += 2; bao({ t: 'manh', uid: m.id }); } }
     else if (d.loai === 'H') { const m = yield* mucDV(toi, 'Mê Hoặc: -1 công đến hết vòng', (u) => u.dk === dich && !u.charm.length); if (m) { d.kho = 'tren'; m.charm.push(d); bao({ t: 'me', uid: m.id }); } }
     else if (d.loai === 'I') {
       const q = st.nguoi[dich];
@@ -770,9 +901,9 @@ export function taoVan(cauHinh) {
   }
 
   // ---------- tấn công ----------
-  const duocChan = (a, d) => !d.exh && !d.camChan && !(co(a, 'gigantic') && mau(d) <= 1);
+  const duocChan = (a, d) => !d.exh && !d.camChan && !batDong(d) && !(co(a, 'gigantic') && mau(d) <= 1);
   function* tanCong(p) {
-    const toi = p.i, q = st.nguoi[doi(toi)], san = p.san.filter((u) => !u.exh);
+    const toi = p.i, q = st.nguoi[doi(toi)], san = p.san.filter((u) => !u.exh && !batDong(u));
     const dich = [{ v: 'pb', nhan: `Đánh Tướng ${ten(q.pb.k)}`, pb: q.i, chuSan: q.i }, ...q.san.filter((u) => chonDuoc(u, toi)).map((u) => ({ v: u, nhan: `Đánh ${moTaDV(u)}`, uid: u.id, chuSan: u.dk })), { v: null, nhan: 'Thôi, không đánh' }];
     const muc = yield* hoiCau(toi, 'Tấn công mục tiêu nào?', dich, { y: 'muctieu' });
     if (!muc) return false;
@@ -787,11 +918,12 @@ export function taoVan(cauHinh) {
       try { const m = yield* mucDV(toi, `Ánh Nhìn của ${tenDV(a)}: đơn vị nào không thể chặn/đỡ?`, (u) => u.dk === q.i, { tuyChon: true }); if (m) { m.camChan = true; bao({ t: 'kiet', uid: m.id }); } } catch (e) { if (!(e instanceof BiHuy)) throw e; }
     }
     // phản ứng của bên thủ
-    const c = yield* phanUng(q.i, ['Shadow Strike', 'Strange Copy'], 'Đối thủ tuyên bố tấn công. Phản ứng?', (k) => (k === 'Shadow Strike' ? p.san.some((u) => !ds.includes(u) && chonDuoc(u, q.i)) : q.san.length > 0));
+    const c = yield* phanUng(q.i, ['Shadow Strike', 'Strange Copy', 'No Than'], 'Đối thủ tuyên bố tấn công. Phản ứng?', (k) => (k === 'No Than' ? true : k === 'Shadow Strike' ? p.san.some((u) => !ds.includes(u) && chonDuoc(u, q.i)) : q.san.length > 0));
     if (c) {
       boVao(c);
       try {
         if (c.k === 'Shadow Strike') { const m = yield* mucDV(q.i, 'Đòn Lén: 3 sát thương lên đơn vị không tấn công', (u) => u.dk === toi && !ds.includes(u)); if (m) yield* thuongDV(m, 3, { loai: 'phep', ai: q.i }); }
+        else if (c.k === 'No Than') yield* thuongCungLuc(ds.map((u) => ({ u, n: 1, ng: { loai: 'phep', ai: q.i } })));
         else {
           const a = yield* mucDV(q.i, 'Mèo Đi Hia: đơn vị nào của bạn biến hình?', (u) => u.dk === q.i, { y: 'loi' });
           const b = a && (yield* mucDV(q.i, 'Chép theo đơn vị nào?', () => true, { y: 'chep' }));
@@ -836,7 +968,7 @@ export function taoVan(cauHinh) {
         if (conSan(a)) kiet(a);
       } else if (g) yield* giaoChien(a, g, true);
       else {
-        const phan = !muc.exh && (yield* coKhong(q.i, `${moTaDV(muc)} phản đòn ${moTaDV(a)}?`, { y: 'phandon', don: a.id, mucTieu: muc.id }));
+        const phan = !muc.exh && !batDong(muc) && (yield* coKhong(q.i, `${moTaDV(muc)} phản đòn ${moTaDV(a)}?`, { y: 'phandon', don: a.id, mucTieu: muc.id }));
         yield* giaoChien(a, muc, phan);
       }
     }
@@ -844,7 +976,7 @@ export function taoVan(cauHinh) {
   }
   function* giaoChien(a, d, phan) {
     const na = cong(a), nd = phan ? cong(d) : 0, nhanh = co(a, 'quickstrike'), ai = a.dk, bi = d.dk;
-    const after = co(a, 'aftershock'), over = co(a, 'overkill'), alert = co(d, 'alert');
+    const after = co(a, 'aftershock'), over = co(a, 'overkill'), alert = co(d, 'alert'), nhao = co(a, 'candauvan');
     bao({ t: 'danh', uid: a.id, muc: d.id });
     const danhD = { u: d, n: na, ng: { loai: 'tancong', ai, don: a } }, danhA = { u: a, n: nd, ng: { loai: 'tancong', ai: bi } };
     if (nhanh) { yield* thuongCungLuc([danhD]); if (phan && conSan(d)) yield* thuongCungLuc([danhA]); }
@@ -854,7 +986,7 @@ export function taoVan(cauHinh) {
       if (after) { try { const m = yield* mucDV(ai, 'Dư Chấn: gây 1 sát thương?', () => true, { tuyChon: true }); if (m) yield* thuongDV(m, 1, { loai: 'kinang', ai }); } catch (e) { if (!(e instanceof BiHuy)) throw e; } }
       if (over) yield* thuongPB(bi, 2, { loai: 'kinang', ai });
     }
-    if (conSan(a)) kiet(a);
+    if (conSan(a) && !(haDuoc && nhao)) kiet(a);
     if (phan && conSan(d) && !alert) kiet(d);
   }
 
@@ -877,8 +1009,8 @@ export function taoVan(cauHinh) {
 
   // ---------- một lượt ----------
   function* motLuot(i) {
-    const p = st.nguoi[i], hdCon = { c: 1, p: 1 };
-    st.luot = i; st.hd = hdCon; st.soLuot++;
+    const p = st.nguoi[i], hdCon = { ...(theCo?.hd ?? { c: 1, p: 1 }) };
+    st.luot = i; st.hd = hdCon; st.soLuot++; p.lan = (p.lan ?? 0) + 1;
     for (const q of st.nguoi) { q.daPhanUng = false; q.daJessa = false; }
     bao({ t: 'luot', p: i });
     let daBo = false;
@@ -891,7 +1023,7 @@ export function taoVan(cauHinh) {
       const thay = new Set();
       for (const d of xxSan(p)) if (!lyDoKhongXX(p, d, hdCon)) { ds.push({ v: ['xx', d], nhan: `Sức mạnh ${TEN_XX[d.loai]}`, die: d.id, loaiXX: d.loai, hd: 'p', trung: thay.has(d.loai) }); thay.add(d.loai); }
       if (hdCon.p && coTheThien(p)) ds.push({ v: ['thien'], nhan: 'Thiền', thien: true, hd: 'p' });
-      if (hdCon.c && p.san.some((u) => !u.exh)) ds.push({ v: ['tancong'], nhan: 'Tấn công', tancong: true, hd: 'c' });
+      if (hdCon.c && p.san.some((u) => !u.exh && !batDong(u))) ds.push({ v: ['tancong'], nhan: 'Tấn công', tancong: true, hd: 'c' });
       if (hdCon.c) ds.push({ v: ['bo'], nhan: 'Bỏ qua (không làm hành động chính)', bo: true, hd: 'c' });
       else ds.push({ v: ['xong'], nhan: 'Kết thúc lượt', xong: true });
       for (const o of ds) { const c = canhBao(p, o); if (c) o.canhBao = c; }
@@ -916,12 +1048,61 @@ export function taoVan(cauHinh) {
             else if (loai === 'thien') yield* thien(p);
           }
         } catch (e) { if (!(e instanceof BiHuy)) throw e; ghi('Hiệu ứng bị hủy.'); }
-        yield* kiemMau(); kiemThang();
+        yield* kiemMau(); kiemThang(); yield* kiemPha();
       }
     }
     for (const u of moiDV()) { u.them = 0; u.qua = false; u.camChan = false; if (u.banSao) u.banSao = null; }
-    yield* kiemMau(); kiemThang();
+    yield* kiemMau(); kiemThang(); yield* kiemPha();
     return daBo;
+  }
+
+  // ---------- quái khổng lồ: không bài, không xúc xắc; mỗi vòng ra vài chiêu, chiêu kế tiếp luôn được báo trước ----------
+  const soChieu = (p) => (p.pb.wound * 2 >= p.pb.mau ? 3 : 2);
+  function rutChieu(p, cu = null) { const ds = DL[p.pb.k].chieu.filter((k) => k !== cu && !(['cacon', 'mocre'].includes(k) && p.san.length >= p.oSan - 1) && !(k === 'gam' && p.gam)); return ds[Math.floor(rnd() * ds.length)]; }
+  const CHIEU = {
+    *danhManh(n, ng) { const u = quanManh(0)[0]; if (u) yield* thuongDV(u, n, ng); else yield* thuongPB(0, n, ng); },
+    *moiQuan(n, ng) { yield* thuongCungLuc(st.nguoi[0].san.map((u) => ({ u, n, ng }))); },
+  };
+  function* raChieu(p, k) {
+    const ng = { loai: 'kinang', ai: p.i }, g = ['cacon', 'mocre', 'gam'].includes(k) ? 0 : p.gam; if (g) p.gam = 0;
+    if (k === 'quay') yield* CHIEU.danhManh(2 + g, ng);
+    else if (k === 'quatduoi' || k === 'quatcanh') yield* CHIEU.danhManh(3 + g, ng);
+    else if (k === 'song') { for (const u of quanManh(0).slice(0, 2)) kiet(u); yield* thuongPB(0, 1 + g, ng); }
+    else if (k === 'nuot') { const ds = quanManh(0), u = ds[ds.length - 1]; if (u) { if (yield* ha(u, ng)) go('pb' + p.i, 2); if (g) yield* thuongPB(0, g, ng); } else yield* thuongPB(0, 3 + g, ng); }
+    else if (k === 'cacon' || k === 'mocre') for (let n = 0; n < 2; n++) yield* trieuDB(p.i, k === 'cacon' ? 'Ca Con' : 'Re Quai');
+    else if (k === 'bay') yield* thuongPB(0, 1 + p.san.length + g, ng);
+    else if (k === 'resiet') { const u = quanManh(0)[0]; if (u) { kiet(u); yield* thuongDV(u, 1 + g, ng); } else yield* thuongPB(0, 2 + g, ng); }
+    else if (k === 'hutnhua') { yield* thuongPB(0, 2 + g, ng); go('pb' + p.i, 2); }
+    else if (k === 'baola') yield* CHIEU.moiQuan(1 + g, ng);
+    else if (k === 'phunlua') { yield* CHIEU.moiQuan(1 + g, ng); yield* thuongPB(0, 1 + g, ng); }
+    else if (k === 'laodau') yield* thuongPB(0, 3 + g, ng);
+    else if (k === 'gam') p.gam = 2;
+  }
+  function* luotQuai(p) {
+    st.luot = p.i; st.hd = { c: 0, p: 0 }; st.soLuot++;
+    for (const q of st.nguoi) { q.daPhanUng = false; q.daJessa = false; }
+    if (p.daDi >= soChieu(p)) { ghi(`${ten(p.pb.k)} nghỉ lấy sức.`); return true; }
+    bao({ t: 'luot', p: p.i });
+    const k = p.chieu; yield { nguoi: p.i, chu: `${ten(p.pb.k)} ra chiêu`, ds: [{ v: k, nhan: CHIEU_QUAI[k][0] }], y: 'chieu' };
+    p.daDi++; p.chieu = null; bao({ t: 'chieu', p: p.i, k }); ghi(`${ten(p.pb.k)}: ${CHIEU_QUAI[k][0]}.`);
+    try { yield* raChieu(p, k); } catch (e) { if (!(e instanceof BiHuy)) throw e; }
+    p.chieu = rutChieu(p, k);
+    yield* kiemMau(); kiemThang(); yield* kiemPha();
+    return false;
+  }
+
+  // ---------- thế cờ bày sẵn ----------
+  // theCo: { ta: { con, tay: [k], san: [k | { k, exh, wound, status, gan: [k] }], phep: [k | { k, exh, status }], xx: 'NpNcEb', rut: [k], bo: [k], conj: {k: n}, exh }, dich: {...} }
+  function baySan() {
+    st.vong = theCo.vong ?? 1;
+    for (const p of st.nguoi) {
+      const f = theCo[p.i ? 'dich' : 'ta'], la = (k) => ({ id: idSau++, k, chu: p.i });
+      p.pb.wound = p.pb.mau - f.con; p.pb.exh = f.exh ?? 0; p.pb.guard = !!f.guard;
+      p.tay = (f.tay ?? []).map(la); p.rut = (f.rut ?? []).map(la).reverse(); p.boBai = (f.bo ?? []).map(la); Object.assign(p.conj, f.conj);
+      p.san = (f.san ?? []).map((x) => { const o = typeof x === 'string' ? { k: x } : x, u = taoDV(o.k, p.i, p.i, LA[o.k] ? la(o.k) : null); p.conj[o.k] ??= 0; u.exh = o.exh ?? 0; u.wound = o.wound ?? 0; u.status = o.status ?? 0; u.gan = (o.gan ?? []).map(la); return u; });
+      p.phep = []; for (const x of f.phep ?? []) { const o = typeof x === 'string' ? { k: x } : x; let s = p.phep.find((y) => y.k === o.k); if (!s) { s = { k: o.k, ban: [] }; p.phep.push(s); } s.ban.push({ card: la(o.k), exh: o.exh ?? 0, status: o.status ?? 0, wound: 0 }); }
+      const xx = (f.xx ?? '').match(/../g) ?? []; p.xx = xx.map((c) => ({ id: idSau++, chu: p.i, loai: c[0], mat: c[1], kho: 'san' }));
+    }
   }
 
   // ---------- một vòng ----------
@@ -929,7 +1110,10 @@ export function taoVan(cauHinh) {
     st.pha = 'chuanbi';
     for (const p of st.nguoi) for (const d of p.xx) { d.khoa = false; if (d.kho === 'dung') { d.kho = 'san'; tung(d); } }
     bao({ t: 'tung' });
-    if (st.vong === 1) {
+    st.dauVongTruoc = st.nguoi.map((p) => p.pb.wound); // để Thần Thời Gian quay lui
+    if (phe[0]?.giap) st.nguoi[0].giap = phe[0].giap;
+    if (quai) { const p = st.nguoi[1]; p.daDi = 0; p.chieu ??= rutChieu(p); st.dau = 0; }
+    else if (st.vong === 1) {
       // tung đồng xu: người 1 chọn mặt, đối thủ nhận mặt còn lại; ra mặt ai thì người đó quyết
       const TEN_XU = { troi: 'Mặt Trời', trang: 'Mặt Trăng' };
       const mat = yield* hoiCau(0, 'Chọn một mặt đồng xu, đối thủ lấy mặt còn lại', Object.entries(TEN_XU).map(([v, nhan]) => ({ v, nhan })), { y: 'matxu' });
@@ -948,12 +1132,12 @@ export function taoVan(cauHinh) {
     }
     // luật riêng của màn: xúc xắc mặt mạnh có sẵn, sương mù hạ bậc
     for (const p of st.nguoi) {
-      for (const d of xxSan(p).filter((x) => x.mat !== 'p').slice(0, phe[p.i]?.xxManh ?? 0)) d.mat = 'p';
-      if (chung.suongMu) for (const d of xxSan(p).filter((x) => x.mat === 'p').slice(0, chung.suongMu)) d.mat = 'c';
+      for (const d of xxSan(p).filter((x) => x.mat !== 'p').slice(0, F(p.i, 'xxManh') ?? 0)) d.mat = 'p';
+      if (st.chung.suongMu) for (const d of xxSan(p).filter((x) => x.mat === 'p').slice(0, st.chung.suongMu)) d.mat = 'c';
     }
-    const thieu = thu.map((i) => rutBai(st.nguoi[i], Math.max(0, (phe[i]?.rut ?? 5) - st.nguoi[i].tay.length)));
+    const thieu = thu.map((i) => rutBai(st.nguoi[i], Math.max(0, (quai && i === 1 ? 0 : F(i, 'rut') ?? 5) - st.nguoi[i].tay.length)));
     // mệt mỏi: lần lượt từng dấu
-    for (let n = 0; n < Math.max(...thieu); n++) for (let j = 0; j < 2; j++) if (n < thieu[j]) { const p = st.nguoi[thu[j]]; p.pb.wound++; bao({ t: 'thuong', pb: p.i, n: 1, met: true }); ghi(`${tenP(p)} hết bài: 1 sát thương mệt mỏi.`); kiemThang(); }
+    for (let n = 0; n < Math.max(...thieu); n++) for (let j = 0; j < 2; j++) if (n < thieu[j]) { const p = st.nguoi[thu[j]]; if (!themThuong(p, 1, { boGiap: true })) continue; bao({ t: 'thuong', pb: p.i, n: 1, met: true }); ghi(`${tenP(p)} hết bài: 1 sát thương mệt mỏi.`); kiemThang(); }
     for (const i of thu) {
       const p = st.nguoi[i];
       for (const u of [...p.san]) if (co(u, 'overtime') && p.rut.length) {
@@ -967,11 +1151,12 @@ export function taoVan(cauHinh) {
       const c = yield* chonMot(q.i, `${tenDV(u)} (Rút Trí Nhớ): chọn 1 lá trên tay để bỏ`, q.tay.map((x) => ({ v: x, nhan: ten(x.k), cid: x.id, k: x.k })), { y: 'bobai', rieng: true });
       roiTay(q, c); boVao(c); ghi(`${tenP(q)} bỏ ${ten(c.k)}.`);
     }
+    yield* dauVongTrum();
   }
   // hai Tướng cùng chịu sát thương; nếu cùng gục thì ai còn nhiều máu hơn trước đó sẽ thắng
   function thuongHaiTuong(n) {
     const con = st.nguoi.map((p) => p.pb.mau - p.pb.wound);
-    for (const p of st.nguoi) { p.pb.wound += n; bao({ t: 'thuong', pb: p.i, n, lua: true }); }
+    for (const p of st.nguoi) { const x = themThuong(p, n); if (x) bao({ t: 'thuong', pb: p.i, n: x, lua: true }); }
     if (con.every((x) => x <= n) && con[0] !== con[1]) st.nguoi[con[0] > con[1] ? 0 : 1].pb.wound = st.nguoi[con[0] > con[1] ? 0 : 1].pb.mau - 1;
     kiemThang();
   }
@@ -996,18 +1181,28 @@ export function taoVan(cauHinh) {
         if (!conSan(u)) continue;
         if (u.gan.some((g) => g.k === 'Fade Away')) { yield* ha(u, { loai: 'khac', ai: null }, { loaiBo: true }); continue; }
         if (co(u, 'cursed')) yield* thuongPB_dat(u.dk, 1);
+        if (co(u, 'londan') && u.status < 3) { u.status++; bao({ t: 'manh', uid: u.id }); ghi(`${tenDV(u)} lớn thêm.`); }
+        if (co(u, 'no') && conSan(u)) { // trứng nở: đổi thành Rồng Con ngay tại chỗ
+          const q = st.nguoi[u.chu], dau = u.status; bao({ t: 'no', uid: u.id }); thaoRa(u); veChoCu(u);
+          const x = q.conj['Rong Con'] > 0 ? yield* goiRa(u.chu, 'Rong Con', u.dk) : null; if (x) x.status = dau;
+        }
+        if (co(u, 'anxanh')) for (const x of st.nguoi[i].san) if (x !== u && x.wound) go(x, x.wound);
       }
       for (const u of moiDV().filter((x) => x.dk === i)) for (const g of [...u.gan]) if (FLEETING.includes(g.k)) { u.gan.splice(u.gan.indexOf(g), 1); boVao(g); }
       yield* kiemMau();
     }
-    if (chung.nuiLua) { ghi(`Dung nham trào lên: mỗi Tướng chịu ${chung.nuiLua} sát thương.`); thuongHaiTuong(chung.nuiLua); }
+    if (st.chung.nuiLua) { ghi(`Dung nham trào lên: mỗi Tướng chịu ${st.chung.nuiLua} sát thương.`); thuongHaiTuong(st.chung.nuiLua); }
     // luật thêm để ván luôn kết thúc: hết bài mà tay còn đủ 5 lá thì luật gốc không gây mệt mỏi, hai bên có thể bỏ qua mãi
     if (st.vong >= TU_CHIEN) { const n = st.vong - TU_CHIEN + 1; ghi(`Tử chiến: mỗi Tướng chịu ${n} sát thương.`); thuongHaiTuong(n); }
     kiemThang();
-    for (const p of st.nguoi) { const n = (phe[p.i]?.hoiTuong ?? 0) + (chung.thieng ?? 0); if (n) go('pb' + p.i, n); }
+    yield* kiemPha();
+    if (mucTieu?.vong && st.vong >= mucTieu.vong) { ghi(mucTieu.loai === 'tru' ? 'Bạn đã trụ vững!' : 'Người cầm đèn đã an toàn!'); ketThuc(0); }
+    for (const p of st.nguoi) { const n = (F(p.i, 'hoiTuong') ?? 0) + (st.chung.thieng ?? 0); if (n) go('pb' + p.i, n); }
+    // Thần Thời Gian: cuối vòng 3, 6, 9 trả vết thương của mình về mức đầu vòng
+    if (st.vong % 3 === 0) for (const p of st.nguoi) if (F(p.i, 'lui') && p.pb.wound > st.dauVongTruoc[p.i]) { const n = p.pb.wound - st.dauVongTruoc[p.i]; ghi(`Thời gian quay lui: xóa ${n} vết thương của ${ten(p.pb.k)}.`); bao({ t: 'trum', p: p.i, k: 'lui' }); go('pb' + p.i, n); }
     st.dau = doi(st.dau);
   }
-  function* thuongPB_dat(i, n) { const p = st.nguoi[i]; p.pb.wound += n; bao({ t: 'thuong', pb: i, n }); ghi(`Lời nguyền: Tướng ${ten(p.pb.k)} nhận ${n} dấu bị thương.`); }
+  function* thuongPB_dat(i, n) { const p = st.nguoi[i]; n = themThuong(p, n); if (!n) return; bao({ t: 'thuong', pb: i, n }); ghi(`Lời nguyền: Tướng ${ten(p.pb.k)} nhận ${n} dấu bị thương.`); }
 
   // quân và phép có sẵn từ đầu ván (màn chơi)
   function datSan() {
@@ -1020,15 +1215,17 @@ export function taoVan(cauHinh) {
   }
   function* chay() {
     try {
-      if (!tu) {
+      if (!tu && theCo) baySan();
+      else if (!tu) {
         datSan();
         // 5 lá đầu
         for (const i of [0, 1]) {
           const p = st.nguoi[i];
           const thay = new Set(), khac = p.rut.filter((c) => !thay.has(c.k) && thay.add(c.k));
-          const goiY = [...(tayDau[i] ?? GOI_Y_TAY[p.bo])].filter((k) => khac.some((c) => c.k === k));
+          const goiY = [...(tayDau[i] ?? GOI_Y_TAY[p.bo] ?? [])].filter((k) => khac.some((c) => c.k === k));
           for (const c of khac) if (goiY.length < 5 && !goiY.includes(c.k)) goiY.push(c.k);
           let chon = [];
+          if (quai && i === 1) continue;
           if (chonTay[i]) chon = yield* chonNhieu(i, 'Chọn 5 lá khác nhau làm tay đầu', khac.map((c) => ({ v: c, nhan: ten(c.k), k: c.k, goiY: goiY.includes(c.k) })), { y: 'tay', toiThieu: 5, toiDa: 5, rieng: true });
           if (chon.length !== 5) chon = goiY.map((k) => khac.find((c) => c.k === k));
           for (const c of chon) { p.rut.splice(p.rut.indexOf(c), 1); p.tay.push(c); }
@@ -1038,6 +1235,7 @@ export function taoVan(cauHinh) {
       for (;;) {
         let ai, boLien = 0, an = 0;
         if (noi) { ({ ai, boLien, an } = noi); noi = null; }
+        else if (theCo && !st.soLuot) ai = 0;
         else {
           st.vong++; bao({ t: 'vong', n: st.vong }); ghi(`— Vòng ${st.vong} —`);
           yield* chuanBi();
@@ -1045,8 +1243,9 @@ export function taoVan(cauHinh) {
         }
         st.pha = 'luot';
         while (boLien < 2) {
-          if (!im) { api.anh = { nguoi: chepNguoi(st.nguoi), vong: st.vong, dau: st.dau, soLuot: st.soLuot, seed, idSau, ai, boLien, an }; api.tuAnh = []; }
-          const daBo = yield* motLuot(ai);
+          if (!im) { api.anh = { nguoi: chepNguoi(st.nguoi), vong: st.vong, dau: st.dau, soLuot: st.soLuot, seed, idSau, ai, boLien, an, chung: { ...st.chung }, dauVongTruoc: st.dauVongTruoc }; api.tuAnh = []; }
+          const daBo = quai && ai === 1 ? yield* luotQuai(st.nguoi[1]) : yield* motLuot(ai);
+          if (mucTieu?.loai === 'theco') { ghi('Hết lượt mà chưa hạ được đối thủ.'); ketThuc(1); }
           boLien = daBo ? boLien + 1 : 0;
           ai = doi(ai);
           if (++an > 200) break;
@@ -1066,7 +1265,7 @@ export function taoVan(cauHinh) {
 
   // thông tin cho màn hình
   const api = {
-    st, ten, tenDV, cong, mau, hoi, co, khoaDV, DL, timDV,
+    st, ten, tenDV, cong, mau, hoi, co, khoaDV, DL, timDV, batDong, conAn, conPha, nguongPha, F, congSan, soChieu,
     lyDo: {
       la: (p, c, hd) => lyDoKhongChoi(p, c, hd), kh: (p, s, b, hd) => lyDoKhongKH(p, s, b, hd),
       tuong: (p, hd) => lyDoKhongTuong(p, hd), dv: (p, u, hd) => lyDoKhongKNDV(p, u, hd), xx: (p, d, hd) => lyDoKhongXX(p, d, hd),

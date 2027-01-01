@@ -8,7 +8,7 @@ import { all } from './kho.js';
 import { glyph } from './icons.js';
 import { esc } from './md.js';
 
-const MA_XX = { N: 'tunhien', H: 'mehoac', E: 'lenghi', I: 'aoanh' };
+const MA_XX = { N: 'tunhien', H: 'mehoac', E: 'lenghi', I: 'aoanh', S: 'dongcam', T: 'thoigian' };
 let oBo = 0; // bộ đang sửa (nhớ khi vẽ lại)
 let loc = 'trung'; // tộc đang xem lá
 

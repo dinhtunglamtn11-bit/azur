@@ -27,6 +27,7 @@ const BO = [
   ['trung', 'Tiếng Trung', 'Trung', { trim: '#ffd978', edge: '#c0342c', plate: '#5a1418', dark: '#220406', text: '#fff4c8' }],
   ['anh', 'Tiếng Anh', 'Anh', MAU_BO.anh], ['nhat', 'Tiếng Nhật', 'Nhật', MAU_BO.nhat], ['han', 'Tiếng Hàn', 'Hàn', MAU_BO.han],
   ['phap', 'Tiếng Pháp', 'Pháp', MAU_BO.phap], ['nghe', 'BC + HSKK + TOEIC', 'Nghề', MAU_BO.nghe],
+  ['viet', 'Lạc Hồng', 'Lạc Hồng', MAU_BO.viet], ['dich', 'Quái', 'Quái', MAU_BO.dich],
 ];
 
 /* ---------- huy hiệu từng bộ, tâm (x, y), cỡ k (1 ≈ 14x14) ---------- */
@@ -43,6 +44,10 @@ function huy(base, bo, x, y, k, c, vien) {
       poly(P([[0, -7], [3, -1], [0, 4], [-3, -1]]), c); for (const s of [-1, 1]) { poly(P([[s * 7, -3], [s * 5, 4], [s * 1, 5], [s * 3, 0]]), c); poly(P([[s * 9, 2], [s * 5, 6], [s * 1, 6]]), c); } rect(x - 5 * k, y + 7 * k, 10 * k + 1, k, c);
     } else if (bo === 'phap') { // bông hồng
       ell(x, y - 2 * k, 5.4 * k, 5 * k, c); line(x, y + 3 * k, x, y + 8 * k, c); line(x + k, y + 3 * k, x + k, y + 8 * k, c); poly(P([[1, 6], [6, 3], [5, 7]]), c); poly(P([[0, 7], [-5, 4], [-4, 8]]), c);
+    } else if (bo === 'viet') { // mặt trống đồng: sao nhiều cánh trong vành
+      vong(x, y, 7 * k, 7 * k, c, .04); vong(x, y, 6.2 * k, 6.2 * k, c, .04); poly(P(Array.from({ length: 16 }, (_, i) => { const a = i * Math.PI / 8, r = i % 2 ? 2 : 5; return [Math.cos(a) * r, Math.sin(a) * r]; })), c);
+    } else if (bo === 'dich') { // sọ có sừng
+      ell(x, y, 5.4 * k, 5 * k, c); rect(x - 3 * k, y + 3 * k, 6 * k + 1, 4 * k, c); for (const s of [-1, 1]) poly(P([[s * 3, -4], [s * 8, -8], [s * 6, -1]]), c);
     } else { // mỏ neo
       rect(x - k / 2, y - 5 * k, k + 1, 12 * k, c); rect(x - 4 * k, y - 3 * k, 8 * k + 1, k + 1, c); vong(x, y - 7 * k, 2 * k, 2 * k, c, .2);
       for (let a = .25; a < 2.9; a += .06) ell(x + Math.cos(a) * 6 * k, y + 1 * k + Math.sin(a) * 6 * k, k * .8, k * .8, c);
@@ -50,12 +55,13 @@ function huy(base, bo, x, y, k, c, vien) {
     }
   });
   if (bo === 'trung') { for (const d of [-3, 0, 3]) line(x + d * k, y - 4 * k, x + d * k, y + 4 * k, vien); }
+  if (bo === 'dich') for (const s of [-1, 1]) ell(x + s * 2.2 * k, y, 1.3 * k, 1.5 * k, vien);
   if (bo === 'phap') { vong(x, y - 2 * k, 3 * k, 2.6 * k, vien, .25); px(x, y - 2 * k, vien); }
 }
 
 /* ---------- mặt úp ---------- */
 // tên tộc bài in trên mặt úp, dịch từ tên bộ gốc trong file Excel
-export const TOC = { trung: 'Thiết Nhân', anh: 'Ngân Xà', nhat: 'Sương Vệ', han: 'Huyết Lâm', phap: 'Vân Hải', nghe: 'Bóng Viros' };
+export const TOC = { trung: 'Thiết Nhân', anh: 'Ngân Xà', nhat: 'Sương Vệ', han: 'Huyết Lâm', phap: 'Vân Hải', nghe: 'Bóng Viros', viet: 'Lạc Hồng', dich: 'Quái Thú' };
 for (const [bo, tenBo, chu, k] of BO) them('Mặt úp', `up-${bo}`, `Mặt úp · ${tenBo}`, 64, 96, (base) => {
   rect(0, 0, W, H, k.plate);
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if ((x + y) % 10 === 0 || (x - y + 100) % 10 === 0) px(x, y, k.dark);
@@ -77,6 +83,7 @@ const XX = [
   ['tunhien', 'Tự Nhiên', '#3c9c48', '#1c5428', '#90e080'], ['mehoac', 'Mê Hoặc', '#d8508c', '#7c2050', '#ffa8cc'],
   ['lenghi', 'Lễ Nghi', '#c83c30', '#701810', '#ff9878'], ['aoanh', 'Ảo Ảnh', '#7850c8', '#3c2474', '#c0a0ff'],
   ['dongcam', 'Đồng Cảm', '#2c80c0', '#10446c', '#90d0ff'], ['thoigian', 'Thời Gian', '#a87c3c', '#5c3c14', '#e8c888'],
+  ['thanthanh', 'Thần Thánh', '#f0982c', '#8c4808', '#ffe0a0'],
 ];
 function kiHieu(loai, c, vien, base) {
   sprite(base, vien, () => {
@@ -85,6 +92,7 @@ function kiHieu(loai, c, vien, base) {
     else if (loai === 'lenghi') { rect(9, 14, 7, 5, c); poly([[12, 4], [16, 10], [12, 13], [8, 10]], c); ell(12, 10, 3.4, 3, c); }
     else if (loai === 'aoanh') { poly([[4, 12], [8, 8], [12, 7], [16, 8], [20, 12], [16, 16], [12, 17], [8, 16]], c); }
     else if (loai === 'dongcam') { paint((x, y) => [[9.5, 9.5], [14.5, 14.5]].some(([a, b]) => { const d = Math.hypot(x - a, y - b); return d <= 5 && d >= 3.2; }), c, 0, 0, 23, 23); }
+    else if (loai === 'thanthanh') { poly([[12, 3], [14, 9], [20, 12], [14, 14], [12, 20], [10, 14], [4, 12], [10, 9]], c); for (const [x, y] of [[6, 6], [18, 6], [6, 18], [18, 18]]) px(x, y, c); }
     else { poly([[7, 5], [18, 5], [18, 7], [13.5, 12], [18, 17], [18, 19], [7, 19], [7, 17], [11.5, 12], [7, 7]], c); }
   });
   if (loai === 'tunhien') line(8, 15, 15, 9, vien);
@@ -121,7 +129,7 @@ them('Biểu tượng', 'bt-xoay', 'Xoay lá', 24, 24, (base) => { sprite(base, 
 
 /* ---------- xu 32x32 ---------- */
 const xu = (base, mep, mat, sang) => { sprite(base, '#140c08', () => ell(15.5, 15.5, 14.5, 14.5, mep)); ell(15.5, 15.5, 12, 12, mat); for (let a = 0; a < 6.28; a += .52) px(15.5 + Math.cos(a) * 13.3, 15.5 + Math.sin(a) * 13.3, sang); vong(15.5, 15.5, 11, 11, sang, .12); };
-for (const [bo, tenBo, , k] of BO) them('Xu', `xu-${bo}`, `Xu ${tenBo}`, 32, 32, (base) => {
+for (const [bo, tenBo, , k] of BO.slice(0, 7)) them('Xu', `xu-${bo}`, `Xu ${tenBo}`, 32, 32, (base) => {
   xu(base, k.trim, k.edge, '#ffffff');
   huy(base, bo, 16, 16, 1, k.trim, k.dark);
 });
@@ -132,7 +140,7 @@ them('Xu', 'xu-avion', 'Xu AVION', 32, 32, (base) => {
 });
 
 /* ---------- rương Bảo Các 48x44 ---------- */
-for (const [bo, tenBo, , k] of BO) for (const mo of [false, true]) them('Rương Bảo Các', `ruong-${bo}-${mo ? 'mo' : 'dong'}`, `Rương ${tenBo} · ${mo ? 'mở' : 'đóng'}`, 48, 44, (base) => {
+for (const [bo, tenBo, , k] of BO.slice(0, 7)) for (const mo of [false, true]) them('Rương Bảo Các', `ruong-${bo}-${mo ? 'mo' : 'dong'}`, `Rương ${tenBo} · ${mo ? 'mở' : 'đóng'}`, 48, 44, (base) => {
   if (mo) {
     for (const s of [-1, 1]) { line(24 + s * 17, 19, 24 + s * 22, 14, '#fff8c0'); line(24 + s * 19, 21, 24 + s * 23, 20, k.trim); line(24 + s * 15, 17, 24 + s * 18, 15, k.trim); }
     sprite(base, '#100808', () => poly([[5, 3], [43, 3], [40, 13], [8, 13]], k.plate)); line(8, 12, 39, 12, k.trim); rect(8, 4, 32, 2, k.edge);
@@ -217,7 +225,7 @@ thamChieu('tc-vong', null, 'Một Vòng', 'Ba Bước', 8105, 'binhminh', (base)
 });
 
 /* ---------- ngọc quay 4-5 sao 24x24 ---------- */
-for (const [bo, tenBo, , k] of BO) them('Ngọc', `ngoc-${bo}`, `Ngọc ${tenBo}`, 24, 24, (base) => {
+for (const [bo, tenBo, , k] of BO.slice(0, 7)) them('Ngọc', `ngoc-${bo}`, `Ngọc ${tenBo}`, 24, 24, (base) => {
   const c = bo === 'nghe' ? '#e0b038' : k.edge;
   sprite(base, '#100810', () => poly([[7, 3], [17, 3], [22, 9], [12, 22], [2, 9]], c));
   poly([[7, 3], [17, 3], [15, 9], [9, 9]], k.trim);
@@ -229,7 +237,7 @@ for (const [bo, tenBo, , k] of BO) them('Ngọc', `ngoc-${bo}`, `Ngọc ${tenBo}
 });
 
 /* ---------- phong bì mở thẻ 40x30 ---------- */
-for (const [bo, tenBo, , k] of BO) them('Phong bì', `phongbi-${bo}`, `Phong bì ${tenBo}`, 40, 30, (base) => {
+for (const [bo, tenBo, , k] of BO.slice(0, 7)) them('Phong bì', `phongbi-${bo}`, `Phong bì ${tenBo}`, 40, 30, (base) => {
   sprite(base, k.dark, () => rect(2, 4, 36, 23, k.plate));
   line(2, 26, 19, 14, k.edge); line(37, 26, 20, 14, k.edge);
   sprite(base, k.dark, () => poly([[2, 4], [38, 4], [20, 18]], k.edge));

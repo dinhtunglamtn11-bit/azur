@@ -10,7 +10,7 @@ export const XU = {
 };
 
 // Quà một lần cho tài khoản Google mới đăng nhập lần đầu
-// boXu, boNgoc: xu và ngọc tặng cho mỗi tộc bài (cả 6 tộc)
+// boXu, boNgoc: xu và ngọc tặng cho mỗi tộc bài (cả 7 tộc)
 export const QUA_MOI = { xu: 100, gem: 15, boXu: 100, boNgoc: 15 };
 // tài khoản đã học từ trước ngày này được tặng bù một lần cho đủ quà ở trên
 export const HAN_TANG_BU = new Date(2026, 11, 28).getTime();
@@ -43,6 +43,13 @@ export const NGOC = {
   de: 5, // đỗ bài chặng hoặc đề thi +5
   soNgay: 5, ngayThuong: 15, // cứ 5 ngày có học +15
   dau: 20, // lần đầu học môn của bộ +20
+};
+
+// ----- Bộ Lạc Hồng: chỉ kiếm được bằng câu ôn đúng ("Ôn tập" ở sảnh, "Làm lại câu đang sai" trong Sổ) -----
+export const LAC_HONG = {
+  xu: 3, // mỗi câu: xu Lạc Hồng gấp 3 số Coin gốc của câu đó (bù vì số câu ôn mỗi ngày có hạn)
+  cau: 10, // ngọc: cứ đúng 10 câu ôn khác nhau trong ngày +1
+  du: 10, thuong: 2, // đủ 10 câu trong ngày thì thêm +2
 };
 
 // ----- Đề thi thử: mỗi phần có số câu, số phút, điểm mỗi câu -----

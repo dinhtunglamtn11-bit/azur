@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InkSoul · Xem hoạt ảnh</title>
+<style>
+  body{margin:0;background:#0c0918;color:#e8e2f6;font:14px system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;gap:8px;padding:8px}
+  .hang{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center}
+  select,button,input{font:inherit;color:inherit;background:#241c42;border:1px solid #5c4fa0;border-radius:8px;padding:6px 8px}
+  button.chon{background:#a04a1c;border-color:#f0a040}
+  canvas{image-rendering:pixelated;max-width:100%;border:1px solid #382c66;border-radius:10px;background:#171230}
+  #tin{min-height:20px;color:#c8c0e8;text-align:center}
+</style>
+</head>
+<body>
+<div class="hang">
+  <button data-loai="hon" class="chon">Linh Thể</button><button data-loai="quai">Quái</button><button data-loai="trum">Trùm</button>
+  <button data-loai="tatCa">Cả bầy</button><a href="index.html" style="color:#ffd877">← Vào game</a>
+</div>
+<div class="hang">
+  <select id="ai"></select><select id="vk"></select><select id="viec"></select>
+  <label>Tốc độ <input id="toc" type="range" min="0.05" max="2" step="0.05" value="1"></label>
+  <button id="dung">Dừng</button><button id="khung">Khung kế ▸</button><button id="quay">Đổi hướng</button>
+</div>
+<canvas id="man" width="720" height="460"></canvas>
+<div id="tin"></div>
+<div id="bang" hidden></div>
+<script src="js/core.js"></script>
+<script src="js/data.js"></script>
+<script src="js/bieutuong.js"></script>
+<script src="js/save.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/tieng.js"></script>
+<script src="js/nhac.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/world.js"></script>
+<script src="js/combat.js"></script>
+<script src="js/player.js"></script>
+<script src="js/skills.js"></script>
+<script src="js/hieuung-gan.js"></script>
+<script src="js/mobs.js"></script>
+<script src="js/mobs2.js"></script>
+<script src="js/boss.js"></script>
+<script src="js/boss2.js"></script>
+<script src="js/chitiet.js"></script>
+<script src="js/chet.js"></script>
+<script src="js/bienhoa.js"></script>
+<script src="js/chieuhinh.js"></script>
+<script src="js/chieucanh.js"></script>
+<script src="js/hieuthem.js"></script>
+<script src="js/dohoa.js"></script>
+<script src="js/mech.js"></script>
+<script src="js/rooms.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/them.js"></script>
+<script src="js/canhvat.js"></script>
+<script src="js/canhphu.js"></script>
+<script src="js/canhphu2.js"></script>
+<script src="js/canhphu3.js"></script>
+<script src="js/aimoi.js"></script>
+<script src="js/morong.js"></script>
+<script src="js/aimoi2.js"></script>
+<script src="js/cochemoi.js"></script>
+<script src="js/vukhimoi.js"></script>
+<script src="js/aimoi3.js"></script>
+<script src="js/chitiet2.js"></script>
+<script src="js/canh2.js"></script>
+<script src="js/cochemoi2.js"></script>
+<script src="js/vukhimoi2.js"></script>
+<script src="js/honmoi2.js"></script>
+<script src="js/dactinh.js"></script>
+<script src="js/phong.js"></script>
+<script src="js/trangphuc.js"></script>
+<script>
+(() => {
+'use strict';
+const IK = window.IK, G = IK.G, O = IK.O;
+const $ = (id) => document.getElementById(id);
+const man = $('man'), g = man.getContext('2d');
+IK.Am.phat = () => {}; IK.Am.keu = () => {}; IK.Am.xao = () => {};
+// sân giả để các hàm vẽ có chỗ đứng
+const COT = 60, HANG = 14, SAN = 12 * O;
+const sanGia = () => {
+  const o = new Uint8Array(COT * HANG);
+  o.fill(1, 12 * COT);
+  return { cot: COT, hang: HANG, rong: COT * O, cao: HANG * O, o, tam: new Map(), trum: { x0: 16, x1: 624, san: SAN }, trangTri: [] };
+};
+G.M = sanGia(); G.run = { n: 1, mapSo: 1, mech: {}, ai: IK.AI[0] }; G.V = 960; G.cam = 0; G.camY = 0; G.mobs = []; G.shots = []; G.hat = []; G.vfx = []; G.chu = []; G.bao = []; G.vung = []; G.dan = []; G.P = { x: -999, y: SAN, tl: 1, hp: 1, hon: IK.HON[0] };
+
+const VIEC_HON = [
+  ['dung', 'Đứng thở'], ['nghi', 'Đứng lâu (riêng từng hồn)'], ['chay', 'Chạy'], ['quay', 'Phanh, quay đầu'], ['nhay', 'Nhảy lên'], ['dinh', 'Đỉnh cú nhảy'], ['roi', 'Rơi'], ['dap', 'Tiếp đất'], ['lon', 'Nhảy đúp lộn vòng'],
+  ['ne', 'Né'], ['leo', 'Leo dây, thang'], ['truot', 'Trượt tường'], ['treo', 'Đu dây'], ['leomep', 'Leo mép'], ['do', 'Đỡ đúng lúc'], ['dau', 'Trúng đòn'], ['dungDay', 'Gượng dậy'], ['chet', 'Chết'], ['ngoi', 'Ngồi nghỉ'],
+];
+let loai = 'hon', t = 0, dung = false, huong = 1;
+const bo = (el, ds) => { el.textContent = ''; for (const [v, ten] of ds) el.add(new Option(ten, v)); el.style.display = ds.length ? '' : 'none'; };
+const donCua = (vk) => [...new Set(vk.don)];
+const lapViec = () => {
+  if (loai === 'hon') {
+    const hon = IK.HON.find((h) => h.id === $('ai').value), vk = IK.vk($('vk').value);
+    bo($('viec'), [...VIEC_HON, ...donCua(vk).map((d) => ['danh:' + d, 'Đòn đánh: ' + d]), ...hon.chieu.map((id) => ['chieu:' + id, 'Chiêu: ' + IK.SKILL[id].ten])]);
+  } else if (loai === 'quai') bo($('viec'), [['cho', 'Đứng chờ'], ['di', 'Đi'], ['gong', 'Lấy đà'], ['danh', 'Ra đòn'], ['choang', 'Choáng'], ['trung', 'Trúng đòn'], ['chet', 'Chết']]);
+  else if (loai === 'trum') {
+    const def = IK.TRUM[$('ai').value];
+    bo($('viec'), [['nghi', 'Đứng'], ['nghi2', 'Đứng (giai đoạn 2)'], ['ra', 'Ra mắt'], ['bien', 'Đổi giai đoạn'], ...def.don.flatMap((d) => [['gong:' + d.ten, 'Lấy đà: ' + d.ten], ['danh:' + d.ten, 'Ra đòn: ' + d.ten]]), ['chet', 'Chết']]);
+  } else bo($('viec'), []);
+  t = 0;
+};
+const lapAi = () => {
+  if (loai === 'hon') { bo($('ai'), IK.HON.map((h) => [h.id, h.ten])); lapVk(); }
+  else if (loai === 'quai') { bo($('ai'), Object.keys(IK.QUAI).map((so) => [so, `${so}. ${IK.QUAI[so].ten}`])); bo($('vk'), []); }
+  else if (loai === 'trum') { bo($('ai'), Object.keys(IK.TRUM).map((id) => [id, IK.TRUM[id].ten])); bo($('vk'), []); }
+  else { bo($('ai'), [['quai', `${Object.keys(IK.QUAI).length} loại quái`], ['trum', `${Object.keys(IK.TRUM).length} trùm`], ['hon', `${IK.HON.length} Linh Thể`]]); bo($('vk'), []); }
+  lapViec();
+};
+const lapVk = () => { const he = IK.HON.find((h) => h.id === $('ai').value).he; bo($('vk'), IK.VK.filter((v) => v.he === he).map((v) => [v.id, v.ten])); };
+
+// dựng tư thế Linh Thể theo việc đang xem
+function tuTheHon(hon, vk, viec) {
+  const s = { hon, vk, st: viec, gio: t, chay: t * 12, di: false, dat: true, dap: 0 };
+  let tin = '', lon = 0, xoay = 0, don = null;
+  const chu = (dai) => (t % dai) / dai;
+  if (viec === 'chay') s.di = true;
+  else if (['nhay', 'dinh', 'roi', 'ne', 'treo', 'truot'].includes(viec)) s.dat = false;
+  if (viec === 'dap') { s.st = 'dung'; s.dap = 0.2 * (1 - chu(0.5)); }
+  if (viec === 'lon') { s.st = 'nhay'; s.dat = false; lon = chu(0.6) * Math.PI * 2; }
+  if (viec === 'ne') xoay = chu(0.5) * Math.PI * 2;
+  if (viec === 'leo') s.chay = t * 9;
+  if (viec === 'leomep') s.len = chu(0.7);
+  if (viec === 'do') s.ti = chu(0.5);
+  if (viec === 'dau') s.ti = chu(0.5);
+  if (viec === 'dungDay') s.ti = chu(1);
+  if (viec === 'chet') s.ti = Math.min(1, chu(1.8) * 1.6);
+  if (viec.startsWith('danh:')) {
+    const move = IK.MOVES[viec.slice(5)], dai = 0.5, ti = Math.min(1, chu(dai + 0.25) * (dai + 0.25) / dai);
+    s.st = 'danh'; s.move = move; s.ti = ti; don = move;
+    tin = ti >= move.tu && ti <= move.den ? 'KHUNG TRÚNG ĐÒN' : ti < move.tu ? 'lấy đà' : 'thu đòn';
+  }
+  if (viec.startsWith('chieu:')) { const sk = IK.SKILL[viec.slice(6)]; s.st = sk.dang ? 'chieu' : 'dung'; s.dang = sk.dang; s.ti = chu(Math.max(0.4, sk.dur)); tin = sk.dang ? '' : 'chiêu này giữ dáng đứng, chỉ bắn hiệu ứng'; }
+  return { s, tin, lon, xoay, don };
+}
+const veHon = (x, y, hon, vk, viec, to = 1) => {
+  const { s, tin, lon, xoay, don } = tuTheHon(hon, vk, viec);
+  const hinh = IK.Hero.nguoi(s);
+  const k = to * (hon.skin.to || 1);
+  if (xoay) IK.dan(g, hinh, x, y, huong, k, xoay, 12); else IK.dan(g, hinh, x, y, huong, k, lon, 16);
+  if (don) IK.Hero.veVet(g, s, x, y, huong, IK.bangMau(hon.mau, 0), vk.tam * don.r * k);
+  return tin;
+};
+const conQuai = new Map();
+const quaiCua = (so) => { let m = conQuai.get(so); if (!m) { m = IK.taoQuai(+so, 0, SAN, {}); conQuai.set(so, m); } return m; };
+const veCon = (so, x, viec) => {
+  const m = quaiCua(so), chu = (t % 1) / 1;
+  Object.assign(m, { x, y: SAN - (m.bay ? 26 : 0), dir: huong, hp: m.hpMax, chet: 0, trang: 0, mo: undefined, xuatHien: 0, anNup: false, st: 'cho', di: false, t0: 1, tt: 1 - chu, st_choang: 0, st_chay: 0, st_doc: 0, st_cham: 0, st_troi: 0, lech: 0 });
+  if (viec === 'di') { m.st = 'cho'; m.di = true; m.buoc = t * 8; }
+  if (viec === 'gong' || viec === 'danh') m.st = viec;
+  if (viec === 'choang') { m.st = 'choang'; m.st_choang = 1; }
+  if (viec === 'trung') m.trang = chu < 0.2 ? 0.1 : 0;
+  if (viec === 'chet') { m.hp = 0; m.chet = IK.DAI_CHET * (1 - Math.min(1, ((t % 1.3) / 1.3) * 1.3)); m.anhChet = null; }
+  IK.veQuai(g, m);
+};
+const conTrum = new Map();
+const veTrum = (id, x, viec) => {
+  let m = conTrum.get(id);
+  if (!m) { G.mobs = []; m = IK.taoTrum(id); G.boss = null; G.mobs = []; conTrum.set(id, m); }
+  const [st, don] = viec.split(':'), chu = (t % 1.2) / 1.2;
+  Object.assign(m, { x, y: SAN, dir: huong, hp: m.hpMax, trang: 0, mo: undefined, anThan: false, bienHinh: 0, hien: 0, gd: st === 'nghi2' || st === 'chet' ? 2 : m.def.don.find((d) => d.ten === don)?.gd || 1, st: st === 'nghi2' ? 'nghi' : st, don: don ? m.def.don.find((d) => d.ten === don) : null, t0: 1, tt: 1 - chu, buoc: t * 6 });
+  if (st === 'chet') { m.hp = 0; m.chet = 0.55 * (1 - Math.min(1, (t % 3) / 2.6)); m.anhChet = null; }
+  if (st === 'ra') Object.assign(m, { st: 'ngu', hien: Math.max(0.02, IK.DAI_RA * (1 - Math.min(1, (t % 3) / 2.4))), anhRa: null });
+  if (st === 'bien') { const p = Math.min(1, (t % 2) / 1.4); Object.assign(m, { st: 'nghi', gd: 2, bienHinh: Math.max(0.001, IK.DAI_GD * (1 - p)), anhGd: null }); }
+  (m.tam ||= {}).l = 120 * Math.sin(chu * Math.PI); // tay Ma Da vươn
+  G.boss = m; IK.veTrum(g); G.boss = null;
+};
+
+const Z = 3;
+function ve() {
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  g.fillStyle = '#171230'; g.fillRect(0, 0, man.width, man.height);
+  g.imageSmoothingEnabled = false;
+  let tin = '';
+  const ai = $('ai').value, viec = $('viec').value;
+  if (loai === 'tatCa') {
+    const ds = ai === 'quai' ? Object.keys(IK.QUAI) : ai === 'trum' ? Object.keys(IK.TRUM) : IK.HON.map((h) => h.id);
+    const cot = ai === 'quai' ? 10 : ai === 'trum' ? 5 : 4, rong = 720 / cot, cao = 460 / Math.ceil(ds.length / cot), k = ai === 'quai' ? 1.5 : ai === 'trum' ? 1.3 : 2.4;
+    ds.forEach((id, i) => {
+      const cx = (i % cot + 0.5) * rong, cy = (Math.floor(i / cot) + 1) * cao - 14;
+      g.save(); g.translate(cx, cy); g.scale(k, k); g.translate(-320, -SAN);
+      if (ai === 'quai') veCon(id, 320, ['cho', 'di', 'gong', 'danh'][Math.floor(t / 2) % 4]);
+      else if (ai === 'trum') { const def = IK.TRUM[id], d = def.don[Math.floor(t / 2) % def.don.length]; veTrum(id, 320, Math.floor(t) % 2 ? 'danh:' + d.ten : 'nghi'); }
+      else { const h = IK.HON.find((q) => q.id === id); veHon(320, SAN, h, IK.vk(IK.HE[h.he].coBan), 'nghi'); }
+      g.restore();
+      g.fillStyle = '#c8c0e8'; g.font = '10px system-ui'; g.textAlign = 'center';
+      g.fillText(ai === 'quai' ? IK.QUAI[id].ten : ai === 'trum' ? IK.TRUM[id].ten : IK.HON.find((q) => q.id === id).ten, cx, cy + 11);
+    });
+    tin = 'Cả bầy, tự đổi động tác.';
+  } else {
+    const k = loai === 'trum' ? 2.4 : loai === 'quai' ? 4 : Z + 1;
+    g.save(); g.translate(360, 380); g.scale(k, k); g.translate(-320, -SAN);
+    g.fillStyle = '#4a3f7a'; g.fillRect(150, SAN, 340, 2);
+    if (loai === 'hon') tin = veHon(320, SAN, IK.HON.find((h) => h.id === ai), IK.vk($('vk').value), viec);
+    else if (loai === 'quai') { veCon(ai, 320, viec); tin = IK.QUAI[ai].lop ? `Lớp: ${IK.QUAI[ai].lop}` : ''; }
+    else { veTrum(ai, 320, viec); tin = viec.startsWith('danh') ? 'Đang ra đòn' : viec.startsWith('gong') ? 'Đang lấy đà (báo trước)' : ''; }
+    g.restore();
+  }
+  G.hat.length = 0; G.vfx.length = 0; G.chu.length = 0; G.bao.length = 0;
+  $('tin').textContent = `${tin}${tin ? ' · ' : ''}giây ${t.toFixed(2)}`;
+}
+let truoc = 0;
+function vong(ms) {
+  const dt = Math.min(0.05, (ms - truoc) / 1000); truoc = ms;
+  if (!dung) t += dt * +$('toc').value;
+  G.t = t;
+  ve();
+  requestAnimationFrame(vong);
+}
+document.querySelectorAll('[data-loai]').forEach((b) => (b.onclick = () => { loai = b.dataset.loai; document.querySelectorAll('[data-loai]').forEach((x) => x.classList.toggle('chon', x === b)); lapAi(); }));
+$('ai').onchange = () => { if (loai === 'hon') lapVk(); lapViec(); };
+$('vk').onchange = lapViec;
+$('viec').onchange = () => { t = 0; };
+$('dung').onclick = () => { dung = !dung; $('dung').textContent = dung ? 'Chạy' : 'Dừng'; };
+$('khung').onclick = () => { dung = true; $('dung').textContent = 'Chạy'; t += 1 / 30; };
+$('quay').onclick = () => { huong = -huong; };
+window.xem = { chon(l, ai, viec, giay) { document.querySelector(`[data-loai="${l}"]`).click(); if (ai) { $('ai').value = ai; $('ai').onchange(); } if (viec) $('viec').value = viec; dung = true; t = giay ?? 0.3; G.t = t; ve(); } };
+lapAi();
+requestAnimationFrame(vong);
+})();
+</script>
+</body>
+</html>

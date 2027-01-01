@@ -3,6 +3,7 @@
 import { W, H, layer, gieo, rnd, px, rect, paint, ell, poly, line, stroke, checker, bands, sprite, nen, mat, maHong, xong, may, toaSang, trang, GLYPH, lapLanh, L } from '../the-but.js';
 
 GLYPH.Q = GLYPH.Q || ['0110', '1001', '1001', '1010', '0101'];
+GLYPH['-'] = GLYPH['-'] || ['000', '000', '111', '000', '000'];
 
 export const MAU_BO = {
   anh: { trim: '#e8eefc', edge: '#2f5fc0', plate: '#14244e', dark: '#060c24', text: '#f4f8ff' },
@@ -10,6 +11,8 @@ export const MAU_BO = {
   han: { trim: '#d8fff0', edge: '#2aa884', plate: '#0f3c34', dark: '#031a16', text: '#f0fff8' },
   phap: { trim: '#eee0ff', edge: '#8a5cd0', plate: '#2c1a52', dark: '#110828', text: '#faf4ff' },
   nghe: { trim: '#ffe9a8', edge: '#b8902c', plate: '#1c1c22', dark: '#08080c', text: '#fff6d8' },
+  viet: { trim: '#ffe0a0', edge: '#c8502c', plate: '#5a2010', dark: '#200a04', text: '#fff4d8' },
+  dich: { trim: '#d0c8e8', edge: '#6c5c9c', plate: '#28203c', dark: '#0c0816', text: '#f4f0ff' },
 };
 
 export const DA = '#fcd4ac', VANG = '#ffcc38', VANG_SANG = '#fff0a0';
@@ -161,6 +164,8 @@ export function veMatSau(bo, sao = 1, coSo = true) {
     han: [[-1, -2], [0, -2], [1, -2], [-2, -1], [2, 0], [-2, 1], [-1, 2], [0, 2], [1, 2], [0, 0]],
     phap: [[0, -3], [0, -2], [0, -1], [0, 0], [-2, -1], [-1, 0], [2, -1], [1, 0], [0, 1], [-1, 2], [1, 2]],
     nghe: [[0, -3], [0, -2], [0, -1], [0, 0], [0, 1], [-1, -2], [1, -2], [-2, 0], [2, 0], [-1, 1], [1, 1]],
+    viet: [[0, -3], [0, -2], [0, 2], [0, 3], [-3, 0], [-2, 0], [2, 0], [3, 0], [0, 0], [-2, -2], [2, -2], [-2, 2], [2, 2]],
+    dich: [[0, -2], [-1, -1], [1, -1], [-2, 0], [2, 0], [-1, 1], [1, 1], [0, 2]],
   }[bo];
   for (let y = 10; y < 94; y += 12) for (let x = ((y - 10) % 24 === 0 ? 8 : 16); x < 60; x += 16) for (const [a, b] of HOA) px(x + a, y + b, chim);
   sprite(base, k.dark, () => rect(5, 6, 54, 16, k.trim));

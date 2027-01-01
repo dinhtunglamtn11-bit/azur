@@ -4,7 +4,7 @@ import { XU, NHO, NGAY_DAU } from './cauhinh.js';
 import { rightAnswer } from './cham.js';
 import { esc } from './md.js';
 import { all, replaceAll } from './kho.js';
-import { docSao, docBoLuu, thaySan } from './santien.js';
+import { docSao, docBoLuu, thaySan, docTT } from './santien.js';
 import { beep } from './am.js';
 import { get, set, SETTINGS } from './caidat.js';
 import { schedule, resolve } from './onlai.js';
@@ -71,7 +71,7 @@ export async function bookScreen(ctx) {
         // lamLai đã xếp sẵn thứ tự: không xáo (trừ khi bạn bật xáo trong Cài đặt)
         const { found, words } = await resolve(lamLai, ctx.load);
         const list = [...new Set(found.map((f) => f.entry)), ...words.map((w) => cauViet(w.word, w.deck))];
-        ctx.quiz(list, '#/so', { full: true, mix: false });
+        ctx.quiz(list, '#/so', { full: true, mix: false, on: true });
       });
     },
   };
@@ -227,7 +227,7 @@ export function bindData(box, ctx) {
   bindSync(box);
   box.querySelector('[data-act="save"]').addEventListener('click', async () => {
     const caidat = Object.fromEntries(SETTINGS.map((x) => [x.id, get(x.id)]));
-    const data = backup(await all('luot'), await all('xu'), caidat, Date.now(), await all('so'), { sao: docSao(), bodau: docBoLuu() });
+    const data = backup(await all('luot'), await all('xu'), caidat, Date.now(), await all('so'), { sao: docSao(), bodau: docBoLuu(), tt: docTT() });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: 'application/json' }));
     a.download = `ocaso-sao-luu-${day()}.json`;
