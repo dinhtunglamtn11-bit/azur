@@ -811,8 +811,8 @@ addEventListener('pagehide', () => { if (!chotThang() && Game.canh === 'tran' &&
 addEventListener('visibilitychange', () => { if (document.hidden && !chotThang() && Game.canh === 'tran' && G.run) { if (G.P) luuGiua(); thaPhim(); if (!IK.UI?.dangMo && !navigator.webdriver) IK.UI?.mo('tamDung'); } });
 // Nút quay lại của Android (hay vuốt từ mép màn hình) không thoát game giữa chừng: trong màn chơi thì làm như nút ⏸
 // (mở bảng tạm dừng, bấm lần nữa thì chơi tiếp), ở một bảng ngoài trận (Tủ Đồ, Cửa hàng…) thì làm như nút ‹ Quay lại.
-// Chỉ ở màn nhà và bảng kết quả, quay lại mới thoát game như cũ.
-const luiTrongGame = () => ['tran', 'dinh', 'phong'].includes(Game.canh) || (Game.canh === 'nha' && !!IK.UI?.dangMo && IK.UI.man !== 'nha');
+// Chỉ ở màn nhà và bảng kết quả, quay lại mới thoát game như cũ. Vừa thắng trùm (canh 'ket') mà đã đi tiếp sang bảng khác thì vẫn lùi trong game.
+const luiTrongGame = () => ['tran', 'dinh', 'phong'].includes(Game.canh) || (['nha', 'ket'].includes(Game.canh) && !!IK.UI?.dangMo && !['nha', 'ketQua'].includes(IK.UI.man));
 let coMocLui = false;
 // chỉ thêm mốc lịch sử sau khi người chơi đã chạm vào màn: Chrome bỏ qua mốc được thêm lúc chưa ai chạm
 const datMocLui = () => { if (coMocLui || !luiTrongGame()) return; history.pushState({ inksoul: 'mocLui' }, ''); coMocLui = true; };
